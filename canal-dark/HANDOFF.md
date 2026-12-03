@@ -100,7 +100,7 @@ Os créditos e as fontes de cada caso estão em `casos/*/proj/CREDITOS.md`, `fon
 | D.B. Cooper | Entregue com a voz do narrador, **9:43** | Foi oferecido um bloco extra para passar de 10 min; o Tito não respondeu |
 | Gardner Museum Heist | Entregue com **voz provisória** (9:49) | **Esperando os 9 mp3 do narrador** (`narracao-gardner-01..09`). Quando chegarem: `trocar_voz.sh`, render e capítulos novos |
 | Susan Smith | Entregue com a voz do narrador (10:21), "piii" em 5 palavras | **Refazer o render**: o clipe `detetives.mp4` começa com o título "BUNCO" (~2 s). Cortar de novo de 431.6 s (ver acima), rodar o bundle e renderizar |
-| Mamta Kafle Bhatt (Virginia, 2024) | Feito com **voz provisória** (~9:38), 2 "piii" (murder) | **Esperando os 9 mp3 do narrador** (`narracao-mamta-01..09`, texto em `casos/mamta-kafle/ROTEIRO-MAMTA-VOZ.md`). Quando chegarem: `trocar_voz.sh`, piii (ajuste manual em `bip.py`, `OVR`), render e capítulos novos |
+| Mamta Kafle Bhatt (Virginia, 2024) | Feito com **voz provisória** (9:40), 2 "piii" (murder) | **Esperando os 9 mp3 do narrador** (`narracao-mamta-01..09`, texto em `casos/mamta-kafle/ROTEIRO-MAMTA-VOZ.md`). Quando chegarem: `trocar_voz.sh`, piii (ajuste manual em `bip.py`, `OVR`), render e capítulos novos |
 | Sonia Exelby / Dwain Hall | **Entregue a versão final** com a voz do narrador (10:36), 8 "piii" | Nada |
 | Hwaseong (short) | Entregue | — |
 
