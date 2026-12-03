@@ -1,0 +1,740 @@
+[
+{
+"t": "photo",
+"src": "broadway.jpg",
+"label": "JUNE 12, 1962"
+},
+{
+"t": "photo",
+"src": "blocos-bc.jpg",
+"zoom": [
+1.05,
+1.25
+]
+},
+{
+"t": "photo",
+"src": "cela-tipica.jpg",
+"zoom": [
+1.0,
+1.3
+],
+"dim": 0.2
+},
+{
+"t": "photo",
+"src": "cabeca.jpg",
+"label": "FBI EVIDENCE",
+"fit": "contain",
+"zoom": [
+0.9,
+1.05
+]
+},
+{
+"t": "photo",
+"src": "cabecas.jpg",
+"fit": "contain",
+"zoom": [
+1.0,
+1.2
+]
+},
+{
+"t": "photo",
+"src": "celas-149-151.jpg",
+"dim": 0.3
+},
+{
+"t": "clip",
+"src": "clip-farol2.mp4",
+"label": "ALCATRAZ"
+},
+{
+"t": "photo",
+"src": "grade-falsa.jpg",
+"fit": "contain",
+"zoom": [
+1.0,
+1.15
+]
+},
+{
+"t": "brazil",
+"big": "BRAZIL?",
+"sub": "1962 → 1975"
+},
+{
+"t": "photo",
+"src": "aerea-1928.jpg",
+"label": "ALCATRAZ ISLAND",
+"zoom": [
+1.1,
+1.3
+]
+},
+{
+"t": "clip",
+"src": "clip-sf-cidade.mp4",
+"label": "SAN FRANCISCO"
+},
+{
+"t": "clip",
+"src": "clip-sf-ilha.mp4"
+},
+{
+"t": "clip",
+"src": "clip-baia.mp4",
+"label": "COLD WATER · STRONG CURRENTS"
+},
+{
+"t": "photo",
+"src": "fachada-sul.jpg",
+"label": "FEDERAL PENITENTIARY · 1934–1963"
+},
+{
+"t": "photo",
+"src": "torre-guarda.jpg",
+"zoom": [
+1.0,
+1.15
+]
+},
+{
+"t": "photo",
+"src": "solitaria.jpg",
+"label": "D BLOCK"
+},
+{
+"t": "photo",
+"src": "cela-tipica.jpg",
+"label": "ONE MAN · ONE CELL",
+"zoom": [
+1.1,
+1.2
+]
+},
+{
+"t": "photo",
+"src": "guarita-patio.jpg"
+},
+{
+"t": "text",
+"big": "NOBODY LEAVES",
+"sub": "ALCATRAZ",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "DOZENS TRIED"
+},
+{
+"t": "clip",
+"src": "clip-farol3.mp4",
+"dim": 0.2
+},
+{
+"t": "photo",
+"src": "lado-leste.jpg"
+},
+{
+"t": "photo",
+"src": "embarque.jpg",
+"label": "1960"
+},
+{
+"t": "mug",
+"src": "morris.jpg",
+"label": "FRANK MORRIS"
+},
+{
+"t": "paper",
+"big": "ORPHAN.\nFOSTER HOMES.\nREFORM SCHOOLS.",
+"sub": "FILE: MORRIS, FRANK"
+},
+{
+"t": "count",
+"to": 13,
+"label": "AGE AT FIRST CONVICTION"
+},
+{
+"t": "list",
+"items": [
+"BURGLARY",
+"BANK ROBBERY",
+"NARCOTICS"
+]
+},
+{
+"t": "count",
+"to": 133,
+"prefix": "IQ ",
+"color": "#4fd8f0"
+},
+{
+"t": "text",
+"big": "TOP 2%",
+"color": "#4fd8f0"
+},
+{
+"t": "photo",
+"src": "bloco-a.jpg",
+"stamp": "ESCAPED BEFORE"
+},
+{
+"t": "trio"
+},
+{
+"t": "mug",
+"src": "clarence.jpg",
+"label": "CLARENCE ANGLIN"
+},
+{
+"t": "mug",
+"src": "john.jpg",
+"label": "JOHN ANGLIN"
+},
+{
+"t": "text",
+"big": "COLUMBIA, ALABAMA",
+"sub": "JANUARY 1958"
+},
+{
+"t": "count",
+"to": 19000,
+"prefix": "$"
+},
+{
+"t": "mug",
+"src": "john.jpg",
+"label": "JOHN ANGLIN",
+"stamp": "CAUGHT"
+},
+{
+"t": "photo",
+"src": "blocos-bc.jpg"
+},
+{
+"t": "paper",
+"big": "U.S. PENITENTIARY\nATLANTA, GEORGIA",
+"sub": "PREVIOUS FACILITY"
+},
+{
+"t": "photo",
+"src": "celas-149-151.jpg",
+"label": "NEIGHBORING CELLS"
+},
+{
+"t": "text",
+"big": "THE 4TH MAN",
+"sub": "ALLEN WEST"
+},
+{
+"t": "list",
+"items": [
+"1. THE CELL",
+"2. THE BUILDING",
+"3. THE BAY"
+]
+},
+{
+"t": "photo",
+"src": "cela-tipica.jpg",
+"label": "PROBLEM 1: THE CELL"
+},
+{
+"t": "photo",
+"src": "grade-falsa.jpg",
+"fit": "contain",
+"zoom": [
+1.0,
+1.3
+]
+},
+{
+"t": "photo",
+"src": "celas-149-151.jpg",
+"dim": 0.35,
+"zoom": [
+1.2,
+1.35
+]
+},
+{
+"t": "list",
+"items": [
+"SAW BLADES",
+"SPOONS",
+"VACUUM-MOTOR DRILL"
+]
+},
+{
+"t": "photo",
+"src": "bloco-a.jpg",
+"dim": 0.25
+},
+{
+"t": "text",
+"big": "MUSIC HOUR"
+},
+{
+"t": "photo",
+"src": "broadway.jpg",
+"zoom": [
+1.25,
+1.1
+]
+},
+{
+"t": "photo",
+"src": "grade-falsa.jpg",
+"label": "FAKE GRILLE · CARDBOARD",
+"fit": "contain"
+},
+{
+"t": "photo",
+"src": "celas-149-151.jpg"
+},
+{
+"t": "photo",
+"src": "abridores-portas.jpg",
+"label": "BEHIND THE CELLS",
+"zoom": [
+1.0,
+1.15
+]
+},
+{
+"t": "text",
+"big": "UNGUARDED",
+"color": "#e0322f"
+},
+{
+"t": "photo",
+"src": "bloco-a.jpg",
+"label": "TOP FLOOR",
+"pan": [
+"0px 60px",
+"0px -60px"
+]
+},
+{
+"t": "text",
+"big": "PROBLEM 3",
+"sub": "THE WATER",
+"color": "#4fd8f0"
+},
+{
+"t": "count",
+"to": 50,
+"suffix": "+",
+"label": "RAINCOATS"
+},
+{
+"t": "list",
+"items": [
+"STITCHED",
+"GLUED",
+"SEALED WITH STEAM-PIPE HEAT"
+]
+},
+{
+"t": "list",
+"items": [
+"1 RAFT",
+"LIFE VESTS"
+]
+},
+{
+"t": "text",
+"big": "CONCERTINA → BELLOWS"
+},
+{
+"t": "photo",
+"src": "blocos-bc.jpg",
+"label": "NIGHT COUNT",
+"dim": 0.3
+},
+{
+"t": "photo",
+"src": "cabecas.jpg",
+"fit": "contain",
+"dim": 0.4
+},
+{
+"t": "photo",
+"src": "cabeca.jpg",
+"label": "DUMMY HEAD · FBI",
+"fit": "contain",
+"zoom": [
+0.95,
+1.1
+]
+},
+{
+"t": "photo",
+"src": "cabecas.jpg",
+"label": "PAPER · SOAP · REAL HAIR",
+"fit": "contain"
+},
+{
+"t": "photo",
+"src": "cabeca.jpg",
+"fit": "contain",
+"zoom": [
+1.2,
+1.4
+]
+},
+{
+"t": "photo",
+"src": "cela-tipica.jpg",
+"dim": 0.45
+},
+{
+"t": "text",
+"big": "JUNE 11, 1962",
+"sub": "LIGHTS OUT · 9:30 PM"
+},
+{
+"t": "text",
+"big": "ALLEN WEST"
+},
+{
+"t": "photo",
+"src": "grade-falsa.jpg",
+"fit": "contain",
+"zoom": [
+1.1,
+1.25
+]
+},
+{
+"t": "text",
+"big": "THE CEMENT HARDENED"
+},
+{
+"t": "photo",
+"src": "celas-149-151.jpg",
+"dim": 0.3
+},
+{
+"t": "photo",
+"src": "cela-tipica.jpg",
+"stamp": "LEFT BEHIND"
+},
+{
+"t": "photo",
+"src": "solitaria.jpg",
+"dim": 0.4
+},
+{
+"t": "photo",
+"src": "telhado-farol.jpg",
+"label": "THE ROOF"
+},
+{
+"t": "photo",
+"src": "cozinha-externa.jpg",
+"label": "50 FT DOWN A VENT PIPE"
+},
+{
+"t": "photo",
+"src": "ponta-norte-usina.jpg",
+"label": "NORTHEAST SHORE · POWER PLANT"
+},
+{
+"t": "map",
+"mode": "route",
+"label": "~10:00 PM"
+},
+{
+"t": "clip",
+"src": "clip-baia.mp4",
+"dim": 0.5
+},
+{
+"t": "text",
+"big": "JUNE 12 · 7:00 AM"
+},
+{
+"t": "photo",
+"src": "cela-tipica.jpg",
+"zoom": [
+1.0,
+1.1
+]
+},
+{
+"t": "photo",
+"src": "cabeca.jpg",
+"fit": "contain",
+"stamp": "ESCAPED"
+},
+{
+"t": "clip",
+"src": "clip-farol4.mp4",
+"label": "MANHUNT"
+},
+{
+"t": "photo",
+"src": "aerea-1928.jpg",
+"label": "COAST GUARD · ARMY · FBI",
+"zoom": [
+1.3,
+1.1
+]
+},
+{
+"t": "map",
+"mode": "paddle"
+},
+{
+"t": "paper",
+"big": "NAMES.\nADDRESSES.\nPHOTOS.",
+"sub": "WALLET · WRAPPED IN PLASTIC"
+},
+{
+"t": "map",
+"mode": "vest"
+},
+{
+"t": "text",
+"big": "RAFT",
+"sub": "NEVER FOUND",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "BODIES",
+"sub": "NONE IDENTIFIED"
+},
+{
+"t": "text",
+"big": "ALLEN WEST TALKED"
+},
+{
+"t": "map",
+"mode": "plan",
+"label": "THE PLAN: ANGEL ISLAND"
+},
+{
+"t": "paper",
+"big": "3 MEN.\n1 RAINCOAT RAFT.\nFREEZING WATER.",
+"sub": "FBI ASSESSMENT"
+},
+{
+"t": "photo",
+"src": "vista-barker-beach.jpg",
+"label": "...OR WAS THERE?"
+},
+{
+"t": "photo",
+"src": "scott.jpg",
+"label": "JOHN PAUL SCOTT · DEC 1962",
+"fit": "contain"
+},
+{
+"t": "photo",
+"src": "golden-gate-fort-point.jpg",
+"label": "FORT POINT"
+},
+{
+"t": "photo",
+"src": "golden-gate.jpg"
+},
+{
+"t": "text",
+"big": "IT COULD BE DONE",
+"color": "#4fd8f0"
+},
+{
+"t": "text",
+"big": "MYTHBUSTERS",
+"sub": "2003"
+},
+{
+"t": "text",
+"big": "PLAUSIBLE",
+"color": "#4fd8f0"
+},
+{
+"t": "text",
+"big": "DELFT UNIVERSITY",
+"sub": "2014 · CURRENT SIMULATION"
+},
+{
+"t": "map",
+"mode": "out",
+"label": "TIMING"
+},
+{
+"t": "map",
+"mode": "out",
+"label": "TOO EARLY → OPEN SEA",
+"color": "#ff7b54"
+},
+{
+"t": "map",
+"mode": "land",
+"label": "THE WINDOW → MARIN",
+"color": "#4fd8f0"
+},
+{
+"t": "map",
+"mode": "vest"
+},
+{
+"t": "paper",
+"big": "CASE CLOSED\nDECEMBER 31, 1979",
+"sub": "FBI"
+},
+{
+"t": "paper",
+"big": "CONCLUSION:\nMOST LIKELY\nDROWNED.",
+"sub": "FBI"
+},
+{
+"t": "photo",
+"src": "aerea-1928.jpg",
+"dim": 0.3
+},
+{
+"t": "text",
+"big": "U.S. MARSHALS",
+"sub": "CASE OPEN"
+},
+{
+"t": "trio"
+},
+{
+"t": "text",
+"big": "FLOWERS",
+"sub": "EVERY YEAR · NO SENDER"
+},
+{
+"t": "text",
+"big": "1973"
+},
+{
+"t": "paper",
+"big": "\"To Mother...\"\n\nNO POSTMARK.",
+"sub": "CARDS"
+},
+{
+"t": "text",
+"big": "2013",
+"sub": "SAN FRANCISCO POLICE"
+},
+{
+"t": "paper",
+"big": "\"My name is\nJohn Anglin.\"",
+"sub": "LETTER · 2013"
+},
+{
+"t": "paper",
+"big": "\"I escaped from\nAlcatraz in\nJune 1962.\"",
+"sub": "LETTER · 2013"
+},
+{
+"t": "paper",
+"big": "\"...we all made it\nthat night,\nbut barely.\"",
+"sub": "LETTER · 2013"
+},
+{
+"t": "photo",
+"src": "john.jpg",
+"fit": "contain",
+"stamp": "INCONCLUSIVE"
+},
+{
+"t": "trio"
+},
+{
+"t": "brazil",
+"big": "THE STRANGEST LEAD"
+},
+{
+"t": "brazil",
+"big": "RIO DE JANEIRO",
+"sub": "1975"
+},
+{
+"t": "text",
+"big": "A PHOTO",
+"color": "#ffd23f"
+},
+{
+"t": "brazil",
+"big": "2 MEN · 1 FARM",
+"sub": "PHOTO NOT SHOWN · PRIVATE PROPERTY"
+},
+{
+"t": "text",
+"big": "2015",
+"sub": "TV DOCUMENTARY"
+},
+{
+"t": "trio"
+},
+{
+"t": "text",
+"big": "NEVER CONFIRMED",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "COULD IT BE TRUE?",
+"color": "#ffd23f"
+},
+{
+"t": "brazil",
+"big": "SOUTH AMERICA",
+"sub": "NEW NAMES · 1970s"
+},
+{
+"t": "trio"
+},
+{
+"t": "clip",
+"src": "clip-baia.mp4",
+"dim": 0.5
+},
+{
+"t": "clip",
+"src": "clip-sf-ilha.mp4"
+},
+{
+"t": "photo",
+"src": "fachada-sul.jpg",
+"stamp": "CLOSED · 1963"
+},
+{
+"t": "photo",
+"src": "broadway.jpg",
+"dim": 0.3,
+"zoom": [
+1.0,
+1.2
+]
+},
+{
+"t": "text",
+"big": "WHAT DO YOU THINK?"
+},
+{
+"t": "split"
+},
+{
+"t": "text",
+"big": "COMMENT BELOW ↓"
+},
+{
+"t": "photo",
+"src": "aerea-1928.jpg",
+"dim": 0.4
+},
+{
+"t": "end"
+}
+]
