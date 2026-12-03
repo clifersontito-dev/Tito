@@ -1,0 +1,751 @@
+[
+{
+"t": "text",
+"big": "OCTOBER 10, 2025",
+"sub": "SOUTHSEA · ENGLAND"
+},
+{
+"t": "text",
+"big": "\"A WEEKEND WITH MY SISTERS\"",
+"sub": "WHAT SHE TOLD THEM"
+},
+{
+"t": "clip",
+"src": "decolagem.mp4",
+"label": "LONDON HEATHROW → FLORIDA"
+},
+{
+"t": "text",
+"big": "RETURN FLIGHT",
+"sub": "MONDAY, OCTOBER 13"
+},
+{
+"t": "text",
+"big": "NEVER USED",
+"color": "#e0322f"
+},
+{
+"t": "photo",
+"src": "floresta.jpg",
+"label": "CENTRAL FLORIDA",
+"zoom": [
+1.05,
+1.2
+]
+},
+{
+"t": "photo",
+"src": "aeroporto.jpg",
+"label": "GAINESVILLE REGIONAL AIRPORT",
+"zoom": [
+1.0,
+1.15
+]
+},
+{
+"t": "text",
+"big": "~1 HOUR",
+"sub": "JURY DELIBERATION · NOV 2026",
+"color": "#ffd23f"
+},
+{
+"t": "text",
+"big": "SONIA EXELBY",
+"sub": "32 · PORTSMOUTH, ENGLAND"
+},
+{
+"t": "text",
+"big": "THE DARKEST CORNER",
+"sub": "OF THE INTERNET",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "THE YOUNGEST OF SIX"
+},
+{
+"t": "text",
+"big": "\"LAMBY\""
+},
+{
+"t": "text",
+"big": "AGE 1",
+"sub": "FOSTER CARE"
+},
+{
+"t": "text",
+"big": "ADOPTED",
+"sub": "PORTCHESTER · NEAR PORTSMOUTH"
+},
+{
+"t": "text",
+"big": "A STABLE HOME"
+},
+{
+"t": "list",
+"items": [
+"GUITAR",
+"PIANO",
+"FLUTE"
+]
+},
+{
+"t": "text",
+"big": "AGE ~18",
+"sub": "REUNITED WITH HER BIRTH FAMILY"
+},
+{
+"t": "text",
+"big": "SOMETHING CHANGED"
+},
+{
+"t": "text",
+"big": "DEPRESSION"
+},
+{
+"t": "list",
+"items": [
+"EATING DISORDERS",
+"LEFT UNIVERSITY"
+]
+},
+{
+"t": "text",
+"big": "ISOLATION",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "HOME · VIDEO GAMES"
+},
+{
+"t": "text",
+"big": "ONLY ONLINE"
+},
+{
+"t": "text",
+"big": "SILENCE"
+},
+{
+"t": "text",
+"big": "FURTHER AWAY",
+"sub": "HER SISTER SARA"
+},
+{
+"t": "text",
+"big": "2023",
+"sub": "CUT OFF FROM ALMOST EVERYONE"
+},
+{
+"t": "text",
+"big": "ONLINE FORUMS",
+"sub": "FOR PEOPLE IN CRISIS"
+},
+{
+"t": "text",
+"big": "AN EXTREME WEBSITE",
+"sub": "ONE OF THE DARKEST CORNERS ONLINE",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "NOVEMBER 2023"
+},
+{
+"t": "text",
+"big": "\"A GROUP OF AMERICAN MEN\"",
+"sub": "WHAT SHE TOLD HER SIBLINGS"
+},
+{
+"t": "text",
+"big": "\"TO EXPOSE THEM\""
+},
+{
+"t": "clip",
+"src": "detetives.mp4",
+"label": "HER FAMILY CALLS THE POLICE"
+},
+{
+"t": "text",
+"big": "THE TRUTH",
+"sub": "WAS FAR DARKER",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "HER PHONE · HER LAPTOP"
+},
+{
+"t": "text",
+"big": "TO GO TO THEM",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "TO BE HURT"
+},
+{
+"t": "text",
+"big": "...",
+"sub": "SHE WANTED TO END HER LIFE"
+},
+{
+"t": "text",
+"big": "ONE MAN"
+},
+{
+"t": "text",
+"big": "\"alphasadist\"",
+"sub": "HIS USERNAME",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "DWAIN CHADWICK HALL",
+"color": "#e0322f"
+},
+{
+"t": "photo",
+"src": "ocala.jpg",
+"label": "OCALA, FLORIDA",
+"zoom": [
+1.0,
+1.15
+]
+},
+{
+"t": "text",
+"big": "PRIOR ARRESTS",
+"sub": "ESCAPE FROM CUSTODY · TRESPASS"
+},
+{
+"t": "text",
+"big": "IT STARTED",
+"sub": "WITH COMMENTS"
+},
+{
+"t": "text",
+"big": "\"MENTOR\"",
+"sub": "HOW HE DESCRIBED HIMSELF",
+"color": "#ffd23f"
+},
+{
+"t": "text",
+"big": "\"GUIDANCE\"",
+"sub": "\"DAILY ROUTINES\""
+},
+{
+"t": "text",
+"big": "\"HER LIFE GOT BETTER\"",
+"sub": "HIS CLAIM"
+},
+{
+"t": "text",
+"big": "HER FAMILY",
+"sub": "SAW THE OPPOSITE"
+},
+{
+"t": "text",
+"big": "SHE DISAPPEARED",
+"sub": "INTO HERSELF"
+},
+{
+"t": "text",
+"big": "AUGUST 2024",
+"sub": "A FRIEND RAISES THE ALARM",
+"color": "#ffd23f"
+},
+{
+"t": "text",
+"big": "ENCRYPTED APP",
+"sub": "A TRIP TO AMERICA"
+},
+{
+"t": "clip",
+"src": "viatura-noite.mp4",
+"label": "HAMPSHIRE POLICE"
+},
+{
+"t": "text",
+"big": "PHONE & LAPTOP",
+"sub": "TAKEN"
+},
+{
+"t": "map",
+"mode": "flight",
+"label": "INFORMATION SHARED WITH THE U.S."
+},
+{
+"t": "text",
+"big": "NO CRIME",
+"sub": "NO ARREST"
+},
+{
+"t": "text",
+"big": "THE CONVERSATIONS",
+"sub": "DIDN'T STOP",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "EARLY 2025",
+"sub": "A VISIT IS PLANNED"
+},
+{
+"t": "text",
+"big": "CANCELED"
+},
+{
+"t": "text",
+"big": "THE FIRST PHONE CALL"
+},
+{
+"t": "text",
+"big": "IRS DEBT"
+},
+{
+"t": "count",
+"to": 4000,
+"prefix": "$",
+"label": "WHAT SHE OFFERED",
+"color": "#ffd23f"
+},
+{
+"t": "text",
+"big": "OCTOBER 2025"
+},
+{
+"t": "photo",
+"src": "mata.jpg",
+"label": "AIRBNB · NEAR REDDICK, FL",
+"zoom": [
+1.05,
+1.2
+]
+},
+{
+"t": "map",
+"mode": "flight",
+"label": "HEATHROW → GAINESVILLE · OCT 10"
+},
+{
+"t": "text",
+"big": "\"WITH MY SISTERS\"",
+"sub": "WHAT SHE TOLD HER BOYFRIEND"
+},
+{
+"t": "text",
+"big": "\"I WON'T ACT ON IT\"",
+"sub": "WHAT SHE TOLD HER FAMILY"
+},
+{
+"t": "text",
+"big": "CONTACT CUT OFF?",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "OCTOBER 10, 2025",
+"sub": "ONE SMALL BAG"
+},
+{
+"t": "text",
+"big": "THAT SAME DAY",
+"sub": "HALL GOES SHOPPING"
+},
+{
+"t": "list",
+"items": [
+"A SHOVEL",
+"ROPE"
+]
+},
+{
+"t": "map",
+"mode": "trip",
+"label": "AIRPORT → THE HOUSE"
+},
+{
+"t": "photo",
+"src": "reddick.jpg",
+"label": "REDDICK, FLORIDA",
+"zoom": [
+1.0,
+1.15
+]
+},
+{
+"t": "text",
+"big": "OCTOBER 11",
+"sub": "A VIDEO ON HIS PHONE"
+},
+{
+"t": "text",
+"big": "\"WHY ARE YOU HERE?\""
+},
+{
+"t": "paper",
+"big": "\"Because I'm an\nawful person.\"",
+"sub": "SONIA · OCT 11 (RECOVERED VIDEO)"
+},
+{
+"t": "text",
+"big": "EXHAUSTED · BRUISED",
+"sub": "WHAT DETECTIVES SAW"
+},
+{
+"t": "text",
+"big": "DELETED",
+"sub": "BUT RECOVERED",
+"color": "#4fd8f0"
+},
+{
+"t": "text",
+"big": "TRANSFER FAILED",
+"sub": "AGAIN AND AGAIN"
+},
+{
+"t": "count",
+"to": 1200,
+"prefix": "$",
+"label": "WITHDRAWN FROM HER CARD",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "THE MESSAGES"
+},
+{
+"t": "text",
+"big": "ONE CONTACT",
+"sub": "ONLINE"
+},
+{
+"t": "paper",
+"big": "\"He took my phone.\"",
+"sub": "HER MESSAGES (PARAPHRASE)"
+},
+{
+"t": "paper",
+"big": "\"I can't leave.\"",
+"sub": "HER MESSAGES (PARAPHRASE)"
+},
+{
+"t": "paper",
+"big": "Frightened.\nIn pain.\nNo signal.",
+"sub": "HER MESSAGES (PARAPHRASE)"
+},
+{
+"t": "paper",
+"big": "\"So bad.\"",
+"sub": "THE FIRST NIGHT"
+},
+{
+"t": "text",
+"big": "THREE WORDS"
+},
+{
+"t": "paper",
+"big": "\"My time's up.\"",
+"sub": "SONIA"
+},
+{
+"t": "photo",
+"src": "ocala-centro.jpg",
+"label": "OCTOBER 12 · OCALA",
+"zoom": [
+1.0,
+1.15
+]
+},
+{
+"t": "text",
+"big": "\"CHECKED OUT\"",
+"sub": "AIRBNB NOTIFICATION"
+},
+{
+"t": "text",
+"big": "THE GUESTS HAD LEFT"
+},
+{
+"t": "map",
+"mode": "grave",
+"label": "HIS PHONE · ~1 HOUR"
+},
+{
+"t": "text",
+"big": "OCTOBER 12",
+"sub": "REPORTED MISSING"
+},
+{
+"t": "text",
+"big": "OCTOBER 13",
+"sub": "FDLE · INTERNATIONAL REQUEST"
+},
+{
+"t": "text",
+"big": "FOLLOW THE MONEY",
+"color": "#ffd23f"
+},
+{
+"t": "text",
+"big": "\"A TIRE CHANGE\"",
+"sub": "HIS STORY"
+},
+{
+"t": "text",
+"big": "\"PAYMENT DECLINED\""
+},
+{
+"t": "map",
+"mode": "ohio",
+"label": "A PACKAGE TO OHIO"
+},
+{
+"t": "list",
+"items": [
+"A KNIFE",
+"ITS SHEATH",
+"A BRACELET"
+]
+},
+{
+"t": "photo",
+"src": "mata.jpg",
+"label": "OCTOBER 15 · THE AIRBNB",
+"zoom": [
+1.2,
+1.05
+]
+},
+{
+"t": "clip",
+"src": "viatura-noite.mp4",
+"label": "PULLED OVER"
+},
+{
+"t": "count",
+"to": 4,
+"suffix": "+ HOURS",
+"label": "OF LIES",
+"color": "#e0322f"
+},
+{
+"t": "clip",
+"src": "detetives.mp4",
+"dim": 0.15
+},
+{
+"t": "text",
+"big": "\"A MAN NAMED HAROLD\"",
+"sub": "ONE OF HIS STORIES"
+},
+{
+"t": "text",
+"big": "THEN..."
+},
+{
+"t": "text",
+"big": "THE PLAN",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "HER MONEY",
+"sub": "FOR \"HELPING\" HER"
+},
+{
+"t": "map",
+"mode": "grave",
+"label": "OCTOBER 17, 2025"
+},
+{
+"t": "photo",
+"src": "marion-oaks.jpg",
+"label": "MARION OAKS · SOUTH OF OCALA",
+"zoom": [
+1.0,
+1.15
+]
+},
+{
+"t": "photo",
+"src": "marion-oaks-perto.jpg",
+"label": "A SHALLOW GRAVE",
+"dim": 0.25,
+"zoom": [
+1.0,
+1.1
+]
+},
+{
+"t": "text",
+"big": "4 WOUNDS",
+"sub": "AUTOPSY",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "PIECE BY PIECE"
+},
+{
+"t": "map",
+"mode": "ohio",
+"label": "THE KNIFE · RECOVERED"
+},
+{
+"t": "text",
+"big": "THE SHOVEL LABEL",
+"sub": "MATCHED HIS RECEIPT",
+"color": "#ffd23f"
+},
+{
+"t": "text",
+"big": "HER BLOOD",
+"sub": "ON THE SHOVEL HANDLE",
+"color": "#e0322f"
+},
+{
+"t": "map",
+"mode": "bin",
+"label": "A CLOTHING DONATION BIN"
+},
+{
+"t": "text",
+"big": "CHARGED",
+"sub": "FIRST-DEGREE MUR-PIII · KIDNAPPING"
+},
+{
+"t": "text",
+"big": "NOT GUILTY",
+"sub": "HIS PLEA"
+},
+{
+"t": "text",
+"big": "TO THE JURY"
+},
+{
+"t": "photo",
+"src": "ocala-centro.jpg",
+"label": "MARION COUNTY · NOVEMBER 2026",
+"zoom": [
+1.05,
+1.2
+]
+},
+{
+"t": "text",
+"big": "THE DEFENSE"
+},
+{
+"t": "text",
+"big": "\"SHE CAME HERE\"",
+"sub": "THE DEFENSE"
+},
+{
+"t": "text",
+"big": "\"SHE PLANNED IT\""
+},
+{
+"t": "text",
+"big": "\"SHE COULD HAVE LEFT\""
+},
+{
+"t": "text",
+"big": "NO BLOOD",
+"sub": "ON HIS CLOTHES"
+},
+{
+"t": "text",
+"big": "AMY BERNDT",
+"sub": "PROSECUTOR"
+},
+{
+"t": "text",
+"big": "NOT SELF-INFLICTED"
+},
+{
+"t": "text",
+"big": "THE HEART OF THE CASE"
+},
+{
+"t": "paper",
+"big": "She could not\nconsent.",
+"sub": "THE PROSECUTION"
+},
+{
+"t": "text",
+"big": "12 JURORS · ~1 HOUR",
+"sub": "8 WOMEN · 4 MEN"
+},
+{
+"t": "text",
+"big": "GUILTY",
+"sub": "PREMEDITATED · KIDNAPPING",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "2 CONSECUTIVE",
+"sub": "LIFE SENTENCES",
+"color": "#ffd23f"
+},
+{
+"t": "text",
+"big": "\"NO.\"",
+"sub": "ASKED IF HE WANTED TO SPEAK"
+},
+{
+"t": "text",
+"big": "HER FAMILY",
+"sub": "SPOKE IN COURT"
+},
+{
+"t": "text",
+"big": "\"HE PRETENDED TO CARE\"",
+"sub": "HER BROTHER (PARAPHRASE)"
+},
+{
+"t": "paper",
+"big": "\"Sonia's life mattered,\nand she will not\nbe forgotten.\"",
+"sub": "STATE ATTORNEY BILL GLADSON"
+},
+{
+"t": "text",
+"big": "THE DARKEST CORNER"
+},
+{
+"t": "text",
+"big": "HE WAS WAITING",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "YOU ARE NOT ALONE",
+"color": "#4fd8f0"
+},
+{
+"t": "text",
+"big": "988",
+"sub": "CALL OR TEXT · U.S.",
+"color": "#4fd8f0"
+},
+{
+"t": "text",
+"big": "116 123",
+"sub": "SAMARITANS · U.K.",
+"color": "#4fd8f0"
+},
+{
+"t": "text",
+"big": "WHAT DO YOU THINK?"
+},
+{
+"t": "text",
+"big": "COULD THIS HAVE BEEN STOPPED?",
+"color": "#ffd23f"
+},
+{
+"t": "end"
+}
+]

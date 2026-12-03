@@ -1,0 +1,8874 @@
+{
+ "total": 587.58,
+ "lines": [
+  {
+   "text": "In a museum in Boston, there are empty frames hanging on the walls. Not paintings. Just the frames.",
+   "start": 0.0,
+   "dur": 7.44,
+   "words": [
+    {
+     "w": "In",
+     "start": 0.0,
+     "end": 0.88
+    },
+    {
+     "w": "a",
+     "start": 0.88,
+     "end": 0.98
+    },
+    {
+     "w": "museum",
+     "start": 0.98,
+     "end": 1.3
+    },
+    {
+     "w": "in",
+     "start": 1.3,
+     "end": 1.58
+    },
+    {
+     "w": "Boston,",
+     "start": 1.58,
+     "end": 1.94
+    },
+    {
+     "w": "there",
+     "start": 2.4,
+     "end": 2.48
+    },
+    {
+     "w": "are",
+     "start": 2.48,
+     "end": 2.64
+    },
+    {
+     "w": "empty",
+     "start": 2.64,
+     "end": 2.92
+    },
+    {
+     "w": "frames",
+     "start": 2.92,
+     "end": 3.34
+    },
+    {
+     "w": "hanging",
+     "start": 3.34,
+     "end": 3.6
+    },
+    {
+     "w": "on",
+     "start": 3.6,
+     "end": 3.86
+    },
+    {
+     "w": "the",
+     "start": 3.86,
+     "end": 3.98
+    },
+    {
+     "w": "walls.",
+     "start": 3.98,
+     "end": 4.28
+    },
+    {
+     "w": "Not",
+     "start": 5.1,
+     "end": 5.32
+    },
+    {
+     "w": "paintings.",
+     "start": 5.32,
+     "end": 5.76
+    },
+    {
+     "w": "Just",
+     "start": 6.64,
+     "end": 6.82
+    },
+    {
+     "w": "the",
+     "start": 6.82,
+     "end": 7.02
+    },
+    {
+     "w": "frames.",
+     "start": 7.02,
+     "end": 7.44
+    }
+   ]
+  },
+  {
+   "text": "Golden, carved, beautiful... and completely empty.",
+   "start": 8.52,
+   "dur": 2.9,
+   "words": [
+    {
+     "w": "Golden,",
+     "start": 8.52,
+     "end": 8.52
+    },
+    {
+     "w": "carved,",
+     "start": 9.14,
+     "end": 9.2
+    },
+    {
+     "w": "beautiful...",
+     "start": 10.02,
+     "end": 10.02
+    },
+    {
+     "w": "and",
+     "start": 10.36,
+     "end": 10.5
+    },
+    {
+     "w": "completely",
+     "start": 10.5,
+     "end": 10.96
+    },
+    {
+     "w": "empty.",
+     "start": 10.96,
+     "end": 11.42
+    }
+   ]
+  },
+  {
+   "text": "They've been hanging like that for more than thirty years.",
+   "start": 12.04,
+   "dur": 2.34,
+   "words": [
+    {
+     "w": "They've",
+     "start": 12.04,
+     "end": 12.3
+    },
+    {
+     "w": "been",
+     "start": 12.3,
+     "end": 12.44
+    },
+    {
+     "w": "hanging",
+     "start": 12.44,
+     "end": 12.66
+    },
+    {
+     "w": "like",
+     "start": 12.66,
+     "end": 12.94
+    },
+    {
+     "w": "that",
+     "start": 12.94,
+     "end": 13.18
+    },
+    {
+     "w": "for",
+     "start": 13.18,
+     "end": 13.38
+    },
+    {
+     "w": "more",
+     "start": 13.38,
+     "end": 13.56
+    },
+    {
+     "w": "than",
+     "start": 13.56,
+     "end": 13.78
+    },
+    {
+     "w": "thirty",
+     "start": 13.78,
+     "end": 14.0
+    },
+    {
+     "w": "years.",
+     "start": 14.0,
+     "end": 14.38
+    }
+   ]
+  },
+  {
+   "text": "Because one night in nineteen ninety, two men dressed as police officers walked into this museum... and walked out with thirteen works of art worth around five hundred million dollars. A Vermeer. Three Rembrandts. A Manet.",
+   "start": 15.14,
+   "dur": 13.58,
+   "words": [
+    {
+     "w": "Because",
+     "start": 15.14,
+     "end": 15.38
+    },
+    {
+     "w": "one",
+     "start": 15.38,
+     "end": 15.7
+    },
+    {
+     "w": "night",
+     "start": 15.7,
+     "end": 15.96
+    },
+    {
+     "w": "in",
+     "start": 15.96,
+     "end": 16.1
+    },
+    {
+     "w": "nineteen",
+     "start": 16.1,
+     "end": 16.67
+    },
+    {
+     "w": "ninety,",
+     "start": 16.67,
+     "end": 17.24
+    },
+    {
+     "w": "two",
+     "start": 17.24,
+     "end": 17.34
+    },
+    {
+     "w": "men",
+     "start": 17.34,
+     "end": 17.54
+    },
+    {
+     "w": "dressed",
+     "start": 17.54,
+     "end": 17.86
+    },
+    {
+     "w": "as",
+     "start": 17.86,
+     "end": 18.1
+    },
+    {
+     "w": "police",
+     "start": 18.1,
+     "end": 18.36
+    },
+    {
+     "w": "officers",
+     "start": 18.36,
+     "end": 18.88
+    },
+    {
+     "w": "walked",
+     "start": 18.88,
+     "end": 19.24
+    },
+    {
+     "w": "into",
+     "start": 19.24,
+     "end": 19.52
+    },
+    {
+     "w": "this",
+     "start": 19.52,
+     "end": 19.74
+    },
+    {
+     "w": "museum...",
+     "start": 19.74,
+     "end": 20.18
+    },
+    {
+     "w": "and",
+     "start": 20.52,
+     "end": 20.74
+    },
+    {
+     "w": "walked",
+     "start": 20.74,
+     "end": 20.98
+    },
+    {
+     "w": "out",
+     "start": 20.98,
+     "end": 21.22
+    },
+    {
+     "w": "with",
+     "start": 21.22,
+     "end": 21.42
+    },
+    {
+     "w": "thirteen",
+     "start": 21.42,
+     "end": 21.86
+    },
+    {
+     "w": "works",
+     "start": 21.86,
+     "end": 22.18
+    },
+    {
+     "w": "of",
+     "start": 22.18,
+     "end": 22.36
+    },
+    {
+     "w": "art",
+     "start": 22.36,
+     "end": 22.58
+    },
+    {
+     "w": "worth",
+     "start": 22.58,
+     "end": 22.78
+    },
+    {
+     "w": "around",
+     "start": 22.78,
+     "end": 23.16
+    },
+    {
+     "w": "five",
+     "start": 23.16,
+     "end": 23.41
+    },
+    {
+     "w": "hundred",
+     "start": 23.41,
+     "end": 23.66
+    },
+    {
+     "w": "million",
+     "start": 23.66,
+     "end": 24.12
+    },
+    {
+     "w": "dollars.",
+     "start": 24.12,
+     "end": 25.04
+    },
+    {
+     "w": "A",
+     "start": 25.04,
+     "end": 25.4
+    },
+    {
+     "w": "Vermeer.",
+     "start": 25.4,
+     "end": 25.92
+    },
+    {
+     "w": "Three",
+     "start": 26.5,
+     "end": 26.8
+    },
+    {
+     "w": "Rembrandts.",
+     "start": 26.8,
+     "end": 27.56
+    },
+    {
+     "w": "A",
+     "start": 27.99,
+     "end": 28.28
+    },
+    {
+     "w": "Manet.",
+     "start": 28.28,
+     "end": 28.72
+    }
+   ]
+  },
+  {
+   "text": "Five drawings by Degas.",
+   "start": 29.28,
+   "dur": 2.26,
+   "words": [
+    {
+     "w": "Five",
+     "start": 29.28,
+     "end": 29.62
+    },
+    {
+     "w": "drawings",
+     "start": 29.62,
+     "end": 30.06
+    },
+    {
+     "w": "by",
+     "start": 30.06,
+     "end": 30.32
+    },
+    {
+     "w": "Degas.",
+     "start": 30.32,
+     "end": 31.54
+    }
+   ]
+  },
+  {
+   "text": "It is the largest art theft in history.",
+   "start": 31.54,
+   "dur": 1.88,
+   "words": [
+    {
+     "w": "It",
+     "start": 31.54,
+     "end": 31.6
+    },
+    {
+     "w": "is",
+     "start": 31.6,
+     "end": 31.72
+    },
+    {
+     "w": "the",
+     "start": 31.72,
+     "end": 31.9
+    },
+    {
+     "w": "largest",
+     "start": 31.9,
+     "end": 32.24
+    },
+    {
+     "w": "art",
+     "start": 32.24,
+     "end": 32.52
+    },
+    {
+     "w": "theft",
+     "start": 32.52,
+     "end": 32.82
+    },
+    {
+     "w": "in",
+     "start": 32.82,
+     "end": 33.06
+    },
+    {
+     "w": "history.",
+     "start": 33.06,
+     "end": 33.42
+    }
+   ]
+  },
+  {
+   "text": "And not a single piece has ever been found.",
+   "start": 34.12,
+   "dur": 2.18,
+   "words": [
+    {
+     "w": "And",
+     "start": 34.12,
+     "end": 34.2
+    },
+    {
+     "w": "not",
+     "start": 34.2,
+     "end": 34.38
+    },
+    {
+     "w": "a",
+     "start": 34.38,
+     "end": 34.56
+    },
+    {
+     "w": "single",
+     "start": 34.56,
+     "end": 34.82
+    },
+    {
+     "w": "piece",
+     "start": 34.82,
+     "end": 35.2
+    },
+    {
+     "w": "has",
+     "start": 35.2,
+     "end": 35.4
+    },
+    {
+     "w": "ever",
+     "start": 35.4,
+     "end": 35.66
+    },
+    {
+     "w": "been",
+     "start": 35.66,
+     "end": 35.84
+    },
+    {
+     "w": "found.",
+     "start": 35.84,
+     "end": 36.3
+    }
+   ]
+  },
+  {
+   "text": "Tonight, we're going inside the Isabella Stewart Gardner Museum heist.",
+   "start": 36.94,
+   "dur": 3.72,
+   "words": [
+    {
+     "w": "Tonight,",
+     "start": 36.94,
+     "end": 37.22
+    },
+    {
+     "w": "we're",
+     "start": 37.58,
+     "end": 37.68
+    },
+    {
+     "w": "going",
+     "start": 37.68,
+     "end": 37.88
+    },
+    {
+     "w": "inside",
+     "start": 37.88,
+     "end": 38.3
+    },
+    {
+     "w": "the",
+     "start": 38.3,
+     "end": 38.5
+    },
+    {
+     "w": "Isabella",
+     "start": 38.5,
+     "end": 38.84
+    },
+    {
+     "w": "Stewart",
+     "start": 38.84,
+     "end": 39.3
+    },
+    {
+     "w": "Gardner",
+     "start": 39.3,
+     "end": 39.7
+    },
+    {
+     "w": "Museum",
+     "start": 39.7,
+     "end": 40.12
+    },
+    {
+     "w": "heist.",
+     "start": 40.12,
+     "end": 40.66
+    }
+   ]
+  },
+  {
+   "text": "The eighty-one minutes that made history... and the mystery that the FBI still hasn't solved.",
+   "start": 41.2,
+   "dur": 4.82,
+   "words": [
+    {
+     "w": "The",
+     "start": 41.2,
+     "end": 41.4
+    },
+    {
+     "w": "eighty-one",
+     "start": 41.4,
+     "end": 41.82
+    },
+    {
+     "w": "minutes",
+     "start": 41.82,
+     "end": 42.12
+    },
+    {
+     "w": "that",
+     "start": 42.12,
+     "end": 42.36
+    },
+    {
+     "w": "made",
+     "start": 42.36,
+     "end": 42.54
+    },
+    {
+     "w": "history...",
+     "start": 42.54,
+     "end": 42.98
+    },
+    {
+     "w": "and",
+     "start": 43.32,
+     "end": 43.46
+    },
+    {
+     "w": "the",
+     "start": 43.46,
+     "end": 43.6
+    },
+    {
+     "w": "mystery",
+     "start": 43.6,
+     "end": 43.94
+    },
+    {
+     "w": "that",
+     "start": 43.94,
+     "end": 44.18
+    },
+    {
+     "w": "the",
+     "start": 44.18,
+     "end": 44.34
+    },
+    {
+     "w": "FBI",
+     "start": 44.34,
+     "end": 44.76
+    },
+    {
+     "w": "still",
+     "start": 44.76,
+     "end": 45.14
+    },
+    {
+     "w": "hasn't",
+     "start": 45.14,
+     "end": 45.56
+    },
+    {
+     "w": "solved.",
+     "start": 45.56,
+     "end": 46.02
+    }
+   ]
+  },
+  {
+   "text": "To understand what was stolen, you first need to know the woman who collected it.",
+   "start": 49.48,
+   "dur": 4.22,
+   "words": [
+    {
+     "w": "To",
+     "start": 49.48,
+     "end": 49.92
+    },
+    {
+     "w": "understand",
+     "start": 49.92,
+     "end": 50.38
+    },
+    {
+     "w": "what",
+     "start": 50.38,
+     "end": 50.64
+    },
+    {
+     "w": "was",
+     "start": 50.64,
+     "end": 50.8
+    },
+    {
+     "w": "stolen,",
+     "start": 50.8,
+     "end": 51.16
+    },
+    {
+     "w": "you",
+     "start": 51.48,
+     "end": 51.62
+    },
+    {
+     "w": "first",
+     "start": 51.62,
+     "end": 51.86
+    },
+    {
+     "w": "need",
+     "start": 51.86,
+     "end": 52.1
+    },
+    {
+     "w": "to",
+     "start": 52.1,
+     "end": 52.26
+    },
+    {
+     "w": "know",
+     "start": 52.26,
+     "end": 52.42
+    },
+    {
+     "w": "the",
+     "start": 52.42,
+     "end": 52.62
+    },
+    {
+     "w": "woman",
+     "start": 52.62,
+     "end": 52.8
+    },
+    {
+     "w": "who",
+     "start": 52.8,
+     "end": 53.06
+    },
+    {
+     "w": "collected",
+     "start": 53.06,
+     "end": 53.34
+    },
+    {
+     "w": "it.",
+     "start": 53.34,
+     "end": 53.7
+    }
+   ]
+  },
+  {
+   "text": "Isabella Stewart Gardner was one of the most unusual figures in American society.",
+   "start": 53.7,
+   "dur": 4.92,
+   "words": [
+    {
+     "w": "Isabella",
+     "start": 53.7,
+     "end": 54.62
+    },
+    {
+     "w": "Stewart",
+     "start": 54.62,
+     "end": 55.16
+    },
+    {
+     "w": "Gardner",
+     "start": 55.16,
+     "end": 55.48
+    },
+    {
+     "w": "was",
+     "start": 55.48,
+     "end": 55.78
+    },
+    {
+     "w": "one",
+     "start": 55.78,
+     "end": 55.98
+    },
+    {
+     "w": "of",
+     "start": 55.98,
+     "end": 56.1
+    },
+    {
+     "w": "the",
+     "start": 56.1,
+     "end": 56.18
+    },
+    {
+     "w": "most",
+     "start": 56.18,
+     "end": 56.4
+    },
+    {
+     "w": "unusual",
+     "start": 56.4,
+     "end": 56.8
+    },
+    {
+     "w": "figures",
+     "start": 56.8,
+     "end": 57.32
+    },
+    {
+     "w": "in",
+     "start": 57.32,
+     "end": 57.6
+    },
+    {
+     "w": "American",
+     "start": 57.6,
+     "end": 57.94
+    },
+    {
+     "w": "society.",
+     "start": 57.94,
+     "end": 58.62
+    }
+   ]
+  },
+  {
+   "text": "Born in eighteen forty, she was wealthy, eccentric, and obsessed with art.",
+   "start": 59.34,
+   "dur": 4.34,
+   "words": [
+    {
+     "w": "Born",
+     "start": 59.34,
+     "end": 59.46
+    },
+    {
+     "w": "in",
+     "start": 59.46,
+     "end": 59.66
+    },
+    {
+     "w": "eighteen",
+     "start": 59.66,
+     "end": 60.29
+    },
+    {
+     "w": "forty,",
+     "start": 60.29,
+     "end": 60.92
+    },
+    {
+     "w": "she",
+     "start": 60.92,
+     "end": 60.94
+    },
+    {
+     "w": "was",
+     "start": 60.94,
+     "end": 61.12
+    },
+    {
+     "w": "wealthy,",
+     "start": 61.12,
+     "end": 61.54
+    },
+    {
+     "w": "eccentric,",
+     "start": 61.84,
+     "end": 62.3
+    },
+    {
+     "w": "and",
+     "start": 62.64,
+     "end": 62.78
+    },
+    {
+     "w": "obsessed",
+     "start": 62.78,
+     "end": 63.14
+    },
+    {
+     "w": "with",
+     "start": 63.14,
+     "end": 63.4
+    },
+    {
+     "w": "art.",
+     "start": 63.4,
+     "end": 63.68
+    }
+   ]
+  },
+  {
+   "text": "She traveled the world buying paintings, sculptures, furniture, and rare objects.",
+   "start": 64.4,
+   "dur": 4.84,
+   "words": [
+    {
+     "w": "She",
+     "start": 64.4,
+     "end": 64.56
+    },
+    {
+     "w": "traveled",
+     "start": 64.56,
+     "end": 64.9
+    },
+    {
+     "w": "the",
+     "start": 64.9,
+     "end": 65.08
+    },
+    {
+     "w": "world",
+     "start": 65.08,
+     "end": 65.3
+    },
+    {
+     "w": "buying",
+     "start": 65.3,
+     "end": 65.68
+    },
+    {
+     "w": "paintings,",
+     "start": 65.68,
+     "end": 66.18
+    },
+    {
+     "w": "sculptures,",
+     "start": 66.58,
+     "end": 66.92
+    },
+    {
+     "w": "furniture,",
+     "start": 67.52,
+     "end": 67.88
+    },
+    {
+     "w": "and",
+     "start": 68.2,
+     "end": 68.34
+    },
+    {
+     "w": "rare",
+     "start": 68.34,
+     "end": 68.6
+    },
+    {
+     "w": "objects.",
+     "start": 68.6,
+     "end": 69.24
+    }
+   ]
+  },
+  {
+   "text": "Old masters from Italy. Dutch paintings.",
+   "start": 69.94,
+   "dur": 2.52,
+   "words": [
+    {
+     "w": "Old",
+     "start": 69.94,
+     "end": 70.14
+    },
+    {
+     "w": "masters",
+     "start": 70.14,
+     "end": 70.52
+    },
+    {
+     "w": "from",
+     "start": 70.52,
+     "end": 70.78
+    },
+    {
+     "w": "Italy.",
+     "start": 70.78,
+     "end": 71.1
+    },
+    {
+     "w": "Dutch",
+     "start": 71.96,
+     "end": 71.96
+    },
+    {
+     "w": "paintings.",
+     "start": 71.96,
+     "end": 72.46
+    }
+   ]
+  },
+  {
+   "text": "Ancient pieces from Asia.",
+   "start": 73.34,
+   "dur": 1.3,
+   "words": [
+    {
+     "w": "Ancient",
+     "start": 73.34,
+     "end": 73.6
+    },
+    {
+     "w": "pieces",
+     "start": 73.6,
+     "end": 73.94
+    },
+    {
+     "w": "from",
+     "start": 73.94,
+     "end": 74.28
+    },
+    {
+     "w": "Asia.",
+     "start": 74.28,
+     "end": 74.64
+    }
+   ]
+  },
+  {
+   "text": "Her friends included some of the most famous artists of her time.",
+   "start": 75.32,
+   "dur": 3.18,
+   "words": [
+    {
+     "w": "Her",
+     "start": 75.32,
+     "end": 75.44
+    },
+    {
+     "w": "friends",
+     "start": 75.44,
+     "end": 75.78
+    },
+    {
+     "w": "included",
+     "start": 75.78,
+     "end": 76.24
+    },
+    {
+     "w": "some",
+     "start": 76.24,
+     "end": 76.56
+    },
+    {
+     "w": "of",
+     "start": 76.56,
+     "end": 76.7
+    },
+    {
+     "w": "the",
+     "start": 76.7,
+     "end": 76.8
+    },
+    {
+     "w": "most",
+     "start": 76.8,
+     "end": 77.04
+    },
+    {
+     "w": "famous",
+     "start": 77.04,
+     "end": 77.4
+    },
+    {
+     "w": "artists",
+     "start": 77.4,
+     "end": 77.84
+    },
+    {
+     "w": "of",
+     "start": 77.84,
+     "end": 78.06
+    },
+    {
+     "w": "her",
+     "start": 78.06,
+     "end": 78.22
+    },
+    {
+     "w": "time.",
+     "start": 78.22,
+     "end": 78.5
+    }
+   ]
+  },
+  {
+   "text": "The painter John Singer Sargent painted her portrait.",
+   "start": 79.14,
+   "dur": 2.6,
+   "words": [
+    {
+     "w": "The",
+     "start": 79.14,
+     "end": 79.3
+    },
+    {
+     "w": "painter",
+     "start": 79.3,
+     "end": 79.56
+    },
+    {
+     "w": "John",
+     "start": 79.56,
+     "end": 79.96
+    },
+    {
+     "w": "Singer",
+     "start": 79.96,
+     "end": 80.34
+    },
+    {
+     "w": "Sargent",
+     "start": 80.34,
+     "end": 80.82
+    },
+    {
+     "w": "painted",
+     "start": 80.82,
+     "end": 81.1
+    },
+    {
+     "w": "her",
+     "start": 81.1,
+     "end": 81.34
+    },
+    {
+     "w": "portrait.",
+     "start": 81.34,
+     "end": 81.74
+    }
+   ]
+  },
+  {
+   "text": "Then she did something remarkable.",
+   "start": 82.3,
+   "dur": 1.68,
+   "words": [
+    {
+     "w": "Then",
+     "start": 82.3,
+     "end": 82.6
+    },
+    {
+     "w": "she",
+     "start": 82.6,
+     "end": 82.84
+    },
+    {
+     "w": "did",
+     "start": 82.84,
+     "end": 83.06
+    },
+    {
+     "w": "something",
+     "start": 83.06,
+     "end": 83.44
+    },
+    {
+     "w": "remarkable.",
+     "start": 83.44,
+     "end": 83.98
+    }
+   ]
+  },
+  {
+   "text": "She built a museum in Boston, designed like a Venetian palace, with a garden courtyard in the middle... and filled every room with her collection, arranged exactly the way she wanted.",
+   "start": 84.8,
+   "dur": 9.38,
+   "words": [
+    {
+     "w": "She",
+     "start": 84.8,
+     "end": 84.92
+    },
+    {
+     "w": "built",
+     "start": 84.92,
+     "end": 85.12
+    },
+    {
+     "w": "a",
+     "start": 85.12,
+     "end": 85.32
+    },
+    {
+     "w": "museum",
+     "start": 85.32,
+     "end": 85.62
+    },
+    {
+     "w": "in",
+     "start": 85.62,
+     "end": 85.86
+    },
+    {
+     "w": "Boston,",
+     "start": 85.86,
+     "end": 86.28
+    },
+    {
+     "w": "designed",
+     "start": 86.62,
+     "end": 86.92
+    },
+    {
+     "w": "like",
+     "start": 86.92,
+     "end": 87.18
+    },
+    {
+     "w": "a",
+     "start": 87.18,
+     "end": 87.36
+    },
+    {
+     "w": "Venetian",
+     "start": 87.36,
+     "end": 87.72
+    },
+    {
+     "w": "palace,",
+     "start": 87.72,
+     "end": 88.08
+    },
+    {
+     "w": "with",
+     "start": 88.44,
+     "end": 88.64
+    },
+    {
+     "w": "a",
+     "start": 88.64,
+     "end": 88.8
+    },
+    {
+     "w": "garden",
+     "start": 88.8,
+     "end": 89.02
+    },
+    {
+     "w": "courtyard",
+     "start": 89.02,
+     "end": 89.52
+    },
+    {
+     "w": "in",
+     "start": 89.52,
+     "end": 89.74
+    },
+    {
+     "w": "the",
+     "start": 89.74,
+     "end": 89.84
+    },
+    {
+     "w": "middle...",
+     "start": 89.84,
+     "end": 90.04
+    },
+    {
+     "w": "and",
+     "start": 90.42,
+     "end": 90.58
+    },
+    {
+     "w": "filled",
+     "start": 90.58,
+     "end": 90.82
+    },
+    {
+     "w": "every",
+     "start": 90.82,
+     "end": 91.16
+    },
+    {
+     "w": "room",
+     "start": 91.16,
+     "end": 91.4
+    },
+    {
+     "w": "with",
+     "start": 91.4,
+     "end": 91.58
+    },
+    {
+     "w": "her",
+     "start": 91.58,
+     "end": 91.7
+    },
+    {
+     "w": "collection,",
+     "start": 91.7,
+     "end": 92.14
+    },
+    {
+     "w": "arranged",
+     "start": 92.46,
+     "end": 92.74
+    },
+    {
+     "w": "exactly",
+     "start": 92.74,
+     "end": 93.28
+    },
+    {
+     "w": "the",
+     "start": 93.28,
+     "end": 93.52
+    },
+    {
+     "w": "way",
+     "start": 93.52,
+     "end": 93.68
+    },
+    {
+     "w": "she",
+     "start": 93.68,
+     "end": 93.86
+    },
+    {
+     "w": "wanted.",
+     "start": 93.86,
+     "end": 94.18
+    }
+   ]
+  },
+  {
+   "text": "In nineteen-oh-three, she opened it to the public.",
+   "start": 94.76,
+   "dur": 2.62,
+   "words": [
+    {
+     "w": "In",
+     "start": 94.76,
+     "end": 94.98
+    },
+    {
+     "w": "nineteen-oh-three,",
+     "start": 94.98,
+     "end": 96.12
+    },
+    {
+     "w": "she",
+     "start": 96.12,
+     "end": 96.34
+    },
+    {
+     "w": "opened",
+     "start": 96.34,
+     "end": 96.64
+    },
+    {
+     "w": "it",
+     "start": 96.64,
+     "end": 96.82
+    },
+    {
+     "w": "to",
+     "start": 96.82,
+     "end": 96.94
+    },
+    {
+     "w": "the",
+     "start": 96.94,
+     "end": 97.06
+    },
+    {
+     "w": "public.",
+     "start": 97.06,
+     "end": 97.38
+    }
+   ]
+  },
+  {
+   "text": "When she died in nineteen twenty-four, she left strict instructions: the arrangement of the art should not be changed.",
+   "start": 98.1,
+   "dur": 6.14,
+   "words": [
+    {
+     "w": "When",
+     "start": 98.1,
+     "end": 98.24
+    },
+    {
+     "w": "she",
+     "start": 98.24,
+     "end": 98.44
+    },
+    {
+     "w": "died",
+     "start": 98.44,
+     "end": 98.72
+    },
+    {
+     "w": "in",
+     "start": 98.72,
+     "end": 98.9
+    },
+    {
+     "w": "nineteen",
+     "start": 98.9,
+     "end": 99.55
+    },
+    {
+     "w": "twenty-four,",
+     "start": 99.55,
+     "end": 100.2
+    },
+    {
+     "w": "she",
+     "start": 100.2,
+     "end": 100.44
+    },
+    {
+     "w": "left",
+     "start": 100.44,
+     "end": 100.64
+    },
+    {
+     "w": "strict",
+     "start": 100.64,
+     "end": 100.98
+    },
+    {
+     "w": "instructions:",
+     "start": 100.98,
+     "end": 101.58
+    },
+    {
+     "w": "the",
+     "start": 102.02,
+     "end": 102.18
+    },
+    {
+     "w": "arrangement",
+     "start": 102.18,
+     "end": 102.54
+    },
+    {
+     "w": "of",
+     "start": 102.54,
+     "end": 102.82
+    },
+    {
+     "w": "the",
+     "start": 102.82,
+     "end": 102.94
+    },
+    {
+     "w": "art",
+     "start": 102.94,
+     "end": 103.16
+    },
+    {
+     "w": "should",
+     "start": 103.16,
+     "end": 103.38
+    },
+    {
+     "w": "not",
+     "start": 103.38,
+     "end": 103.58
+    },
+    {
+     "w": "be",
+     "start": 103.58,
+     "end": 103.76
+    },
+    {
+     "w": "changed.",
+     "start": 103.76,
+     "end": 104.24
+    }
+   ]
+  },
+  {
+   "text": "For decades, the museum stayed almost exactly as Isabella had left it.",
+   "start": 104.82,
+   "dur": 4.28,
+   "words": [
+    {
+     "w": "For",
+     "start": 104.82,
+     "end": 105.04
+    },
+    {
+     "w": "decades,",
+     "start": 105.04,
+     "end": 105.52
+    },
+    {
+     "w": "the",
+     "start": 105.82,
+     "end": 105.96
+    },
+    {
+     "w": "museum",
+     "start": 105.96,
+     "end": 106.34
+    },
+    {
+     "w": "stayed",
+     "start": 106.34,
+     "end": 106.7
+    },
+    {
+     "w": "almost",
+     "start": 106.7,
+     "end": 107.08
+    },
+    {
+     "w": "exactly",
+     "start": 107.08,
+     "end": 107.6
+    },
+    {
+     "w": "as",
+     "start": 107.6,
+     "end": 107.92
+    },
+    {
+     "w": "Isabella",
+     "start": 107.92,
+     "end": 108.3
+    },
+    {
+     "w": "had",
+     "start": 108.3,
+     "end": 108.62
+    },
+    {
+     "w": "left",
+     "start": 108.62,
+     "end": 108.86
+    },
+    {
+     "w": "it.",
+     "start": 108.86,
+     "end": 109.1
+    }
+   ]
+  },
+  {
+   "text": "A quiet, beautiful place.",
+   "start": 109.1,
+   "dur": 2.22,
+   "words": [
+    {
+     "w": "A",
+     "start": 109.1,
+     "end": 109.8
+    },
+    {
+     "w": "quiet,",
+     "start": 109.8,
+     "end": 110.26
+    },
+    {
+     "w": "beautiful",
+     "start": 110.6,
+     "end": 110.86
+    },
+    {
+     "w": "place.",
+     "start": 110.86,
+     "end": 111.32
+    }
+   ]
+  },
+  {
+   "text": "And, as it turned out, a very vulnerable one.",
+   "start": 112.14,
+   "dur": 3.02,
+   "words": [
+    {
+     "w": "And,",
+     "start": 112.14,
+     "end": 112.44
+    },
+    {
+     "w": "as",
+     "start": 112.52,
+     "end": 112.74
+    },
+    {
+     "w": "it",
+     "start": 112.74,
+     "end": 112.88
+    },
+    {
+     "w": "turned",
+     "start": 112.88,
+     "end": 113.1
+    },
+    {
+     "w": "out,",
+     "start": 113.1,
+     "end": 113.42
+    },
+    {
+     "w": "a",
+     "start": 113.7,
+     "end": 113.84
+    },
+    {
+     "w": "very",
+     "start": 113.84,
+     "end": 114.12
+    },
+    {
+     "w": "vulnerable",
+     "start": 114.12,
+     "end": 114.54
+    },
+    {
+     "w": "one.",
+     "start": 114.54,
+     "end": 115.16
+    }
+   ]
+  },
+  {
+   "text": "March eighteenth, nineteen ninety.",
+   "start": 118.88,
+   "dur": 2.62,
+   "words": [
+    {
+     "w": "March",
+     "start": 118.88,
+     "end": 119.0
+    },
+    {
+     "w": "eighteenth,",
+     "start": 119.0,
+     "end": 119.833
+    },
+    {
+     "w": "nineteen",
+     "start": 119.833,
+     "end": 120.667
+    },
+    {
+     "w": "ninety.",
+     "start": 120.667,
+     "end": 121.5
+    }
+   ]
+  },
+  {
+   "text": "It's the early hours of Sunday morning in Boston.",
+   "start": 121.5,
+   "dur": 2.42,
+   "words": [
+    {
+     "w": "It's",
+     "start": 121.5,
+     "end": 121.62
+    },
+    {
+     "w": "the",
+     "start": 121.62,
+     "end": 121.76
+    },
+    {
+     "w": "early",
+     "start": 121.76,
+     "end": 122.06
+    },
+    {
+     "w": "hours",
+     "start": 122.06,
+     "end": 122.38
+    },
+    {
+     "w": "of",
+     "start": 122.38,
+     "end": 122.68
+    },
+    {
+     "w": "Sunday",
+     "start": 122.68,
+     "end": 123.0
+    },
+    {
+     "w": "morning",
+     "start": 123.0,
+     "end": 123.26
+    },
+    {
+     "w": "in",
+     "start": 123.26,
+     "end": 123.56
+    },
+    {
+     "w": "Boston.",
+     "start": 123.56,
+     "end": 123.92
+    }
+   ]
+  },
+  {
+   "text": "The city is just coming down from a long night of Saint Patrick's Day celebrations.",
+   "start": 124.64,
+   "dur": 4.04,
+   "words": [
+    {
+     "w": "The",
+     "start": 124.64,
+     "end": 124.78
+    },
+    {
+     "w": "city",
+     "start": 124.78,
+     "end": 125.0
+    },
+    {
+     "w": "is",
+     "start": 125.0,
+     "end": 125.28
+    },
+    {
+     "w": "just",
+     "start": 125.28,
+     "end": 125.48
+    },
+    {
+     "w": "coming",
+     "start": 125.48,
+     "end": 125.78
+    },
+    {
+     "w": "down",
+     "start": 125.78,
+     "end": 126.08
+    },
+    {
+     "w": "from",
+     "start": 126.08,
+     "end": 126.28
+    },
+    {
+     "w": "a",
+     "start": 126.28,
+     "end": 126.44
+    },
+    {
+     "w": "long",
+     "start": 126.44,
+     "end": 126.66
+    },
+    {
+     "w": "night",
+     "start": 126.66,
+     "end": 126.94
+    },
+    {
+     "w": "of",
+     "start": 126.94,
+     "end": 127.1
+    },
+    {
+     "w": "Saint",
+     "start": 127.1,
+     "end": 127.54
+    },
+    {
+     "w": "Patrick's",
+     "start": 127.54,
+     "end": 127.9
+    },
+    {
+     "w": "Day",
+     "start": 127.9,
+     "end": 128.02
+    },
+    {
+     "w": "celebrations.",
+     "start": 128.02,
+     "end": 128.68
+    }
+   ]
+  },
+  {
+   "text": "Inside the Gardner Museum, there are only two night guards on duty.",
+   "start": 129.58,
+   "dur": 3.54,
+   "words": [
+    {
+     "w": "Inside",
+     "start": 129.58,
+     "end": 129.9
+    },
+    {
+     "w": "the",
+     "start": 129.9,
+     "end": 130.14
+    },
+    {
+     "w": "Gardner",
+     "start": 130.14,
+     "end": 130.38
+    },
+    {
+     "w": "Museum,",
+     "start": 130.38,
+     "end": 130.9
+    },
+    {
+     "w": "there",
+     "start": 131.26,
+     "end": 131.44
+    },
+    {
+     "w": "are",
+     "start": 131.44,
+     "end": 131.56
+    },
+    {
+     "w": "only",
+     "start": 131.56,
+     "end": 131.82
+    },
+    {
+     "w": "two",
+     "start": 131.82,
+     "end": 132.08
+    },
+    {
+     "w": "night",
+     "start": 132.08,
+     "end": 132.34
+    },
+    {
+     "w": "guards",
+     "start": 132.34,
+     "end": 132.56
+    },
+    {
+     "w": "on",
+     "start": 132.56,
+     "end": 132.86
+    },
+    {
+     "w": "duty.",
+     "start": 132.86,
+     "end": 133.12
+    }
+   ]
+  },
+  {
+   "text": "One of them is Rick Abath.",
+   "start": 133.84,
+   "dur": 1.22,
+   "words": [
+    {
+     "w": "One",
+     "start": 133.84,
+     "end": 133.96
+    },
+    {
+     "w": "of",
+     "start": 133.96,
+     "end": 134.1
+    },
+    {
+     "w": "them",
+     "start": 134.1,
+     "end": 134.24
+    },
+    {
+     "w": "is",
+     "start": 134.24,
+     "end": 134.42
+    },
+    {
+     "w": "Rick",
+     "start": 134.42,
+     "end": 134.64
+    },
+    {
+     "w": "Abath.",
+     "start": 134.64,
+     "end": 135.06
+    }
+   ]
+  },
+  {
+   "text": "He's twenty-three years old, working the overnight shift.",
+   "start": 135.74,
+   "dur": 2.94,
+   "words": [
+    {
+     "w": "He's",
+     "start": 135.74,
+     "end": 136.02
+    },
+    {
+     "w": "twenty-three",
+     "start": 136.02,
+     "end": 136.46
+    },
+    {
+     "w": "years",
+     "start": 136.46,
+     "end": 136.78
+    },
+    {
+     "w": "old,",
+     "start": 136.78,
+     "end": 137.18
+    },
+    {
+     "w": "working",
+     "start": 137.4,
+     "end": 137.66
+    },
+    {
+     "w": "the",
+     "start": 137.66,
+     "end": 137.9
+    },
+    {
+     "w": "overnight",
+     "start": 137.9,
+     "end": 138.28
+    },
+    {
+     "w": "shift.",
+     "start": 138.28,
+     "end": 138.68
+    }
+   ]
+  },
+  {
+   "text": "At one twenty-four in the morning, the buzzer at the side entrance rings.",
+   "start": 139.1,
+   "dur": 3.98,
+   "words": [
+    {
+     "w": "At",
+     "start": 139.1,
+     "end": 139.56
+    },
+    {
+     "w": "one",
+     "start": 139.56,
+     "end": 139.95
+    },
+    {
+     "w": "twenty-four",
+     "start": 139.95,
+     "end": 140.34
+    },
+    {
+     "w": "in",
+     "start": 140.34,
+     "end": 140.5
+    },
+    {
+     "w": "the",
+     "start": 140.5,
+     "end": 140.6
+    },
+    {
+     "w": "morning,",
+     "start": 140.6,
+     "end": 140.88
+    },
+    {
+     "w": "the",
+     "start": 141.18,
+     "end": 141.34
+    },
+    {
+     "w": "buzzer",
+     "start": 141.34,
+     "end": 141.7
+    },
+    {
+     "w": "at",
+     "start": 141.7,
+     "end": 141.84
+    },
+    {
+     "w": "the",
+     "start": 141.84,
+     "end": 141.98
+    },
+    {
+     "w": "side",
+     "start": 141.98,
+     "end": 142.26
+    },
+    {
+     "w": "entrance",
+     "start": 142.26,
+     "end": 142.58
+    },
+    {
+     "w": "rings.",
+     "start": 142.58,
+     "end": 143.08
+    }
+   ]
+  },
+  {
+   "text": "Abath looks at the security monitor.",
+   "start": 143.8,
+   "dur": 1.74,
+   "words": [
+    {
+     "w": "Abath",
+     "start": 143.8,
+     "end": 144.12
+    },
+    {
+     "w": "looks",
+     "start": 144.12,
+     "end": 144.38
+    },
+    {
+     "w": "at",
+     "start": 144.38,
+     "end": 144.56
+    },
+    {
+     "w": "the",
+     "start": 144.56,
+     "end": 144.7
+    },
+    {
+     "w": "security",
+     "start": 144.7,
+     "end": 145.1
+    },
+    {
+     "w": "monitor.",
+     "start": 145.1,
+     "end": 145.54
+    }
+   ]
+  },
+  {
+   "text": "Two men in police uniforms are standing at the door.",
+   "start": 146.16,
+   "dur": 2.64,
+   "words": [
+    {
+     "w": "Two",
+     "start": 146.16,
+     "end": 146.4
+    },
+    {
+     "w": "men",
+     "start": 146.4,
+     "end": 146.6
+    },
+    {
+     "w": "in",
+     "start": 146.6,
+     "end": 146.8
+    },
+    {
+     "w": "police",
+     "start": 146.8,
+     "end": 147.02
+    },
+    {
+     "w": "uniforms",
+     "start": 147.02,
+     "end": 147.62
+    },
+    {
+     "w": "are",
+     "start": 147.62,
+     "end": 147.88
+    },
+    {
+     "w": "standing",
+     "start": 147.88,
+     "end": 148.18
+    },
+    {
+     "w": "at",
+     "start": 148.18,
+     "end": 148.44
+    },
+    {
+     "w": "the",
+     "start": 148.44,
+     "end": 148.56
+    },
+    {
+     "w": "door.",
+     "start": 148.56,
+     "end": 148.8
+    }
+   ]
+  },
+  {
+   "text": "They say they're responding to a disturbance.",
+   "start": 149.42,
+   "dur": 1.96,
+   "words": [
+    {
+     "w": "They",
+     "start": 149.42,
+     "end": 149.6
+    },
+    {
+     "w": "say",
+     "start": 149.6,
+     "end": 149.88
+    },
+    {
+     "w": "they're",
+     "start": 149.88,
+     "end": 150.12
+    },
+    {
+     "w": "responding",
+     "start": 150.12,
+     "end": 150.52
+    },
+    {
+     "w": "to",
+     "start": 150.52,
+     "end": 150.82
+    },
+    {
+     "w": "a",
+     "start": 150.82,
+     "end": 150.94
+    },
+    {
+     "w": "disturbance.",
+     "start": 150.94,
+     "end": 151.38
+    }
+   ]
+  },
+  {
+   "text": "They ask to be let in.",
+   "start": 152.22,
+   "dur": 1.22,
+   "words": [
+    {
+     "w": "They",
+     "start": 152.22,
+     "end": 152.42
+    },
+    {
+     "w": "ask",
+     "start": 152.42,
+     "end": 152.7
+    },
+    {
+     "w": "to",
+     "start": 152.7,
+     "end": 152.88
+    },
+    {
+     "w": "be",
+     "start": 152.88,
+     "end": 153.0
+    },
+    {
+     "w": "let",
+     "start": 153.0,
+     "end": 153.18
+    },
+    {
+     "w": "in.",
+     "start": 153.18,
+     "end": 153.44
+    }
+   ]
+  },
+  {
+   "text": "Abath presses the button... and opens the door.",
+   "start": 154.06,
+   "dur": 2.48,
+   "words": [
+    {
+     "w": "Abath",
+     "start": 154.06,
+     "end": 154.44
+    },
+    {
+     "w": "presses",
+     "start": 154.44,
+     "end": 154.8
+    },
+    {
+     "w": "the",
+     "start": 154.8,
+     "end": 155.02
+    },
+    {
+     "w": "button...",
+     "start": 155.02,
+     "end": 155.26
+    },
+    {
+     "w": "and",
+     "start": 155.26,
+     "end": 155.72
+    },
+    {
+     "w": "opens",
+     "start": 155.72,
+     "end": 156.06
+    },
+    {
+     "w": "the",
+     "start": 156.06,
+     "end": 156.3
+    },
+    {
+     "w": "door.",
+     "start": 156.3,
+     "end": 156.54
+    }
+   ]
+  },
+  {
+   "text": "It was the decision that would change his life.",
+   "start": 157.2,
+   "dur": 2.02,
+   "words": [
+    {
+     "w": "It",
+     "start": 157.2,
+     "end": 157.34
+    },
+    {
+     "w": "was",
+     "start": 157.34,
+     "end": 157.48
+    },
+    {
+     "w": "the",
+     "start": 157.48,
+     "end": 157.64
+    },
+    {
+     "w": "decision",
+     "start": 157.64,
+     "end": 158.04
+    },
+    {
+     "w": "that",
+     "start": 158.04,
+     "end": 158.28
+    },
+    {
+     "w": "would",
+     "start": 158.28,
+     "end": 158.44
+    },
+    {
+     "w": "change",
+     "start": 158.44,
+     "end": 158.7
+    },
+    {
+     "w": "his",
+     "start": 158.7,
+     "end": 158.9
+    },
+    {
+     "w": "life.",
+     "start": 158.9,
+     "end": 159.22
+    }
+   ]
+  },
+  {
+   "text": "And the museum, forever.",
+   "start": 159.88,
+   "dur": 1.46,
+   "words": [
+    {
+     "w": "And",
+     "start": 159.88,
+     "end": 160.02
+    },
+    {
+     "w": "the",
+     "start": 160.02,
+     "end": 160.14
+    },
+    {
+     "w": "museum,",
+     "start": 160.14,
+     "end": 160.56
+    },
+    {
+     "w": "forever.",
+     "start": 160.98,
+     "end": 161.34
+    }
+   ]
+  },
+  {
+   "text": "The two officers walk up to the security desk.",
+   "start": 164.78,
+   "dur": 2.78,
+   "words": [
+    {
+     "w": "The",
+     "start": 164.78,
+     "end": 165.34
+    },
+    {
+     "w": "two",
+     "start": 165.34,
+     "end": 165.58
+    },
+    {
+     "w": "officers",
+     "start": 165.58,
+     "end": 166.0
+    },
+    {
+     "w": "walk",
+     "start": 166.0,
+     "end": 166.34
+    },
+    {
+     "w": "up",
+     "start": 166.34,
+     "end": 166.54
+    },
+    {
+     "w": "to",
+     "start": 166.54,
+     "end": 166.68
+    },
+    {
+     "w": "the",
+     "start": 166.68,
+     "end": 166.82
+    },
+    {
+     "w": "security",
+     "start": 166.82,
+     "end": 167.2
+    },
+    {
+     "w": "desk.",
+     "start": 167.2,
+     "end": 167.56
+    }
+   ]
+  },
+  {
+   "text": "One of them looks at Abath and says he looks familiar.",
+   "start": 168.2,
+   "dur": 2.56,
+   "words": [
+    {
+     "w": "One",
+     "start": 168.2,
+     "end": 168.48
+    },
+    {
+     "w": "of",
+     "start": 168.48,
+     "end": 168.58
+    },
+    {
+     "w": "them",
+     "start": 168.58,
+     "end": 168.76
+    },
+    {
+     "w": "looks",
+     "start": 168.76,
+     "end": 168.96
+    },
+    {
+     "w": "at",
+     "start": 168.96,
+     "end": 169.1
+    },
+    {
+     "w": "Abath",
+     "start": 169.1,
+     "end": 169.48
+    },
+    {
+     "w": "and",
+     "start": 169.48,
+     "end": 169.68
+    },
+    {
+     "w": "says",
+     "start": 169.68,
+     "end": 169.88
+    },
+    {
+     "w": "he",
+     "start": 169.88,
+     "end": 170.08
+    },
+    {
+     "w": "looks",
+     "start": 170.08,
+     "end": 170.3
+    },
+    {
+     "w": "familiar.",
+     "start": 170.3,
+     "end": 170.76
+    }
+   ]
+  },
+  {
+   "text": "He says there might be a warrant out for his arrest.",
+   "start": 171.44,
+   "dur": 2.22,
+   "words": [
+    {
+     "w": "He",
+     "start": 171.44,
+     "end": 171.58
+    },
+    {
+     "w": "says",
+     "start": 171.58,
+     "end": 171.82
+    },
+    {
+     "w": "there",
+     "start": 171.82,
+     "end": 172.02
+    },
+    {
+     "w": "might",
+     "start": 172.02,
+     "end": 172.22
+    },
+    {
+     "w": "be",
+     "start": 172.22,
+     "end": 172.4
+    },
+    {
+     "w": "a",
+     "start": 172.4,
+     "end": 172.52
+    },
+    {
+     "w": "warrant",
+     "start": 172.52,
+     "end": 172.72
+    },
+    {
+     "w": "out",
+     "start": 172.72,
+     "end": 172.98
+    },
+    {
+     "w": "for",
+     "start": 172.98,
+     "end": 173.18
+    },
+    {
+     "w": "his",
+     "start": 173.18,
+     "end": 173.3
+    },
+    {
+     "w": "arrest.",
+     "start": 173.3,
+     "end": 173.66
+    }
+   ]
+  },
+  {
+   "text": "He asks Abath to step out from behind the desk. Abath does.",
+   "start": 174.42,
+   "dur": 3.88,
+   "words": [
+    {
+     "w": "He",
+     "start": 174.42,
+     "end": 174.54
+    },
+    {
+     "w": "asks",
+     "start": 174.54,
+     "end": 174.86
+    },
+    {
+     "w": "Abath",
+     "start": 174.86,
+     "end": 175.28
+    },
+    {
+     "w": "to",
+     "start": 175.28,
+     "end": 175.48
+    },
+    {
+     "w": "step",
+     "start": 175.48,
+     "end": 175.7
+    },
+    {
+     "w": "out",
+     "start": 175.7,
+     "end": 175.94
+    },
+    {
+     "w": "from",
+     "start": 175.94,
+     "end": 176.12
+    },
+    {
+     "w": "behind",
+     "start": 176.12,
+     "end": 176.42
+    },
+    {
+     "w": "the",
+     "start": 176.42,
+     "end": 176.6
+    },
+    {
+     "w": "desk.",
+     "start": 176.6,
+     "end": 176.92
+    },
+    {
+     "w": "Abath",
+     "start": 177.62,
+     "end": 177.96
+    },
+    {
+     "w": "does.",
+     "start": 177.96,
+     "end": 178.3
+    }
+   ]
+  },
+  {
+   "text": "And in that moment, he walks away from the only panic button in the entire museum.",
+   "start": 179.04,
+   "dur": 4.2,
+   "words": [
+    {
+     "w": "And",
+     "start": 179.04,
+     "end": 179.18
+    },
+    {
+     "w": "in",
+     "start": 179.18,
+     "end": 179.32
+    },
+    {
+     "w": "that",
+     "start": 179.32,
+     "end": 179.52
+    },
+    {
+     "w": "moment,",
+     "start": 179.52,
+     "end": 179.88
+    },
+    {
+     "w": "he",
+     "start": 180.12,
+     "end": 180.26
+    },
+    {
+     "w": "walks",
+     "start": 180.26,
+     "end": 180.48
+    },
+    {
+     "w": "away",
+     "start": 180.48,
+     "end": 180.8
+    },
+    {
+     "w": "from",
+     "start": 180.8,
+     "end": 181.02
+    },
+    {
+     "w": "the",
+     "start": 181.02,
+     "end": 181.14
+    },
+    {
+     "w": "only",
+     "start": 181.14,
+     "end": 181.44
+    },
+    {
+     "w": "panic",
+     "start": 181.44,
+     "end": 181.78
+    },
+    {
+     "w": "button",
+     "start": 181.78,
+     "end": 182.04
+    },
+    {
+     "w": "in",
+     "start": 182.04,
+     "end": 182.3
+    },
+    {
+     "w": "the",
+     "start": 182.3,
+     "end": 182.44
+    },
+    {
+     "w": "entire",
+     "start": 182.44,
+     "end": 182.82
+    },
+    {
+     "w": "museum.",
+     "start": 182.82,
+     "end": 183.24
+    }
+   ]
+  },
+  {
+   "text": "The officers turn him toward the wall and put him in handcuffs.",
+   "start": 183.88,
+   "dur": 2.94,
+   "words": [
+    {
+     "w": "The",
+     "start": 183.88,
+     "end": 184.04
+    },
+    {
+     "w": "officers",
+     "start": 184.04,
+     "end": 184.4
+    },
+    {
+     "w": "turn",
+     "start": 184.4,
+     "end": 184.8
+    },
+    {
+     "w": "him",
+     "start": 184.8,
+     "end": 185.04
+    },
+    {
+     "w": "toward",
+     "start": 185.04,
+     "end": 185.24
+    },
+    {
+     "w": "the",
+     "start": 185.24,
+     "end": 185.42
+    },
+    {
+     "w": "wall",
+     "start": 185.42,
+     "end": 185.68
+    },
+    {
+     "w": "and",
+     "start": 185.68,
+     "end": 185.94
+    },
+    {
+     "w": "put",
+     "start": 185.94,
+     "end": 186.1
+    },
+    {
+     "w": "him",
+     "start": 186.1,
+     "end": 186.22
+    },
+    {
+     "w": "in",
+     "start": 186.22,
+     "end": 186.36
+    },
+    {
+     "w": "handcuffs.",
+     "start": 186.36,
+     "end": 186.82
+    }
+   ]
+  },
+  {
+   "text": "Then they ask him to call the other guard.",
+   "start": 187.66,
+   "dur": 1.78,
+   "words": [
+    {
+     "w": "Then",
+     "start": 187.66,
+     "end": 187.84
+    },
+    {
+     "w": "they",
+     "start": 187.84,
+     "end": 188.02
+    },
+    {
+     "w": "ask",
+     "start": 188.02,
+     "end": 188.28
+    },
+    {
+     "w": "him",
+     "start": 188.28,
+     "end": 188.44
+    },
+    {
+     "w": "to",
+     "start": 188.44,
+     "end": 188.6
+    },
+    {
+     "w": "call",
+     "start": 188.6,
+     "end": 188.8
+    },
+    {
+     "w": "the",
+     "start": 188.8,
+     "end": 188.96
+    },
+    {
+     "w": "other",
+     "start": 188.96,
+     "end": 189.18
+    },
+    {
+     "w": "guard.",
+     "start": 189.18,
+     "end": 189.44
+    }
+   ]
+  },
+  {
+   "text": "When the second guard, Randy Hestand, arrives... he's handcuffed too.",
+   "start": 190.14,
+   "dur": 4.18,
+   "words": [
+    {
+     "w": "When",
+     "start": 190.14,
+     "end": 190.26
+    },
+    {
+     "w": "the",
+     "start": 190.26,
+     "end": 190.44
+    },
+    {
+     "w": "second",
+     "start": 190.44,
+     "end": 190.72
+    },
+    {
+     "w": "guard,",
+     "start": 190.72,
+     "end": 191.1
+    },
+    {
+     "w": "Randy",
+     "start": 191.44,
+     "end": 191.64
+    },
+    {
+     "w": "Hestand,",
+     "start": 191.64,
+     "end": 192.42
+    },
+    {
+     "w": "arrives...",
+     "start": 192.42,
+     "end": 192.82
+    },
+    {
+     "w": "he's",
+     "start": 193.28,
+     "end": 193.48
+    },
+    {
+     "w": "handcuffed",
+     "start": 193.48,
+     "end": 193.9
+    },
+    {
+     "w": "too.",
+     "start": 193.9,
+     "end": 194.32
+    }
+   ]
+  },
+  {
+   "text": "And that's when one of the men says something the guards would never forget.",
+   "start": 194.32,
+   "dur": 3.76,
+   "words": [
+    {
+     "w": "And",
+     "start": 194.32,
+     "end": 195.06
+    },
+    {
+     "w": "that's",
+     "start": 195.06,
+     "end": 195.4
+    },
+    {
+     "w": "when",
+     "start": 195.4,
+     "end": 195.54
+    },
+    {
+     "w": "one",
+     "start": 195.54,
+     "end": 195.72
+    },
+    {
+     "w": "of",
+     "start": 195.72,
+     "end": 195.82
+    },
+    {
+     "w": "the",
+     "start": 195.82,
+     "end": 195.94
+    },
+    {
+     "w": "men",
+     "start": 195.94,
+     "end": 196.12
+    },
+    {
+     "w": "says",
+     "start": 196.12,
+     "end": 196.42
+    },
+    {
+     "w": "something",
+     "start": 196.42,
+     "end": 196.76
+    },
+    {
+     "w": "the",
+     "start": 196.76,
+     "end": 196.96
+    },
+    {
+     "w": "guards",
+     "start": 196.96,
+     "end": 197.24
+    },
+    {
+     "w": "would",
+     "start": 197.24,
+     "end": 197.44
+    },
+    {
+     "w": "never",
+     "start": 197.44,
+     "end": 197.72
+    },
+    {
+     "w": "forget.",
+     "start": 197.72,
+     "end": 198.08
+    }
+   ]
+  },
+  {
+   "text": "This isn't an arrest.",
+   "start": 198.86,
+   "dur": 0.86,
+   "words": [
+    {
+     "w": "This",
+     "start": 198.86,
+     "end": 198.96
+    },
+    {
+     "w": "isn't",
+     "start": 198.96,
+     "end": 199.26
+    },
+    {
+     "w": "an",
+     "start": 199.26,
+     "end": 199.4
+    },
+    {
+     "w": "arrest.",
+     "start": 199.4,
+     "end": 199.72
+    }
+   ]
+  },
+  {
+   "text": "This is a robbery.",
+   "start": 200.48,
+   "dur": 0.82,
+   "words": [
+    {
+     "w": "This",
+     "start": 200.48,
+     "end": 200.7
+    },
+    {
+     "w": "is",
+     "start": 200.7,
+     "end": 200.86
+    },
+    {
+     "w": "a",
+     "start": 200.86,
+     "end": 201.0
+    },
+    {
+     "w": "robbery.",
+     "start": 201.0,
+     "end": 201.3
+    }
+   ]
+  },
+  {
+   "text": "The guards are taken down to the basement.",
+   "start": 202.0,
+   "dur": 1.72,
+   "words": [
+    {
+     "w": "The",
+     "start": 202.0,
+     "end": 202.14
+    },
+    {
+     "w": "guards",
+     "start": 202.14,
+     "end": 202.42
+    },
+    {
+     "w": "are",
+     "start": 202.42,
+     "end": 202.6
+    },
+    {
+     "w": "taken",
+     "start": 202.6,
+     "end": 202.8
+    },
+    {
+     "w": "down",
+     "start": 202.8,
+     "end": 203.12
+    },
+    {
+     "w": "to",
+     "start": 203.12,
+     "end": 203.3
+    },
+    {
+     "w": "the",
+     "start": 203.3,
+     "end": 203.42
+    },
+    {
+     "w": "basement.",
+     "start": 203.42,
+     "end": 203.72
+    }
+   ]
+  },
+  {
+   "text": "Their eyes and heads are wrapped in duct tape.",
+   "start": 204.54,
+   "dur": 2.24,
+   "words": [
+    {
+     "w": "Their",
+     "start": 204.54,
+     "end": 204.68
+    },
+    {
+     "w": "eyes",
+     "start": 204.68,
+     "end": 205.0
+    },
+    {
+     "w": "and",
+     "start": 205.0,
+     "end": 205.24
+    },
+    {
+     "w": "heads",
+     "start": 205.24,
+     "end": 205.52
+    },
+    {
+     "w": "are",
+     "start": 205.52,
+     "end": 205.7
+    },
+    {
+     "w": "wrapped",
+     "start": 205.7,
+     "end": 205.96
+    },
+    {
+     "w": "in",
+     "start": 205.96,
+     "end": 206.24
+    },
+    {
+     "w": "duct",
+     "start": 206.24,
+     "end": 206.38
+    },
+    {
+     "w": "tape.",
+     "start": 206.38,
+     "end": 206.78
+    }
+   ]
+  },
+  {
+   "text": "They're handcuffed to a pipe and a workbench, far apart from each other.",
+   "start": 207.38,
+   "dur": 3.64,
+   "words": [
+    {
+     "w": "They're",
+     "start": 207.38,
+     "end": 207.62
+    },
+    {
+     "w": "handcuffed",
+     "start": 207.62,
+     "end": 208.04
+    },
+    {
+     "w": "to",
+     "start": 208.04,
+     "end": 208.3
+    },
+    {
+     "w": "a",
+     "start": 208.3,
+     "end": 208.44
+    },
+    {
+     "w": "pipe",
+     "start": 208.44,
+     "end": 208.7
+    },
+    {
+     "w": "and",
+     "start": 208.7,
+     "end": 208.88
+    },
+    {
+     "w": "a",
+     "start": 208.88,
+     "end": 208.98
+    },
+    {
+     "w": "workbench,",
+     "start": 208.98,
+     "end": 209.52
+    },
+    {
+     "w": "far",
+     "start": 209.8,
+     "end": 210.04
+    },
+    {
+     "w": "apart",
+     "start": 210.04,
+     "end": 210.34
+    },
+    {
+     "w": "from",
+     "start": 210.34,
+     "end": 210.58
+    },
+    {
+     "w": "each",
+     "start": 210.58,
+     "end": 210.76
+    },
+    {
+     "w": "other.",
+     "start": 210.76,
+     "end": 211.02
+    }
+   ]
+  },
+  {
+   "text": "And then, the thieves go to work.",
+   "start": 211.62,
+   "dur": 1.86,
+   "words": [
+    {
+     "w": "And",
+     "start": 211.62,
+     "end": 211.78
+    },
+    {
+     "w": "then,",
+     "start": 211.78,
+     "end": 212.12
+    },
+    {
+     "w": "the",
+     "start": 212.32,
+     "end": 212.5
+    },
+    {
+     "w": "thieves",
+     "start": 212.5,
+     "end": 212.8
+    },
+    {
+     "w": "go",
+     "start": 212.8,
+     "end": 213.06
+    },
+    {
+     "w": "to",
+     "start": 213.06,
+     "end": 213.22
+    },
+    {
+     "w": "work.",
+     "start": 213.22,
+     "end": 213.48
+    }
+   ]
+  },
+  {
+   "text": "They had the whole museum to themselves.",
+   "start": 214.04,
+   "dur": 1.98,
+   "words": [
+    {
+     "w": "They",
+     "start": 214.04,
+     "end": 214.3
+    },
+    {
+     "w": "had",
+     "start": 214.3,
+     "end": 214.52
+    },
+    {
+     "w": "the",
+     "start": 214.52,
+     "end": 214.68
+    },
+    {
+     "w": "whole",
+     "start": 214.68,
+     "end": 214.9
+    },
+    {
+     "w": "museum",
+     "start": 214.9,
+     "end": 215.28
+    },
+    {
+     "w": "to",
+     "start": 215.28,
+     "end": 215.54
+    },
+    {
+     "w": "themselves.",
+     "start": 215.54,
+     "end": 216.02
+    }
+   ]
+  },
+  {
+   "text": "And all night to use it.",
+   "start": 216.74,
+   "dur": 1.42,
+   "words": [
+    {
+     "w": "And",
+     "start": 216.74,
+     "end": 216.96
+    },
+    {
+     "w": "all",
+     "start": 216.96,
+     "end": 217.16
+    },
+    {
+     "w": "night",
+     "start": 217.16,
+     "end": 217.4
+    },
+    {
+     "w": "to",
+     "start": 217.4,
+     "end": 217.6
+    },
+    {
+     "w": "use",
+     "start": 217.6,
+     "end": 217.8
+    },
+    {
+     "w": "it.",
+     "start": 217.8,
+     "end": 218.16
+    }
+   ]
+  },
+  {
+   "text": "They went straight to the Dutch Room, on the second floor.",
+   "start": 221.36,
+   "dur": 3.1,
+   "words": [
+    {
+     "w": "They",
+     "start": 221.36,
+     "end": 221.88
+    },
+    {
+     "w": "went",
+     "start": 221.88,
+     "end": 222.08
+    },
+    {
+     "w": "straight",
+     "start": 222.08,
+     "end": 222.42
+    },
+    {
+     "w": "to",
+     "start": 222.42,
+     "end": 222.62
+    },
+    {
+     "w": "the",
+     "start": 222.62,
+     "end": 222.76
+    },
+    {
+     "w": "Dutch",
+     "start": 222.76,
+     "end": 222.92
+    },
+    {
+     "w": "Room,",
+     "start": 222.92,
+     "end": 223.28
+    },
+    {
+     "w": "on",
+     "start": 223.54,
+     "end": 223.66
+    },
+    {
+     "w": "the",
+     "start": 223.66,
+     "end": 223.8
+    },
+    {
+     "w": "second",
+     "start": 223.8,
+     "end": 224.04
+    },
+    {
+     "w": "floor.",
+     "start": 224.04,
+     "end": 224.46
+    }
+   ]
+  },
+  {
+   "text": "There, they pulled two Rembrandts off the wall.",
+   "start": 225.1,
+   "dur": 2.42,
+   "words": [
+    {
+     "w": "There,",
+     "start": 225.1,
+     "end": 225.36
+    },
+    {
+     "w": "they",
+     "start": 225.64,
+     "end": 225.78
+    },
+    {
+     "w": "pulled",
+     "start": 225.78,
+     "end": 226.04
+    },
+    {
+     "w": "two",
+     "start": 226.04,
+     "end": 226.4
+    },
+    {
+     "w": "Rembrandts",
+     "start": 226.4,
+     "end": 226.92
+    },
+    {
+     "w": "off",
+     "start": 226.92,
+     "end": 227.1
+    },
+    {
+     "w": "the",
+     "start": 227.1,
+     "end": 227.28
+    },
+    {
+     "w": "wall.",
+     "start": 227.28,
+     "end": 227.52
+    }
+   ]
+  },
+  {
+   "text": "The Storm on the Sea of Galilee, the only seascape Rembrandt ever painted.",
+   "start": 228.14,
+   "dur": 3.98,
+   "words": [
+    {
+     "w": "The",
+     "start": 228.14,
+     "end": 228.32
+    },
+    {
+     "w": "Storm",
+     "start": 228.32,
+     "end": 228.62
+    },
+    {
+     "w": "on",
+     "start": 228.62,
+     "end": 228.82
+    },
+    {
+     "w": "the",
+     "start": 228.82,
+     "end": 228.96
+    },
+    {
+     "w": "Sea",
+     "start": 228.96,
+     "end": 229.14
+    },
+    {
+     "w": "of",
+     "start": 229.14,
+     "end": 229.3
+    },
+    {
+     "w": "Galilee,",
+     "start": 229.3,
+     "end": 229.88
+    },
+    {
+     "w": "the",
+     "start": 230.14,
+     "end": 230.22
+    },
+    {
+     "w": "only",
+     "start": 230.22,
+     "end": 230.52
+    },
+    {
+     "w": "seascape",
+     "start": 230.52,
+     "end": 231.08
+    },
+    {
+     "w": "Rembrandt",
+     "start": 231.08,
+     "end": 231.62
+    },
+    {
+     "w": "ever",
+     "start": 231.62,
+     "end": 231.76
+    },
+    {
+     "w": "painted.",
+     "start": 231.76,
+     "end": 232.12
+    }
+   ]
+  },
+  {
+   "text": "It shows Jesus and his disciples in a small boat, fighting a violent storm... and many believe Rembrandt painted himself among them, looking straight at the viewer.",
+   "start": 232.74,
+   "dur": 8.68,
+   "words": [
+    {
+     "w": "It",
+     "start": 232.74,
+     "end": 232.98
+    },
+    {
+     "w": "shows",
+     "start": 232.98,
+     "end": 233.3
+    },
+    {
+     "w": "Jesus",
+     "start": 233.3,
+     "end": 233.7
+    },
+    {
+     "w": "and",
+     "start": 233.7,
+     "end": 234.0
+    },
+    {
+     "w": "his",
+     "start": 234.0,
+     "end": 234.16
+    },
+    {
+     "w": "disciples",
+     "start": 234.16,
+     "end": 234.56
+    },
+    {
+     "w": "in",
+     "start": 234.56,
+     "end": 234.86
+    },
+    {
+     "w": "a",
+     "start": 234.86,
+     "end": 235.0
+    },
+    {
+     "w": "small",
+     "start": 235.0,
+     "end": 235.3
+    },
+    {
+     "w": "boat,",
+     "start": 235.3,
+     "end": 235.64
+    },
+    {
+     "w": "fighting",
+     "start": 236.0,
+     "end": 236.26
+    },
+    {
+     "w": "a",
+     "start": 236.26,
+     "end": 236.48
+    },
+    {
+     "w": "violent",
+     "start": 236.48,
+     "end": 236.78
+    },
+    {
+     "w": "storm...",
+     "start": 236.78,
+     "end": 237.22
+    },
+    {
+     "w": "and",
+     "start": 237.58,
+     "end": 237.72
+    },
+    {
+     "w": "many",
+     "start": 237.72,
+     "end": 237.88
+    },
+    {
+     "w": "believe",
+     "start": 237.88,
+     "end": 238.28
+    },
+    {
+     "w": "Rembrandt",
+     "start": 238.28,
+     "end": 238.88
+    },
+    {
+     "w": "painted",
+     "start": 238.88,
+     "end": 239.12
+    },
+    {
+     "w": "himself",
+     "start": 239.12,
+     "end": 239.52
+    },
+    {
+     "w": "among",
+     "start": 239.52,
+     "end": 239.84
+    },
+    {
+     "w": "them,",
+     "start": 239.84,
+     "end": 240.14
+    },
+    {
+     "w": "looking",
+     "start": 240.34,
+     "end": 240.56
+    },
+    {
+     "w": "straight",
+     "start": 240.56,
+     "end": 240.88
+    },
+    {
+     "w": "at",
+     "start": 240.88,
+     "end": 241.06
+    },
+    {
+     "w": "the",
+     "start": 241.06,
+     "end": 241.16
+    },
+    {
+     "w": "viewer.",
+     "start": 241.16,
+     "end": 241.42
+    }
+   ]
+  },
+  {
+   "text": "They also took A Lady and Gentleman in Black.",
+   "start": 242.06,
+   "dur": 2.18,
+   "words": [
+    {
+     "w": "They",
+     "start": 242.06,
+     "end": 242.22
+    },
+    {
+     "w": "also",
+     "start": 242.22,
+     "end": 242.5
+    },
+    {
+     "w": "took",
+     "start": 242.5,
+     "end": 242.78
+    },
+    {
+     "w": "A",
+     "start": 242.78,
+     "end": 242.94
+    },
+    {
+     "w": "Lady",
+     "start": 242.94,
+     "end": 243.14
+    },
+    {
+     "w": "and",
+     "start": 243.14,
+     "end": 243.4
+    },
+    {
+     "w": "Gentleman",
+     "start": 243.4,
+     "end": 243.68
+    },
+    {
+     "w": "in",
+     "start": 243.68,
+     "end": 243.96
+    },
+    {
+     "w": "Black.",
+     "start": 243.96,
+     "end": 244.24
+    }
+   ]
+  },
+  {
+   "text": "They smashed the glass and cut the canvases right out of their stretchers, with a blade.",
+   "start": 244.9,
+   "dur": 4.3,
+   "words": [
+    {
+     "w": "They",
+     "start": 244.9,
+     "end": 245.12
+    },
+    {
+     "w": "smashed",
+     "start": 245.12,
+     "end": 245.48
+    },
+    {
+     "w": "the",
+     "start": 245.48,
+     "end": 245.74
+    },
+    {
+     "w": "glass",
+     "start": 245.74,
+     "end": 246.02
+    },
+    {
+     "w": "and",
+     "start": 246.02,
+     "end": 246.26
+    },
+    {
+     "w": "cut",
+     "start": 246.26,
+     "end": 246.46
+    },
+    {
+     "w": "the",
+     "start": 246.46,
+     "end": 246.66
+    },
+    {
+     "w": "canvases",
+     "start": 246.66,
+     "end": 247.08
+    },
+    {
+     "w": "right",
+     "start": 247.08,
+     "end": 247.42
+    },
+    {
+     "w": "out",
+     "start": 247.42,
+     "end": 247.62
+    },
+    {
+     "w": "of",
+     "start": 247.62,
+     "end": 247.74
+    },
+    {
+     "w": "their",
+     "start": 247.74,
+     "end": 247.88
+    },
+    {
+     "w": "stretchers,",
+     "start": 247.88,
+     "end": 248.14
+    },
+    {
+     "w": "with",
+     "start": 248.14,
+     "end": 248.7
+    },
+    {
+     "w": "a",
+     "start": 248.7,
+     "end": 248.84
+    },
+    {
+     "w": "blade.",
+     "start": 248.84,
+     "end": 249.2
+    }
+   ]
+  },
+  {
+   "text": "Then they took The Concert, by Johannes Vermeer.",
+   "start": 250.02,
+   "dur": 2.5,
+   "words": [
+    {
+     "w": "Then",
+     "start": 250.02,
+     "end": 250.06
+    },
+    {
+     "w": "they",
+     "start": 250.06,
+     "end": 250.24
+    },
+    {
+     "w": "took",
+     "start": 250.24,
+     "end": 250.42
+    },
+    {
+     "w": "The",
+     "start": 250.42,
+     "end": 250.64
+    },
+    {
+     "w": "Concert,",
+     "start": 250.64,
+     "end": 251.04
+    },
+    {
+     "w": "by",
+     "start": 251.36,
+     "end": 251.48
+    },
+    {
+     "w": "Johannes",
+     "start": 251.48,
+     "end": 251.92
+    },
+    {
+     "w": "Vermeer.",
+     "start": 251.92,
+     "end": 252.52
+    }
+   ]
+  },
+  {
+   "text": "Fewer than forty paintings by Vermeer are known to exist in the entire world.",
+   "start": 253.16,
+   "dur": 4.1,
+   "words": [
+    {
+     "w": "Fewer",
+     "start": 253.16,
+     "end": 253.46
+    },
+    {
+     "w": "than",
+     "start": 253.46,
+     "end": 253.62
+    },
+    {
+     "w": "forty",
+     "start": 253.62,
+     "end": 253.9
+    },
+    {
+     "w": "paintings",
+     "start": 253.9,
+     "end": 254.32
+    },
+    {
+     "w": "by",
+     "start": 254.32,
+     "end": 254.62
+    },
+    {
+     "w": "Vermeer",
+     "start": 254.62,
+     "end": 255.1
+    },
+    {
+     "w": "are",
+     "start": 255.1,
+     "end": 255.32
+    },
+    {
+     "w": "known",
+     "start": 255.32,
+     "end": 255.54
+    },
+    {
+     "w": "to",
+     "start": 255.54,
+     "end": 255.78
+    },
+    {
+     "w": "exist",
+     "start": 255.78,
+     "end": 256.14
+    },
+    {
+     "w": "in",
+     "start": 256.14,
+     "end": 256.38
+    },
+    {
+     "w": "the",
+     "start": 256.38,
+     "end": 256.5
+    },
+    {
+     "w": "entire",
+     "start": 256.5,
+     "end": 256.86
+    },
+    {
+     "w": "world.",
+     "start": 256.86,
+     "end": 257.26
+    }
+   ]
+  },
+  {
+   "text": "This was one of them.",
+   "start": 257.96,
+   "dur": 0.9,
+   "words": [
+    {
+     "w": "This",
+     "start": 257.96,
+     "end": 258.12
+    },
+    {
+     "w": "was",
+     "start": 258.12,
+     "end": 258.3
+    },
+    {
+     "w": "one",
+     "start": 258.3,
+     "end": 258.52
+    },
+    {
+     "w": "of",
+     "start": 258.52,
+     "end": 258.68
+    },
+    {
+     "w": "them.",
+     "start": 258.68,
+     "end": 258.86
+    }
+   ]
+  },
+  {
+   "text": "It shows three musicians in a quiet room: a young woman at a keyboard, a man with a lute, and a woman singing.",
+   "start": 259.46,
+   "dur": 6.22,
+   "words": [
+    {
+     "w": "It",
+     "start": 259.46,
+     "end": 259.6
+    },
+    {
+     "w": "shows",
+     "start": 259.6,
+     "end": 259.9
+    },
+    {
+     "w": "three",
+     "start": 259.9,
+     "end": 260.24
+    },
+    {
+     "w": "musicians",
+     "start": 260.24,
+     "end": 260.64
+    },
+    {
+     "w": "in",
+     "start": 260.64,
+     "end": 260.96
+    },
+    {
+     "w": "a",
+     "start": 260.96,
+     "end": 261.08
+    },
+    {
+     "w": "quiet",
+     "start": 261.08,
+     "end": 261.38
+    },
+    {
+     "w": "room:",
+     "start": 261.38,
+     "end": 261.7
+    },
+    {
+     "w": "a",
+     "start": 262.0,
+     "end": 262.12
+    },
+    {
+     "w": "young",
+     "start": 262.12,
+     "end": 262.38
+    },
+    {
+     "w": "woman",
+     "start": 262.38,
+     "end": 262.62
+    },
+    {
+     "w": "at",
+     "start": 262.62,
+     "end": 262.88
+    },
+    {
+     "w": "a",
+     "start": 262.88,
+     "end": 263.04
+    },
+    {
+     "w": "keyboard,",
+     "start": 263.04,
+     "end": 263.4
+    },
+    {
+     "w": "a",
+     "start": 263.72,
+     "end": 263.84
+    },
+    {
+     "w": "man",
+     "start": 263.84,
+     "end": 264.08
+    },
+    {
+     "w": "with",
+     "start": 264.08,
+     "end": 264.28
+    },
+    {
+     "w": "a",
+     "start": 264.28,
+     "end": 264.42
+    },
+    {
+     "w": "lute,",
+     "start": 264.42,
+     "end": 264.68
+    },
+    {
+     "w": "and",
+     "start": 264.68,
+     "end": 264.96
+    },
+    {
+     "w": "a",
+     "start": 264.96,
+     "end": 265.08
+    },
+    {
+     "w": "woman",
+     "start": 265.08,
+     "end": 265.3
+    },
+    {
+     "w": "singing.",
+     "start": 265.3,
+     "end": 265.68
+    }
+   ]
+  },
+  {
+   "text": "Today, it's believed to be the most valuable stolen painting on Earth.",
+   "start": 266.42,
+   "dur": 3.66,
+   "words": [
+    {
+     "w": "Today,",
+     "start": 266.42,
+     "end": 266.76
+    },
+    {
+     "w": "it's",
+     "start": 267.08,
+     "end": 267.32
+    },
+    {
+     "w": "believed",
+     "start": 267.32,
+     "end": 267.58
+    },
+    {
+     "w": "to",
+     "start": 267.58,
+     "end": 267.8
+    },
+    {
+     "w": "be",
+     "start": 267.8,
+     "end": 267.94
+    },
+    {
+     "w": "the",
+     "start": 267.94,
+     "end": 268.06
+    },
+    {
+     "w": "most",
+     "start": 268.06,
+     "end": 268.3
+    },
+    {
+     "w": "valuable",
+     "start": 268.3,
+     "end": 268.74
+    },
+    {
+     "w": "stolen",
+     "start": 268.74,
+     "end": 269.08
+    },
+    {
+     "w": "painting",
+     "start": 269.08,
+     "end": 269.58
+    },
+    {
+     "w": "on",
+     "start": 269.58,
+     "end": 269.84
+    },
+    {
+     "w": "Earth.",
+     "start": 269.84,
+     "end": 270.08
+    }
+   ]
+  },
+  {
+   "text": "They also took a landscape by Govert Flinck.",
+   "start": 270.74,
+   "dur": 2.96,
+   "words": [
+    {
+     "w": "They",
+     "start": 270.74,
+     "end": 270.92
+    },
+    {
+     "w": "also",
+     "start": 270.92,
+     "end": 271.22
+    },
+    {
+     "w": "took",
+     "start": 271.22,
+     "end": 271.48
+    },
+    {
+     "w": "a",
+     "start": 271.48,
+     "end": 271.64
+    },
+    {
+     "w": "landscape",
+     "start": 271.64,
+     "end": 272.08
+    },
+    {
+     "w": "by",
+     "start": 272.08,
+     "end": 272.36
+    },
+    {
+     "w": "Govert",
+     "start": 272.36,
+     "end": 272.72
+    },
+    {
+     "w": "Flinck.",
+     "start": 272.72,
+     "end": 273.7
+    }
+   ]
+  },
+  {
+   "text": "A tiny self-portrait etching by Rembrandt, about the size of a postage stamp.",
+   "start": 273.7,
+   "dur": 4.26,
+   "words": [
+    {
+     "w": "A",
+     "start": 273.7,
+     "end": 273.88
+    },
+    {
+     "w": "tiny",
+     "start": 273.88,
+     "end": 274.16
+    },
+    {
+     "w": "self-portrait",
+     "start": 274.16,
+     "end": 274.92
+    },
+    {
+     "w": "etching",
+     "start": 274.92,
+     "end": 275.2
+    },
+    {
+     "w": "by",
+     "start": 275.2,
+     "end": 275.4
+    },
+    {
+     "w": "Rembrandt,",
+     "start": 275.4,
+     "end": 276.14
+    },
+    {
+     "w": "about",
+     "start": 276.14,
+     "end": 276.36
+    },
+    {
+     "w": "the",
+     "start": 276.36,
+     "end": 276.56
+    },
+    {
+     "w": "size",
+     "start": 276.56,
+     "end": 276.82
+    },
+    {
+     "w": "of",
+     "start": 276.82,
+     "end": 277.02
+    },
+    {
+     "w": "a",
+     "start": 277.02,
+     "end": 277.14
+    },
+    {
+     "w": "postage",
+     "start": 277.14,
+     "end": 277.46
+    },
+    {
+     "w": "stamp.",
+     "start": 277.46,
+     "end": 277.96
+    }
+   ]
+  },
+  {
+   "text": "And an ancient Chinese bronze beaker, called a gu.",
+   "start": 278.14,
+   "dur": 3.82,
+   "words": [
+    {
+     "w": "And",
+     "start": 278.14,
+     "end": 278.68
+    },
+    {
+     "w": "an",
+     "start": 278.68,
+     "end": 278.8
+    },
+    {
+     "w": "ancient",
+     "start": 278.8,
+     "end": 279.22
+    },
+    {
+     "w": "Chinese",
+     "start": 279.22,
+     "end": 279.72
+    },
+    {
+     "w": "bronze",
+     "start": 279.72,
+     "end": 280.06
+    },
+    {
+     "w": "beaker,",
+     "start": 280.06,
+     "end": 280.52
+    },
+    {
+     "w": "called",
+     "start": 280.76,
+     "end": 280.94
+    },
+    {
+     "w": "a",
+     "start": 280.94,
+     "end": 281.1
+    },
+    {
+     "w": "gu.",
+     "start": 281.1,
+     "end": 281.96
+    }
+   ]
+  },
+  {
+   "text": "Then they moved to another gallery, and took five small drawings by Edgar Degas.",
+   "start": 281.96,
+   "dur": 5.34,
+   "words": [
+    {
+     "w": "Then",
+     "start": 281.96,
+     "end": 282.18
+    },
+    {
+     "w": "they",
+     "start": 282.18,
+     "end": 282.4
+    },
+    {
+     "w": "moved",
+     "start": 282.4,
+     "end": 282.62
+    },
+    {
+     "w": "to",
+     "start": 282.62,
+     "end": 282.86
+    },
+    {
+     "w": "another",
+     "start": 282.86,
+     "end": 283.16
+    },
+    {
+     "w": "gallery,",
+     "start": 283.16,
+     "end": 283.6
+    },
+    {
+     "w": "and",
+     "start": 284.0,
+     "end": 284.1
+    },
+    {
+     "w": "took",
+     "start": 284.1,
+     "end": 284.28
+    },
+    {
+     "w": "five",
+     "start": 284.28,
+     "end": 284.64
+    },
+    {
+     "w": "small",
+     "start": 284.64,
+     "end": 285.04
+    },
+    {
+     "w": "drawings",
+     "start": 285.04,
+     "end": 285.44
+    },
+    {
+     "w": "by",
+     "start": 285.44,
+     "end": 285.72
+    },
+    {
+     "w": "Edgar",
+     "start": 285.72,
+     "end": 286.04
+    },
+    {
+     "w": "Degas.",
+     "start": 286.04,
+     "end": 287.3
+    }
+   ]
+  },
+  {
+   "text": "And, strangest of all, the eagle from the top of a Napoleonic flag.",
+   "start": 287.3,
+   "dur": 4.02,
+   "words": [
+    {
+     "w": "And,",
+     "start": 287.3,
+     "end": 287.56
+    },
+    {
+     "w": "strangest",
+     "start": 287.82,
+     "end": 288.3
+    },
+    {
+     "w": "of",
+     "start": 288.3,
+     "end": 288.48
+    },
+    {
+     "w": "all,",
+     "start": 288.48,
+     "end": 288.74
+    },
+    {
+     "w": "the",
+     "start": 289.04,
+     "end": 289.16
+    },
+    {
+     "w": "eagle",
+     "start": 289.16,
+     "end": 289.44
+    },
+    {
+     "w": "from",
+     "start": 289.44,
+     "end": 289.72
+    },
+    {
+     "w": "the",
+     "start": 289.72,
+     "end": 289.88
+    },
+    {
+     "w": "top",
+     "start": 289.88,
+     "end": 290.06
+    },
+    {
+     "w": "of",
+     "start": 290.06,
+     "end": 290.24
+    },
+    {
+     "w": "a",
+     "start": 290.24,
+     "end": 290.34
+    },
+    {
+     "w": "Napoleonic",
+     "start": 290.34,
+     "end": 290.94
+    },
+    {
+     "w": "flag.",
+     "start": 290.94,
+     "end": 291.32
+    }
+   ]
+  },
+  {
+   "text": "Not exactly the most valuable thing in the room.",
+   "start": 292.04,
+   "dur": 2.44,
+   "words": [
+    {
+     "w": "Not",
+     "start": 292.04,
+     "end": 292.28
+    },
+    {
+     "w": "exactly",
+     "start": 292.28,
+     "end": 292.7
+    },
+    {
+     "w": "the",
+     "start": 292.7,
+     "end": 292.98
+    },
+    {
+     "w": "most",
+     "start": 292.98,
+     "end": 293.2
+    },
+    {
+     "w": "valuable",
+     "start": 293.2,
+     "end": 293.62
+    },
+    {
+     "w": "thing",
+     "start": 293.62,
+     "end": 293.94
+    },
+    {
+     "w": "in",
+     "start": 293.94,
+     "end": 294.14
+    },
+    {
+     "w": "the",
+     "start": 294.14,
+     "end": 294.24
+    },
+    {
+     "w": "room.",
+     "start": 294.24,
+     "end": 294.48
+    }
+   ]
+  },
+  {
+   "text": "But they wanted it.",
+   "start": 295.02,
+   "dur": 1.1,
+   "words": [
+    {
+     "w": "But",
+     "start": 295.02,
+     "end": 295.28
+    },
+    {
+     "w": "they",
+     "start": 295.28,
+     "end": 295.44
+    },
+    {
+     "w": "wanted",
+     "start": 295.44,
+     "end": 295.7
+    },
+    {
+     "w": "it.",
+     "start": 295.7,
+     "end": 296.12
+    }
+   ]
+  },
+  {
+   "text": "The museum's motion sensors recorded the thieves moving from room to room.",
+   "start": 299.5,
+   "dur": 4.02,
+   "words": [
+    {
+     "w": "The",
+     "start": 299.5,
+     "end": 299.88
+    },
+    {
+     "w": "museum's",
+     "start": 299.88,
+     "end": 300.46
+    },
+    {
+     "w": "motion",
+     "start": 300.46,
+     "end": 300.72
+    },
+    {
+     "w": "sensors",
+     "start": 300.72,
+     "end": 301.2
+    },
+    {
+     "w": "recorded",
+     "start": 301.2,
+     "end": 301.64
+    },
+    {
+     "w": "the",
+     "start": 301.64,
+     "end": 301.9
+    },
+    {
+     "w": "thieves",
+     "start": 301.9,
+     "end": 302.18
+    },
+    {
+     "w": "moving",
+     "start": 302.18,
+     "end": 302.48
+    },
+    {
+     "w": "from",
+     "start": 302.48,
+     "end": 302.76
+    },
+    {
+     "w": "room",
+     "start": 302.76,
+     "end": 303.0
+    },
+    {
+     "w": "to",
+     "start": 303.0,
+     "end": 303.2
+    },
+    {
+     "w": "room.",
+     "start": 303.2,
+     "end": 303.52
+    }
+   ]
+  },
+  {
+   "text": "But there's one detail that has puzzled investigators for decades.",
+   "start": 304.0,
+   "dur": 3.26,
+   "words": [
+    {
+     "w": "But",
+     "start": 304.0,
+     "end": 304.24
+    },
+    {
+     "w": "there's",
+     "start": 304.24,
+     "end": 304.46
+    },
+    {
+     "w": "one",
+     "start": 304.46,
+     "end": 304.66
+    },
+    {
+     "w": "detail",
+     "start": 304.66,
+     "end": 305.08
+    },
+    {
+     "w": "that",
+     "start": 305.08,
+     "end": 305.34
+    },
+    {
+     "w": "has",
+     "start": 305.34,
+     "end": 305.54
+    },
+    {
+     "w": "puzzled",
+     "start": 305.54,
+     "end": 305.88
+    },
+    {
+     "w": "investigators",
+     "start": 305.88,
+     "end": 306.52
+    },
+    {
+     "w": "for",
+     "start": 306.52,
+     "end": 306.88
+    },
+    {
+     "w": "decades.",
+     "start": 306.88,
+     "end": 307.26
+    }
+   ]
+  },
+  {
+   "text": "A painting by Édouard Manet, Chez Tortoni, was taken from a room called the Blue Room, on the first floor.",
+   "start": 307.94,
+   "dur": 6.24,
+   "words": [
+    {
+     "w": "A",
+     "start": 307.94,
+     "end": 308.2
+    },
+    {
+     "w": "painting",
+     "start": 308.2,
+     "end": 308.48
+    },
+    {
+     "w": "by",
+     "start": 308.48,
+     "end": 308.78
+    },
+    {
+     "w": "Édouard",
+     "start": 308.78,
+     "end": 309.247
+    },
+    {
+     "w": "Manet,",
+     "start": 309.247,
+     "end": 309.713
+    },
+    {
+     "w": "Chez",
+     "start": 309.713,
+     "end": 310.18
+    },
+    {
+     "w": "Tortoni,",
+     "start": 310.18,
+     "end": 310.72
+    },
+    {
+     "w": "was",
+     "start": 310.96,
+     "end": 311.2
+    },
+    {
+     "w": "taken",
+     "start": 311.2,
+     "end": 311.46
+    },
+    {
+     "w": "from",
+     "start": 311.46,
+     "end": 311.74
+    },
+    {
+     "w": "a",
+     "start": 311.74,
+     "end": 311.88
+    },
+    {
+     "w": "room",
+     "start": 311.88,
+     "end": 312.08
+    },
+    {
+     "w": "called",
+     "start": 312.08,
+     "end": 312.4
+    },
+    {
+     "w": "the",
+     "start": 312.4,
+     "end": 312.58
+    },
+    {
+     "w": "Blue",
+     "start": 312.58,
+     "end": 312.76
+    },
+    {
+     "w": "Room,",
+     "start": 312.76,
+     "end": 313.08
+    },
+    {
+     "w": "on",
+     "start": 313.34,
+     "end": 313.46
+    },
+    {
+     "w": "the",
+     "start": 313.46,
+     "end": 313.58
+    },
+    {
+     "w": "first",
+     "start": 313.58,
+     "end": 313.8
+    },
+    {
+     "w": "floor.",
+     "start": 313.8,
+     "end": 314.18
+    }
+   ]
+  },
+  {
+   "text": "And yet the sensors in the Blue Room recorded no movement at all that night.",
+   "start": 314.82,
+   "dur": 3.58,
+   "words": [
+    {
+     "w": "And",
+     "start": 314.82,
+     "end": 314.96
+    },
+    {
+     "w": "yet",
+     "start": 314.96,
+     "end": 315.12
+    },
+    {
+     "w": "the",
+     "start": 315.12,
+     "end": 315.34
+    },
+    {
+     "w": "sensors",
+     "start": 315.34,
+     "end": 315.6
+    },
+    {
+     "w": "in",
+     "start": 315.6,
+     "end": 315.9
+    },
+    {
+     "w": "the",
+     "start": 315.9,
+     "end": 316.0
+    },
+    {
+     "w": "Blue",
+     "start": 316.0,
+     "end": 316.2
+    },
+    {
+     "w": "Room",
+     "start": 316.2,
+     "end": 316.44
+    },
+    {
+     "w": "recorded",
+     "start": 316.44,
+     "end": 316.84
+    },
+    {
+     "w": "no",
+     "start": 316.84,
+     "end": 317.16
+    },
+    {
+     "w": "movement",
+     "start": 317.16,
+     "end": 317.52
+    },
+    {
+     "w": "at",
+     "start": 317.52,
+     "end": 317.74
+    },
+    {
+     "w": "all",
+     "start": 317.74,
+     "end": 317.92
+    },
+    {
+     "w": "that",
+     "start": 317.92,
+     "end": 318.1
+    },
+    {
+     "w": "night.",
+     "start": 318.1,
+     "end": 318.4
+    }
+   ]
+  },
+  {
+   "text": "So who took the Manet?",
+   "start": 319.02,
+   "dur": 1.7,
+   "words": [
+    {
+     "w": "So",
+     "start": 319.02,
+     "end": 319.26
+    },
+    {
+     "w": "who",
+     "start": 319.26,
+     "end": 319.46
+    },
+    {
+     "w": "took",
+     "start": 319.46,
+     "end": 319.68
+    },
+    {
+     "w": "the",
+     "start": 319.68,
+     "end": 319.86
+    },
+    {
+     "w": "Manet?",
+     "start": 319.86,
+     "end": 320.72
+    }
+   ]
+  },
+  {
+   "text": "And how?",
+   "start": 320.72,
+   "dur": 0.48,
+   "words": [
+    {
+     "w": "And",
+     "start": 320.72,
+     "end": 320.94
+    },
+    {
+     "w": "how?",
+     "start": 320.94,
+     "end": 321.2
+    }
+   ]
+  },
+  {
+   "text": "Before leaving, the thieves went into the security office.",
+   "start": 321.88,
+   "dur": 2.92,
+   "words": [
+    {
+     "w": "Before",
+     "start": 321.88,
+     "end": 322.18
+    },
+    {
+     "w": "leaving,",
+     "start": 322.18,
+     "end": 322.54
+    },
+    {
+     "w": "the",
+     "start": 322.9,
+     "end": 323.06
+    },
+    {
+     "w": "thieves",
+     "start": 323.06,
+     "end": 323.34
+    },
+    {
+     "w": "went",
+     "start": 323.34,
+     "end": 323.6
+    },
+    {
+     "w": "into",
+     "start": 323.6,
+     "end": 323.84
+    },
+    {
+     "w": "the",
+     "start": 323.84,
+     "end": 324.0
+    },
+    {
+     "w": "security",
+     "start": 324.0,
+     "end": 324.34
+    },
+    {
+     "w": "office.",
+     "start": 324.34,
+     "end": 324.8
+    }
+   ]
+  },
+  {
+   "text": "They took the videotapes from the surveillance cameras.",
+   "start": 325.5,
+   "dur": 2.52,
+   "words": [
+    {
+     "w": "They",
+     "start": 325.5,
+     "end": 325.74
+    },
+    {
+     "w": "took",
+     "start": 325.74,
+     "end": 325.92
+    },
+    {
+     "w": "the",
+     "start": 325.92,
+     "end": 326.14
+    },
+    {
+     "w": "videotapes",
+     "start": 326.14,
+     "end": 326.74
+    },
+    {
+     "w": "from",
+     "start": 326.74,
+     "end": 326.96
+    },
+    {
+     "w": "the",
+     "start": 326.96,
+     "end": 327.12
+    },
+    {
+     "w": "surveillance",
+     "start": 327.12,
+     "end": 327.48
+    },
+    {
+     "w": "cameras.",
+     "start": 327.48,
+     "end": 328.02
+    }
+   ]
+  },
+  {
+   "text": "They took the printouts from the motion detector system.",
+   "start": 328.7,
+   "dur": 2.56,
+   "words": [
+    {
+     "w": "They",
+     "start": 328.7,
+     "end": 328.92
+    },
+    {
+     "w": "took",
+     "start": 328.92,
+     "end": 329.12
+    },
+    {
+     "w": "the",
+     "start": 329.12,
+     "end": 329.3
+    },
+    {
+     "w": "printouts",
+     "start": 329.3,
+     "end": 329.72
+    },
+    {
+     "w": "from",
+     "start": 329.72,
+     "end": 329.96
+    },
+    {
+     "w": "the",
+     "start": 329.96,
+     "end": 330.12
+    },
+    {
+     "w": "motion",
+     "start": 330.12,
+     "end": 330.38
+    },
+    {
+     "w": "detector",
+     "start": 330.38,
+     "end": 330.72
+    },
+    {
+     "w": "system.",
+     "start": 330.72,
+     "end": 331.26
+    }
+   ]
+  },
+  {
+   "text": "But they left behind the computer's hard drive... which still held the record of every room they had entered.",
+   "start": 331.84,
+   "dur": 5.26,
+   "words": [
+    {
+     "w": "But",
+     "start": 331.84,
+     "end": 332.04
+    },
+    {
+     "w": "they",
+     "start": 332.04,
+     "end": 332.22
+    },
+    {
+     "w": "left",
+     "start": 332.22,
+     "end": 332.44
+    },
+    {
+     "w": "behind",
+     "start": 332.44,
+     "end": 332.82
+    },
+    {
+     "w": "the",
+     "start": 332.82,
+     "end": 333.0
+    },
+    {
+     "w": "computer's",
+     "start": 333.0,
+     "end": 333.5
+    },
+    {
+     "w": "hard",
+     "start": 333.5,
+     "end": 333.7
+    },
+    {
+     "w": "drive...",
+     "start": 333.7,
+     "end": 334.02
+    },
+    {
+     "w": "which",
+     "start": 334.42,
+     "end": 334.66
+    },
+    {
+     "w": "still",
+     "start": 334.66,
+     "end": 334.98
+    },
+    {
+     "w": "held",
+     "start": 334.98,
+     "end": 335.24
+    },
+    {
+     "w": "the",
+     "start": 335.24,
+     "end": 335.38
+    },
+    {
+     "w": "record",
+     "start": 335.38,
+     "end": 335.62
+    },
+    {
+     "w": "of",
+     "start": 335.62,
+     "end": 335.82
+    },
+    {
+     "w": "every",
+     "start": 335.82,
+     "end": 336.1
+    },
+    {
+     "w": "room",
+     "start": 336.1,
+     "end": 336.38
+    },
+    {
+     "w": "they",
+     "start": 336.38,
+     "end": 336.6
+    },
+    {
+     "w": "had",
+     "start": 336.6,
+     "end": 336.74
+    },
+    {
+     "w": "entered.",
+     "start": 336.74,
+     "end": 337.1
+    }
+   ]
+  },
+  {
+   "text": "At two forty-five in the morning, the side door opened for the last time.",
+   "start": 337.26,
+   "dur": 4.22,
+   "words": [
+    {
+     "w": "At",
+     "start": 337.26,
+     "end": 337.9
+    },
+    {
+     "w": "two",
+     "start": 337.9,
+     "end": 338.3
+    },
+    {
+     "w": "forty-five",
+     "start": 338.3,
+     "end": 338.7
+    },
+    {
+     "w": "in",
+     "start": 338.7,
+     "end": 338.9
+    },
+    {
+     "w": "the",
+     "start": 338.9,
+     "end": 339.0
+    },
+    {
+     "w": "morning,",
+     "start": 339.0,
+     "end": 339.26
+    },
+    {
+     "w": "the",
+     "start": 339.56,
+     "end": 339.74
+    },
+    {
+     "w": "side",
+     "start": 339.74,
+     "end": 340.0
+    },
+    {
+     "w": "door",
+     "start": 340.0,
+     "end": 340.22
+    },
+    {
+     "w": "opened",
+     "start": 340.22,
+     "end": 340.58
+    },
+    {
+     "w": "for",
+     "start": 340.58,
+     "end": 340.8
+    },
+    {
+     "w": "the",
+     "start": 340.8,
+     "end": 340.9
+    },
+    {
+     "w": "last",
+     "start": 340.9,
+     "end": 341.12
+    },
+    {
+     "w": "time.",
+     "start": 341.12,
+     "end": 341.48
+    }
+   ]
+  },
+  {
+   "text": "The robbery had taken eighty-one minutes.",
+   "start": 342.0,
+   "dur": 1.94,
+   "words": [
+    {
+     "w": "The",
+     "start": 342.0,
+     "end": 342.2
+    },
+    {
+     "w": "robbery",
+     "start": 342.2,
+     "end": 342.52
+    },
+    {
+     "w": "had",
+     "start": 342.52,
+     "end": 342.82
+    },
+    {
+     "w": "taken",
+     "start": 342.82,
+     "end": 343.08
+    },
+    {
+     "w": "eighty-one",
+     "start": 343.08,
+     "end": 343.56
+    },
+    {
+     "w": "minutes.",
+     "start": 343.56,
+     "end": 343.94
+    }
+   ]
+  },
+  {
+   "text": "The two guards stayed tied up in the basement for hours, until the morning shift arrived and called the real police.",
+   "start": 344.64,
+   "dur": 5.88,
+   "words": [
+    {
+     "w": "The",
+     "start": 344.64,
+     "end": 344.78
+    },
+    {
+     "w": "two",
+     "start": 344.78,
+     "end": 345.02
+    },
+    {
+     "w": "guards",
+     "start": 345.02,
+     "end": 345.32
+    },
+    {
+     "w": "stayed",
+     "start": 345.32,
+     "end": 345.68
+    },
+    {
+     "w": "tied",
+     "start": 345.68,
+     "end": 345.96
+    },
+    {
+     "w": "up",
+     "start": 345.96,
+     "end": 346.16
+    },
+    {
+     "w": "in",
+     "start": 346.16,
+     "end": 346.32
+    },
+    {
+     "w": "the",
+     "start": 346.32,
+     "end": 346.4
+    },
+    {
+     "w": "basement",
+     "start": 346.4,
+     "end": 346.68
+    },
+    {
+     "w": "for",
+     "start": 346.68,
+     "end": 346.98
+    },
+    {
+     "w": "hours,",
+     "start": 346.98,
+     "end": 347.36
+    },
+    {
+     "w": "until",
+     "start": 347.74,
+     "end": 347.98
+    },
+    {
+     "w": "the",
+     "start": 347.98,
+     "end": 348.16
+    },
+    {
+     "w": "morning",
+     "start": 348.16,
+     "end": 348.38
+    },
+    {
+     "w": "shift",
+     "start": 348.38,
+     "end": 348.7
+    },
+    {
+     "w": "arrived",
+     "start": 348.7,
+     "end": 349.18
+    },
+    {
+     "w": "and",
+     "start": 349.18,
+     "end": 349.44
+    },
+    {
+     "w": "called",
+     "start": 349.44,
+     "end": 349.68
+    },
+    {
+     "w": "the",
+     "start": 349.68,
+     "end": 349.84
+    },
+    {
+     "w": "real",
+     "start": 349.84,
+     "end": 350.04
+    },
+    {
+     "w": "police.",
+     "start": 350.04,
+     "end": 350.52
+    }
+   ]
+  },
+  {
+   "text": "When the investigators arrived, they found something that made the loss even worse.",
+   "start": 353.96,
+   "dur": 4.44,
+   "words": [
+    {
+     "w": "When",
+     "start": 353.96,
+     "end": 354.52
+    },
+    {
+     "w": "the",
+     "start": 354.52,
+     "end": 354.66
+    },
+    {
+     "w": "investigators",
+     "start": 354.66,
+     "end": 355.22
+    },
+    {
+     "w": "arrived,",
+     "start": 355.22,
+     "end": 355.88
+    },
+    {
+     "w": "they",
+     "start": 356.18,
+     "end": 356.32
+    },
+    {
+     "w": "found",
+     "start": 356.32,
+     "end": 356.62
+    },
+    {
+     "w": "something",
+     "start": 356.62,
+     "end": 357.0
+    },
+    {
+     "w": "that",
+     "start": 357.0,
+     "end": 357.22
+    },
+    {
+     "w": "made",
+     "start": 357.22,
+     "end": 357.4
+    },
+    {
+     "w": "the",
+     "start": 357.4,
+     "end": 357.56
+    },
+    {
+     "w": "loss",
+     "start": 357.56,
+     "end": 357.8
+    },
+    {
+     "w": "even",
+     "start": 357.8,
+     "end": 358.12
+    },
+    {
+     "w": "worse.",
+     "start": 358.12,
+     "end": 358.4
+    }
+   ]
+  },
+  {
+   "text": "The museum had no insurance against theft. Nothing.",
+   "start": 359.18,
+   "dur": 3.38,
+   "words": [
+    {
+     "w": "The",
+     "start": 359.18,
+     "end": 359.3
+    },
+    {
+     "w": "museum",
+     "start": 359.3,
+     "end": 359.62
+    },
+    {
+     "w": "had",
+     "start": 359.62,
+     "end": 359.98
+    },
+    {
+     "w": "no",
+     "start": 359.98,
+     "end": 360.22
+    },
+    {
+     "w": "insurance",
+     "start": 360.22,
+     "end": 360.64
+    },
+    {
+     "w": "against",
+     "start": 360.64,
+     "end": 361.02
+    },
+    {
+     "w": "theft.",
+     "start": 361.02,
+     "end": 361.42
+    },
+    {
+     "w": "Nothing.",
+     "start": 362.26,
+     "end": 362.56
+    }
+   ]
+  },
+  {
+   "text": "Every one of those works was simply gone.",
+   "start": 363.32,
+   "dur": 1.84,
+   "words": [
+    {
+     "w": "Every",
+     "start": 363.32,
+     "end": 363.54
+    },
+    {
+     "w": "one",
+     "start": 363.54,
+     "end": 363.72
+    },
+    {
+     "w": "of",
+     "start": 363.72,
+     "end": 363.84
+    },
+    {
+     "w": "those",
+     "start": 363.84,
+     "end": 364.0
+    },
+    {
+     "w": "works",
+     "start": 364.0,
+     "end": 364.3
+    },
+    {
+     "w": "was",
+     "start": 364.3,
+     "end": 364.54
+    },
+    {
+     "w": "simply",
+     "start": 364.54,
+     "end": 364.88
+    },
+    {
+     "w": "gone.",
+     "start": 364.88,
+     "end": 365.16
+    }
+   ]
+  },
+  {
+   "text": "In nineteen ninety, the stolen art was valued at around two hundred million dollars.",
+   "start": 365.68,
+   "dur": 5.02,
+   "words": [
+    {
+     "w": "In",
+     "start": 365.68,
+     "end": 366.02
+    },
+    {
+     "w": "nineteen",
+     "start": 366.02,
+     "end": 366.58
+    },
+    {
+     "w": "ninety,",
+     "start": 366.58,
+     "end": 367.14
+    },
+    {
+     "w": "the",
+     "start": 367.14,
+     "end": 367.24
+    },
+    {
+     "w": "stolen",
+     "start": 367.24,
+     "end": 367.56
+    },
+    {
+     "w": "art",
+     "start": 367.56,
+     "end": 367.88
+    },
+    {
+     "w": "was",
+     "start": 367.88,
+     "end": 368.08
+    },
+    {
+     "w": "valued",
+     "start": 368.08,
+     "end": 368.42
+    },
+    {
+     "w": "at",
+     "start": 368.42,
+     "end": 368.6
+    },
+    {
+     "w": "around",
+     "start": 368.6,
+     "end": 368.86
+    },
+    {
+     "w": "two",
+     "start": 368.86,
+     "end": 369.12
+    },
+    {
+     "w": "hundred",
+     "start": 369.12,
+     "end": 369.38
+    },
+    {
+     "w": "million",
+     "start": 369.38,
+     "end": 369.8
+    },
+    {
+     "w": "dollars.",
+     "start": 369.8,
+     "end": 370.7
+    }
+   ]
+  },
+  {
+   "text": "Over the years, the FBI raised that estimate to five hundred million.",
+   "start": 370.7,
+   "dur": 3.92,
+   "words": [
+    {
+     "w": "Over",
+     "start": 370.7,
+     "end": 371.12
+    },
+    {
+     "w": "the",
+     "start": 371.12,
+     "end": 371.28
+    },
+    {
+     "w": "years,",
+     "start": 371.28,
+     "end": 371.64
+    },
+    {
+     "w": "the",
+     "start": 371.9,
+     "end": 372.02
+    },
+    {
+     "w": "FBI",
+     "start": 372.02,
+     "end": 372.5
+    },
+    {
+     "w": "raised",
+     "start": 372.5,
+     "end": 373.0
+    },
+    {
+     "w": "that",
+     "start": 373.0,
+     "end": 373.22
+    },
+    {
+     "w": "estimate",
+     "start": 373.22,
+     "end": 373.62
+    },
+    {
+     "w": "to",
+     "start": 373.62,
+     "end": 373.84
+    },
+    {
+     "w": "five",
+     "start": 373.84,
+     "end": 374.08
+    },
+    {
+     "w": "hundred",
+     "start": 374.08,
+     "end": 374.32
+    },
+    {
+     "w": "million.",
+     "start": 374.32,
+     "end": 374.62
+    }
+   ]
+  },
+  {
+   "text": "The museum offered a reward.",
+   "start": 375.28,
+   "dur": 1.56,
+   "words": [
+    {
+     "w": "The",
+     "start": 375.28,
+     "end": 375.52
+    },
+    {
+     "w": "museum",
+     "start": 375.52,
+     "end": 375.86
+    },
+    {
+     "w": "offered",
+     "start": 375.86,
+     "end": 376.32
+    },
+    {
+     "w": "a",
+     "start": 376.32,
+     "end": 376.48
+    },
+    {
+     "w": "reward.",
+     "start": 376.48,
+     "end": 376.84
+    }
+   ]
+  },
+  {
+   "text": "First one million dollars. Then five million.",
+   "start": 377.56,
+   "dur": 3.0,
+   "words": [
+    {
+     "w": "First",
+     "start": 377.56,
+     "end": 377.76
+    },
+    {
+     "w": "one",
+     "start": 377.76,
+     "end": 378.08
+    },
+    {
+     "w": "million",
+     "start": 378.08,
+     "end": 378.42
+    },
+    {
+     "w": "dollars.",
+     "start": 378.42,
+     "end": 379.38
+    },
+    {
+     "w": "Then",
+     "start": 379.38,
+     "end": 379.78
+    },
+    {
+     "w": "five",
+     "start": 379.78,
+     "end": 380.2
+    },
+    {
+     "w": "million.",
+     "start": 380.2,
+     "end": 380.56
+    }
+   ]
+  },
+  {
+   "text": "And in twenty seventeen, ten million dollars, the largest reward ever offered by a private institution.",
+   "start": 381.24,
+   "dur": 5.72,
+   "words": [
+    {
+     "w": "And",
+     "start": 381.24,
+     "end": 381.4
+    },
+    {
+     "w": "in",
+     "start": 381.4,
+     "end": 381.56
+    },
+    {
+     "w": "twenty",
+     "start": 381.56,
+     "end": 382.067
+    },
+    {
+     "w": "seventeen,",
+     "start": 382.067,
+     "end": 382.573
+    },
+    {
+     "w": "ten",
+     "start": 382.573,
+     "end": 383.08
+    },
+    {
+     "w": "million",
+     "start": 383.08,
+     "end": 383.4
+    },
+    {
+     "w": "dollars,",
+     "start": 383.4,
+     "end": 384.02
+    },
+    {
+     "w": "the",
+     "start": 384.02,
+     "end": 384.26
+    },
+    {
+     "w": "largest",
+     "start": 384.26,
+     "end": 384.6
+    },
+    {
+     "w": "reward",
+     "start": 384.6,
+     "end": 385.04
+    },
+    {
+     "w": "ever",
+     "start": 385.04,
+     "end": 385.32
+    },
+    {
+     "w": "offered",
+     "start": 385.32,
+     "end": 385.7
+    },
+    {
+     "w": "by",
+     "start": 385.7,
+     "end": 385.94
+    },
+    {
+     "w": "a",
+     "start": 385.94,
+     "end": 386.08
+    },
+    {
+     "w": "private",
+     "start": 386.08,
+     "end": 386.4
+    },
+    {
+     "w": "institution.",
+     "start": 386.4,
+     "end": 386.96
+    }
+   ]
+  },
+  {
+   "text": "There's even a separate one hundred thousand dollar reward just for the eagle.",
+   "start": 387.68,
+   "dur": 3.46,
+   "words": [
+    {
+     "w": "There's",
+     "start": 387.68,
+     "end": 387.92
+    },
+    {
+     "w": "even",
+     "start": 387.92,
+     "end": 388.1
+    },
+    {
+     "w": "a",
+     "start": 388.1,
+     "end": 388.3
+    },
+    {
+     "w": "separate",
+     "start": 388.3,
+     "end": 388.58
+    },
+    {
+     "w": "one",
+     "start": 388.58,
+     "end": 388.84
+    },
+    {
+     "w": "hundred",
+     "start": 388.84,
+     "end": 389.1
+    },
+    {
+     "w": "thousand",
+     "start": 389.1,
+     "end": 389.36
+    },
+    {
+     "w": "dollar",
+     "start": 389.36,
+     "end": 389.62
+    },
+    {
+     "w": "reward",
+     "start": 389.62,
+     "end": 390.24
+    },
+    {
+     "w": "just",
+     "start": 390.24,
+     "end": 390.56
+    },
+    {
+     "w": "for",
+     "start": 390.56,
+     "end": 390.76
+    },
+    {
+     "w": "the",
+     "start": 390.76,
+     "end": 390.9
+    },
+    {
+     "w": "eagle.",
+     "start": 390.9,
+     "end": 391.14
+    }
+   ]
+  },
+  {
+   "text": "And then, in twenty thirteen, the FBI made a stunning announcement.",
+   "start": 391.7,
+   "dur": 4.1,
+   "words": [
+    {
+     "w": "And",
+     "start": 391.7,
+     "end": 391.94
+    },
+    {
+     "w": "then,",
+     "start": 391.94,
+     "end": 392.26
+    },
+    {
+     "w": "in",
+     "start": 392.5,
+     "end": 392.68
+    },
+    {
+     "w": "twenty",
+     "start": 392.68,
+     "end": 393.28
+    },
+    {
+     "w": "thirteen,",
+     "start": 393.28,
+     "end": 393.88
+    },
+    {
+     "w": "the",
+     "start": 393.88,
+     "end": 394.02
+    },
+    {
+     "w": "FBI",
+     "start": 394.02,
+     "end": 394.46
+    },
+    {
+     "w": "made",
+     "start": 394.46,
+     "end": 394.82
+    },
+    {
+     "w": "a",
+     "start": 394.82,
+     "end": 394.98
+    },
+    {
+     "w": "stunning",
+     "start": 394.98,
+     "end": 395.26
+    },
+    {
+     "w": "announcement.",
+     "start": 395.26,
+     "end": 395.8
+    }
+   ]
+  },
+  {
+   "text": "It said it believed, with a high degree of confidence, that it knew who the thieves were.",
+   "start": 396.44,
+   "dur": 4.64,
+   "words": [
+    {
+     "w": "It",
+     "start": 396.44,
+     "end": 396.66
+    },
+    {
+     "w": "said",
+     "start": 396.66,
+     "end": 396.88
+    },
+    {
+     "w": "it",
+     "start": 396.88,
+     "end": 397.02
+    },
+    {
+     "w": "believed,",
+     "start": 397.02,
+     "end": 397.4
+    },
+    {
+     "w": "with",
+     "start": 397.68,
+     "end": 397.82
+    },
+    {
+     "w": "a",
+     "start": 397.82,
+     "end": 397.94
+    },
+    {
+     "w": "high",
+     "start": 397.94,
+     "end": 398.18
+    },
+    {
+     "w": "degree",
+     "start": 398.18,
+     "end": 398.48
+    },
+    {
+     "w": "of",
+     "start": 398.48,
+     "end": 398.7
+    },
+    {
+     "w": "confidence,",
+     "start": 398.7,
+     "end": 399.12
+    },
+    {
+     "w": "that",
+     "start": 399.56,
+     "end": 399.72
+    },
+    {
+     "w": "it",
+     "start": 399.72,
+     "end": 399.84
+    },
+    {
+     "w": "knew",
+     "start": 399.84,
+     "end": 400.08
+    },
+    {
+     "w": "who",
+     "start": 400.08,
+     "end": 400.3
+    },
+    {
+     "w": "the",
+     "start": 400.3,
+     "end": 400.46
+    },
+    {
+     "w": "thieves",
+     "start": 400.46,
+     "end": 400.7
+    },
+    {
+     "w": "were.",
+     "start": 400.7,
+     "end": 401.08
+    }
+   ]
+  },
+  {
+   "text": "Members of a criminal organization based in New England and the Mid-Atlantic.",
+   "start": 401.74,
+   "dur": 4.32,
+   "words": [
+    {
+     "w": "Members",
+     "start": 401.74,
+     "end": 401.94
+    },
+    {
+     "w": "of",
+     "start": 401.94,
+     "end": 402.16
+    },
+    {
+     "w": "a",
+     "start": 402.16,
+     "end": 402.3
+    },
+    {
+     "w": "criminal",
+     "start": 402.3,
+     "end": 402.58
+    },
+    {
+     "w": "organization",
+     "start": 402.58,
+     "end": 403.18
+    },
+    {
+     "w": "based",
+     "start": 403.18,
+     "end": 403.7
+    },
+    {
+     "w": "in",
+     "start": 403.7,
+     "end": 403.9
+    },
+    {
+     "w": "New",
+     "start": 403.9,
+     "end": 404.08
+    },
+    {
+     "w": "England",
+     "start": 404.08,
+     "end": 404.42
+    },
+    {
+     "w": "and",
+     "start": 404.42,
+     "end": 404.66
+    },
+    {
+     "w": "the",
+     "start": 404.66,
+     "end": 404.76
+    },
+    {
+     "w": "Mid-Atlantic.",
+     "start": 404.76,
+     "end": 406.06
+    }
+   ]
+  },
+  {
+   "text": "The FBI also said the art had been moved to Connecticut and the Philadelphia area... where someone tried to sell it, around two thousand two.",
+   "start": 406.06,
+   "dur": 8.1,
+   "words": [
+    {
+     "w": "The",
+     "start": 406.06,
+     "end": 406.24
+    },
+    {
+     "w": "FBI",
+     "start": 406.24,
+     "end": 406.74
+    },
+    {
+     "w": "also",
+     "start": 406.74,
+     "end": 407.14
+    },
+    {
+     "w": "said",
+     "start": 407.14,
+     "end": 407.5
+    },
+    {
+     "w": "the",
+     "start": 407.5,
+     "end": 407.68
+    },
+    {
+     "w": "art",
+     "start": 407.68,
+     "end": 407.9
+    },
+    {
+     "w": "had",
+     "start": 407.9,
+     "end": 408.04
+    },
+    {
+     "w": "been",
+     "start": 408.04,
+     "end": 408.22
+    },
+    {
+     "w": "moved",
+     "start": 408.22,
+     "end": 408.44
+    },
+    {
+     "w": "to",
+     "start": 408.44,
+     "end": 408.64
+    },
+    {
+     "w": "Connecticut",
+     "start": 408.64,
+     "end": 408.96
+    },
+    {
+     "w": "and",
+     "start": 408.96,
+     "end": 409.26
+    },
+    {
+     "w": "the",
+     "start": 409.26,
+     "end": 409.4
+    },
+    {
+     "w": "Philadelphia",
+     "start": 409.4,
+     "end": 409.8
+    },
+    {
+     "w": "area...",
+     "start": 409.8,
+     "end": 410.32
+    },
+    {
+     "w": "where",
+     "start": 410.68,
+     "end": 410.86
+    },
+    {
+     "w": "someone",
+     "start": 410.86,
+     "end": 411.16
+    },
+    {
+     "w": "tried",
+     "start": 411.16,
+     "end": 411.44
+    },
+    {
+     "w": "to",
+     "start": 411.44,
+     "end": 411.62
+    },
+    {
+     "w": "sell",
+     "start": 411.62,
+     "end": 411.84
+    },
+    {
+     "w": "it,",
+     "start": 411.84,
+     "end": 412.02
+    },
+    {
+     "w": "around",
+     "start": 412.26,
+     "end": 412.56
+    },
+    {
+     "w": "two",
+     "start": 412.56,
+     "end": 413.093
+    },
+    {
+     "w": "thousand",
+     "start": 413.093,
+     "end": 413.627
+    },
+    {
+     "w": "two.",
+     "start": 413.627,
+     "end": 414.16
+    }
+   ]
+  },
+  {
+   "text": "Then the trail went cold.",
+   "start": 414.16,
+   "dur": 1.32,
+   "words": [
+    {
+     "w": "Then",
+     "start": 414.16,
+     "end": 414.36
+    },
+    {
+     "w": "the",
+     "start": 414.36,
+     "end": 414.54
+    },
+    {
+     "w": "trail",
+     "start": 414.54,
+     "end": 414.82
+    },
+    {
+     "w": "went",
+     "start": 414.82,
+     "end": 415.1
+    },
+    {
+     "w": "cold.",
+     "start": 415.1,
+     "end": 415.48
+    }
+   ]
+  },
+  {
+   "text": "In two thousand five, the FBI placed it on its list of the Top Ten Art Crimes in the world.",
+   "start": 416.0,
+   "dur": 5.3,
+   "words": [
+    {
+     "w": "In",
+     "start": 416.0,
+     "end": 416.28
+    },
+    {
+     "w": "two",
+     "start": 416.28,
+     "end": 416.72
+    },
+    {
+     "w": "thousand",
+     "start": 416.72,
+     "end": 417.16
+    },
+    {
+     "w": "five,",
+     "start": 417.16,
+     "end": 417.6
+    },
+    {
+     "w": "the",
+     "start": 417.6,
+     "end": 417.76
+    },
+    {
+     "w": "FBI",
+     "start": 417.76,
+     "end": 418.14
+    },
+    {
+     "w": "placed",
+     "start": 418.14,
+     "end": 418.58
+    },
+    {
+     "w": "it",
+     "start": 418.58,
+     "end": 418.74
+    },
+    {
+     "w": "on",
+     "start": 418.74,
+     "end": 418.88
+    },
+    {
+     "w": "its",
+     "start": 418.88,
+     "end": 419.04
+    },
+    {
+     "w": "list",
+     "start": 419.04,
+     "end": 419.24
+    },
+    {
+     "w": "of",
+     "start": 419.24,
+     "end": 419.44
+    },
+    {
+     "w": "the",
+     "start": 419.44,
+     "end": 419.58
+    },
+    {
+     "w": "Top",
+     "start": 419.58,
+     "end": 419.76
+    },
+    {
+     "w": "Ten",
+     "start": 419.76,
+     "end": 420.08
+    },
+    {
+     "w": "Art",
+     "start": 420.08,
+     "end": 420.34
+    },
+    {
+     "w": "Crimes",
+     "start": 420.34,
+     "end": 420.66
+    },
+    {
+     "w": "in",
+     "start": 420.66,
+     "end": 420.88
+    },
+    {
+     "w": "the",
+     "start": 420.88,
+     "end": 420.98
+    },
+    {
+     "w": "world.",
+     "start": 420.98,
+     "end": 421.3
+    }
+   ]
+  },
+  {
+   "text": "So who were the two fake police officers?",
+   "start": 424.78,
+   "dur": 2.32,
+   "words": [
+    {
+     "w": "So",
+     "start": 424.78,
+     "end": 425.34
+    },
+    {
+     "w": "who",
+     "start": 425.34,
+     "end": 425.52
+    },
+    {
+     "w": "were",
+     "start": 425.52,
+     "end": 425.64
+    },
+    {
+     "w": "the",
+     "start": 425.64,
+     "end": 425.8
+    },
+    {
+     "w": "two",
+     "start": 425.8,
+     "end": 425.96
+    },
+    {
+     "w": "fake",
+     "start": 425.96,
+     "end": 426.24
+    },
+    {
+     "w": "police",
+     "start": 426.24,
+     "end": 426.64
+    },
+    {
+     "w": "officers?",
+     "start": 426.64,
+     "end": 427.1
+    }
+   ]
+  },
+  {
+   "text": "The FBI never officially said.",
+   "start": 427.8,
+   "dur": 1.94,
+   "words": [
+    {
+     "w": "The",
+     "start": 427.8,
+     "end": 428.02
+    },
+    {
+     "w": "FBI",
+     "start": 428.02,
+     "end": 428.48
+    },
+    {
+     "w": "never",
+     "start": 428.48,
+     "end": 428.78
+    },
+    {
+     "w": "officially",
+     "start": 428.78,
+     "end": 429.32
+    },
+    {
+     "w": "said.",
+     "start": 429.32,
+     "end": 429.74
+    }
+   ]
+  },
+  {
+   "text": "But in later years, it said the two men it believed carried out the robbery were already dead.",
+   "start": 430.32,
+   "dur": 4.64,
+   "words": [
+    {
+     "w": "But",
+     "start": 430.32,
+     "end": 430.5
+    },
+    {
+     "w": "in",
+     "start": 430.5,
+     "end": 430.6
+    },
+    {
+     "w": "later",
+     "start": 430.6,
+     "end": 430.88
+    },
+    {
+     "w": "years,",
+     "start": 430.88,
+     "end": 431.32
+    },
+    {
+     "w": "it",
+     "start": 431.54,
+     "end": 431.7
+    },
+    {
+     "w": "said",
+     "start": 431.7,
+     "end": 431.92
+    },
+    {
+     "w": "the",
+     "start": 431.92,
+     "end": 432.1
+    },
+    {
+     "w": "two",
+     "start": 432.1,
+     "end": 432.28
+    },
+    {
+     "w": "men",
+     "start": 432.28,
+     "end": 432.44
+    },
+    {
+     "w": "it",
+     "start": 432.44,
+     "end": 432.58
+    },
+    {
+     "w": "believed",
+     "start": 432.58,
+     "end": 432.88
+    },
+    {
+     "w": "carried",
+     "start": 432.88,
+     "end": 433.28
+    },
+    {
+     "w": "out",
+     "start": 433.28,
+     "end": 433.54
+    },
+    {
+     "w": "the",
+     "start": 433.54,
+     "end": 433.7
+    },
+    {
+     "w": "robbery",
+     "start": 433.7,
+     "end": 433.98
+    },
+    {
+     "w": "were",
+     "start": 433.98,
+     "end": 434.24
+    },
+    {
+     "w": "already",
+     "start": 434.24,
+     "end": 434.62
+    },
+    {
+     "w": "dead.",
+     "start": 434.62,
+     "end": 434.96
+    }
+   ]
+  },
+  {
+   "text": "Several names came up.",
+   "start": 435.74,
+   "dur": 1.2,
+   "words": [
+    {
+     "w": "Several",
+     "start": 435.74,
+     "end": 436.02
+    },
+    {
+     "w": "names",
+     "start": 436.02,
+     "end": 436.34
+    },
+    {
+     "w": "came",
+     "start": 436.34,
+     "end": 436.62
+    },
+    {
+     "w": "up.",
+     "start": 436.62,
+     "end": 436.94
+    }
+   ]
+  },
+  {
+   "text": "Men tied to organized crime in Boston.",
+   "start": 437.52,
+   "dur": 2.1,
+   "words": [
+    {
+     "w": "Men",
+     "start": 437.52,
+     "end": 437.64
+    },
+    {
+     "w": "tied",
+     "start": 437.64,
+     "end": 437.92
+    },
+    {
+     "w": "to",
+     "start": 437.92,
+     "end": 438.14
+    },
+    {
+     "w": "organized",
+     "start": 438.14,
+     "end": 438.6
+    },
+    {
+     "w": "crime",
+     "start": 438.6,
+     "end": 439.0
+    },
+    {
+     "w": "in",
+     "start": 439.0,
+     "end": 439.2
+    },
+    {
+     "w": "Boston.",
+     "start": 439.2,
+     "end": 439.62
+    }
+   ]
+  },
+  {
+   "text": "And one man in particular: Robert Gentile, an aging Connecticut mobster.",
+   "start": 440.28,
+   "dur": 4.58,
+   "words": [
+    {
+     "w": "And",
+     "start": 440.28,
+     "end": 440.5
+    },
+    {
+     "w": "one",
+     "start": 440.5,
+     "end": 440.7
+    },
+    {
+     "w": "man",
+     "start": 440.7,
+     "end": 440.96
+    },
+    {
+     "w": "in",
+     "start": 440.96,
+     "end": 441.1
+    },
+    {
+     "w": "particular:",
+     "start": 441.1,
+     "end": 441.6
+    },
+    {
+     "w": "Robert",
+     "start": 442.1,
+     "end": 442.38
+    },
+    {
+     "w": "Gentile,",
+     "start": 442.38,
+     "end": 442.94
+    },
+    {
+     "w": "an",
+     "start": 443.28,
+     "end": 443.44
+    },
+    {
+     "w": "aging",
+     "start": 443.44,
+     "end": 443.8
+    },
+    {
+     "w": "Connecticut",
+     "start": 443.8,
+     "end": 444.26
+    },
+    {
+     "w": "mobster.",
+     "start": 444.26,
+     "end": 444.86
+    }
+   ]
+  },
+  {
+   "text": "In twenty twelve, when agents searched his home, they found a piece of paper.",
+   "start": 445.48,
+   "dur": 4.16,
+   "words": [
+    {
+     "w": "In",
+     "start": 445.48,
+     "end": 445.62
+    },
+    {
+     "w": "twenty",
+     "start": 445.62,
+     "end": 446.15
+    },
+    {
+     "w": "twelve,",
+     "start": 446.15,
+     "end": 446.68
+    },
+    {
+     "w": "when",
+     "start": 446.68,
+     "end": 446.82
+    },
+    {
+     "w": "agents",
+     "start": 446.82,
+     "end": 447.14
+    },
+    {
+     "w": "searched",
+     "start": 447.14,
+     "end": 447.56
+    },
+    {
+     "w": "his",
+     "start": 447.56,
+     "end": 447.76
+    },
+    {
+     "w": "home,",
+     "start": 447.76,
+     "end": 448.08
+    },
+    {
+     "w": "they",
+     "start": 448.36,
+     "end": 448.52
+    },
+    {
+     "w": "found",
+     "start": 448.52,
+     "end": 448.76
+    },
+    {
+     "w": "a",
+     "start": 448.76,
+     "end": 448.94
+    },
+    {
+     "w": "piece",
+     "start": 448.94,
+     "end": 449.1
+    },
+    {
+     "w": "of",
+     "start": 449.1,
+     "end": 449.32
+    },
+    {
+     "w": "paper.",
+     "start": 449.32,
+     "end": 449.64
+    }
+   ]
+  },
+  {
+   "text": "On it was a list of the stolen Gardner works... next to what each one might sell for on the black market.",
+   "start": 450.22,
+   "dur": 5.38,
+   "words": [
+    {
+     "w": "On",
+     "start": 450.22,
+     "end": 450.44
+    },
+    {
+     "w": "it",
+     "start": 450.44,
+     "end": 450.56
+    },
+    {
+     "w": "was",
+     "start": 450.56,
+     "end": 450.68
+    },
+    {
+     "w": "a",
+     "start": 450.68,
+     "end": 450.82
+    },
+    {
+     "w": "list",
+     "start": 450.82,
+     "end": 451.02
+    },
+    {
+     "w": "of",
+     "start": 451.02,
+     "end": 451.2
+    },
+    {
+     "w": "the",
+     "start": 451.2,
+     "end": 451.32
+    },
+    {
+     "w": "stolen",
+     "start": 451.32,
+     "end": 451.66
+    },
+    {
+     "w": "Gardner",
+     "start": 451.66,
+     "end": 452.12
+    },
+    {
+     "w": "works...",
+     "start": 452.12,
+     "end": 452.48
+    },
+    {
+     "w": "next",
+     "start": 452.86,
+     "end": 453.12
+    },
+    {
+     "w": "to",
+     "start": 453.12,
+     "end": 453.32
+    },
+    {
+     "w": "what",
+     "start": 453.32,
+     "end": 453.46
+    },
+    {
+     "w": "each",
+     "start": 453.46,
+     "end": 453.66
+    },
+    {
+     "w": "one",
+     "start": 453.66,
+     "end": 453.98
+    },
+    {
+     "w": "might",
+     "start": 453.98,
+     "end": 454.16
+    },
+    {
+     "w": "sell",
+     "start": 454.16,
+     "end": 454.48
+    },
+    {
+     "w": "for",
+     "start": 454.48,
+     "end": 454.7
+    },
+    {
+     "w": "on",
+     "start": 454.7,
+     "end": 454.86
+    },
+    {
+     "w": "the",
+     "start": 454.86,
+     "end": 454.98
+    },
+    {
+     "w": "black",
+     "start": 454.98,
+     "end": 455.18
+    },
+    {
+     "w": "market.",
+     "start": 455.18,
+     "end": 455.6
+    }
+   ]
+  },
+  {
+   "text": "Gentile denied knowing anything about the paintings.",
+   "start": 456.38,
+   "dur": 2.42,
+   "words": [
+    {
+     "w": "Gentile",
+     "start": 456.38,
+     "end": 456.74
+    },
+    {
+     "w": "denied",
+     "start": 456.74,
+     "end": 457.1
+    },
+    {
+     "w": "knowing",
+     "start": 457.1,
+     "end": 457.5
+    },
+    {
+     "w": "anything",
+     "start": 457.5,
+     "end": 457.94
+    },
+    {
+     "w": "about",
+     "start": 457.94,
+     "end": 458.28
+    },
+    {
+     "w": "the",
+     "start": 458.28,
+     "end": 458.46
+    },
+    {
+     "w": "paintings.",
+     "start": 458.46,
+     "end": 458.8
+    }
+   ]
+  },
+  {
+   "text": "He was never charged with the theft.",
+   "start": 459.62,
+   "dur": 1.7,
+   "words": [
+    {
+     "w": "He",
+     "start": 459.62,
+     "end": 459.76
+    },
+    {
+     "w": "was",
+     "start": 459.76,
+     "end": 459.9
+    },
+    {
+     "w": "never",
+     "start": 459.9,
+     "end": 460.2
+    },
+    {
+     "w": "charged",
+     "start": 460.2,
+     "end": 460.6
+    },
+    {
+     "w": "with",
+     "start": 460.6,
+     "end": 460.82
+    },
+    {
+     "w": "the",
+     "start": 460.82,
+     "end": 460.96
+    },
+    {
+     "w": "theft.",
+     "start": 460.96,
+     "end": 461.32
+    }
+   ]
+  },
+  {
+   "text": "And then there's the guard, Rick Abath.",
+   "start": 462.0,
+   "dur": 1.92,
+   "words": [
+    {
+     "w": "And",
+     "start": 462.0,
+     "end": 462.14
+    },
+    {
+     "w": "then",
+     "start": 462.14,
+     "end": 462.34
+    },
+    {
+     "w": "there's",
+     "start": 462.34,
+     "end": 462.58
+    },
+    {
+     "w": "the",
+     "start": 462.58,
+     "end": 462.74
+    },
+    {
+     "w": "guard,",
+     "start": 462.74,
+     "end": 463.06
+    },
+    {
+     "w": "Rick",
+     "start": 463.42,
+     "end": 463.48
+    },
+    {
+     "w": "Abath.",
+     "start": 463.48,
+     "end": 463.92
+    }
+   ]
+  },
+  {
+   "text": "The man who opened the door.",
+   "start": 464.56,
+   "dur": 1.4,
+   "words": [
+    {
+     "w": "The",
+     "start": 464.56,
+     "end": 464.7
+    },
+    {
+     "w": "man",
+     "start": 464.7,
+     "end": 464.96
+    },
+    {
+     "w": "who",
+     "start": 464.96,
+     "end": 465.22
+    },
+    {
+     "w": "opened",
+     "start": 465.22,
+     "end": 465.54
+    },
+    {
+     "w": "the",
+     "start": 465.54,
+     "end": 465.72
+    },
+    {
+     "w": "door.",
+     "start": 465.72,
+     "end": 465.96
+    }
+   ]
+  },
+  {
+   "text": "He was investigated for years.",
+   "start": 466.62,
+   "dur": 1.6,
+   "words": [
+    {
+     "w": "He",
+     "start": 466.62,
+     "end": 466.8
+    },
+    {
+     "w": "was",
+     "start": 466.8,
+     "end": 466.96
+    },
+    {
+     "w": "investigated",
+     "start": 466.96,
+     "end": 467.58
+    },
+    {
+     "w": "for",
+     "start": 467.58,
+     "end": 467.9
+    },
+    {
+     "w": "years.",
+     "start": 467.9,
+     "end": 468.22
+    }
+   ]
+  },
+  {
+   "text": "Why did he let them in?",
+   "start": 469.04,
+   "dur": 0.96,
+   "words": [
+    {
+     "w": "Why",
+     "start": 469.04,
+     "end": 469.22
+    },
+    {
+     "w": "did",
+     "start": 469.22,
+     "end": 469.36
+    },
+    {
+     "w": "he",
+     "start": 469.36,
+     "end": 469.46
+    },
+    {
+     "w": "let",
+     "start": 469.46,
+     "end": 469.6
+    },
+    {
+     "w": "them",
+     "start": 469.6,
+     "end": 469.76
+    },
+    {
+     "w": "in?",
+     "start": 469.76,
+     "end": 470.0
+    }
+   ]
+  },
+  {
+   "text": "Why did he walk away from the panic button?",
+   "start": 470.52,
+   "dur": 1.92,
+   "words": [
+    {
+     "w": "Why",
+     "start": 470.52,
+     "end": 470.8
+    },
+    {
+     "w": "did",
+     "start": 470.8,
+     "end": 470.94
+    },
+    {
+     "w": "he",
+     "start": 470.94,
+     "end": 471.1
+    },
+    {
+     "w": "walk",
+     "start": 471.1,
+     "end": 471.28
+    },
+    {
+     "w": "away",
+     "start": 471.28,
+     "end": 471.56
+    },
+    {
+     "w": "from",
+     "start": 471.56,
+     "end": 471.76
+    },
+    {
+     "w": "the",
+     "start": 471.76,
+     "end": 471.9
+    },
+    {
+     "w": "panic",
+     "start": 471.9,
+     "end": 472.18
+    },
+    {
+     "w": "button?",
+     "start": 472.18,
+     "end": 472.44
+    }
+   ]
+  },
+  {
+   "text": "He always said he was innocent.",
+   "start": 473.0,
+   "dur": 1.52,
+   "words": [
+    {
+     "w": "He",
+     "start": 473.0,
+     "end": 473.28
+    },
+    {
+     "w": "always",
+     "start": 473.28,
+     "end": 473.62
+    },
+    {
+     "w": "said",
+     "start": 473.62,
+     "end": 473.88
+    },
+    {
+     "w": "he",
+     "start": 473.88,
+     "end": 474.02
+    },
+    {
+     "w": "was",
+     "start": 474.02,
+     "end": 474.18
+    },
+    {
+     "w": "innocent.",
+     "start": 474.18,
+     "end": 474.52
+    }
+   ]
+  },
+  {
+   "text": "He was never charged.",
+   "start": 475.16,
+   "dur": 1.24,
+   "words": [
+    {
+     "w": "He",
+     "start": 475.16,
+     "end": 475.46
+    },
+    {
+     "w": "was",
+     "start": 475.46,
+     "end": 475.62
+    },
+    {
+     "w": "never",
+     "start": 475.62,
+     "end": 475.92
+    },
+    {
+     "w": "charged.",
+     "start": 475.92,
+     "end": 476.4
+    }
+   ]
+  },
+  {
+   "text": "And that raises the biggest question of all.",
+   "start": 477.16,
+   "dur": 2.06,
+   "words": [
+    {
+     "w": "And",
+     "start": 477.16,
+     "end": 477.26
+    },
+    {
+     "w": "that",
+     "start": 477.26,
+     "end": 477.46
+    },
+    {
+     "w": "raises",
+     "start": 477.46,
+     "end": 477.76
+    },
+    {
+     "w": "the",
+     "start": 477.76,
+     "end": 478.04
+    },
+    {
+     "w": "biggest",
+     "start": 478.04,
+     "end": 478.3
+    },
+    {
+     "w": "question",
+     "start": 478.3,
+     "end": 478.74
+    },
+    {
+     "w": "of",
+     "start": 478.74,
+     "end": 478.92
+    },
+    {
+     "w": "all.",
+     "start": 478.92,
+     "end": 479.22
+    }
+   ]
+  },
+  {
+   "text": "Why steal paintings that can never be sold?",
+   "start": 479.86,
+   "dur": 2.04,
+   "words": [
+    {
+     "w": "Why",
+     "start": 479.86,
+     "end": 480.0
+    },
+    {
+     "w": "steal",
+     "start": 480.0,
+     "end": 480.36
+    },
+    {
+     "w": "paintings",
+     "start": 480.36,
+     "end": 480.76
+    },
+    {
+     "w": "that",
+     "start": 480.76,
+     "end": 481.02
+    },
+    {
+     "w": "can",
+     "start": 481.02,
+     "end": 481.16
+    },
+    {
+     "w": "never",
+     "start": 481.16,
+     "end": 481.36
+    },
+    {
+     "w": "be",
+     "start": 481.36,
+     "end": 481.58
+    },
+    {
+     "w": "sold?",
+     "start": 481.58,
+     "end": 481.9
+    }
+   ]
+  },
+  {
+   "text": "A Vermeer is one of the most recognizable objects on the planet.",
+   "start": 482.58,
+   "dur": 3.18,
+   "words": [
+    {
+     "w": "A",
+     "start": 482.58,
+     "end": 482.72
+    },
+    {
+     "w": "Vermeer",
+     "start": 482.72,
+     "end": 483.18
+    },
+    {
+     "w": "is",
+     "start": 483.18,
+     "end": 483.32
+    },
+    {
+     "w": "one",
+     "start": 483.32,
+     "end": 483.48
+    },
+    {
+     "w": "of",
+     "start": 483.48,
+     "end": 483.6
+    },
+    {
+     "w": "the",
+     "start": 483.6,
+     "end": 483.7
+    },
+    {
+     "w": "most",
+     "start": 483.7,
+     "end": 483.92
+    },
+    {
+     "w": "recognizable",
+     "start": 483.92,
+     "end": 484.5
+    },
+    {
+     "w": "objects",
+     "start": 484.5,
+     "end": 485.1
+    },
+    {
+     "w": "on",
+     "start": 485.1,
+     "end": 485.36
+    },
+    {
+     "w": "the",
+     "start": 485.36,
+     "end": 485.48
+    },
+    {
+     "w": "planet.",
+     "start": 485.48,
+     "end": 485.76
+    }
+   ]
+  },
+  {
+   "text": "No museum, no auction house, no legitimate collector would ever touch it.",
+   "start": 486.46,
+   "dur": 4.26,
+   "words": [
+    {
+     "w": "No",
+     "start": 486.46,
+     "end": 486.68
+    },
+    {
+     "w": "museum,",
+     "start": 486.68,
+     "end": 487.14
+    },
+    {
+     "w": "no",
+     "start": 487.46,
+     "end": 487.64
+    },
+    {
+     "w": "auction",
+     "start": 487.64,
+     "end": 488.04
+    },
+    {
+     "w": "house,",
+     "start": 488.04,
+     "end": 488.38
+    },
+    {
+     "w": "no",
+     "start": 488.66,
+     "end": 488.86
+    },
+    {
+     "w": "legitimate",
+     "start": 488.86,
+     "end": 489.26
+    },
+    {
+     "w": "collector",
+     "start": 489.26,
+     "end": 489.78
+    },
+    {
+     "w": "would",
+     "start": 489.78,
+     "end": 490.0
+    },
+    {
+     "w": "ever",
+     "start": 490.0,
+     "end": 490.24
+    },
+    {
+     "w": "touch",
+     "start": 490.24,
+     "end": 490.44
+    },
+    {
+     "w": "it.",
+     "start": 490.44,
+     "end": 490.72
+    }
+   ]
+  },
+  {
+   "text": "Some investigators believe the art was never meant to be sold at all.",
+   "start": 491.26,
+   "dur": 3.46,
+   "words": [
+    {
+     "w": "Some",
+     "start": 491.26,
+     "end": 491.52
+    },
+    {
+     "w": "investigators",
+     "start": 491.52,
+     "end": 492.14
+    },
+    {
+     "w": "believe",
+     "start": 492.14,
+     "end": 492.62
+    },
+    {
+     "w": "the",
+     "start": 492.62,
+     "end": 492.86
+    },
+    {
+     "w": "art",
+     "start": 492.86,
+     "end": 493.08
+    },
+    {
+     "w": "was",
+     "start": 493.08,
+     "end": 493.28
+    },
+    {
+     "w": "never",
+     "start": 493.28,
+     "end": 493.58
+    },
+    {
+     "w": "meant",
+     "start": 493.58,
+     "end": 493.76
+    },
+    {
+     "w": "to",
+     "start": 493.76,
+     "end": 493.92
+    },
+    {
+     "w": "be",
+     "start": 493.92,
+     "end": 494.06
+    },
+    {
+     "w": "sold",
+     "start": 494.06,
+     "end": 494.3
+    },
+    {
+     "w": "at",
+     "start": 494.3,
+     "end": 494.44
+    },
+    {
+     "w": "all.",
+     "start": 494.44,
+     "end": 494.72
+    }
+   ]
+  },
+  {
+   "text": "In the criminal world, a stolen masterpiece can work like a bargaining chip.",
+   "start": 495.28,
+   "dur": 3.88,
+   "words": [
+    {
+     "w": "In",
+     "start": 495.28,
+     "end": 495.44
+    },
+    {
+     "w": "the",
+     "start": 495.44,
+     "end": 495.58
+    },
+    {
+     "w": "criminal",
+     "start": 495.58,
+     "end": 495.84
+    },
+    {
+     "w": "world,",
+     "start": 495.84,
+     "end": 496.34
+    },
+    {
+     "w": "a",
+     "start": 496.52,
+     "end": 496.68
+    },
+    {
+     "w": "stolen",
+     "start": 496.68,
+     "end": 497.0
+    },
+    {
+     "w": "masterpiece",
+     "start": 497.0,
+     "end": 497.6
+    },
+    {
+     "w": "can",
+     "start": 497.6,
+     "end": 497.88
+    },
+    {
+     "w": "work",
+     "start": 497.88,
+     "end": 498.1
+    },
+    {
+     "w": "like",
+     "start": 498.1,
+     "end": 498.32
+    },
+    {
+     "w": "a",
+     "start": 498.32,
+     "end": 498.48
+    },
+    {
+     "w": "bargaining",
+     "start": 498.48,
+     "end": 498.76
+    },
+    {
+     "w": "chip.",
+     "start": 498.76,
+     "end": 499.16
+    }
+   ]
+  },
+  {
+   "text": "Something to trade for a lighter sentence.",
+   "start": 499.84,
+   "dur": 1.74,
+   "words": [
+    {
+     "w": "Something",
+     "start": 499.84,
+     "end": 500.12
+    },
+    {
+     "w": "to",
+     "start": 500.12,
+     "end": 500.38
+    },
+    {
+     "w": "trade",
+     "start": 500.38,
+     "end": 500.62
+    },
+    {
+     "w": "for",
+     "start": 500.62,
+     "end": 500.84
+    },
+    {
+     "w": "a",
+     "start": 500.84,
+     "end": 500.96
+    },
+    {
+     "w": "lighter",
+     "start": 500.96,
+     "end": 501.14
+    },
+    {
+     "w": "sentence.",
+     "start": 501.14,
+     "end": 501.58
+    }
+   ]
+  },
+  {
+   "text": "Or to hold as collateral for a deal.",
+   "start": 502.36,
+   "dur": 1.9,
+   "words": [
+    {
+     "w": "Or",
+     "start": 502.36,
+     "end": 502.54
+    },
+    {
+     "w": "to",
+     "start": 502.54,
+     "end": 502.68
+    },
+    {
+     "w": "hold",
+     "start": 502.68,
+     "end": 502.94
+    },
+    {
+     "w": "as",
+     "start": 502.94,
+     "end": 503.14
+    },
+    {
+     "w": "collateral",
+     "start": 503.14,
+     "end": 503.5
+    },
+    {
+     "w": "for",
+     "start": 503.5,
+     "end": 503.86
+    },
+    {
+     "w": "a",
+     "start": 503.86,
+     "end": 504.0
+    },
+    {
+     "w": "deal.",
+     "start": 504.0,
+     "end": 504.26
+    }
+   ]
+  },
+  {
+   "text": "If that's true, the paintings may have changed hands many times, passed quietly between people who knew exactly what they had... and exactly how dangerous it was to keep it.",
+   "start": 504.52,
+   "dur": 9.76,
+   "words": [
+    {
+     "w": "If",
+     "start": 504.52,
+     "end": 505.04
+    },
+    {
+     "w": "that's",
+     "start": 505.04,
+     "end": 505.38
+    },
+    {
+     "w": "true,",
+     "start": 505.38,
+     "end": 505.68
+    },
+    {
+     "w": "the",
+     "start": 506.04,
+     "end": 506.12
+    },
+    {
+     "w": "paintings",
+     "start": 506.12,
+     "end": 506.48
+    },
+    {
+     "w": "may",
+     "start": 506.48,
+     "end": 506.74
+    },
+    {
+     "w": "have",
+     "start": 506.74,
+     "end": 506.88
+    },
+    {
+     "w": "changed",
+     "start": 506.88,
+     "end": 507.2
+    },
+    {
+     "w": "hands",
+     "start": 507.2,
+     "end": 507.6
+    },
+    {
+     "w": "many",
+     "start": 507.6,
+     "end": 507.82
+    },
+    {
+     "w": "times,",
+     "start": 507.82,
+     "end": 508.36
+    },
+    {
+     "w": "passed",
+     "start": 508.62,
+     "end": 508.92
+    },
+    {
+     "w": "quietly",
+     "start": 508.92,
+     "end": 509.38
+    },
+    {
+     "w": "between",
+     "start": 509.38,
+     "end": 509.72
+    },
+    {
+     "w": "people",
+     "start": 509.72,
+     "end": 510.08
+    },
+    {
+     "w": "who",
+     "start": 510.08,
+     "end": 510.28
+    },
+    {
+     "w": "knew",
+     "start": 510.28,
+     "end": 510.44
+    },
+    {
+     "w": "exactly",
+     "start": 510.44,
+     "end": 510.88
+    },
+    {
+     "w": "what",
+     "start": 510.88,
+     "end": 511.16
+    },
+    {
+     "w": "they",
+     "start": 511.16,
+     "end": 511.32
+    },
+    {
+     "w": "had...",
+     "start": 511.32,
+     "end": 511.68
+    },
+    {
+     "w": "and",
+     "start": 512.0,
+     "end": 512.14
+    },
+    {
+     "w": "exactly",
+     "start": 512.14,
+     "end": 512.52
+    },
+    {
+     "w": "how",
+     "start": 512.52,
+     "end": 512.88
+    },
+    {
+     "w": "dangerous",
+     "start": 512.88,
+     "end": 513.2
+    },
+    {
+     "w": "it",
+     "start": 513.2,
+     "end": 513.5
+    },
+    {
+     "w": "was",
+     "start": 513.5,
+     "end": 513.64
+    },
+    {
+     "w": "to",
+     "start": 513.64,
+     "end": 513.8
+    },
+    {
+     "w": "keep",
+     "start": 513.8,
+     "end": 513.98
+    },
+    {
+     "w": "it.",
+     "start": 513.98,
+     "end": 514.28
+    }
+   ]
+  },
+  {
+   "text": "Every lead seemed to go somewhere.",
+   "start": 514.82,
+   "dur": 1.56,
+   "words": [
+    {
+     "w": "Every",
+     "start": 514.82,
+     "end": 515.06
+    },
+    {
+     "w": "lead",
+     "start": 515.06,
+     "end": 515.32
+    },
+    {
+     "w": "seemed",
+     "start": 515.32,
+     "end": 515.6
+    },
+    {
+     "w": "to",
+     "start": 515.6,
+     "end": 515.8
+    },
+    {
+     "w": "go",
+     "start": 515.8,
+     "end": 515.96
+    },
+    {
+     "w": "somewhere.",
+     "start": 515.96,
+     "end": 516.38
+    }
+   ]
+  },
+  {
+   "text": "And every lead stopped just before the paintings.",
+   "start": 517.04,
+   "dur": 2.36,
+   "words": [
+    {
+     "w": "And",
+     "start": 517.04,
+     "end": 517.18
+    },
+    {
+     "w": "every",
+     "start": 517.18,
+     "end": 517.48
+    },
+    {
+     "w": "lead",
+     "start": 517.48,
+     "end": 517.76
+    },
+    {
+     "w": "stopped",
+     "start": 517.76,
+     "end": 518.08
+    },
+    {
+     "w": "just",
+     "start": 518.08,
+     "end": 518.38
+    },
+    {
+     "w": "before",
+     "start": 518.38,
+     "end": 518.74
+    },
+    {
+     "w": "the",
+     "start": 518.74,
+     "end": 518.92
+    },
+    {
+     "w": "paintings.",
+     "start": 518.92,
+     "end": 519.4
+    }
+   ]
+  },
+  {
+   "text": "Today, more than thirty-five years later, the empty frames are still there.",
+   "start": 523.2,
+   "dur": 4.18,
+   "words": [
+    {
+     "w": "Today,",
+     "start": 523.2,
+     "end": 523.6
+    },
+    {
+     "w": "more",
+     "start": 523.98,
+     "end": 524.12
+    },
+    {
+     "w": "than",
+     "start": 524.12,
+     "end": 524.32
+    },
+    {
+     "w": "thirty-five",
+     "start": 524.32,
+     "end": 524.76
+    },
+    {
+     "w": "years",
+     "start": 524.76,
+     "end": 525.06
+    },
+    {
+     "w": "later,",
+     "start": 525.06,
+     "end": 525.5
+    },
+    {
+     "w": "the",
+     "start": 525.76,
+     "end": 525.9
+    },
+    {
+     "w": "empty",
+     "start": 525.9,
+     "end": 526.16
+    },
+    {
+     "w": "frames",
+     "start": 526.16,
+     "end": 526.52
+    },
+    {
+     "w": "are",
+     "start": 526.52,
+     "end": 526.74
+    },
+    {
+     "w": "still",
+     "start": 526.74,
+     "end": 527.02
+    },
+    {
+     "w": "there.",
+     "start": 527.02,
+     "end": 527.38
+    }
+   ]
+  },
+  {
+   "text": "They hang in the Dutch Room, exactly where the paintings used to be.",
+   "start": 527.86,
+   "dur": 3.4,
+   "words": [
+    {
+     "w": "They",
+     "start": 527.86,
+     "end": 528.06
+    },
+    {
+     "w": "hang",
+     "start": 528.06,
+     "end": 528.28
+    },
+    {
+     "w": "in",
+     "start": 528.28,
+     "end": 528.42
+    },
+    {
+     "w": "the",
+     "start": 528.42,
+     "end": 528.54
+    },
+    {
+     "w": "Dutch",
+     "start": 528.54,
+     "end": 528.72
+    },
+    {
+     "w": "Room,",
+     "start": 528.72,
+     "end": 529.02
+    },
+    {
+     "w": "exactly",
+     "start": 529.36,
+     "end": 529.7
+    },
+    {
+     "w": "where",
+     "start": 529.7,
+     "end": 530.02
+    },
+    {
+     "w": "the",
+     "start": 530.02,
+     "end": 530.16
+    },
+    {
+     "w": "paintings",
+     "start": 530.16,
+     "end": 530.52
+    },
+    {
+     "w": "used",
+     "start": 530.52,
+     "end": 530.82
+    },
+    {
+     "w": "to",
+     "start": 530.82,
+     "end": 531.02
+    },
+    {
+     "w": "be.",
+     "start": 531.02,
+     "end": 531.26
+    }
+   ]
+  },
+  {
+   "text": "The museum calls them placeholders.",
+   "start": 531.78,
+   "dur": 1.8,
+   "words": [
+    {
+     "w": "The",
+     "start": 531.78,
+     "end": 531.94
+    },
+    {
+     "w": "museum",
+     "start": 531.94,
+     "end": 532.26
+    },
+    {
+     "w": "calls",
+     "start": 532.26,
+     "end": 532.68
+    },
+    {
+     "w": "them",
+     "start": 532.68,
+     "end": 532.98
+    },
+    {
+     "w": "placeholders.",
+     "start": 532.98,
+     "end": 533.58
+    }
+   ]
+  },
+  {
+   "text": "A sign of hope that, one day, the art will come home.",
+   "start": 534.2,
+   "dur": 3.38,
+   "words": [
+    {
+     "w": "A",
+     "start": 534.2,
+     "end": 534.48
+    },
+    {
+     "w": "sign",
+     "start": 534.48,
+     "end": 534.78
+    },
+    {
+     "w": "of",
+     "start": 534.78,
+     "end": 534.96
+    },
+    {
+     "w": "hope",
+     "start": 534.96,
+     "end": 535.14
+    },
+    {
+     "w": "that,",
+     "start": 535.14,
+     "end": 535.42
+    },
+    {
+     "w": "one",
+     "start": 535.68,
+     "end": 535.86
+    },
+    {
+     "w": "day,",
+     "start": 535.86,
+     "end": 536.16
+    },
+    {
+     "w": "the",
+     "start": 536.48,
+     "end": 536.62
+    },
+    {
+     "w": "art",
+     "start": 536.62,
+     "end": 536.82
+    },
+    {
+     "w": "will",
+     "start": 536.82,
+     "end": 537.02
+    },
+    {
+     "w": "come",
+     "start": 537.02,
+     "end": 537.22
+    },
+    {
+     "w": "home.",
+     "start": 537.22,
+     "end": 537.58
+    }
+   ]
+  },
+  {
+   "text": "Somewhere out there, a Vermeer worth hundreds of millions of dollars may be rolled up in an attic... hidden in a basement... or lost forever.",
+   "start": 538.3,
+   "dur": 7.24,
+   "words": [
+    {
+     "w": "Somewhere",
+     "start": 538.3,
+     "end": 538.54
+    },
+    {
+     "w": "out",
+     "start": 538.54,
+     "end": 538.82
+    },
+    {
+     "w": "there,",
+     "start": 538.82,
+     "end": 539.12
+    },
+    {
+     "w": "a",
+     "start": 539.4,
+     "end": 539.52
+    },
+    {
+     "w": "Vermeer",
+     "start": 539.52,
+     "end": 539.96
+    },
+    {
+     "w": "worth",
+     "start": 539.96,
+     "end": 540.14
+    },
+    {
+     "w": "hundreds",
+     "start": 540.14,
+     "end": 540.5
+    },
+    {
+     "w": "of",
+     "start": 540.5,
+     "end": 540.72
+    },
+    {
+     "w": "millions",
+     "start": 540.72,
+     "end": 541.04
+    },
+    {
+     "w": "of",
+     "start": 541.04,
+     "end": 541.28
+    },
+    {
+     "w": "dollars",
+     "start": 541.28,
+     "end": 541.62
+    },
+    {
+     "w": "may",
+     "start": 541.62,
+     "end": 541.84
+    },
+    {
+     "w": "be",
+     "start": 541.84,
+     "end": 542.02
+    },
+    {
+     "w": "rolled",
+     "start": 542.02,
+     "end": 542.22
+    },
+    {
+     "w": "up",
+     "start": 542.22,
+     "end": 542.46
+    },
+    {
+     "w": "in",
+     "start": 542.46,
+     "end": 542.6
+    },
+    {
+     "w": "an",
+     "start": 542.6,
+     "end": 542.74
+    },
+    {
+     "w": "attic...",
+     "start": 542.74,
+     "end": 543.06
+    },
+    {
+     "w": "hidden",
+     "start": 543.46,
+     "end": 543.58
+    },
+    {
+     "w": "in",
+     "start": 543.58,
+     "end": 543.82
+    },
+    {
+     "w": "a",
+     "start": 543.82,
+     "end": 543.94
+    },
+    {
+     "w": "basement...",
+     "start": 543.94,
+     "end": 544.26
+    },
+    {
+     "w": "or",
+     "start": 544.66,
+     "end": 544.84
+    },
+    {
+     "w": "lost",
+     "start": 544.84,
+     "end": 545.14
+    },
+    {
+     "w": "forever.",
+     "start": 545.14,
+     "end": 545.54
+    }
+   ]
+  },
+  {
+   "text": "Maybe someone still knows where it is.",
+   "start": 546.3,
+   "dur": 1.94,
+   "words": [
+    {
+     "w": "Maybe",
+     "start": 546.3,
+     "end": 546.48
+    },
+    {
+     "w": "someone",
+     "start": 546.48,
+     "end": 546.92
+    },
+    {
+     "w": "still",
+     "start": 546.92,
+     "end": 547.22
+    },
+    {
+     "w": "knows",
+     "start": 547.22,
+     "end": 547.52
+    },
+    {
+     "w": "where",
+     "start": 547.52,
+     "end": 547.78
+    },
+    {
+     "w": "it",
+     "start": 547.78,
+     "end": 547.9
+    },
+    {
+     "w": "is.",
+     "start": 547.9,
+     "end": 548.24
+    }
+   ]
+  },
+  {
+   "text": "Maybe the only people who ever knew have taken the secret to their graves.",
+   "start": 548.92,
+   "dur": 3.4,
+   "words": [
+    {
+     "w": "Maybe",
+     "start": 548.92,
+     "end": 549.12
+    },
+    {
+     "w": "the",
+     "start": 549.12,
+     "end": 549.36
+    },
+    {
+     "w": "only",
+     "start": 549.36,
+     "end": 549.56
+    },
+    {
+     "w": "people",
+     "start": 549.56,
+     "end": 549.92
+    },
+    {
+     "w": "who",
+     "start": 549.92,
+     "end": 550.16
+    },
+    {
+     "w": "ever",
+     "start": 550.16,
+     "end": 550.38
+    },
+    {
+     "w": "knew",
+     "start": 550.38,
+     "end": 550.62
+    },
+    {
+     "w": "have",
+     "start": 550.62,
+     "end": 550.84
+    },
+    {
+     "w": "taken",
+     "start": 550.84,
+     "end": 551.1
+    },
+    {
+     "w": "the",
+     "start": 551.1,
+     "end": 551.32
+    },
+    {
+     "w": "secret",
+     "start": 551.32,
+     "end": 551.6
+    },
+    {
+     "w": "to",
+     "start": 551.6,
+     "end": 551.8
+    },
+    {
+     "w": "their",
+     "start": 551.8,
+     "end": 551.96
+    },
+    {
+     "w": "graves.",
+     "start": 551.96,
+     "end": 552.32
+    }
+   ]
+  },
+  {
+   "text": "The FBI has never closed the case.",
+   "start": 553.04,
+   "dur": 2.16,
+   "words": [
+    {
+     "w": "The",
+     "start": 553.04,
+     "end": 553.24
+    },
+    {
+     "w": "FBI",
+     "start": 553.24,
+     "end": 553.72
+    },
+    {
+     "w": "has",
+     "start": 553.72,
+     "end": 554.04
+    },
+    {
+     "w": "never",
+     "start": 554.04,
+     "end": 554.34
+    },
+    {
+     "w": "closed",
+     "start": 554.34,
+     "end": 554.7
+    },
+    {
+     "w": "the",
+     "start": 554.7,
+     "end": 554.92
+    },
+    {
+     "w": "case.",
+     "start": 554.92,
+     "end": 555.2
+    }
+   ]
+  },
+  {
+   "text": "Its agents still say they're hoping for one phone call.",
+   "start": 555.98,
+   "dur": 2.6,
+   "words": [
+    {
+     "w": "Its",
+     "start": 555.98,
+     "end": 556.12
+    },
+    {
+     "w": "agents",
+     "start": 556.12,
+     "end": 556.44
+    },
+    {
+     "w": "still",
+     "start": 556.44,
+     "end": 556.76
+    },
+    {
+     "w": "say",
+     "start": 556.76,
+     "end": 557.04
+    },
+    {
+     "w": "they're",
+     "start": 557.04,
+     "end": 557.26
+    },
+    {
+     "w": "hoping",
+     "start": 557.26,
+     "end": 557.5
+    },
+    {
+     "w": "for",
+     "start": 557.5,
+     "end": 557.78
+    },
+    {
+     "w": "one",
+     "start": 557.78,
+     "end": 558.02
+    },
+    {
+     "w": "phone",
+     "start": 558.02,
+     "end": 558.3
+    },
+    {
+     "w": "call.",
+     "start": 558.3,
+     "end": 558.58
+    }
+   ]
+  },
+  {
+   "text": "One person who finally decides to talk.",
+   "start": 559.28,
+   "dur": 2.22,
+   "words": [
+    {
+     "w": "One",
+     "start": 559.28,
+     "end": 559.52
+    },
+    {
+     "w": "person",
+     "start": 559.52,
+     "end": 559.8
+    },
+    {
+     "w": "who",
+     "start": 559.8,
+     "end": 560.12
+    },
+    {
+     "w": "finally",
+     "start": 560.12,
+     "end": 560.44
+    },
+    {
+     "w": "decides",
+     "start": 560.44,
+     "end": 560.88
+    },
+    {
+     "w": "to",
+     "start": 560.88,
+     "end": 561.22
+    },
+    {
+     "w": "talk.",
+     "start": 561.22,
+     "end": 561.5
+    }
+   ]
+  },
+  {
+   "text": "Because for the FBI, this was never only about catching thieves.",
+   "start": 562.06,
+   "dur": 3.7,
+   "words": [
+    {
+     "w": "Because",
+     "start": 562.06,
+     "end": 562.44
+    },
+    {
+     "w": "for",
+     "start": 562.44,
+     "end": 562.7
+    },
+    {
+     "w": "the",
+     "start": 562.7,
+     "end": 562.84
+    },
+    {
+     "w": "FBI,",
+     "start": 562.84,
+     "end": 563.34
+    },
+    {
+     "w": "this",
+     "start": 563.74,
+     "end": 563.9
+    },
+    {
+     "w": "was",
+     "start": 563.9,
+     "end": 564.06
+    },
+    {
+     "w": "never",
+     "start": 564.06,
+     "end": 564.36
+    },
+    {
+     "w": "only",
+     "start": 564.36,
+     "end": 564.7
+    },
+    {
+     "w": "about",
+     "start": 564.7,
+     "end": 564.98
+    },
+    {
+     "w": "catching",
+     "start": 564.98,
+     "end": 565.4
+    },
+    {
+     "w": "thieves.",
+     "start": 565.4,
+     "end": 565.76
+    }
+   ]
+  },
+  {
+   "text": "It's about getting the art back.",
+   "start": 566.64,
+   "dur": 1.28,
+   "words": [
+    {
+     "w": "It's",
+     "start": 566.64,
+     "end": 566.78
+    },
+    {
+     "w": "about",
+     "start": 566.78,
+     "end": 566.98
+    },
+    {
+     "w": "getting",
+     "start": 566.98,
+     "end": 567.24
+    },
+    {
+     "w": "the",
+     "start": 567.24,
+     "end": 567.44
+    },
+    {
+     "w": "art",
+     "start": 567.44,
+     "end": 567.58
+    },
+    {
+     "w": "back.",
+     "start": 567.58,
+     "end": 567.92
+    }
+   ]
+  },
+  {
+   "text": "Ten million dollars is still waiting for whoever can bring them back.",
+   "start": 567.92,
+   "dur": 3.96,
+   "words": [
+    {
+     "w": "Ten",
+     "start": 567.92,
+     "end": 568.86
+    },
+    {
+     "w": "million",
+     "start": 568.86,
+     "end": 569.1
+    },
+    {
+     "w": "dollars",
+     "start": 569.1,
+     "end": 569.56
+    },
+    {
+     "w": "is",
+     "start": 569.56,
+     "end": 569.8
+    },
+    {
+     "w": "still",
+     "start": 569.8,
+     "end": 570.06
+    },
+    {
+     "w": "waiting",
+     "start": 570.06,
+     "end": 570.36
+    },
+    {
+     "w": "for",
+     "start": 570.36,
+     "end": 570.64
+    },
+    {
+     "w": "whoever",
+     "start": 570.64,
+     "end": 570.84
+    },
+    {
+     "w": "can",
+     "start": 570.84,
+     "end": 571.2
+    },
+    {
+     "w": "bring",
+     "start": 571.2,
+     "end": 571.38
+    },
+    {
+     "w": "them",
+     "start": 571.38,
+     "end": 571.56
+    },
+    {
+     "w": "back.",
+     "start": 571.56,
+     "end": 571.88
+    }
+   ]
+  },
+  {
+   "text": "So what do you think?",
+   "start": 572.56,
+   "dur": 0.88,
+   "words": [
+    {
+     "w": "So",
+     "start": 572.56,
+     "end": 572.78
+    },
+    {
+     "w": "what",
+     "start": 572.78,
+     "end": 572.96
+    },
+    {
+     "w": "do",
+     "start": 572.96,
+     "end": 573.1
+    },
+    {
+     "w": "you",
+     "start": 573.1,
+     "end": 573.22
+    },
+    {
+     "w": "think?",
+     "start": 573.22,
+     "end": 573.44
+    }
+   ]
+  },
+  {
+   "text": "Are the paintings still out there?",
+   "start": 574.14,
+   "dur": 1.38,
+   "words": [
+    {
+     "w": "Are",
+     "start": 574.14,
+     "end": 574.26
+    },
+    {
+     "w": "the",
+     "start": 574.26,
+     "end": 574.42
+    },
+    {
+     "w": "paintings",
+     "start": 574.42,
+     "end": 574.74
+    },
+    {
+     "w": "still",
+     "start": 574.74,
+     "end": 575.06
+    },
+    {
+     "w": "out",
+     "start": 575.06,
+     "end": 575.26
+    },
+    {
+     "w": "there?",
+     "start": 575.26,
+     "end": 575.52
+    }
+   ]
+  },
+  {
+   "text": "Let me know in the comments.",
+   "start": 576.14,
+   "dur": 1.04,
+   "words": [
+    {
+     "w": "Let",
+     "start": 576.14,
+     "end": 576.3
+    },
+    {
+     "w": "me",
+     "start": 576.3,
+     "end": 576.42
+    },
+    {
+     "w": "know",
+     "start": 576.42,
+     "end": 576.6
+    },
+    {
+     "w": "in",
+     "start": 576.6,
+     "end": 576.74
+    },
+    {
+     "w": "the",
+     "start": 576.74,
+     "end": 576.88
+    },
+    {
+     "w": "comments.",
+     "start": 576.88,
+     "end": 577.18
+    }
+   ]
+  },
+  {
+   "text": "And if you like cases like this, this channel investigates a new mystery every week.",
+   "start": 578.04,
+   "dur": 4.4,
+   "words": [
+    {
+     "w": "And",
+     "start": 578.04,
+     "end": 578.14
+    },
+    {
+     "w": "if",
+     "start": 578.14,
+     "end": 578.28
+    },
+    {
+     "w": "you",
+     "start": 578.28,
+     "end": 578.42
+    },
+    {
+     "w": "like",
+     "start": 578.42,
+     "end": 578.64
+    },
+    {
+     "w": "cases",
+     "start": 578.64,
+     "end": 578.92
+    },
+    {
+     "w": "like",
+     "start": 578.92,
+     "end": 579.22
+    },
+    {
+     "w": "this,",
+     "start": 579.22,
+     "end": 579.6
+    },
+    {
+     "w": "this",
+     "start": 579.9,
+     "end": 580.08
+    },
+    {
+     "w": "channel",
+     "start": 580.08,
+     "end": 580.4
+    },
+    {
+     "w": "investigates",
+     "start": 580.4,
+     "end": 581.06
+    },
+    {
+     "w": "a",
+     "start": 581.06,
+     "end": 581.28
+    },
+    {
+     "w": "new",
+     "start": 581.28,
+     "end": 581.44
+    },
+    {
+     "w": "mystery",
+     "start": 581.44,
+     "end": 581.8
+    },
+    {
+     "w": "every",
+     "start": 581.8,
+     "end": 582.12
+    },
+    {
+     "w": "week.",
+     "start": 582.12,
+     "end": 582.44
+    }
+   ]
+  },
+  {
+   "text": "Make sure you don't miss the next one.",
+   "start": 583.18,
+   "dur": 1.6,
+   "words": [
+    {
+     "w": "Make",
+     "start": 583.18,
+     "end": 583.3
+    },
+    {
+     "w": "sure",
+     "start": 583.3,
+     "end": 583.54
+    },
+    {
+     "w": "you",
+     "start": 583.54,
+     "end": 583.74
+    },
+    {
+     "w": "don't",
+     "start": 583.74,
+     "end": 583.98
+    },
+    {
+     "w": "miss",
+     "start": 583.98,
+     "end": 584.12
+    },
+    {
+     "w": "the",
+     "start": 584.12,
+     "end": 584.3
+    },
+    {
+     "w": "next",
+     "start": 584.3,
+     "end": 584.5
+    },
+    {
+     "w": "one.",
+     "start": 584.5,
+     "end": 584.78
+    }
+   ]
+  }
+ ]
+}

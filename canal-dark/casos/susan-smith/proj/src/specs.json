@@ -1,0 +1,851 @@
+[
+{
+"t": "text",
+"big": "OCTOBER 25, 1994",
+"sub": "UNION · SOUTH CAROLINA"
+},
+{
+"t": "clip",
+"src": "viatura-noite.mp4",
+"label": "~9:00 PM"
+},
+{
+"t": "text",
+"big": "\"A MAN TOOK MY KIDS\"",
+"sub": "HER STORY",
+"color": "#e0322f"
+},
+{
+"t": "clip",
+"src": "lanternas.mp4"
+},
+{
+"t": "text",
+"big": "THE WHOLE COUNTRY",
+"sub": "IS WATCHING"
+},
+{
+"t": "text",
+"big": "9 DAYS",
+"sub": "ON NATIONAL TELEVISION",
+"color": "#ffd23f"
+},
+{
+"t": "clip",
+"src": "detetives.mp4",
+"dim": 0.2
+},
+{
+"t": "text",
+"big": "THERE WAS NO MAN",
+"color": "#e0322f"
+},
+{
+"t": "photo",
+"src": "lago-aereo.jpg",
+"label": "JOHN D. LONG LAKE",
+"pinLabel": "THE LAKE",
+"pin": [
+650,
+510
+],
+"zoom": [
+1.0,
+1.04
+]
+},
+{
+"t": "text",
+"big": "SUSAN SMITH"
+},
+{
+"t": "text",
+"big": "32 YEARS LATER",
+"sub": "STILL BEHIND BARS",
+"color": "#ffd23f"
+},
+{
+"t": "photo",
+"src": "union-cidade.jpg",
+"label": "UNION, SOUTH CAROLINA",
+"zoom": [
+1.05,
+1.2
+]
+},
+{
+"t": "photo",
+"src": "union-centro.jpg",
+"label": "~10,000 PEOPLE · 1994",
+"zoom": [
+1.0,
+1.15
+]
+},
+{
+"t": "photo",
+"src": "biblioteca.jpg",
+"label": "UNION, SC",
+"zoom": [
+1.05,
+1.15
+]
+},
+{
+"t": "text",
+"big": "SUSAN LEIGH VAUGHAN",
+"sub": "BORN 1971 · UNION"
+},
+{
+"t": "photo",
+"src": "union-centro.jpg",
+"zoom": [
+1.2,
+1.05
+]
+},
+{
+"t": "text",
+"big": "\"FRIENDLIEST GIRL\"",
+"sub": "HIGH SCHOOL CLASS VOTE"
+},
+{
+"t": "text",
+"big": "DARK CHAPTERS"
+},
+{
+"t": "text",
+"big": "AGE 6",
+"sub": "HER FATHER TOOK HIS OWN LIFE"
+},
+{
+"t": "text",
+"big": "HER STEPFATHER",
+"sub": "A LOCAL POLITICAL FIGURE",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "A SECRET",
+"sub": "REVEALED IN COURT"
+},
+{
+"t": "text",
+"big": "AGE 19",
+"sub": "MARRIED DAVID SMITH"
+},
+{
+"t": "list",
+"items": [
+"MICHAEL · BORN 1991"
+]
+},
+{
+"t": "list",
+"items": [
+"MICHAEL · BORN 1991",
+"ALEXANDER · BORN 1993"
+]
+},
+{
+"t": "text",
+"big": "\"ALEX\""
+},
+{
+"t": "text",
+"big": "SEPARATED",
+"sub": "FALL 1994"
+},
+{
+"t": "text",
+"big": "SOMEONE NEW"
+},
+{
+"t": "text",
+"big": "TOM FINDLAY"
+},
+{
+"t": "text",
+"big": "THE BOSS'S SON"
+},
+{
+"t": "text",
+"big": "WEALTHY · CHARMING",
+"sub": "ONE OF THE MOST ELIGIBLE IN TOWN"
+},
+{
+"t": "paper",
+"big": "(a letter)",
+"sub": "OCTOBER 1994"
+},
+{
+"t": "paper",
+"big": "...ending the relationship.",
+"sub": "TOM FINDLAY (PARAPHRASE)"
+},
+{
+"t": "paper",
+"big": "...not ready for\nthe life of a father.",
+"sub": "TOM FINDLAY (PARAPHRASE)"
+},
+{
+"t": "text",
+"big": "NO CHILDREN",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "OCTOBER 25, 1994",
+"sub": "NIGHT"
+},
+{
+"t": "photo",
+"src": "rampa.jpg",
+"label": "NEAR JOHN D. LONG LAKE",
+"zoom": [
+1.15,
+1.0
+]
+},
+{
+"t": "clip",
+"src": "viatura-noite.mp4",
+"dim": 0.3
+},
+{
+"t": "text",
+"big": "THE CARJACKING STORY",
+"sub": "MONARCH MILLS · RED LIGHT",
+"color": "#ffd23f"
+},
+{
+"t": "text",
+"big": "\"HE HAD A GUN\"",
+"sub": "HER CLAIM"
+},
+{
+"t": "clip",
+"src": "parabrisa.mp4",
+"label": "\"DRIVE.\""
+},
+{
+"t": "text",
+"big": "FORCED OUT",
+"sub": "THE BOYS STILL INSIDE",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "3 YEARS OLD",
+"sub": "14 MONTHS OLD"
+},
+{
+"t": "clip",
+"src": "viatura-noite.mp4",
+"label": "SHERIFF'S DEPARTMENT"
+},
+{
+"t": "photo",
+"src": "regiao.jpg",
+"label": "UNION COUNTY",
+"zoom": [
+1.0,
+1.1
+]
+},
+{
+"t": "clip",
+"src": "lanternas.mp4",
+"label": "NIGHT 1"
+},
+{
+"t": "text",
+"big": "SHERIFF HOWARD WELLS",
+"sub": "UNION COUNTY"
+},
+{
+"t": "text",
+"big": "STATE POLICE · FBI"
+},
+{
+"t": "photo",
+"src": "regiao.jpg",
+"label": "AIR SEARCH",
+"zoom": [
+1.1,
+1.3
+]
+},
+{
+"t": "clip",
+"src": "lanternas.mp4",
+"dim": 0.2
+},
+{
+"t": "text",
+"big": "THE SKETCH",
+"sub": "A BLACK MAN IN A KNIT CAP",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "NATIONWIDE"
+},
+{
+"t": "text",
+"big": "YELLOW RIBBONS",
+"sub": "ALL ACROSS UNION",
+"color": "#ffd23f"
+},
+{
+"t": "photo",
+"src": "union-centro.jpg",
+"dim": 0.3
+},
+{
+"t": "text",
+"big": "EVERY DAY",
+"sub": "IN FRONT OF THE CAMERAS"
+},
+{
+"t": "text",
+"big": "\"TAKE CARE OF MY BABIES\"",
+"sub": "HER PLEA (PARAPHRASE)"
+},
+{
+"t": "text",
+"big": "\"MY BOYS NEED THEIR MOTHER\"",
+"sub": "HER PLEA (PARAPHRASE)"
+},
+{
+"t": "text",
+"big": "MORNING SHOWS",
+"sub": "EVENING NEWS"
+},
+{
+"t": "text",
+"big": "BUT IN UNION..."
+},
+{
+"t": "clip",
+"src": "viatura-noite.mp4",
+"dim": 0.25
+},
+{
+"t": "text",
+"big": "ONE DESCRIPTION",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "NO CAR"
+},
+{
+"t": "text",
+"big": "NO MAN"
+},
+{
+"t": "text",
+"big": "NO BOYS",
+"color": "#e0322f"
+},
+{
+"t": "clip",
+"src": "detetives.mp4",
+"dim": 0.15
+},
+{
+"t": "clip",
+"src": "detetives.mp4",
+"label": "SHERIFF WELLS"
+},
+{
+"t": "text",
+"big": "IT DIDN'T ADD UP"
+},
+{
+"t": "text",
+"big": "THE RED LIGHT",
+"color": "#e0322f"
+},
+{
+"t": "map",
+"mode": "empty",
+"label": "MONARCH MILLS INTERSECTION"
+},
+{
+"t": "clip",
+"src": "mapa.mp4"
+},
+{
+"t": "map",
+"mode": "green",
+"label": "HOW THE LIGHT WORKED"
+},
+{
+"t": "map",
+"mode": "red",
+"label": "HOW THE LIGHT WORKED"
+},
+{
+"t": "map",
+"mode": "empty",
+"label": "HER STORY"
+},
+{
+"t": "text",
+"big": "MORE PROBLEMS"
+},
+{
+"t": "text",
+"big": "THE STORY KEPT CHANGING"
+},
+{
+"t": "text",
+"big": "POLYGRAPH",
+"sub": "MORE QUESTIONS",
+"color": "#ffd23f"
+},
+{
+"t": "text",
+"big": "SHE KNEW?"
+},
+{
+"t": "text",
+"big": "FEARING THE WORST"
+},
+{
+"t": "photo",
+"src": "regiao.jpg",
+"label": "LAKES AND PONDS",
+"zoom": [
+1.0,
+1.2
+]
+},
+{
+"t": "photo",
+"src": "lago-aereo.jpg",
+"label": "JOHN D. LONG LAKE",
+"pinLabel": "SEARCHED",
+"pin": [
+650,
+510
+],
+"zoom": [
+1.0,
+1.04
+]
+},
+{
+"t": "photo",
+"src": "rampa.jpg",
+"label": "NEAR THE SHORE",
+"zoom": [
+1.0,
+1.15
+]
+},
+{
+"t": "text",
+"big": "NOTHING",
+"sub": "9 DAYS"
+},
+{
+"t": "text",
+"big": "NOVEMBER 3, 1994"
+},
+{
+"t": "text",
+"big": "\"I KNOW IT'S NOT TRUE\"",
+"sub": "SHERIFF WELLS (PARAPHRASE)"
+},
+{
+"t": "map",
+"mode": "empty",
+"label": "THE RED LIGHT"
+},
+{
+"t": "text",
+"big": "SHE BROKE DOWN"
+},
+{
+"t": "text",
+"big": "SHE CONFESSED",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "NO MAN",
+"sub": "IN A KNIT CAP"
+},
+{
+"t": "photo",
+"src": "lago-aereo.jpg",
+"label": "JOHN D. LONG LAKE",
+"pinLabel": "THE BOAT RAMP",
+"pin": [
+650,
+510
+],
+"zoom": [
+1.0,
+1.04
+]
+},
+{
+"t": "photo",
+"src": "rampa.jpg",
+"label": "THE BOAT RAMP",
+"pinLabel": "THE RAMP",
+"pin": [
+782,
+520
+],
+"zoom": [
+1.0,
+1.04
+]
+},
+{
+"t": "photo",
+"src": "rampa-perto.jpg",
+"zoom": [
+1.0,
+1.1
+],
+"dim": 0.2
+},
+{
+"t": "photo",
+"src": "rampa-perto.jpg",
+"zoom": [
+1.1,
+1.3
+],
+"dim": 0.35
+},
+{
+"t": "text",
+"big": "9 DAYS OF LIES",
+"color": "#e0322f"
+},
+{
+"t": "photo",
+"src": "lago-aereo.jpg",
+"label": "THE DIVERS RETURN",
+"zoom": [
+1.0,
+1.1
+]
+},
+{
+"t": "text",
+"big": "FARTHER OUT"
+},
+{
+"t": "photo",
+"src": "rampa.jpg",
+"label": "~120 FEET FROM SHORE",
+"pin": [
+900,
+520
+],
+"pinLabel": "THE CAR",
+"zoom": [
+1.0,
+1.04
+],
+"color": "#ffd23f"
+},
+{
+"t": "text",
+"big": "MICHAEL & ALEX",
+"sub": "STILL IN THEIR CAR SEATS"
+},
+{
+"t": "text",
+"big": "JUST MINUTES FROM HOME",
+"color": "#e0322f"
+},
+{
+"t": "photo",
+"src": "union-cidade.jpg",
+"label": "UNION IN SHOCK",
+"dim": 0.3
+},
+{
+"t": "text",
+"big": "PRAYER → ANGER"
+},
+{
+"t": "text",
+"big": "WHY?",
+"color": "#ffd23f"
+},
+{
+"t": "paper",
+"big": "(handwritten)",
+"sub": "HER CONFESSION"
+},
+{
+"t": "text",
+"big": "\"THE LOWEST POINT\"",
+"sub": "HER CONFESSION (PARAPHRASE)"
+},
+{
+"t": "text",
+"big": "HER CLAIM",
+"sub": "TO END HER OWN LIFE TOO"
+},
+{
+"t": "text",
+"big": "SHE GOT OUT"
+},
+{
+"t": "text",
+"big": "THE PROSECUTION",
+"sub": "SAW IT DIFFERENTLY"
+},
+{
+"t": "paper",
+"big": "...not ready for\nthe life of a father.",
+"sub": "TOM FINDLAY (PARAPHRASE)"
+},
+{
+"t": "text",
+"big": "\"NO CHILDREN\""
+},
+{
+"t": "text",
+"big": "DAYS LATER...",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "THE LIE ITSELF"
+},
+{
+"t": "text",
+"big": "A BLACK MAN",
+"sub": "THE VILLAIN SHE INVENTED",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "A MAN WHO NEVER EXISTED"
+},
+{
+"t": "text",
+"big": "FURY"
+},
+{
+"t": "text",
+"big": "A RACIAL HOAX",
+"sub": "ONE OF THE MOST INFAMOUS IN U.S. HISTORY",
+"color": "#ffd23f"
+},
+{
+"t": "text",
+"big": "PEOPLE WERE READY",
+"sub": "TO BELIEVE IT"
+},
+{
+"t": "photo",
+"src": "sanborn.jpg",
+"label": "UNION · JULY 1995",
+"fit": "contain",
+"zoom": [
+1.0,
+1.15
+]
+},
+{
+"t": "text",
+"big": "TOMMY POPE",
+"sub": "PROSECUTOR"
+},
+{
+"t": "text",
+"big": "THE DEATH PENALTY",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "DAVID BRUCK · JUDY CLARKE",
+"sub": "DEFENSE"
+},
+{
+"t": "text",
+"big": "BROKEN FOR YEARS"
+},
+{
+"t": "paper",
+"big": "\"This is not a case\nabout evil.\"",
+"sub": "THE DEFENSE"
+},
+{
+"t": "paper",
+"big": "\"This is a case about\ndespair and sadness.\"",
+"sub": "THE DEFENSE"
+},
+{
+"t": "text",
+"big": "THE STEPFATHER",
+"sub": "THE SECRET COMES OUT"
+},
+{
+"t": "text",
+"big": "EVERYTHING",
+"sub": "IN FRONT OF EVERYONE"
+},
+{
+"t": "text",
+"big": "2½ HOURS",
+"sub": "JURY DELIBERATION"
+},
+{
+"t": "text",
+"big": "GUILTY",
+"sub": "2 COUNTS",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "THE HARDEST QUESTION"
+},
+{
+"t": "text",
+"big": "LIFE OR DEATH?"
+},
+{
+"t": "text",
+"big": "THE JURY SAID NO"
+},
+{
+"t": "text",
+"big": "LIFE IN PRISON",
+"color": "#ffd23f"
+},
+{
+"t": "text",
+"big": "ONE DETAIL"
+},
+{
+"t": "text",
+"big": "ELIGIBLE FOR PAROLE",
+"sub": "AFTER 30 YEARS",
+"color": "#ffd23f"
+},
+{
+"t": "photo",
+"src": "prisao.jpg",
+"label": "30+ YEARS",
+"zoom": [
+1.0,
+1.15
+]
+},
+{
+"t": "text",
+"big": "STILL IN THE HEADLINES"
+},
+{
+"t": "text",
+"big": "2000",
+"sub": "2 OFFICERS CHARGED"
+},
+{
+"t": "photo",
+"src": "prisao.jpg",
+"label": "LEATH CORRECTIONAL INSTITUTION",
+"zoom": [
+1.15,
+1.0
+]
+},
+{
+"t": "text",
+"big": "NOVEMBER 2024",
+"sub": "FIRST PAROLE HEARING"
+},
+{
+"t": "text",
+"big": "\"SORRY\"",
+"sub": "BY VIDEO (PARAPHRASE)"
+},
+{
+"t": "text",
+"big": "DAVID SMITH",
+"sub": "THE BOYS' FATHER"
+},
+{
+"t": "text",
+"big": "\"KEEP HER IN PRISON\""
+},
+{
+"t": "text",
+"big": "PAROLE DENIED",
+"sub": "2024",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "NOVEMBER 19, 2026",
+"sub": "SECOND HEARING"
+},
+{
+"t": "text",
+"big": "BY VIDEO"
+},
+{
+"t": "text",
+"big": "PAROLE DENIED",
+"sub": "2026",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "EVERY 2 YEARS"
+},
+{
+"t": "photo",
+"src": "union-cidade.jpg",
+"label": "UNION REMEMBERS",
+"dim": 0.2
+},
+{
+"t": "photo",
+"src": "lago-aereo.jpg",
+"label": "JOHN D. LONG LAKE · TODAY",
+"zoom": [
+1.0,
+1.12
+]
+},
+{
+"t": "text",
+"big": "MICHAEL & ALEX"
+},
+{
+"t": "text",
+"big": "WHAT DO YOU THINK?"
+},
+{
+"t": "text",
+"big": "SHOULD SHE EVER WALK FREE?",
+"color": "#ffd23f"
+},
+{
+"t": "text",
+"big": "COMMENT BELOW ↓"
+},
+{
+"t": "photo",
+"src": "lago-aereo.jpg",
+"dim": 0.4
+},
+{
+"t": "end"
+}
+]
