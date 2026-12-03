@@ -4,6 +4,8 @@ Se você é o Claude num chat novo, **leia este arquivo inteiro antes de qualque
 
 Ative sempre as skills **canal-dark** e **video-dark**. Converse com o Tito em português.
 
+**Padrão visual obrigatório:** leia `PADRAO-VISUAL.md` (baseado na versão final da Sonia Exelby) e use `casos/sonia-exelby/proj` como base de todo vídeo novo.
+
 ---
 
 ## 1. Regras do Tito (obrigatórias)
