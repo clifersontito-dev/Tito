@@ -18,7 +18,7 @@ w=sum(len(open(f'blocos/b{i}.txt').read().split()) for i in range(1,10))
 d=sum(float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f'blocos/b{i}-nat.wav'])) for i in range(1,10))
 print(f'ritmo: {w/(d/60):.0f} palavras/min (meta ~150)')"
 python3 transcrever_en.py narracao.wav palavras.json
-python3 ../align.py roteiro.txt palavras.json palavras-al.json | tail -3
+python3 ../../scripts/align.py roteiro.txt palavras.json palavras-al.json | tail -3
 python3 $S/montar_timings.py roteiro.txt palavras-al.json proj/src/timings.json 0 | grep -v DIVERG | tail -1
 cp blocos.json proj/src/; cp narracao.wav proj/public/
 T=$(python3 -c "import json;print(int(json.load(open('blocos.json'))['total'])+1)")
