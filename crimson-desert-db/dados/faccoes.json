@@ -1,11 +1,197 @@
 [
- {"nome":"Greymanes","tipo":"clã mercenário","nota":"Facção de Kliff; terra natal em Pailune."},
- {"nome":"Black Bears","tipo":"inimigos jurados dos Greymanes","nota":"Liderados por Myurdin; atacam os Greymanes na abertura."},
- {"nome":"House Serkis","tipo":"casa nobre","nota":"Missão de facção inclui o chefe Saigord, o Staglord."},
- {"nome":"Goldleaf Merchant Guild","tipo":"guilda mercantil","nota":""},
- {"nome":"Ironflame Orcs","tipo":"orcs","nota":""},
- {"nome":"Jackals","tipo":"?","nota":""},
- {"nome":"Righteous Inquisitors","tipo":"ordem","nota":""},
- {"nome":"Antumbra Order","tipo":"ordem","nota":""},
- {"nome":"Bleed Bandits","tipo":"bandidos","nota":""}
+ {
+  "nome": "Greymanes",
+  "tipo": "clã mercenário",
+  "nota": "Facção de Kliff; terra natal em Pailune."
+ },
+ {
+  "nome": "Black Bears",
+  "tipo": "inimigos jurados dos Greymanes",
+  "nota": "Liderados por Myurdin; atacam os Greymanes na abertura."
+ },
+ {
+  "nome": "House Serkis",
+  "tipo": "casa nobre",
+  "nota": "Missão de facção inclui o chefe Saigord, o Staglord."
+ },
+ {
+  "nome": "Goldleaf Merchant Guild",
+  "tipo": "guilda mercantil",
+  "nota": ""
+ },
+ {
+  "nome": "Ironflame Orcs",
+  "tipo": "orcs",
+  "nota": ""
+ },
+ {
+  "nome": "Jackals",
+  "tipo": "?",
+  "nota": ""
+ },
+ {
+  "nome": "Righteous Inquisitors",
+  "tipo": "ordem",
+  "nota": ""
+ },
+ {
+  "nome": "Antumbra Order",
+  "tipo": "ordem",
+  "nota": ""
+ },
+ {
+  "nome": "Bleed Bandits",
+  "tipo": "bandidos",
+  "nota": ""
+ },
+ {
+  "nome": "Hernand Requests",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ },
+ {
+  "nome": "Scattered Embers",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ },
+ {
+  "nome": "Grounds of the Sunrise",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ },
+ {
+  "nome": "House Lanford",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ },
+ {
+  "nome": "House Alfonso",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ },
+ {
+  "nome": "Hernand Commissions",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ },
+ {
+  "nome": "House Celeste",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ },
+ {
+  "nome": "Pororin Forest Guardians",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ },
+ {
+  "nome": "Pailune Militia",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ },
+ {
+  "nome": "Greymane Commissions",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ },
+ {
+  "nome": "House Roberts",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ },
+ {
+  "nome": "House Felix",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ },
+ {
+  "nome": "Scholastone Institute",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ },
+ {
+  "nome": "Vellua Fishermen's Guild",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ },
+ {
+  "nome": "Kharonso Troll Alliance",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ },
+ {
+  "nome": "House Grace",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ },
+ {
+  "nome": "Beggars' Alliance",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ },
+ {
+  "nome": "Witches",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ },
+ {
+  "nome": "Hernandian Parish of Solumen",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ },
+ {
+  "nome": "Hernand's Politics",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ },
+ {
+  "nome": "Delesyia Commissions",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ },
+ {
+  "nome": "House Wells",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ },
+ {
+  "nome": "Demeniss Commissions",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ },
+ {
+  "nome": "Crimson Desert Commissions",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ },
+ {
+  "nome": "Lords of Unclaimed Lands",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ },
+ {
+  "nome": "Longleaf Tribe",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ },
+ {
+  "nome": "Skoghorn Tribe",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ },
+ {
+  "nome": "Beighen Tribe",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ },
+ {
+  "nome": "Stjar Clan",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ },
+ {
+  "nome": "Odeck Tribe",
+  "tipo": "?",
+  "nota": "Surge nas missões de facção do Game8; tipo não coletado."
+ }
 ]
