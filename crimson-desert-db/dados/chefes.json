@@ -327,7 +327,7 @@
   "recompensa": "Staglord's Shield",
   "confianca": "media",
   "fonte": "Game8",
-  "nota": ""
+  "nota": "Região diverge: Game8 e Beebom dizem Hernand (Icemoor Castle Ruins); Pywel.app e a busca inicial dizem Pailune. Missão de facção House Serkis segundo busca inicial; Game8 lista a missão 'Lord Amidst the Ruins'. Recompensa 'Staglord's Shield' (Game8/Beebom); o Pywel.app diz que ele guarda o Balgran Shield."
  },
  {
   "nome": "Antumbra's Sword",
@@ -999,16 +999,5 @@
   "confianca": "media",
   "fonte": "Game8",
   "nota": ""
- },
- {
-  "nome": "Saigord, the Staglord",
-  "regiao": "Pailune",
-  "local": "Icemoor Castle Ruins",
-  "tipo": "missão de facção (House Serkis)",
-  "recompensa": "Staglord's Shield",
-  "confianca": "media",
-  "missao": "",
-  "fonte": "outras (GameRant/Beebom/Vulkk)",
-  "nota": "Recompensa 'Staglord's Shield' vem do Beebom; o Pywel.app diz que o chefe guarda o Balgran Shield. Beebom coloca a região em Hernand; Game8 e Pywel dizem Pailune (Icemoor Castle Ruins)."
  }
 ]

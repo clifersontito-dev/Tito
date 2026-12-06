@@ -77,9 +77,13 @@ for frase,t,n in checks:
     if frase not in rd: P("README desatualizado", f"frase '{frase}' não encontrada")
 # 9. nomes de chefes: grafias quase iguais
 nomes = [r[0] for r in q("select nome from chefes")]
-for i,a in enumerate(nomes):
-    for b in nomes[i+1:]:
-        if a.lower().replace("the ","")==b.lower().replace("the ","") : P("quase duplicata", f"chefes: {a} / {b}")
+def nn(x): return re.sub(r"[^a-z0-9]","",x.lower().replace("the ",""))
+for t in ("chefes","armas","pecas_armadura","receitas","coletaveis","acessorios","consumiveis","faccoes","personagens","pets","constelacoes","manuais","ferramentas","abyss_gear"):
+    vistos = {}
+    for (n,) in q(f"select nome from {t}"):
+        k = nn(n)
+        if k in vistos and vistos[k]!=n: P("quase duplicata", f"{t}: {vistos[k]} / {n}")
+        vistos[k] = n
 db.close(); os.remove(D/"crimson_desert.sqlite")
 print("TABELAS:",len(tabelas),"| registros:",sum(cont.values()))
 for cat,l in problemas.items():
