@@ -21,3 +21,23 @@ Fotos do governo dos EUA (Exército, Marinha, Aeronáutica, Fuzileiros). Resolu�
   1. "Treina sozinho e não evolui? Faltou isso." (pergunta + conflito)
   2. "Se você não tem personal, faz isso." (condicional de utilidade)
   3. "Quem treina com grupo desiste 3x menos." (só usar se tiver fonte; senão trocar)
+
+## Atualização: lifestyle masculino (relógio, terno, luxo) — vídeos do Mixkit
+Licença Mixkit: uso comercial liberado, sem crédito obrigatório (não pode redistribuir o clipe sozinho). Baixar em `https://assets.mixkit.co/videos/ID/ID-1080.mp4` (prévias 640x360 já conferidas).
+
+| ID | Cena | Uso |
+|---|---|---|
+| 28888 | homem de terno ajeita relógio de aço (P&B) | relógios / classe |
+| 33029 | empresário ajeita punho e relógio, terno escuro | terno / relógio |
+| 40603 | homem de terno e gravata se arrumando | terno |
+| 4805 | homem bem vestido, blazer azul, na rua | terno / lifestyle |
+| 28896 | relógio no pulso, close (mostra marca Fossil) | relógio — marca aparece |
+| 3672 | relógio automático, close | relógio |
+| 44070 | relógio na caixa, luz roxa | relógio / presente |
+| 35540 | carro branco esportivo ao pôr do sol | luxo |
+| 74 | carro esportivo vermelho | luxo |
+| 4280 | iate no porto | luxo |
+| 52099 / 52089 / 52317 | academia escura, homem treinando | fitness |
+| 40766 | homem correndo na ponte (de costas) | corrida |
+
+Lacunas: nenhum clipe mostra terno com colete (3 peças) nem camisa slim em destaque; sem vídeo de luta; Pexels/Pixabay seguem bloqueados na rede.
