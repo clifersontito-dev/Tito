@@ -19,7 +19,7 @@ CREATE TABLE abyss_gear(nome PRIMARY KEY,efeito,encaixa_em,fonte,confianca);
 CREATE TABLE consumiveis(nome PRIMARY KEY,categoria,efeitos,preco_venda,fonte,confianca);
 CREATE TABLE ferramentas(nome PRIMARY KEY,uso,fonte,confianca);
 CREATE TABLE coletaveis(nome PRIMARY KEY,tipo,como_obter,fonte,confianca);
-CREATE TABLE habilidades(personagem,ordem INT,nome,ramo,ramo_origem,requisito,max_nivel INT,padrao INT,descricao,fonte,confianca,PRIMARY KEY(personagem,ordem));
+CREATE TABLE habilidades(personagem,ordem INT,nome,ramo,ramo_origem,requisito,max_nivel INT,padrao INT,descricao,fonte,confianca,ramo_provavel,PRIMARY KEY(personagem,ordem));
 CREATE TABLE sistemas(sistema PRIMARY KEY,detalhe);
 CREATE TABLE capitulos(ordem INT PRIMARY KEY,capitulo,titulo,nota,confianca);
 CREATE TABLE conjuntos_armadura(nome PRIMARY KEY,personagens,detalhe,confianca);
@@ -35,7 +35,7 @@ CREATE TABLE receita_ingredientes(receita,item,qtd INT);
 CREATE TABLE manuais(nome PRIMARY KEY,tipo,como_obter,receita,fonte,confianca);
 CREATE TABLE pets(nome PRIMARY KEY,tipo,local,comida_favorita,fonte,confianca);
 CREATE TABLE constelacoes(nome PRIMARY KEY,local,fonte,confianca);
-CREATE TABLE chefes_detalhe(chefe PRIMARY KEY,guia_game8,local_texto,habilidades_desbloqueadas,drops,barras_de_vida INT,capitulo_pywel,nota);
+CREATE TABLE chefes_detalhe(chefe PRIMARY KEY,guia_game8,local_texto,habilidades_desbloqueadas,drops,barras_de_vida INT,capitulo_pywel,nota,hp INT,hp_fonte);
 CREATE TABLE chefes_estrategia(chefe,ordem INT,titulo,texto);
 CREATE TABLE chefes_golpes(chefe,golpe,detalhe);
 CREATE TABLE chefes_fraquezas(chefe,texto,fonte,confianca);
@@ -51,7 +51,7 @@ for c in L("chefes"): db.execute("INSERT INTO chefes VALUES(?,?,?,?,?,?,?,?,?)",
 for a in L("armas")["armas"]:
     db.execute("INSERT INTO armas VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?)",(a["nome"],a["categoria"],a.get("ataque"),a.get("defesa"),a.get("vel_ataque"),a.get("vel_movimento"),a.get("taxa_critica"),a.get("raridade"),int(bool(a.get("unica"))),a.get("tipo_geral"),a.get("como_obter"),a.get("nota"),a.get("fonte"),a.get("confianca")))
     db.executemany("INSERT INTO armas_abyss_gear VALUES(?,?)",[(a["nome"],g) for g in a.get("abyss_gear",[])])
-for h in L("habilidades_completas"): db.execute("INSERT INTO habilidades VALUES(?,?,?,?,?,?,?,?,?,?,?)",(h["personagem"],h["ordem"],h["nome"],h["ramo"],h["ramo_origem"],h["requisito"],h["max_nivel"],int(h["desbloqueada_por_padrao"]),h["descricao"],h["fonte"],h["confianca"]))
+for h in L("habilidades_completas"): db.execute("INSERT INTO habilidades VALUES(?,?,?,?,?,?,?,?,?,?,?,?)",(h["personagem"],h["ordem"],h["nome"],h["ramo"],h["ramo_origem"],h["requisito"],h["max_nivel"],int(h["desbloqueada_por_padrao"]),h["descricao"],h["fonte"],h["confianca"],h.get("ramo_provavel")))
 for s in L("sistemas"): db.execute("INSERT INTO sistemas VALUES(?,?)",(s["sistema"],s["detalhe"]))
 for c in L("capitulos"): db.execute("INSERT INTO capitulos VALUES(?,?,?,?,?)",(c["ordem"],c["capitulo"],c["titulo"],c["nota"],c["confianca"]))
 for a in L("armaduras")["conjuntos"]: db.execute("INSERT INTO conjuntos_armadura VALUES(?,?,?,?)",(a["nome"],", ".join(a.get("personagens",[])),a.get("detalhe"),a["confianca"]))
@@ -77,7 +77,7 @@ for a in L("pets"): db.execute("INSERT INTO pets VALUES(?,?,?,?,?,?)",(a["nome"]
 for a in L("constelacoes"): db.execute("INSERT INTO constelacoes VALUES(?,?,?,?)",(a["nome"],a["local"],a["fonte"],a["confianca"]))
 for e in L("chefes_detalhe"):
     py=e.get("pywel") or {}
-    db.execute("INSERT INTO chefes_detalhe VALUES(?,?,?,?,?,?,?,?)",(e["chefe"],e["guia_game8"],e["local_texto"],", ".join(e["habilidades_desbloqueadas"]),"; ".join(e["drops"]),py.get("barras_de_vida"),py.get("capitulo"),e.get("fases_nota") or e.get("nota_nome")))
+    db.execute("INSERT INTO chefes_detalhe VALUES(?,?,?,?,?,?,?,?,?,?)",(e["chefe"],e["guia_game8"],e["local_texto"],", ".join(e["habilidades_desbloqueadas"]),"; ".join(e["drops"]),py.get("barras_de_vida"),py.get("capitulo"),e.get("fases_nota") or e.get("nota_nome") or e.get("nota_extra"),e.get("hp"),e.get("hp_fonte")))
     db.executemany("INSERT INTO chefes_estrategia VALUES(?,?,?,?)",[(e["chefe"],i+1,x["titulo"],x["texto"]) for i,x in enumerate(e["estrategias"])])
     db.executemany("INSERT INTO chefes_golpes VALUES(?,?,?)",[(e["chefe"],g["golpe"],g["detalhe"]) for g in e["golpes"]])
     db.executemany("INSERT INTO chefes_fraquezas VALUES(?,?,?,?)",[(e["chefe"],x["texto"],x["fonte"],x.get("confianca","media")) for x in e["notas_fraqueza"]])

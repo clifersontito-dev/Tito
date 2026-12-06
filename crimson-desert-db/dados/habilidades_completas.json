@@ -10,7 +10,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Spend Abyss Artifacts to upgrade it to a max of 14. Energy consumed when performing actions such as dodging or moving.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -23,7 +24,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Spend 1 Abyss Artifact per level to max it out at Lv. 5. Perform a basic attack with your melee weapon. Further investment in Armed Combat increases the damage of your melee weapon attacks.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -36,7 +38,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Armed Combat to Lv. 2. Strike while dodging backward.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -49,7 +52,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Armed Combat to Lv. 3. While guarding, sprint to charge forward and smash an enemy with your shield.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -62,7 +66,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Armed Combat to Lv. 4. While dodging forward, fend off an enemy's attack.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -75,7 +80,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Armed Combat to Lv. 5. Rapidly switch between your primary and secondary weapons to perform an attack.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -88,7 +94,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Spend 1 Abyss Artifact per level to max it out at Lv. 3. Take a strong step forward and deliver a powerful slash.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -101,7 +108,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Forward Slash to Lv. 2 or unlock it by observing the training soldiers in Hernand Castle. Lunge forward and follow up with a finishing slash.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -114,7 +122,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Forward Slash to Lv. 3. Forward Slash can no longer miss.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -127,7 +136,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Strike the enemy with your shield and block incoming attacks.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -140,7 +150,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Spend 1 Abyss Artifact per level to max it out at Lv. 3. Perform a spinning overhead strike that sends enemies flying.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -153,7 +164,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Turning Slash to Lv. 2. While using another skill, quickly chain into Turning Slash.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -166,7 +178,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Turning Slash to Lv. 3 or unlock it by observing the skill in action. While using Turning Slash, follow up with a powerful downward strike.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -179,7 +192,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Turning Slash to Lv. 3. Turning Slash ignores Super Armor and sends enemies flying.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -192,7 +206,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Spend 1 Abyss Artifact per level to max it out at Lv. 3. Quickly stab forward and inflict Bleed.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -205,7 +220,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Stab to Lv. 2 or unlock it by observing the Reed Devil boss. Perform a follow-up attack after a successful charged Stab.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -218,7 +234,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Stab to Lv. 2. Move after a successful charged Stab to immediately grapple the enemy.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -231,7 +248,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Stab to Lv. 3. While in mid-air, perform a forward Stab.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -244,7 +262,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Stab to Lv. 3. Stab ignores Super Armor.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -257,7 +276,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Spend 1 Abyss Artifact to max it out at Lv. 2. Perform a short leap and slash the enemy while spinning.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -270,7 +290,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Spinning Slash to Lv. 2 or unlock it by observing the training soldiers in Hernand Castle. Perform consecutive Spinning Slashes.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -283,7 +304,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Unlocked during the Prologue main quest, Unknown Space. Reflect light and temporarily blind enemies.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -296,7 +318,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Spend 1 Abyss Artifact or unlock it by observing the skill in action. While enemies are blinded by Blinding Flash, rush in and deliver a rapid flurry of strikes.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -309,7 +332,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Spend 1 Abyss Artifact per level to max it out at Lv. 5. Perform a basic attack with your ranged weapon. Further investment in Marksmanship increases the damage of your ranged weapon attacks.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -322,7 +346,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Spend 1 Abyss Artifact or unlock it by observing the training archer in Lioncrest Manor. While aiming, charge your shot and increase its power.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -335,7 +360,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Spend 1 Abyss Artifact to get it or unlock it by observing the Fort Commander of Fort Warspike during The Weight of Legacy quest in Hernand. While aiming, fire 10 arrows in a wide spread.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -348,7 +374,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Spend 1 Abyss Artifact or unlock it by observing the skill in action. Dodge twice while aiming to sidestep an enemy attack and release an arrow.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -361,7 +388,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Evasive Shot to Lv. 2. Increases the speed of Evasive Shot.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -374,7 +402,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Evasive Shot to Lv. 3. Automatically fire two arrows in rapid succession during Evasive Shot.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -387,7 +416,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Evasive Shot to Lv. 3 or unlock it by observing the Fort Commander of Fort Warspike during The Weight of Legacy quest in Hernand. While aiming, fire an arrow into the ground that propels you skyward to evade enemy attacks.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -400,7 +430,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Spend 1 Abyss Artifact per level to max it out at Lv. 5. Allows you to perform grapples. Further investment in Grappling increases the damage of your grappling moves.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -413,7 +444,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Toss an enemy across the battlefield.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -426,7 +458,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Take an enemy hostage after performing a Stab.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -439,7 +472,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Grappling to Lv. 2. Slam your enemy into the ground with overwhelming force.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -452,7 +486,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Grappling to Lv. 3. While performing a Pump Kick or Dropkick, grab your enemy and hurl them away with a spinning throw.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -465,7 +500,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Grappling to Lv. 4 Get closer while airborne or latch onto a specific target to attack or escape danger.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -478,7 +514,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Grappling to Lv. 5. Allows you to perform multiple Lariat on your enemy after subjecting them to a Lariat.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -491,7 +528,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Spend 1 Abyss Artifact or unlock it by observing the Black Bear enemies you fight during Chapter 6. While sprinting, hook an enemy and slam them into the ground.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -504,7 +542,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Unlock it for free by observing Sir Catfish during the side missions, Vellua in Peril or Shadows in the Mist. You can also spend 1 Abyss Artifact to get it early. While in mid-air, slam your full weight down upon the enemy.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -517,7 +556,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Spend 1 Abyss Artifact per level to max it out at Lv. 5. Strike an enemy with bare fists. Further investment in Unarmed Combat increases the damage of your unarmed strikes.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -530,7 +570,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Use an unarmed attack after rolling to sweep your enemy's legs with a powerful low kick.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -543,7 +584,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Unarmed Combat to Lv. 2. While crouching, wrap your legs around an enemy and bring them to the ground.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -556,7 +598,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Unarmed Combat to Lv. 3 or observe the training beggar kid in the Communal Training Grounds. Perform an additional unarmed strike.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -569,7 +612,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Unarmed Combat to Lv. 4. While in the air, launch yourself at an enemy and kick them twice.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -582,7 +626,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Unarmed Combat to Lv. 5 or observe the skill in action to unlock it. Perform an unarmed attack while high in the air to drive a precise diving kick.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -595,7 +640,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Unlocked by observing Matthias use the Pump Kick move during his boss fight. Perform a powerful two-footed kick that sends your enemy flying.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -608,7 +654,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Spend 1 Abyss Artifact or unlock it by observing the skill in action. Launch your body forward and deliver a double-kick that sends your enemy flying.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -621,7 +668,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Spend 1 Abyss Artifact or unlock it by observing the skill in action. Vault over the back of an enemy.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -634,7 +682,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Spend Abyss Artifacts to upgrade it to a max of 12. Power consumed to execute skills and special actions.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -647,7 +696,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Learned during the Chapter 1 main quest, Traces. Observe the small NPC as it demonstrates Force Palm to learn it. Gather energy into your palm and release it in a single powerful strike that reduces the target's defense.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -660,7 +710,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Unlock Force Palm Lv. 1. While in mid-air, aim the energy of your Force Palm downward and launch yourself even higher.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -673,7 +724,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Unlock Force Palm Lv. 1. While charging Force Palm, convert the stored energy into power capable of healing a wounded target.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -686,7 +738,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Force Palm to Lv. 2. Allows you to perform up to two Force Palm strikes.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -699,7 +752,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Force Palm to Lv. 3. Allows you to perform up to three Force Palm strikes.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -712,7 +766,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Learned during the Chapter 2 main quest, Unexpected Gift. Enter Focus mode to slow down time. Maintaining focus restores Spirit.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -725,7 +780,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Focus to Lv. 2 or observe the skill in action to unlock it. When hit while in Focused state, you can repel everything away.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -738,7 +794,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Focus to Lv. 3. Automatically face incoming attacks while Focused and counter them.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -751,7 +808,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "While heading to Scholastone during Chapter 4, observe the shadowy figure using Focused Force Palm to clear the roadblock between Fort Perwin and Kharonso. Unleash a Force Palm that penetrates the target while in Focus mode.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -764,7 +822,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Learned during the Chapter 2 main quest, Unexpected Gift. Observe the small NPC as it demonstrates Nature's Grasp to learn it. Allows you to lift or move heavy objects.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -777,7 +836,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Level up both Marksmanship and Focus to Lv. 2. Then, spend 1 Abyss Artifact to unlock this skill. While aiming your bow, use Focus then fire up to 4 shots. Each level invested in this skill increases the maximum number of shots by two.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -790,7 +850,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Focused Shot to Lv. 2. While aiming or rolling, you can enter Focused Shot mode.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -803,7 +864,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Focused Shot to Lv. 3. During Focused Shot or Charged Shot, unleash a rapid volley of arrows.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -816,7 +878,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Level up both Unarmed Combat and Force Palm to Lv. 3. Then, spend 1 Abyss Artifact to unlock this skill. During Force Palm, follow up with a powerful strike.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -829,7 +892,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Level up both Force Palm and Axiom Force to Lv. 2. Then, spend 1 Abyss Artifact to unlock this skill. While grasping a target with the Axiom Force, transmit the energy of your Force Palm through it and strike targets from a distance.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -842,7 +906,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Solve the puzzle at the Precipice of Truth in the Abyss to unlock this skill. After using Aerial Swing or while failling, channel all your energy into a downward strike.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -855,7 +920,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Enhances swift actions with the power of nature.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -868,7 +934,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Guard right before being hit to precisely block an enemy attack.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -881,7 +948,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Keen Senses to Lv. 2. Input evade just before being hit to escape danger.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -894,7 +962,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Keen Senses to Lv. 3 or unlock it by observing the training soldiers in Hernand Castle. Attack right before being hit to interrupt an enemy attack.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -907,7 +976,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Spend 1 Abyss Artifact to unlock it or observe Kailok the Hornsplitter when he uses it to learn the skill. Input evade while being hit to roll away and evade quickly.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -920,7 +990,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Spend 1 Abyss Artifact to unlock it or observe the skill in action to learn it. Jump twice to perform an extra jump in mid-air off an enemy.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -933,7 +1004,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Level up Keen Senses to Lv. 3 and Focus to Lv. 2. Then, spend 1 Abyss Artifact to unlock this skill. Alternatively, you can observe the skill in action to learn it. While in Focus mode, form a barrier of wind that blocks projectiles.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -946,7 +1018,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Nature's Snare to Lv. 2. During Nature's Snare, lash out with the energy stored while focused.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -959,7 +1032,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Nature's Snare to Lv. 3. During Nature's Snare, briefly hold energy in place while focused.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -972,7 +1046,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Level up Keen Senses to Lv. 3 and Forward Slash to Lv. 3. Then, spend 1 Abyss Artifact to unlock this skill. Alternatively, you can observe the skill in action to learn it. Creates an illusion that replicates your attacks.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -985,7 +1060,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Unlock Nature's Echo Lv. 1. When performing a Forward Slash, automatically creates an illusion that copies the attack.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -998,7 +1074,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Nature's Echo to Lv. 2. When performing a Spinning Slash, automatically creates an illusion that copies the attack.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -1011,7 +1088,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Nature's Echo to Lv. 3. When performing a charged Stab, automatically creates an illusion that copies the attack.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -1024,7 +1102,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Spend Abyss Artifacts to upgrade it to a max of 18. Endure damage taken during combat",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -1037,7 +1116,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Unlocked during the Chapter 1 main quest, Traces. Harness the Axiom Force to perform impossible feats.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -1050,7 +1130,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Axiom Force to Lv. 2. Lock onto a target, then jump to leap a great distance using the Axiom Force.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -1063,7 +1144,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Axiom Force to Lv. 3. Lock onto a target, then leap using the Axiom Force to swing forward with powerful force.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -1076,7 +1158,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Upgrade Grappling and Axiom Force to Lv. 3. Then, spend 1 Abyss Artifact to unlock Winch. Pull an enemy in and slam them to the ground with the power of the Axiom Force.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -1089,7 +1172,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Unlock Winch Lv. 1 then spend 1 Abyss Artifact to get Ambush. While shooting Axiom Force, move instantly to the target enemy and strike.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -1102,7 +1186,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Unlocked during the Chapter 1 main quest, Traces. While airborne, input jump to glide while flying.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -1115,7 +1200,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Flight to Lv. 2. Reduces air resistance to fly faster.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -1128,7 +1214,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Can be unlocked using an Abyss Artifact after learning Flight Lv. 1. Alternatively, you can observe the Crowcaller while they use this skill during Chapter 5 to get it for free. While in Flight, instantly consume Stamina for a high-speed dash.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -1141,7 +1228,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Learn either one of the following skills: Flame Strike Lv. 1, Frost Mantle Lv. 1, Lightning Surge Lv. 1, or Storm Veil Lv. 1. Then, spend 1 Abyss Artifact to unlock this skill. Wield the elements and apply them to your skills.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -1154,7 +1242,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Imbue Element to Lv. 1. Allows you to imbue Turning Slash with an element while using it.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -1167,7 +1256,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Imbue Element to Lv. 2. Allows you to imbue your Charged Shot with an element.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -1180,7 +1270,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Imbue Element to Lv. 3. Allows you to imbue Force Palm with an element while using it.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -1193,7 +1284,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Imbue Element to Lv. 4. Allows you to imbue Meteor Kick with an element while using it.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -1206,7 +1298,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Unlock Lightning Lv. 1 by exploring Abyss regions to get this skill. Create a field of electricity.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -1219,7 +1312,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Unlock Frost Lv. 1 by exploring Abyss regions to get this skill. Create a barrier of frost around you.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -1232,7 +1326,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Unlock Wind Lv. 1 by exploring Abyss regions to get this skill. Deploy a smoke cloud and escape enemy sight.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -1245,7 +1340,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Unlock Flame Lv. 1 by exploring Abyss regions to get this skill. Perform a powerful strike while wreathed in flame.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
@@ -1258,280 +1354,302 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Unlocked during the Chapter 4 main quest, Mysterious Pot. Allows you to seal an object inside a kuku pot after holding it with the Axiom Force.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
   "ordem": 98,
   "nome": "Counter Stance",
-  "ramo": "Indefinido",
-  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado",
+  "ramo": "Azul",
+  "ramo_origem": "herdado do requisito 'Armed Combat' (Azul); inferência, não confirmada pela fonte",
   "requisito": "Armed Combat nível 2",
   "max_nivel": null,
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Armed Combat to Lv. 2. Enter a Counter Stance. If attacked while maintaining this stance, you will block the hit and launch a counterattack.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
   "ordem": 99,
   "nome": "Barrage",
-  "ramo": "Indefinido",
-  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado",
+  "ramo": "Azul",
+  "ramo_origem": "herdado do requisito 'Stab' (Azul); inferência, não confirmada pela fonte",
   "requisito": "Stab nível 2",
   "max_nivel": null,
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Stab to Lv. 2 or observe the skill in action to unlock it for free. After a successful charged Stab, follow up with a rapid succession of stabs.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
   "ordem": 100,
   "nome": "Repel",
-  "ramo": "Indefinido",
-  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado",
+  "ramo": "Azul",
+  "ramo_origem": "herdado do requisito 'Stab' (Azul); inferência, não confirmada pela fonte",
   "requisito": "Stab nível 2",
   "max_nivel": null,
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Stab to Lv. 2. Move after a successful charged Stab to deliver a heavy blow that knocks the enemy back.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
   "ordem": 101,
   "nome": "Tactical Stab",
   "ramo": "Indefinido",
-  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado",
+  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado | provável Azul: técnica física (punhos/chutes/estocadas), como as demais do ramo de stamina; não confirmado",
   "requisito": null,
   "max_nivel": null,
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Dash forward and unleash a rapid succession of stabs.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": "Azul"
  },
  {
   "personagem": "Kliff",
   "ordem": 102,
   "nome": "Tactical Stab Proficiency",
   "ramo": "Indefinido",
-  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado",
+  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado | provável Azul: técnica física (punhos/chutes/estocadas), como as demais do ramo de stamina; não confirmado",
   "requisito": "Tactical Stab nível 2",
   "max_nivel": null,
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Tactical Stab to Lv. 2. Use Tactical Stab repeatedly.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": "Azul"
  },
  {
   "personagem": "Kliff",
   "ordem": 103,
   "nome": "Uppercut Slash",
-  "ramo": "Indefinido",
-  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado",
+  "ramo": "Azul",
+  "ramo_origem": "herdado do requisito 'Armed Combat' (Azul); inferência, não confirmada pela fonte",
   "requisito": "Armed Combat nível 2",
   "max_nivel": null,
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Armed Combat to Lv. 2. Perform a powerful uppercut slash to launch enemies into the air.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
   "ordem": 104,
   "nome": "Heavy Strike",
-  "ramo": "Indefinido",
-  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado",
+  "ramo": "Azul",
+  "ramo_origem": "herdado do requisito 'Stab' (Azul); inferência, não confirmada pela fonte",
   "requisito": "Stab nível 2",
   "max_nivel": null,
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Stab to Lv. 2 or observe the skill in action to unlock it for free. After a successful charged Stab, follow up with a powerful slash.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
   "ordem": 105,
   "nome": "Stab Charge",
-  "ramo": "Indefinido",
-  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado",
+  "ramo": "Azul",
+  "ramo_origem": "herdado do requisito 'Stab' (Azul); inferência, não confirmada pela fonte",
   "requisito": "Stab nível 2",
   "max_nivel": null,
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Stab to Lv. 2. After a successful charged Stab, charge forward and push the enemy back.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
   "ordem": 106,
   "nome": "Evasive Kick",
-  "ramo": "Indefinido",
-  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado",
+  "ramo": "Azul",
+  "ramo_origem": "herdado do requisito 'Armed Combat' (Azul); inferência, não confirmada pela fonte",
   "requisito": "Armed Combat nível 2",
   "max_nivel": null,
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Armed Combat to Lv. 2. Evade an enemy attack before delivering a kick.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
   "ordem": 107,
   "nome": "Flying Punch",
   "ramo": "Indefinido",
-  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado",
+  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado | provável Azul: técnica física (punhos/chutes/estocadas), como as demais do ramo de stamina; não confirmado",
   "requisito": null,
   "max_nivel": null,
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Channel power into your fists and quickly close the distance to strike the enemy.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": "Azul"
  },
  {
   "personagem": "Kliff",
   "ordem": 108,
   "nome": "Rising Dragon",
   "ramo": "Indefinido",
-  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado",
+  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado | provável Azul: técnica física (punhos/chutes/estocadas), como as demais do ramo de stamina; não confirmado",
   "requisito": "Flying Punch nível 2",
   "max_nivel": null,
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Flying Punch to Lv. 2. After a successful charged Sucker Punch, leap into the air and blow the enemy away with a punch.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": "Azul"
  },
  {
   "personagem": "Kliff",
   "ordem": 109,
   "nome": "Repel",
   "ramo": "Indefinido",
-  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado",
+  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado | provável Azul: técnica física (punhos/chutes/estocadas), como as demais do ramo de stamina; não confirmado",
   "requisito": "Flying Punch nível 2",
   "max_nivel": null,
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Flying Punch to Lv. 2. Move after a successful charged Sucker Punch to blow the enemy away with a knee strike.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": "Azul"
  },
  {
   "personagem": "Kliff",
   "ordem": 110,
   "nome": "Iron Fists",
   "ramo": "Indefinido",
-  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado",
+  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado | provável Azul: técnica física (punhos/chutes/estocadas), como as demais do ramo de stamina; não confirmado",
   "requisito": null,
   "max_nivel": null,
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Dash forward and strike the enemy with your fists.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": "Azul"
  },
  {
   "personagem": "Kliff",
   "ordem": 111,
   "nome": "Iron Fists Proficiency",
   "ramo": "Indefinido",
-  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado",
+  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado | provável Azul: técnica física (punhos/chutes/estocadas), como as demais do ramo de stamina; não confirmado",
   "requisito": "Iron Fists nível 2",
   "max_nivel": null,
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Iron Fists to Lv. 2 or observe the skill in action to unlock it for free. Unleash a burst of energy with a finishing blow to knock back enemies.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": "Azul"
  },
  {
   "personagem": "Kliff",
   "ordem": 112,
   "nome": "Iron Fists Sure Hit",
   "ramo": "Indefinido",
-  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado",
+  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado | provável Azul: técnica física (punhos/chutes/estocadas), como as demais do ramo de stamina; não confirmado",
   "requisito": "Iron Fists nível 3",
   "max_nivel": null,
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Iron Fists to Lv. 3. Iron Fists can no longer miss.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": "Azul"
  },
  {
   "personagem": "Kliff",
   "ordem": 113,
   "nome": "Tiger's Fury",
   "ramo": "Indefinido",
-  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado",
+  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado | provável Azul: técnica física (punhos/chutes/estocadas), como as demais do ramo de stamina; não confirmado",
   "requisito": null,
   "max_nivel": null,
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Concentrate energy into your fists and strike the enemy.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": "Azul"
  },
  {
   "personagem": "Kliff",
   "ordem": 114,
   "nome": "Tiger's Fury Proficiency",
   "ramo": "Indefinido",
-  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado",
+  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado | provável Azul: técnica física (punhos/chutes/estocadas), como as demais do ramo de stamina; não confirmado",
   "requisito": "Tiger's Fury nível 2",
   "max_nivel": null,
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Tiger's Fury to Lv. 2. Quickly chain into a Tiger's Fury while using other skills.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": "Azul"
  },
  {
   "personagem": "Kliff",
   "ordem": 115,
   "nome": "Tiger's Fury Expertise",
   "ramo": "Indefinido",
-  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado",
+  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado | provável Azul: técnica física (punhos/chutes/estocadas), como as demais do ramo de stamina; não confirmado",
   "requisito": "Tiger's Fury nível 3",
   "max_nivel": null,
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Tiger's Fury to Lv. 3 or observe the skill in action to unlock it for free. Unleash a flurry of rapid punches before the final blow.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": "Azul"
  },
  {
   "personagem": "Kliff",
   "ordem": 116,
   "nome": "Tiger's Fury Rend Armor",
   "ramo": "Indefinido",
-  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado",
+  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado | provável Azul: técnica física (punhos/chutes/estocadas), como as demais do ramo de stamina; não confirmado",
   "requisito": "Tiger's Fury nível 3",
   "max_nivel": null,
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Tiger's Fury to Lv. 3. Tiger's Fury ignores Super Armor and sends enemies flying.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": "Azul"
  },
  {
   "personagem": "Kliff",
   "ordem": 117,
   "nome": "Roundhouse Kick",
   "ramo": "Indefinido",
-  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado",
+  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado | provável Azul: técnica física (punhos/chutes/estocadas), como as demais do ramo de stamina; não confirmado",
   "requisito": null,
   "max_nivel": null,
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Strike surrounding enemies with a spinning kick.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": "Azul"
  },
  {
   "personagem": "Kliff",
   "ordem": 118,
   "nome": "Roundhouse Kick Proficiency",
   "ramo": "Indefinido",
-  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado",
+  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado | provável Azul: técnica física (punhos/chutes/estocadas), como as demais do ramo de stamina; não confirmado",
   "requisito": "Roundhouse Kick nível 2",
   "max_nivel": null,
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Roundhouse Kick to Lv. 2 or observe the skill in action to unlock it for free. Use Roundhouse repeatedly.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": "Azul"
  },
  {
   "personagem": "Kliff",
@@ -1544,20 +1662,22 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Meet certain conditions to unlock. While falling at full speed to unleash a powerful ground slam fueled by your momentum and concentrated energy.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Kliff",
   "ordem": 120,
   "nome": "Echoing Iron Fists",
-  "ramo": "Indefinido",
-  "ramo_origem": "aparece após o fim do ramo vermelho na lista; ramo não confirmado",
+  "ramo": "Verde",
+  "ramo_origem": "herdado do requisito 'Nature's Echo' (Verde); inferência, não confirmada pela fonte",
   "requisito": "Nature's Echo nível 1",
   "max_nivel": null,
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Nature's Echo to Lv. 1. When performing Tiger's Fury, automatically creates an illusion that copies the attack.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1570,7 +1690,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Spend Abyss Artifacts to upgrade it to a max of 12. Power consumed to execute skills and special actions.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1583,7 +1704,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. While aiming your firearm, Focus then fire up to 4 shots. Each level invested in this skill increases the maximum number of shots by two.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1596,7 +1718,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Focused Shot to Lv. 2. While aiming or rolling, enter Focused Shot mode.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1609,7 +1732,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Focused Shot to Lv. 3. During Focused Shot or Charge Shot, unleash a rapid volley of bullets with Focused Shot.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1622,7 +1746,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise both Unarmed Combat and Keen Senses to Lv. 3 while also learning Tornado Kick Lv. 1. Once all 3 are unlocked, spend 1 Abyss Artifact to unlock this skill. Concentrate energy in your feet and deliver powerful consecutive kicks.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1635,7 +1760,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Time flows more slowly around you while in Focus mode.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1648,7 +1774,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Allows you to lift or move heavy objects.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1661,7 +1788,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise both Focus and Shield Toss to Lv. 3. Then, spend 1 Abyss Artifact to unlock this skill. While in Focus mode, have a sentinel assault a targeted location.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1674,7 +1802,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Perform an extra jump in mid-air or off an enemy.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1687,7 +1816,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Input evade after being hit to roll away and evade quickly.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1700,7 +1830,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Enhances swift actions with the power of nature.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1713,7 +1844,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Guard right before being hit to precisely block an enemy attack.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1726,7 +1858,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Input evade just before being hit to escape danger.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1739,7 +1872,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Keen Senses to Lv. 3. Attack right before being hit to interrupt an enemy attack.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1752,7 +1886,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise both Focus and Shield Toss to Lv. 2. Then, spend 1 Abyss Artifact to unlock this skill. While in Focus mode, deploy a sentinel that temporarily assists you in combat.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1765,7 +1900,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Spend Abyss Artifacts to upgrade it to a max of 18. Endure damage taken during combat",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1778,7 +1914,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Use a glider to fly while airborne.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1791,7 +1928,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Flight to Lv. 2. Reduce air resistance to fly faster.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1804,7 +1942,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Meet certain conditions to learn. In mid-air, deploy an Abyss Fan powered by Scholastone technology. Use the resulting updraft to leap higher or extend your flight time.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1817,7 +1956,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Unlock Flame Lv. 1 by exploring Abyss regions to get this skill. Lunge forward with a flame-charged punch.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1830,7 +1970,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Unlock Frost Lv. 1 by exploring Abyss regions to get this skill. Create a barrier of frost around you.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1843,7 +1984,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Learn either one of the following skills: Flame Rush Lv. 1, Frost Mantle Lv. 1, Lightning Strike Lv. 1, or Storm Pillar Lv. 1. Then, spend 1 Abyss Artifact to unlock this skill. Wield the elements and apply them to your skills.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1856,7 +1998,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Unlocked Imbue Element Lv. 1. Imbue Smiting Strike with an element while using it.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1869,7 +2012,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Imbue Element to Lv. 2. Imbue your Charged Shot with an element.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1882,7 +2026,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Imbue Element to Lv. 3. Imbue Shield Toss with an element while using it.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1895,7 +2040,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Imbue Element to Lv. 4. Imbue Meteor Kick with an element while using it.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1908,7 +2054,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Unlock Wind Lv. 1 by exploring Abyss regions to get this skill. Pull nearby enemies into a raging whirlwind then hit them with explosive force.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1921,7 +2068,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Unlock Lightning Lv. 1 by exploring Abyss regions to get this skill. Release an electric burst from the tip of your sword and shock nearby enemies.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1934,7 +2082,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Spend Abyss Artifacts to upgrade it to a max of 14. Energy consumed when performing actions such as dodging or moving.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1947,7 +2096,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Spin around and slam an enemy down with a spear of light.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1960,7 +2110,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. While using another skill, quickly chain into Smiting Strike.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1973,7 +2124,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Smiting Strike to Lv. 2. Perform two additional strikes after Smiting Strike.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1986,7 +2138,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Smiting Strike to Lv. 3. Smiting Strike ignores Super Armor.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -1999,7 +2152,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Dodge an attack and strike quickly.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2012,7 +2166,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Sword Flurry to Lv. 2 or observe the skill in action to learn it. Dodge enemy attacks and rapidly slash multiple times in a row.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2025,7 +2180,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Move forward and cut down enemies in your path.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2038,7 +2194,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Piercing Light to Lv. 2. After a successful charged Piercing Light, follow up with a rising slash.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2051,7 +2208,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Piercing Light to Lv. 2 or observe the skill in action to learn it. Move after a successful charged Piercing Light to sprint with the enemy stuck on the end of your blade.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2064,7 +2222,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Piercing Light to Lv. 3. Piercing Light attacks ignore Super Armor.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2077,7 +2236,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Perform a basic attack with your melee weapon. Further investigation in Armed Combat increases the damage of your melee weapon attacks.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2090,7 +2250,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Rapidly switch between your primary and secondary weapons to perform an attack.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2103,7 +2264,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Strike while dodging backward.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2116,7 +2278,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Armed Combat to Lv. 3. While guarding, charge forward and smash an enemy with your shield.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2129,7 +2292,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Call down a spear of light to damage enemies.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2142,7 +2306,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Smiting Bolt to Lv. 2. Repeatedly call down spears of light to damage enemies.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2155,7 +2320,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Smiting Bolt to Lv. 3. Smiting Bolt can no longer miss.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2168,7 +2334,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Reflect light and temporarily blind enemies.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2181,7 +2348,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Spend 1 Abyss Artifact to unlock it or observe the skill in action to learn it. While running, wrap your legs around an enemy and throw them.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2194,7 +2362,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Allows you to perform a grapple. Further investment in Grappling increases the damage of your grappling moves.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2207,7 +2376,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Toss an enemy across the battlefield.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2220,7 +2390,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. During Piercing Light, take an enemy hostage.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2233,7 +2404,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Grappling to Lv. 2. Slam your enemy into the ground with overwhelming force.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2246,7 +2418,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Grappling to Lv. 3. While performing a Scissor Kick or Tornado Kick, grab an enemy, spin them, and slam them down.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2259,7 +2432,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Grappling to Lv. 4. Get closer while airborne or latch onto a specific target to attack or escape danger.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2272,7 +2446,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Grappling to Lv. 5. Perform an Uppercut to slam an airborne enemy into the ground.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2285,7 +2460,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Throw a shield that strikes enemies and can bounce up to 3 times before returning.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2298,7 +2474,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Shield Toss to Lv. 2. Your shield now bounces off enemies up to 5 times.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2311,7 +2488,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Shield Toss to Lv. 3. Your shield now bounces off enemies up to 7 times.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2324,7 +2502,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Perform a basic attack with your ranged weapon. Further investment in Marksmanship increases the damage of your ranged weapon attacks.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2337,7 +2516,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. While aiming, charge your shot and fire a powerful bullet.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2350,7 +2530,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Spend 1 Abyss Artifact to unlock it. While aiming, sidestep an enemy attack and fire a shot.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2363,7 +2544,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Evasive Shot to Lv. 2. Increases the speed of Evasive Shot.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2376,7 +2558,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Evasive Shot to Lv. 3. Automatically fire two shots in rapid succession during Evasive Shot.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2389,7 +2572,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Spend 1 Abyss Artifact to unlock it or observe the trainee in the Communal Training Grounds. Perform a spinning kick that sends an enemy flying.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2402,7 +2586,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Vault over the back of an enemy.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2415,7 +2600,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Observe this skill in action to learn it. Reloads firearms more quickly.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2428,7 +2614,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Perform a powerful cross-legged strike.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2441,7 +2628,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Strike an enemy with bare fists. Further investment in Unarmed Combat increases the damage of your unarmed strikes.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2454,7 +2642,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. After rolling, sweep your enemy's legs with a powerful low kick.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2467,7 +2656,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Unarmed Combat to Lv. 2. While crouching, wrap your legs around an enemy and bring them to the ground.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2480,7 +2670,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Unarmed Combat to Lv. 3. Perform an additional unarmed strike.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2493,7 +2684,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Unarmed Combat to Lv. 4. While in the air, launch yourself at an enemy and kick them away.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2506,7 +2698,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Unarmed Combat to Lv. 5. Perform an unarmed attack while high in the air to drive a precise diving kick.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2519,33 +2712,36 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Enter a Counter Stance. If attacked while maintaining this stance, you will block the hit and launch a counterattack.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
   "ordem": 75,
   "nome": "Tempest",
-  "ramo": "Indefinido",
-  "ramo_origem": "aparece após o fim aparente do ramo azul; ramo não confirmado",
+  "ramo": "Azul",
+  "ramo_origem": "herdado do requisito 'Piercing Light' (Azul); inferência, não confirmada pela fonte",
   "requisito": "Piercing Light nível 2",
   "max_nivel": null,
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Piercing Light to Lv. 2. After a successful charged Piercing Light, summon a pillar of light that strikes nearby enemies.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
   "ordem": 76,
   "nome": "Heavy Strike",
-  "ramo": "Indefinido",
-  "ramo_origem": "aparece após o fim aparente do ramo azul; ramo não confirmado",
+  "ramo": "Azul",
+  "ramo_origem": "herdado do requisito 'Piercing Light' (Azul); inferência, não confirmada pela fonte",
   "requisito": "Piercing Light nível 2",
   "max_nivel": null,
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Piercing Light to Lv. 2 or observe the skill in action to learn it. Move after a successful charged Piercing Light to follow up with a downward strike.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2558,7 +2754,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Channel holy energy into your greatsword for a massive uppercut that triggers a ground explosion.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2571,7 +2768,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Holy Explosion to Lv. 2 or observe the skill in action to learn it. After Holy Explosion, plunge your greatsword into the ground to trigger a follow-up explosion.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2584,7 +2782,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Imbue your greatsword with celestial light and strike your enemies.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2597,7 +2796,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Celestial Strike to Lv. 2. Follow up Celestial Strike with a finishing attack.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2610,7 +2810,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Celestial Strike to Lv. 3. Celestial Strike can no longer miss.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2623,7 +2824,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Rapidly spin a spear imbued with celestial energy to drive enemies back.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2636,33 +2838,36 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Celestial Vitality to Lv. 2 or observe the skill in action to learn it. Celestial Vitality can be used repeatedly.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
   "ordem": 84,
   "nome": "Barrage",
-  "ramo": "Indefinido",
-  "ramo_origem": "aparece após o fim aparente do ramo azul; ramo não confirmado",
+  "ramo": "Azul",
+  "ramo_origem": "herdado do requisito 'Piercing Light' (Azul); inferência, não confirmada pela fonte",
   "requisito": "Piercing Light nível 2",
   "max_nivel": null,
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Piercing Light to Lv. 2. After a successful charged Piercing Light, follow up with a double stab.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
   "ordem": 85,
   "nome": "Repel",
-  "ramo": "Indefinido",
-  "ramo_origem": "aparece após o fim aparente do ramo azul; ramo não confirmado",
+  "ramo": "Azul",
+  "ramo_origem": "herdado do requisito 'Piercing Light' (Azul); inferência, não confirmada pela fonte",
   "requisito": "Piercing Light nível 2",
   "max_nivel": null,
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Piercing Light to Lv. 2 or observe the skill in action to learn it. Move after a successful charged Piercing Light to deliver a heavy blow that knocks the enemy back.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2675,7 +2880,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Channel the power of light into your spear and deliver a sharp, piercing slash.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2688,7 +2894,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Moonlight Slash to Lv. 2. Follow up with a finishing attack.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2701,7 +2908,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Moonlight Slash to Lv. 3. Moonlight Slash can no longer miss.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2714,7 +2922,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Shroud your hands in sacred energy and dance through enemies with fluid slashes.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Damiane",
@@ -2727,7 +2936,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Divine Power to Lv. 2 or observe the skill in action to learn it. Divine Power can be used repeatedly.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -2740,7 +2950,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Spend Abyss Artifacts to upgrade it to a max of 12. Power consumed to execute skills and special actions.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -2753,7 +2964,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Enhances swift actions with the power of nature.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -2766,7 +2978,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Guard right before being hit to precisely block an enemy attack.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -2779,7 +2992,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Keen Senses to Lv. 2. Input evade just before being hit to escape danger.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -2792,7 +3006,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Keen Senses to Lv. 3. Attack right before being hit to interrupt an enemy attack.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -2805,7 +3020,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Input evade after being hit to roll away and evade quickly.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -2818,7 +3034,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Perform an extra jump in mid-air or off an enemy.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -2831,7 +3048,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Just before being hit, grapple an enemy and interrupt their attack.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -2844,7 +3062,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Allows you to lift or move heavy objects.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -2857,7 +3076,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Time flows more slowly around you while in Focus mode.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -2870,7 +3090,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Focus and Marksmanship to Lv. 3. Then, spend 1 Abyss Artifact to unlock this skill. Alternatively, you can observe this skill in action to learn it for free. While in Focus, jump to a targeted location and land with explosive Force.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -2883,7 +3104,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Spend 1 Abyss Artifact to unlock it. While in mid-air, fire a powerful shell and use the recoil to evade an attack.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -2896,7 +3118,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. While in Focus mode, unleash your inner rage and enter a Super Armor state.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -2909,7 +3132,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Fire a spread shot to hit nearby enemies.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -2922,7 +3146,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Unarmed Combat to Lv. 3 then spend 1 Abyss Artifact to unlock the skill. During Scatter Shot, channel your power and deliver an explosive punch.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -2935,7 +3160,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. While aiming your blaster, enter Focus then shoot. Each level invested in this skill increases the maximum number of shots. Concentrate for a brief period to fire multiple shots at several targets.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -2948,7 +3174,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Focused Shot to Lv. 2. While aiming or rolling, enter Focused Shot mode.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -2961,7 +3188,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Focused Shot to Lv. 3. During Focused Shot or Charged Shot, unleash a rapid volley of shells with Focused Shot.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -2974,7 +3202,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Launch your body forward and deliver a double-kick that sends your enemy flying.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -2987,7 +3216,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Perform a powerful two-footed kick that sends your enemy flying.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3000,7 +3230,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. While in mid-air, slam your full weight down upon the enemy.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3013,7 +3244,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. While sprinting, hook an enemy and slam them into the ground.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3026,7 +3258,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Allows you to perform a grapple. Further investment in Grappling increases the damage of your grappling moves.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3039,7 +3272,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Toss an enemy across the battlefield.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3052,7 +3286,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. During Slash, take an enemy hostage.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3065,7 +3300,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Slam your enemy into the ground with overwhelming force.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3078,7 +3314,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Grappling to Lv. 3. While performing a Pump Kick or Dropkick, grab your enemy and hurl them away with a spinning throw.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3091,7 +3328,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Grappling to Lv. 4. Get closer while airborne or latch onto a specific target to attack or escape danger.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3104,7 +3342,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Grappling to Lv. 5 to unlock it or observe the skill in action to learn it for free. Allows you to perform multiple Lariat on your enemy after subjecting them to a Lariat.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3117,7 +3356,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Strike an enemy with bare fists. Further investment in Unarmed Combat increases the damage of your unarmed strikes.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3130,7 +3370,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. After rolling, deliver a low kick that sends the enemy flying.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3143,7 +3384,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Unarmed Combat to Lv. 2. While crouching, wrap your legs around an enemy and bring them to the ground.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3156,7 +3398,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Unarmed Combat to Lv. 3. Perform an additional unarmed strike.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3169,7 +3412,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Unarmed Combat to Lv. 5. Perform an unarmed attack while high in the air to drive a precise diving kick.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3182,7 +3426,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Vault over the back of an enemy.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3195,7 +3440,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Perform a basic attack with your ranged weapon. Further investment in Marksmanship increases the damage of your ranged weapon attacks.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3208,7 +3454,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. While aiming, sidestep an enemy attack and fire your blaster.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3221,7 +3468,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Evasive Shot to Lv. 2. Increases the speed of Evasive Shot.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3234,7 +3482,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Evasive Shot to Lv. 3. Automatically fire two shots in rapid succession during Evasive Shot.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3247,7 +3496,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. While aiming, charge your shot and fire a powerful bullet.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3260,7 +3510,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Perform a basic attack with your melee weapon. Further investigation in Armed Combat increases the damage of your melee weapon attacks.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3273,7 +3524,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Leap high and slam down hard, attacking surrounding enemies.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3286,7 +3538,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Armed Combat to Lv. 3 or observe the skill in action to learn it for free. While guarding, charge forward and smash an enemy with your shield.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3299,7 +3552,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Armed Combat to Lv. 4. Allows you to wield two-handed weapons with a single hand. Equipping a greathammer as your secondary weapon will increase the damage of Rampage and Raging Lightning.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3312,7 +3566,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Rapidly switch between your primary and secondary weapons to perform an attack.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3325,7 +3580,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Perform a fast forward swing that drives your enemies into the ground.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3338,7 +3594,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. After a successful charged Slash, perform a follow-up attack.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3351,7 +3608,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Slash to Lv. 2. Move forward after a successful charged Slash to follow up with a spinning grab throw.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3364,7 +3622,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Slash to Lv. 3. Slash ignores the enemy's Super Armor and strikes them down.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3377,7 +3636,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Move forward and cut down enemies in your path.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3390,7 +3650,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Rampage to Lv. 2 or observe this skill in action to learn it for free. Perform a downward strike and then a finishing attack.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3403,7 +3664,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Rampage to Lv. 3. Rampage can no longer miss.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3416,7 +3678,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Reflect light and temporarily blind enemies.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3429,7 +3692,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Rapidly spin your body to slash all enemies",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3442,7 +3706,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Raging Lightning to Lv. 2. Increase movement distance during Raging Lightning.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3455,7 +3720,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. Perform a spinning sweep and follow up with a downward strike.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3468,7 +3734,8 @@
   "desbloqueada_por_padrao": true,
   "descricao": "Unlocked by default. While using another skill, quickly chain into Quaking Fury.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3481,7 +3748,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Quaking Fury to Lv. 2. Stomp the ground, disable enemies with an earthquake, and chain into Quaking Fury.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3494,7 +3762,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Quaking Fury to Lv. 3. Quaking Fury ignores Super Armor.",
   "fonte": "Game8",
-  "confianca": "baixa"
+  "confianca": "baixa",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3507,7 +3776,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Spend Abyss Artifacts to upgrade it to a max of 18. Endure damage taken during combat",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3520,7 +3790,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Learn either one of the following skills: Flame Quake Lv. 1, Frost Mantle Lv. 1, Lightning Pulse Lv. 1, or Storm Howl Lv. 1. Then, spend 1 Abyss Artifact to unlock this skill. Wield elements and apply them to your skills.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3533,7 +3804,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Imbue Element to Lv. Imbue Quaking Fury with an element while using it.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3546,7 +3818,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Imbue Element to Lv. 2. Imbue your Charged Shot with an element.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3559,7 +3832,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Imbue Element to Lv. Imbue Scatter Shot with an element while using it.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3572,7 +3846,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Imbue Element to Lv. 4. Imbue Meteor Kick with an element while using it.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3585,7 +3860,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Unlock Flame Lv. 1 by exploring Abyss regions to get this skill. Strike the ground with fire-imbued fists.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3598,7 +3874,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Unlock Frost Lv. 1 by exploring Abyss regions to get this skill. Create a barrier of frost around you.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3611,7 +3888,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Unlock Wind Lv. 1 by exploring Abyss regions to get this skill. Let out a roar that drives enemies back.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3624,7 +3902,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Unlock Lightning Lv. 1 by exploring Abyss regions to get this skill. Gather lightning in both hands and electrocute nearby enemies.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3637,7 +3916,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Meet certain conditions to unlock. Take off from the ground or ascend vertically while airborne.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3650,7 +3930,8 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Unlocked during Chapter 8 by completing the faction quest, Fire Breathing Pack. Use a rocket pack to fly while airborne.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  },
  {
   "personagem": "Oongka",
@@ -3663,6 +3944,7 @@
   "desbloqueada_por_padrao": false,
   "descricao": "Raise Flight to Lv. 2. Reduce air resistance to fly faster during Flight.",
   "fonte": "Game8",
-  "confianca": "media"
+  "confianca": "media",
+  "ramo_provavel": null
  }
 ]

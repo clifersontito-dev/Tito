@@ -1911,5 +1911,208 @@
   "local_texto": "You can summon the Mountain God Boar by cutting down at least 15 to 20 trees around the Pailune region. The Mountain God Boar will immediately spawn and attack upon cutting the last tree. It will also be accompanied by a group of significantly smaller Mountain God Boars . The Mountain God Boar cannot be summoned outside of Pailune. Additionally, it will not respawn after being defeated, even if you cut down trees again. How to Log Trees",
   "notas_fraqueza": [],
   "confianca": "media"
+ },
+ {
+  "chefe": "Stonewalker Antiquum",
+  "guia_game8": null,
+  "estrategias": [
+   {
+    "titulo": "Puxar o olho/núcleo brilhante com Axiom Force",
+    "texto": "Dano normal rende pouco. Trave o olho/núcleo brilhante e use Axiom Force para arrancá-lo: isso atordoa o chefe e abre uma janela curta para ataques pesados e combos.",
+    "fonte": "Gfinityesports"
+   },
+   {
+    "titulo": "Fase 1: esquivar dos lasers e esperar a abertura",
+    "texto": "Na 1ª barra de vida ele luta à distância com lasers; role para fora dos feixes, espere o olho ficar exposto e puxe. Atirar no olho com arco também funciona.",
+    "fonte": "Gfinityesports"
+   },
+   {
+    "titulo": "Fase 2: caótica",
+    "texto": "Após a 1ª barra o núcleo sobe e a arena fica perigosa (lasers de mecanismos e projéteis). O objetivo é o mesmo, mas puxe manualmente; evite o centro e use as bordas ou perto do chefe para fugir das salvas de mísseis.",
+    "fonte": "Gfinityesports"
+   }
+  ],
+  "golpes": [],
+  "habilidades_desbloqueadas": [],
+  "drops": [],
+  "local_texto": null,
+  "notas_fraqueza": [
+   {
+    "texto": "Fraqueza: olho/núcleo brilhante, que se arranca com Axiom Force.",
+    "fonte": "Gfinityesports",
+    "confianca": "media"
+   },
+   {
+    "texto": "Alternativas citadas: tiros de arco no olho, Nature's Snare/Retribution, efeitos de corvos e skills de projétil.",
+    "fonte": "Gfinityesports",
+    "confianca": "baixa"
+   }
+  ],
+  "confianca": "media",
+  "nota_extra": "Local no Gfinity: 'Pillar of Light atop the Mountain', ligada à série Gate of Truth em Demeniss (Game8: Gate of Truth, missão 'Guardian of the Ancient Ruins'). Recompensas citadas: Power Core aleatório e Earthsplitter (arma de duas mãos de personagem específico)."
+ },
+ {
+  "chefe": "Kutum",
+  "guia_game8": null,
+  "estrategias": [
+   {
+    "titulo": "Extrair o olho brilhante",
+    "texto": "Kutum é coberto de rocha e quase imune a golpes normais; mire o olho brilhante acima da cabeça e extraia-o para atordoar e liberar uma longa janela de dano.",
+    "fonte": "Gfinityesports"
+   },
+   {
+    "titulo": "Esquivar do ataque subterrâneo",
+    "texto": "Ele escava e avança sob o solo; quando a terra se mexer em sua direção, esquive logo, pois ele irrompe debaixo de você. Depois use ataques pesados e, com pouca stamina, combos rápidos até acabar o atordoamento.",
+    "fonte": "Gfinityesports"
+   }
+  ],
+  "golpes": [],
+  "habilidades_desbloqueadas": [],
+  "drops": [],
+  "local_texto": null,
+  "notas_fraqueza": [
+   {
+    "texto": "Fraqueza: olho brilhante acima da cabeça; mirar o corpo é ineficaz.",
+    "fonte": "Gfinityesports",
+    "confianca": "media"
+   }
+  ],
+  "confianca": "media",
+  "nota_extra": "Gfinity cita a missão de facção 'Beneath the Dig Site' no Kingshield Dig Site; Game8 lista 'Trembles From Below' no mesmo local. Nomes de missão divergem."
+ },
+ {
+  "chefe": "Queen Bismuth Oreback Crab",
+  "guia_game8": null,
+  "estrategias": [
+   {
+    "titulo": "Atordoar na barriga com arco",
+    "texto": "Equipe o arco, use tiro focado e acerte a barriga macia quando ela levantar o corpo, até o chefe cair atordoado.",
+    "fonte": "Nerdschalk"
+   },
+   {
+    "titulo": "Escalar e quebrar os minérios",
+    "texto": "Com o chefe caído, suba na carapaça (segure o comando de agarrar para não ser jogado), quebre os depósitos de minério com ataques pesados ou Force Palm e finalize o ponto fraco exposto com o ataque perfurante. Repita o ciclo.",
+    "fonte": "Nerdschalk"
+   }
+  ],
+  "golpes": [],
+  "habilidades_desbloqueadas": [],
+  "drops": [],
+  "local_texto": null,
+  "notas_fraqueza": [
+   {
+    "texto": "Fraqueza: barriga macia (para atordoar) e pontos fracos nos minérios da carapaça; atacar a carapaça blindada é ineficaz.",
+    "fonte": "Nerdschalk",
+    "confianca": "media"
+   }
+  ],
+  "confianca": "media",
+  "nota_extra": "Conflito de local/missão: Nerdschalk diz Radiant Crystal, entre Crimson Desert e Pailune; Game8 diz Well of Enlightenment (Demeniss, 'The Oreback Crab in the Desert'); GameRant disse Valley of Grief. Um resultado de busca citou 'Defesa 700' e HP não cair abaixo de 5% por dano convencional; não confirmado em página lida."
+ },
+ {
+  "chefe": "Balthazar the Wyvernflame",
+  "guia_game8": null,
+  "estrategias": [
+   {
+    "titulo": "Esquivar de tudo que brilha em vermelho",
+    "texto": "Chefe à distância com canhão de mão, granadas, fogo e salto; role sempre que ele brilhar em vermelho. A luta percorre 3 arenas: Wyvern's Cradle → Fort Windridge → pátio do forte.",
+    "fonte": "allthings.how"
+   },
+   {
+    "titulo": "Quebrar a guarda",
+    "texto": "Quebrar a guarda dele (partículas verdes e ícone de escudo quebrado) o atordoa; use a janela para dano máximo. Focus e Nature's Snare (devolve o projétil) ajudam contra o canhão e o salto.",
+    "fonte": "allthings.how"
+   }
+  ],
+  "golpes": [],
+  "habilidades_desbloqueadas": [],
+  "drops": [],
+  "local_texto": null,
+  "notas_fraqueza": [
+   {
+    "texto": "Guarda quebrável; ataques sinalizados por brilho vermelho.",
+    "fonte": "allthings.how",
+    "confianca": "media"
+   }
+  ],
+  "confianca": "media",
+  "nota_extra": "Wyverns patrulham o céu do forte e só atrasam; ignore-os e lute com os soldados no chão. Drops: Wyvern Blaster (usável por Oongka) e Abyss Artifact; HP 4.321 conforme allthings.how.",
+  "hp": 4321,
+  "hp_fonte": "allthings.how (um resultado de busca atribui os mesmos 4.321 de HP, ATK 307 e DEF 0 a uma base de dados do VULKK, bloqueada)"
+ },
+ {
+  "chefe": "Half Moon Reaper",
+  "guia_game8": null,
+  "estrategias": [],
+  "golpes": [],
+  "habilidades_desbloqueadas": [],
+  "drops": [],
+  "local_texto": null,
+  "notas_fraqueza": [
+   {
+    "texto": "Giro de foice é o golpe mais perigoso: role ao começar o giro em vez de aparar; combos rápidos de foice e ondas de energia em crescente.",
+    "fonte": "resumo de busca (thegameswiki/VULKK, páginas bloqueadas)",
+    "confianca": "baixa"
+   }
+  ],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Full Moon Reaper",
+  "guia_game8": null,
+  "estrategias": [],
+  "golpes": [],
+  "habilidades_desbloqueadas": [],
+  "drops": [],
+  "local_texto": null,
+  "notas_fraqueza": [
+   {
+    "texto": "Desvie para o lado, não para trás (golpes de lâmina em anel têm arco largo); habilidades de stagger como Force Palm abrem janelas de dano.",
+    "fonte": "resumo de busca (thegameswiki/VULKK, páginas bloqueadas)",
+    "confianca": "baixa"
+   }
+  ],
+  "confianca": "media"
+ },
+ {
+  "chefe": "New Moon Reaper",
+  "guia_game8": null,
+  "estrategias": [],
+  "golpes": [],
+  "habilidades_desbloqueadas": [],
+  "drops": [],
+  "local_texto": null,
+  "notas_fraqueza": [
+   {
+    "texto": "Dificuldade vem dos inimigos extras no pátio; barra de stagger curta; observá-la ensina Nature's Echo.",
+    "fonte": "resumo de busca (thegameswiki/VULKK, páginas bloqueadas)",
+    "confianca": "baixa"
+   }
+  ],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Corrupted Caliburn",
+  "guia_game8": null,
+  "estrategias": [],
+  "golpes": [],
+  "habilidades_desbloqueadas": [],
+  "drops": [],
+  "local_texto": null,
+  "notas_fraqueza": [],
+  "confianca": "media",
+  "nota_extra": "Chefe de história no Abismo (início em The Void), recompensa Twisted Verdict, segundo base de dados citada em busca; sem tática encontrada."
+ },
+ {
+  "chefe": "Gabriel Caliburn",
+  "guia_game8": null,
+  "estrategias": [],
+  "golpes": [],
+  "habilidades_desbloqueadas": [],
+  "drops": [],
+  "local_texto": null,
+  "notas_fraqueza": [],
+  "confianca": "media",
+  "nota_extra": "Citado em busca como chefe de mundo com bandidos em lobos e recompensa Tommasoan Bow; Game8 o coloca em Demeniss Castle (missão Demeniss Bound). Sem tática encontrada."
  }
 ]
