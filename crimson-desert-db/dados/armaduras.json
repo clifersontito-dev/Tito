@@ -1,30 +1,446 @@
 {
- "nota": "Sem bônus de conjunto, exceto disfarces (Urso, Lobo, Bandido). Stats escalam com refinamento e variam entre sites.",
+ "nota": "Sem bônus de conjunto, exceto disfarces (Urso, Lobo, Bandido). Stats escalam com refinamento e variam entre sites. Lista de 48 conjuntos do Game8 (Kliff/Oongka e Damiane usam conjuntos próprios); stats por peça ainda não coletados.",
  "conjuntos": [
   {
-   "nome": "Ashad Plate",
-   "detalhe": "Luvas ATK 11-35/DEF 2-19, 2 sockets; botas ATK 10-34/DEF 4-21. Capa DEF 1 ou 12 conforme a fonte.",
-   "confianca": "baixa"
+   "nome": "Valortread Plate Set",
+   "personagens": [
+    "Kliff",
+    "Oongka"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": "Citado em guia; Radiant Plate Boots DEF 7/ATK 19 (conjunto Scorchflame)."
   },
   {
-   "nome": "Valortread",
-   "detalhe": "Citado em guia; Radiant Plate Boots DEF 7/ATK 19 (conjunto Scorchflame).",
-   "confianca": "baixa"
+   "nome": "Elegant Carmine Set",
+   "personagens": [
+    "Damiane"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
   },
   {
-   "nome": "Frostcursed",
-   "detalhe": "Capa DEF 3, Ice Res 3.",
-   "confianca": "baixa"
+   "nome": "Autumn Banquet Set",
+   "personagens": [
+    "Damiane"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
   },
   {
-   "nome": "Crimson Chaser",
-   "detalhe": "Elmo DEF 21, imunidade a Daze, Vigor I.",
-   "confianca": "baixa"
+   "nome": "Wanderer of Faith Set",
+   "personagens": [
+    "Damiane"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
   },
   {
-   "nome": "Void Plate Armor (DLC)",
-   "detalhe": "Armadura, elmo, capa, luvas e botas; 5 baús escondidos na região de tempestade de areia.",
-   "confianca": "baixa"
+   "nome": "Executioner of Darkness Set",
+   "personagens": [
+    "Damiane"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Official Knight's Set",
+   "personagens": [
+    "Damiane"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Ashen Wolf's Leather Set",
+   "personagens": [
+    "Kliff",
+    "Oongka"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Ashad Plate Set",
+   "personagens": [
+    "Kliff",
+    "Oongka"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": "Luvas ATK 11-35/DEF 2-19, 2 sockets; botas ATK 10-34/DEF 4-21. Capa DEF 1 ou 12 conforme a fonte."
+  },
+  {
+   "nome": "Ator's Will Set",
+   "personagens": [
+    "Kliff"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Canta Plate Armor Set",
+   "personagens": [
+    "Kliff"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Charter's Light Diving Set",
+   "personagens": [
+    "Damiane"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Demenissian Council Set",
+   "personagens": [
+    "Damiane"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Sea Reaver Set",
+   "personagens": [
+    "Kliff"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Void Set",
+   "personagens": [
+    "Kliff",
+    "Oongka"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": "Armadura, elmo, capa, luvas e botas; 5 baús escondidos na região de tempestade de areia."
+  },
+  {
+   "nome": "Sunken Azuretide Plate Set",
+   "personagens": [
+    "Damiane"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Forsaken Oath Plate Set",
+   "personagens": [
+    "Kliff",
+    "Oongka"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Architect's Set",
+   "personagens": [
+    "Kliff",
+    "Oongka"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Cook's Set",
+   "personagens": [
+    "Kliff",
+    "Oongka"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Fisherman's Set",
+   "personagens": [
+    "Kliff",
+    "Oongka"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Naval Officer's Set",
+   "personagens": [
+    "Kliff"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Stormlord Set",
+   "personagens": [
+    "Damiane"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Fallen Kingdom Set",
+   "personagens": [
+    "Kliff"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Scholastone Set",
+   "personagens": [
+    "Kliff"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "St. Halssius Priest Set",
+   "personagens": [
+    "Kliff"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Kairos Plate Armor Set",
+   "personagens": [
+    "Kliff"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Grotevant Plate Armor Set",
+   "personagens": [
+    "Kliff"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Dark Ring Leader's Armor Set",
+   "personagens": [
+    "Kliff"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Demenissian Armor Set",
+   "personagens": [
+    "Damiane"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Frostcursed Armor Set",
+   "personagens": [
+    "Kliff"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": "Capa DEF 3, Ice Res 3."
+  },
+  {
+   "nome": "Scorchflame Set",
+   "personagens": [
+    "Kliff"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Dark Marksman Set",
+   "personagens": [
+    "Kliff"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Cursed Soul Armor Set",
+   "personagens": [
+    "Kliff"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Grey Wolf Armor Set",
+   "personagens": [
+    "Kliff"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Icewing Plate Set",
+   "personagens": [
+    "Kliff"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Bolton Plate Armor Set",
+   "personagens": [
+    "Kliff"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Goldlight Plate Set",
+   "personagens": [
+    "Damiane"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Hernand Ceremonial Guard Set",
+   "personagens": [
+    "Kliff"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Unyielding Warrior Set",
+   "personagens": [
+    "Kliff"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Blackwing Set",
+   "personagens": [
+    "Kliff"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Jackals' Leather Set",
+   "personagens": [
+    "Kliff"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Ynitium Armor Set",
+   "personagens": [
+    "Kliff"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Solas Plate Armor Set",
+   "personagens": [
+    "Kliff",
+    "Oongka"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Skyblazer Set",
+   "personagens": [
+    "Kliff"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Scarlet Blades Set",
+   "personagens": [
+    "Kliff"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Shadows Armor Set",
+   "personagens": [
+    "Kliff"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Duskfang Armor Set",
+   "personagens": [
+    "Kliff"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Frozen Heart Plate Set",
+   "personagens": [
+    "Kliff"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
+  },
+  {
+   "nome": "Carta Plate Armor Set",
+   "personagens": [
+    "Kliff"
+   ],
+   "fonte": "Game8",
+   "confianca": "media",
+   "detalhe": null
   }
  ],
  "total_conjuntos": "8 completos e 120 peças em baús (mapmaster.io); outras fontes divergem."

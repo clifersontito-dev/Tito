@@ -12,11 +12,17 @@ CREATE TABLE locais(regiao_id,nome);
 CREATE TABLE personagens(nome PRIMARY KEY,papel,faccao,descricao,confianca);
 CREATE TABLE faccoes(nome PRIMARY KEY,tipo,nota);
 CREATE TABLE chefes(nome PRIMARY KEY,regiao,local,missao,tipo,recompensa,confianca,fonte,nota);
-CREATE TABLE armas(nome PRIMARY KEY,categoria,ataque INT,defesa INT,confianca,nota);
+CREATE TABLE armas(nome PRIMARY KEY,categoria,ataque INT,defesa INT,vel_ataque INT,vel_movimento INT,taxa_critica INT,raridade,unica INT,tipo_geral,como_obter,nota,fonte,confianca);
+CREATE TABLE armas_abyss_gear(arma,gear);
+CREATE TABLE acessorios(nome PRIMARY KEY,tipo,defesa INT,ataque INT,extra,fonte,confianca);
+CREATE TABLE abyss_gear(nome PRIMARY KEY,efeito,encaixa_em,fonte,confianca);
+CREATE TABLE consumiveis(nome PRIMARY KEY,categoria,efeitos,preco_venda,fonte,confianca);
+CREATE TABLE ferramentas(nome PRIMARY KEY,uso,fonte,confianca);
+CREATE TABLE coletaveis(nome PRIMARY KEY,tipo,como_obter,fonte,confianca);
 CREATE TABLE habilidades(nome PRIMARY KEY,ramo,nota,variantes);
 CREATE TABLE sistemas(sistema PRIMARY KEY,detalhe);
 CREATE TABLE capitulos(ordem INT PRIMARY KEY,capitulo,titulo,nota,confianca);
-CREATE TABLE conjuntos_armadura(nome PRIMARY KEY,detalhe,confianca);
+CREATE TABLE conjuntos_armadura(nome PRIMARY KEY,personagens,detalhe,confianca);
 CREATE TABLE montarias(nome PRIMARY KEY,tipo,obtencao,confianca);
 CREATE TABLE missoes(ordem INT PRIMARY KEY,capitulo,nome,nota,fonte,confianca);
 CREATE TABLE subquests(missao_ordem INT,nome);
@@ -30,11 +36,18 @@ for r in L("regioes"):
 for p in L("personagens"): db.execute("INSERT INTO personagens VALUES(?,?,?,?,?)",(p["nome"],p["papel"],p["faccao"],p["descricao"],p["confianca"]))
 for f in L("faccoes"): db.execute("INSERT INTO faccoes VALUES(?,?,?)",(f["nome"],f["tipo"],f["nota"]))
 for c in L("chefes"): db.execute("INSERT INTO chefes VALUES(?,?,?,?,?,?,?,?,?)",(c["nome"],c["regiao"],c["local"],c.get("missao"),c["tipo"],c["recompensa"],c["confianca"],c.get("fonte"),c.get("nota")))
-for a in L("armas")["exemplos"]: db.execute("INSERT INTO armas VALUES(?,?,?,?,?,?)",(a["nome"],a["categoria"],a.get("ataque"),a.get("defesa"),a["confianca"],a.get("nota")))
+for a in L("armas")["armas"]:
+    db.execute("INSERT INTO armas VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?)",(a["nome"],a["categoria"],a.get("ataque"),a.get("defesa"),a.get("vel_ataque"),a.get("vel_movimento"),a.get("taxa_critica"),a.get("raridade"),int(bool(a.get("unica"))),a.get("tipo_geral"),a.get("como_obter"),a.get("nota"),a.get("fonte"),a.get("confianca")))
+    db.executemany("INSERT INTO armas_abyss_gear VALUES(?,?)",[(a["nome"],g) for g in a.get("abyss_gear",[])])
 for h in L("habilidades")["habilidades"]: db.execute("INSERT INTO habilidades VALUES(?,?,?,?)",(h["nome"],h["ramo"],h["nota"],", ".join(h.get("variantes",[]))))
 for s in L("sistemas"): db.execute("INSERT INTO sistemas VALUES(?,?)",(s["sistema"],s["detalhe"]))
 for c in L("capitulos"): db.execute("INSERT INTO capitulos VALUES(?,?,?,?,?)",(c["ordem"],c["capitulo"],c["titulo"],c["nota"],c["confianca"]))
-for a in L("armaduras")["conjuntos"]: db.execute("INSERT INTO conjuntos_armadura VALUES(?,?,?)",(a["nome"],a["detalhe"],a["confianca"]))
+for a in L("armaduras")["conjuntos"]: db.execute("INSERT INTO conjuntos_armadura VALUES(?,?,?,?)",(a["nome"],", ".join(a.get("personagens",[])),a.get("detalhe"),a["confianca"]))
+for a in L("acessorios"): db.execute("INSERT INTO acessorios VALUES(?,?,?,?,?,?,?)",(a["nome"],a["tipo"],a["defesa"],a["ataque"],a["extra"],a["fonte"],a["confianca"]))
+for a in L("abyss_gear"): db.execute("INSERT INTO abyss_gear VALUES(?,?,?,?,?)",(a["nome"],a["efeito"],", ".join(a["encaixa_em"]),a["fonte"],a["confianca"]))
+for a in L("consumiveis"): db.execute("INSERT INTO consumiveis VALUES(?,?,?,?,?,?)",(a["nome"],a["categoria"],"; ".join(a["efeitos"]),a["preco_venda"],a["fonte"],a["confianca"]))
+for a in L("ferramentas"): db.execute("INSERT INTO ferramentas VALUES(?,?,?,?)",(a["nome"],a["uso"],a["fonte"],a["confianca"]))
+for a in L("coletaveis"): db.execute("INSERT INTO coletaveis VALUES(?,?,?,?,?)",(a["nome"],a["tipo"],a["como_obter"],a["fonte"],a["confianca"]))
 for m in L("montarias")["lista"]: db.execute("INSERT INTO montarias VALUES(?,?,?,?)",(m["nome"],m["tipo"],m["obtencao"],m["confianca"]))
 for m in L("missoes"):
     db.execute("INSERT INTO missoes VALUES(?,?,?,?,?,?)",(m["ordem"],m["capitulo"],m["nome"],m["nota"],m["fonte"],m["confianca"]))
@@ -43,5 +56,5 @@ for m in L("missoes_faccao"): db.execute("INSERT INTO missoes_faccao VALUES(?,?,
 for m in L("missoes_pcgamesn"): db.execute("INSERT INTO missoes_pcgamesn VALUES(?,?,?,?,?)",(m["capitulo"],m["nome"],m["cruzamento_game8"],m["fonte"],m["confianca"]))
 for f in L("fontes"): db.execute("INSERT INTO fontes VALUES(?,?,?)",(f["id"],f["nome"],f["url"]))
 db.commit()
-for t in ["regioes","locais","personagens","faccoes","chefes","armas","habilidades","sistemas","capitulos","conjuntos_armadura","montarias","missoes","subquests","missoes_faccao","missoes_pcgamesn","fontes"]:
+for t in ["regioes","locais","personagens","faccoes","chefes","armas","habilidades","sistemas","capitulos","armas_abyss_gear","acessorios","abyss_gear","consumiveis","ferramentas","coletaveis","conjuntos_armadura","montarias","missoes","subquests","missoes_faccao","missoes_pcgamesn","fontes"]:
     print(t, db.execute(f"SELECT count(*) FROM {t}").fetchone()[0])

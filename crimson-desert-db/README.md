@@ -8,11 +8,13 @@ Banco de conhecimento sobre **Crimson Desert** (Pearl Abyss, lançado em 19/03/2
 - Cada registro tem `confianca` (alta/media/baixa) porque as fontes são majoritariamente wikis de fãs e **divergem entre si**.
 
 ## Cobertura atual (v0.2)
-Jogo, regiões, personagens, facções, chefes (92: 91 do Game8 + 1 de outra fonte), capítulos da história 46 missões principais com subquests e 186 missões de facção (33 facções), armas (exemplos), conjuntos de armadura (5), habilidades (parcial), montarias (14 de 25-29), sistemas, fontes.
+Jogo, regiões, personagens, facções, chefes (92: 91 do Game8 + 1 de outra fonte), capítulos da história 46 missões principais com subquests e 186 missões de facção (33 facções), 280 armas com stats (ATK/DEF, velocidades, crítico, raridade, Abyss Gear, 152 encaixes), 48 conjuntos de armadura (só nomes e personagem), 74 acessórios, 67 Abyss Gear, 59 consumíveis, 20 ferramentas, 155 coletáveis, habilidades (parcial), montarias (14 de 25-29), sistemas, fontes.
 
 ## Lacunas conhecidas (próximos passos)
 - **Chefes**: tabela do Game8 tem 91 linhas (27 de campanha, 64 opcionais), embora o texto da página diga 87; GameRant diz 75 e thegameswiki 76. Algumas linhas podem ser variantes (ex.: Lava Myurdin). Falta cruzar com Beebom/GameRant, e preencher HP, fraquezas e estratégia. Várias linhas têm recompensa `None`/`?`.
-- **Armas/armaduras**: stats conflitam entre sites; só exemplos. Falta armadura, itens, receitas, comidas.
+- **Armas**: stats do Game8 são ATK/DEF base (sem refinamento). 'Axe of the Apocalypse' tem ATK 99999 (item de final de jogo/placeholder). 67 armas marcadas como únicas; 'como obter' só nelas. Páginas de armas 'Special' e Kuku trazem custo de receita em `nota`.
+- **Armaduras**: 48 conjuntos, mas sem stats por peça nem como obter (páginas por conjunto não coletadas). Acessórios têm só DEF/ATK e extras em texto livre.
+- **Itens**: elixires só 2 (a página do Game8 está incompleta; há outros como Freya's Elixir nos chefes). Falta receitas, Crafting Manuals, tinturas, itens-chave, Ship Parts, Constelações e Pets.
 - **Habilidades**: só ramo Verde parcialmente; faltam Azul e Vermelho e os custos.
 - **Montarias**: total 25 vs 29 (e 9/58 em fontes antigas); faltam várias e as de wyvern/dragão têm origem conflitante.
 - **Cruzamento de missões**: VULKK (~849 side quests) e thegameswiki **bloqueiam acesso automatizado** (Cloudflare/Vercel); não foram usados. PCGamesN cobre só Prólogo–Cap. 5: 75 nomes em lista corrida (tabela `missoes_pcgamesn`), dos quais 13 batem com missões principais e 12 com subquests do Game8; 50 são nomes novos (provavelmente subquests/secundárias, sem classificação confiável). A segmentação dos nomes foi feita à mão e 'Kilnden workshop' pode ser local, não missão. Game8 tem 'Uninvited Guest' e 'Black and White' (Cap. 5) que o PCGamesN não lista. Para ampliar, pedir ao Tito exportar as páginas do VULKK manualmente.
@@ -23,4 +25,4 @@ Jogo, regiões, personagens, facções, chefes (92: 91 do Game8 + 1 de outra fon
 - Nada foi verificado dentro do jogo. Dados de DLC e roadmap vêm de fontes secundárias.
 
 ## Conflitos entre fontes
-Nexus do Abismo (11 vs 12 em Hernand; soma 46 vs total 47), local da Queen Bismuth Oreback Crab, ataque da Absolute Justice Greatsword (20/17/45), nº de montarias, nº de chefes (75/76/87/91), origem de wyvern/dragão/ATAG, defesa da capa Ashad Plate (1 vs 12), onde obter a vara de pesca.
+Nexus do Abismo (11 vs 12 em Hernand; soma 46 vs total 47), local da Queen Bismuth Oreback Crab, ataque da Absolute Justice Greatsword (20/17/45; Game8 resolve: 45), nº de montarias, nº de chefes (75/76/87/91), origem de wyvern/dragão/ATAG, defesa da capa Ashad Plate (1 vs 12), onde obter a vara de pesca.

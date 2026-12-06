@@ -1,0 +1,668 @@
+[
+ {
+  "nome": "Ancient Earring",
+  "tipo": "Earring",
+  "defesa": 2,
+  "ataque": 0,
+  "extra": "Move SPD : Lv. 1",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Ancient's Necklace",
+  "tipo": "Necklace",
+  "defesa": 0,
+  "ataque": 3,
+  "extra": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Ashad Plate Cloak",
+  "tipo": "Cloak",
+  "defesa": 12,
+  "ataque": 0,
+  "extra": "Fire RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Ashen Wolf's Leather Cloak",
+  "tipo": "Cloak",
+  "defesa": 12,
+  "ataque": 0,
+  "extra": "Light RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Autumn Banquet Cloth Cloak",
+  "tipo": "Cloak",
+  "defesa": 12,
+  "ataque": 0,
+  "extra": "Ice RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Bear Hide Cloak",
+  "tipo": "Cloak",
+  "defesa": 3,
+  "ataque": 0,
+  "extra": "Ice RES : Lv. 5",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Belkandor Plate Cloak",
+  "tipo": "Cloak",
+  "defesa": 2,
+  "ataque": 0,
+  "extra": "Fire RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Black Bears' Cloth Cloak",
+  "tipo": "Cloak",
+  "defesa": 5,
+  "ataque": 0,
+  "extra": "Ice RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Black Lion Earring",
+  "tipo": "Earring",
+  "defesa": 6,
+  "ataque": 0,
+  "extra": "Move SPD : Lv. 4",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Bolton Plate Cloak",
+  "tipo": "Cloak",
+  "defesa": 2,
+  "ataque": 0,
+  "extra": "Fire RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Canta Plate Cloak",
+  "tipo": "Cloak",
+  "defesa": 0,
+  "ataque": 0,
+  "extra": "Fire RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Dark Marksman's Plate Cloak",
+  "tipo": "Cloak",
+  "defesa": 4,
+  "ataque": 0,
+  "extra": "Fire RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Dark Ringleader's Cloth Cloak",
+  "tipo": "Cloak",
+  "defesa": 1,
+  "ataque": 0,
+  "extra": "Ice RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Demenissian Council Cloak",
+  "tipo": "Cloak",
+  "defesa": 15,
+  "ataque": 0,
+  "extra": "Light RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Demenissian Uniform Leather Cloak",
+  "tipo": "Cloak",
+  "defesa": 3,
+  "ataque": 0,
+  "extra": "Light RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Desert Marauder's Cloak",
+  "tipo": "Cloak",
+  "defesa": 5,
+  "ataque": 0,
+  "extra": "Ice RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Disguise Cloak",
+  "tipo": "Cloak",
+  "defesa": 3,
+  "ataque": 0,
+  "extra": "Ice RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Duskfang Leather Cloak",
+  "tipo": "Cloak",
+  "defesa": 1,
+  "ataque": 0,
+  "extra": "Light RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Elegant Black Amber Earring",
+  "tipo": "Earring",
+  "defesa": 8,
+  "ataque": 0,
+  "extra": "CRIT : Lv. 1",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Elegant Carmine Leather Cloak",
+  "tipo": "Cloak",
+  "defesa": 12,
+  "ataque": 0,
+  "extra": "Light RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Engraved Gold Earring",
+  "tipo": "Earring",
+  "defesa": 3,
+  "ataque": 0,
+  "extra": "Move SPD : Lv. 2",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Executioner of Darkness Plate Cloak",
+  "tipo": "Cloak",
+  "defesa": 12,
+  "ataque": 0,
+  "extra": "Fire RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Faded Earring",
+  "tipo": "Earring",
+  "defesa": 3,
+  "ataque": 0,
+  "extra": "Move SPD : Lv. 1",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Fisherman’s Cloth Cloak",
+  "tipo": "Cloak",
+  "defesa": 18,
+  "ataque": 0,
+  "extra": "Move SPD : Lv. 1 Ice RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Flower Petal Earring",
+  "tipo": "Earring",
+  "defesa": 5,
+  "ataque": 0,
+  "extra": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Frostcursed Plate Cloak",
+  "tipo": "Cloak",
+  "defesa": 3,
+  "ataque": 0,
+  "extra": "Fire RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Golden Greed Plate Cloak",
+  "tipo": "Cloak",
+  "defesa": 4,
+  "ataque": 0,
+  "extra": "Fire RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Goldlight Plate Cloak",
+  "tipo": "Cloak",
+  "defesa": 4,
+  "ataque": 0,
+  "extra": "Fire RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Green Coral Reef Earring",
+  "tipo": "Earring",
+  "defesa": 1,
+  "ataque": 0,
+  "extra": "Move SPD : Lv. 1",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Grey Wolf Leather Cloak",
+  "tipo": "Cloak",
+  "defesa": 4,
+  "ataque": 0,
+  "extra": "Light RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Greymane's Earring",
+  "tipo": "Earring",
+  "defesa": 10,
+  "ataque": 0,
+  "extra": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Grotevant Cloak",
+  "tipo": "Cloak",
+  "defesa": 0,
+  "ataque": 0,
+  "extra": "Fire RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hernandian Banquet Cloak",
+  "tipo": "Cloak",
+  "defesa": 2,
+  "ataque": 0,
+  "extra": "Ice RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hernandian Honor Guard Cloak",
+  "tipo": "Cloak",
+  "defesa": 3,
+  "ataque": 0,
+  "extra": "Ice RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hernandian Noble's Cloak",
+  "tipo": "Cloak",
+  "defesa": 3,
+  "ataque": 0,
+  "extra": "Ice RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hernandian Signet",
+  "tipo": "Ring",
+  "defesa": 0,
+  "ataque": 2,
+  "extra": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hungering Fang Leather Cloak",
+  "tipo": "Cloak",
+  "defesa": 3,
+  "ataque": 0,
+  "extra": "Light RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Icewing Plate Cloak",
+  "tipo": "Cloak",
+  "defesa": 12,
+  "ataque": 0,
+  "extra": "Fire RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Jackal Cloth Cloak",
+  "tipo": "Cloak",
+  "defesa": 3,
+  "ataque": 0,
+  "extra": "Ice RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Jester Leather Cloak",
+  "tipo": "Cloak",
+  "defesa": 1,
+  "ataque": 0,
+  "extra": "Light RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Kairos Cloak",
+  "tipo": "Cloak",
+  "defesa": 0,
+  "ataque": 0,
+  "extra": "Fire RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Karanda's Necklace",
+  "tipo": "Necklace",
+  "defesa": 0,
+  "ataque": 2,
+  "extra": "CRIT : Lv. 1",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Leather Cloak of the Fallen Kingdom",
+  "tipo": "Cloak",
+  "defesa": 1,
+  "ataque": 0,
+  "extra": "Light RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Light of the Battlefield Cloth Cloak",
+  "tipo": "Cloak",
+  "defesa": 4,
+  "ataque": 0,
+  "extra": "Ice RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Mark of Darkness",
+  "tipo": "Ring",
+  "defesa": 0,
+  "ataque": 2,
+  "extra": "ATK SPD : Lv. 2",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Marksman's Plate Cloak",
+  "tipo": "Cloak",
+  "defesa": 3,
+  "ataque": 0,
+  "extra": "Fire RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Necklace of Lightning",
+  "tipo": "Necklace",
+  "defesa": 0,
+  "ataque": 5,
+  "extra": "CRIT : Lv. 4",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Oath of Darkness",
+  "tipo": "Earring",
+  "defesa": 2,
+  "ataque": 0,
+  "extra": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Official Knight's Cloth Cloak",
+  "tipo": "Cloak",
+  "defesa": 18,
+  "ataque": 0,
+  "extra": "Ice RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Ogre's Ring",
+  "tipo": "Necklace",
+  "defesa": 0,
+  "ataque": 5,
+  "extra": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Pailunese Signet",
+  "tipo": "Ring",
+  "defesa": 0,
+  "ataque": 2,
+  "extra": "CRIT : Lv. 1",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Plate Cloak of Cursed Soul",
+  "tipo": "Cloak",
+  "defesa": 2,
+  "ataque": 0,
+  "extra": "Fire RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Plate Cloak of the Shadows",
+  "tipo": "Cloak",
+  "defesa": 3,
+  "ataque": 0,
+  "extra": "Fire RES : Lv. 7",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Plate Cloak of Void",
+  "tipo": "Cloak",
+  "defesa": 10,
+  "ataque": 0,
+  "extra": "Move SPD : Lv. 1 Fire RES : Lv. 5",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Reindeer Cloak",
+  "tipo": "Cloak",
+  "defesa": 18,
+  "ataque": 0,
+  "extra": "Move SPD : Lv. 1 Ice RES : Lv. 5",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Saint's Necklace",
+  "tipo": "Necklace",
+  "defesa": 5,
+  "ataque": 0,
+  "extra": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Scholastone Cloak",
+  "tipo": "Cloak",
+  "defesa": 5,
+  "ataque": 0,
+  "extra": "Ice RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Scorchflame Plate Cloak",
+  "tipo": "Cloak",
+  "defesa": 2,
+  "ataque": 0,
+  "extra": "Fire RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Skyblazer Cloth Cloak",
+  "tipo": "Cloak",
+  "defesa": 12,
+  "ataque": 0,
+  "extra": "Move SPD : Lv. 1 Ice RES : Lv. 3 Fire RES : Lv. 5",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Solas Plate Cloak",
+  "tipo": "Cloak",
+  "defesa": 18,
+  "ataque": 0,
+  "extra": "Fire RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "St. Halssius Priest's Cloak",
+  "tipo": "Cloak",
+  "defesa": 3,
+  "ataque": 0,
+  "extra": "Ice RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Surreal Necklace",
+  "tipo": "Necklace",
+  "defesa": 0,
+  "ataque": 5,
+  "extra": "CRIT : Lv. 4",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Tarnished Necklace",
+  "tipo": "Necklace",
+  "defesa": 0,
+  "ataque": 1,
+  "extra": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Tarnished Ring",
+  "tipo": "Ring",
+  "defesa": 0,
+  "ataque": 2,
+  "extra": "ATK SPD : Lv. 1",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Valortread Plate Cloak",
+  "tipo": "Cloak",
+  "defesa": 12,
+  "ataque": 0,
+  "extra": "Fire RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Wanderer of Faith Leather Cloak",
+  "tipo": "Cloak",
+  "defesa": 12,
+  "ataque": 0,
+  "extra": "Light RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "White Horn's Earring",
+  "tipo": "Earring",
+  "defesa": 2,
+  "ataque": 0,
+  "extra": "Move SPD : Lv. 1",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "White Lion Necklace",
+  "tipo": "Necklace",
+  "defesa": 0,
+  "ataque": 4,
+  "extra": "CRIT : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Witch's Earring",
+  "tipo": "Earring",
+  "defesa": 3,
+  "ataque": 0,
+  "extra": "Move SPD : Lv. 1",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Witch's Ring",
+  "tipo": "Ring",
+  "defesa": 0,
+  "ataque": 3,
+  "extra": "ATK SPD : Lv. 4",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Wolf Tracker Cloth Cloak",
+  "tipo": "Cloak",
+  "defesa": 2,
+  "ataque": 0,
+  "extra": "Ice RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Worn Ring",
+  "tipo": "Ring",
+  "defesa": 0,
+  "ataque": 0,
+  "extra": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Ynitium Leather Cloak",
+  "tipo": "Cloak",
+  "defesa": 0,
+  "ataque": 0,
+  "extra": "Light RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Yrkabel Cloth Cloak",
+  "tipo": "Cloak",
+  "defesa": 2,
+  "ataque": 0,
+  "extra": "Ice RES : Lv. 3",
+  "fonte": "Game8",
+  "confianca": "media"
+ }
+]
