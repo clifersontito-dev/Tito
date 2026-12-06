@@ -1,11 +1,46 @@
 [
- {"sistema":"Stamina","detalhe":"Guias recomendam investir primeiros pontos em stamina; comidas aumentam teto/recuperação."},
- {"sistema":"Cura","detalhe":"Sem poções de vida: cura por comida cozida."},
- {"sistema":"Forja e Têmpera","detalhe":"Ferreiro forja/refina; Têmpera liberada via missão 'Turnali's Request'."},
- {"sistema":"Abyss Gears","detalhe":"Slots com modificadores de atributos."},
- {"sistema":"Acampamento / Mercenários","detalhe":"Mercenários trazem dinheiro, madeira, minério e ingredientes; podem ser enviados a locais ocupados."},
- {"sistema":"Pets","detalhe":"Ganhe confiança de animais; carne grelhada (cães), peixe (gatos), aveia (cavalos); coletam loot."},
- {"sistema":"Pesca","detalhe":"Minigame de timing; vara via 'Anbella's Request' ou comprada (fontes conflitam)."},
- {"sistema":"Outros","detalhe":"Jogo, tingimento de roupas e comércio mencionados sem detalhes."},
- {"sistema":"Dificuldade","detalhe":"Patch 1.04 adicionou modos de dificuldade e abas de inventário."}
+ {
+  "sistema": "Stamina",
+  "detalhe": "Guias recomendam investir primeiros pontos em stamina; comidas aumentam teto/recuperação."
+ },
+ {
+  "sistema": "Cura",
+  "detalhe": "Sem poções de vida: cura por comida cozida."
+ },
+ {
+  "sistema": "Forja e Têmpera",
+  "detalhe": "Ferreiro forja/refina; Têmpera liberada via missão 'Turnali's Request'."
+ },
+ {
+  "sistema": "Abyss Gears",
+  "detalhe": "Slots com modificadores de atributos."
+ },
+ {
+  "sistema": "Acampamento / Mercenários",
+  "detalhe": "Mercenários trazem dinheiro, madeira, minério e ingredientes; podem ser enviados a locais ocupados."
+ },
+ {
+  "sistema": "Pets",
+  "detalhe": "Ganhe confiança de animais; carne grelhada (cães), peixe (gatos), aveia (cavalos); coletam loot."
+ },
+ {
+  "sistema": "Pesca",
+  "detalhe": "Minigame de timing; vara via 'Anbella's Request' ou comprada (fontes conflitam)."
+ },
+ {
+  "sistema": "Outros",
+  "detalhe": "Jogo, tingimento de roupas e comércio mencionados sem detalhes."
+ },
+ {
+  "sistema": "Dificuldade",
+  "detalhe": "Patch 1.04 adicionou modos de dificuldade e abas de inventário."
+ },
+ {
+  "sistema": "Pets (mecânica)",
+  "detalhe": "Companheiros que coletam itens próximos, incluindo loot de inimigos derrotados. Pet Armor (comprada em alfaiates) é só cosmética. 20 pets no Game8 (9 cães, 7 gatos, 3 aves, 1 wyvern)."
+ },
+ {
+  "sistema": "Constelações",
+  "detalhe": "13 constelações para examinar com o Constellation Helm (obtido no Scholastone Institute, missão Troll Studying Steles, da série de facção 'What the Stars Left Behind'). Equipar o elmo no menu de função e usar Stargaze (controle: LB+RB; PC: B). Examinar as 13 dá a conquista Navigator of the Stars e conta para Expert Explorer."
+ }
 ]
