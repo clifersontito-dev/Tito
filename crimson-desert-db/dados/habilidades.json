@@ -5,118 +5,37 @@
    "cor": "Azul",
    "atributo": "Stamina",
    "descricao": "Combate físico: desarmado, chutes, agarrões, arco, técnicas armadas (Forward Slash, Turning Slash, Stab, Sword Flurry, Shield Bash, Blinding Flash). ~37 skills (Fextralife).",
-   "confianca": "media"
+   "confianca": "media",
+   "skills_game8": {
+    "Kliff": 48,
+    "Damiane": 45,
+    "Oongka": 41
+   }
   },
   {
    "cor": "Verde",
    "atributo": "Spirit",
    "descricao": "~29 skills (Fextralife). Tamanho do ramo: 12 ou 14 níveis conforme fonte.",
-   "confianca": "media"
+   "confianca": "media",
+   "skills_game8": {
+    "Kliff": 30,
+    "Damiane": 15,
+    "Oongka": 18
+   }
   },
   {
    "cor": "Vermelho",
    "atributo": "Health",
    "descricao": "Vida até nível 18, skills elementais Axiom Force (Flame Strike, Frost Mantle, Lightning Surge, Storm Veil) e travessia (planar, rolamento aéreo).",
-   "confianca": "media"
+   "confianca": "media",
+   "skills_game8": {
+    "Kliff": 19,
+    "Damiane": 13,
+    "Oongka": 13
+   }
   }
  ],
  "convergencia": "Falling Palm (os três ramos convergem no centro)",
- "habilidades": [
-  {
-   "nome": "Force Palm",
-   "ramo": "Verde",
-   "nota": "Base do ramo Spirit; aprendida de holograma na missão 'Abyss Without Balance'.",
-   "variantes": [
-    "Aerial Force Palm",
-    "Healing Force Palm",
-    "Additional Strikes I/II",
-    "Focused Force Palm",
-    "Force Palm Pulse",
-    "Force Current",
-    "Diving Force Palm"
-   ]
-  },
-  {
-   "nome": "Nature's Echo",
-   "ramo": "Verde",
-   "nota": "Clones fantasma replicam ataques."
-  },
-  {
-   "nome": "Nature's Snare",
-   "ramo": "Verde",
-   "nota": "Barreira contra projéteis."
-  },
-  {
-   "nome": "Nature's Grasp",
-   "ramo": "Verde",
-   "nota": "Levanta e move objetos pesados."
-  },
-  {
-   "nome": "Blinding Flash Finisher",
-   "ramo": "Verde",
-   "nota": ""
-  },
-  {
-   "nome": "Falling Palm",
-   "ramo": "Centro",
-   "nota": ""
-  },
-  {
-   "nome": "Forward Slash",
-   "ramo": "Azul",
-   "nota": ""
-  },
-  {
-   "nome": "Turning Slash",
-   "ramo": "Azul",
-   "nota": ""
-  },
-  {
-   "nome": "Stab",
-   "ramo": "Azul",
-   "nota": ""
-  },
-  {
-   "nome": "Sword Flurry",
-   "ramo": "Azul",
-   "nota": ""
-  },
-  {
-   "nome": "Shield Bash",
-   "ramo": "Azul",
-   "nota": ""
-  },
-  {
-   "nome": "Flame Strike",
-   "ramo": "Vermelho",
-   "nota": "Axiom Force"
-  },
-  {
-   "nome": "Frost Mantle",
-   "ramo": "Vermelho",
-   "nota": "Axiom Force"
-  },
-  {
-   "nome": "Lightning Surge",
-   "ramo": "Vermelho",
-   "nota": "Axiom Force"
-  },
-  {
-   "nome": "Storm Veil",
-   "ramo": "Vermelho",
-   "nota": "Axiom Force"
-  },
-  {
-   "nome": "Gliding",
-   "ramo": "Vermelho",
-   "nota": "Travessia"
-  },
-  {
-   "nome": "Aerial Roll",
-   "ramo": "Vermelho",
-   "nota": "Travessia"
-  }
- ],
  "mecanica": "Sistema 'Watch & Learn': vários chefes ensinam habilidades.",
- "aviso": "Lista incompleta: Fextralife (Kliff_Skills) tem a tabela completa."
+ "nota_lista": "Lista completa por personagem em habilidades_completas.json (Game8, 282 skills: Kliff 120, Damiane 90, Oongka 72). A lista manual anterior foi substituída."
 }

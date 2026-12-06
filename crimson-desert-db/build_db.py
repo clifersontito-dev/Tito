@@ -19,7 +19,7 @@ CREATE TABLE abyss_gear(nome PRIMARY KEY,efeito,encaixa_em,fonte,confianca);
 CREATE TABLE consumiveis(nome PRIMARY KEY,categoria,efeitos,preco_venda,fonte,confianca);
 CREATE TABLE ferramentas(nome PRIMARY KEY,uso,fonte,confianca);
 CREATE TABLE coletaveis(nome PRIMARY KEY,tipo,como_obter,fonte,confianca);
-CREATE TABLE habilidades(nome PRIMARY KEY,ramo,nota,variantes);
+CREATE TABLE habilidades(personagem,ordem INT,nome,ramo,ramo_origem,requisito,max_nivel INT,padrao INT,descricao,fonte,confianca,PRIMARY KEY(personagem,ordem));
 CREATE TABLE sistemas(sistema PRIMARY KEY,detalhe);
 CREATE TABLE capitulos(ordem INT PRIMARY KEY,capitulo,titulo,nota,confianca);
 CREATE TABLE conjuntos_armadura(nome PRIMARY KEY,personagens,detalhe,confianca);
@@ -46,7 +46,7 @@ for c in L("chefes"): db.execute("INSERT INTO chefes VALUES(?,?,?,?,?,?,?,?,?)",
 for a in L("armas")["armas"]:
     db.execute("INSERT INTO armas VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?)",(a["nome"],a["categoria"],a.get("ataque"),a.get("defesa"),a.get("vel_ataque"),a.get("vel_movimento"),a.get("taxa_critica"),a.get("raridade"),int(bool(a.get("unica"))),a.get("tipo_geral"),a.get("como_obter"),a.get("nota"),a.get("fonte"),a.get("confianca")))
     db.executemany("INSERT INTO armas_abyss_gear VALUES(?,?)",[(a["nome"],g) for g in a.get("abyss_gear",[])])
-for h in L("habilidades")["habilidades"]: db.execute("INSERT INTO habilidades VALUES(?,?,?,?)",(h["nome"],h["ramo"],h["nota"],", ".join(h.get("variantes",[]))))
+for h in L("habilidades_completas"): db.execute("INSERT INTO habilidades VALUES(?,?,?,?,?,?,?,?,?,?,?)",(h["personagem"],h["ordem"],h["nome"],h["ramo"],h["ramo_origem"],h["requisito"],h["max_nivel"],int(h["desbloqueada_por_padrao"]),h["descricao"],h["fonte"],h["confianca"]))
 for s in L("sistemas"): db.execute("INSERT INTO sistemas VALUES(?,?)",(s["sistema"],s["detalhe"]))
 for c in L("capitulos"): db.execute("INSERT INTO capitulos VALUES(?,?,?,?,?)",(c["ordem"],c["capitulo"],c["titulo"],c["nota"],c["confianca"]))
 for a in L("armaduras")["conjuntos"]: db.execute("INSERT INTO conjuntos_armadura VALUES(?,?,?,?)",(a["nome"],", ".join(a.get("personagens",[])),a.get("detalhe"),a["confianca"]))
