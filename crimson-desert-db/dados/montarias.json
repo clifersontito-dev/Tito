@@ -1,0 +1,5 @@
+{
+ "tipos":["Cavalos","Ursos","Raptors","Wyverns","Dragões","Mechs"],
+ "exemplos":[{"nome":"Forest Stalker","tipo":"Raptor","nota":"Ataque de bote prende inimigos pequenos."}],
+ "nota":"Contagens conflitam: 9 vs 58 montarias. Montarias voadoras (wyvern/dragão) funcionam em todas as regiões. Combate montado com lança, arco e corpo a corpo."
+}

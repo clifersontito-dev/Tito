@@ -1,0 +1,11 @@
+[
+ {"sistema":"Stamina","detalhe":"Guias recomendam investir primeiros pontos em stamina; comidas aumentam teto/recuperação."},
+ {"sistema":"Cura","detalhe":"Sem poções de vida: cura por comida cozida."},
+ {"sistema":"Forja e Têmpera","detalhe":"Ferreiro forja/refina; Têmpera liberada via missão 'Turnali's Request'."},
+ {"sistema":"Abyss Gears","detalhe":"Slots com modificadores de atributos."},
+ {"sistema":"Acampamento / Mercenários","detalhe":"Mercenários trazem dinheiro, madeira, minério e ingredientes; podem ser enviados a locais ocupados."},
+ {"sistema":"Pets","detalhe":"Ganhe confiança de animais; carne grelhada (cães), peixe (gatos), aveia (cavalos); coletam loot."},
+ {"sistema":"Pesca","detalhe":"Minigame de timing; vara via 'Anbella's Request' ou comprada (fontes conflitam)."},
+ {"sistema":"Outros","detalhe":"Jogo, tingimento de roupas e comércio mencionados sem detalhes."},
+ {"sistema":"Dificuldade","detalhe":"Patch 1.04 adicionou modos de dificuldade e abas de inventário."}
+]

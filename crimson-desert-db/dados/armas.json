@@ -1,0 +1,17 @@
+{
+ "categorias": ["Espada","Escudo","Adaga","Rapieira","Lança","Montante (greatsword)","Machados","Martelo","Arco","Pistola","Rifle","Canhão de mão","Desarmado/Agarrar","Montaria"],
+ "exemplos": [
+  {"nome":"Fallen Kingdom's Sword","categoria":"Espada","ataque":16,"confianca":"baixa"},
+  {"nome":"Tauria Curved Sword","categoria":"Espada","ataque":16,"nota":"Outra fonte: 15. Efeitos: Crow's Pursuit + Gale I + Wind Slash.","confianca":"baixa"},
+  {"nome":"Glenmore Sword","categoria":"Espada","ataque":10,"confianca":"baixa"},
+  {"nome":"Absolute Justice Greatsword","categoria":"Montante","ataque":20,"nota":"Fontes dão 20, 17 e 45.","confianca":"baixa"},
+  {"nome":"Soul Spear","categoria":"Lança","ataque":27,"nota":"Maior ataque bruto segundo uma fonte.","confianca":"baixa"},
+  {"nome":"Alfonso Spear","categoria":"Lança","ataque":13,"confianca":"baixa"},
+  {"nome":"Sydmon Bow","categoria":"Arco","ataque":13,"confianca":"baixa"},
+  {"nome":"Bekker Bow","categoria":"Arco","ataque":10,"confianca":"baixa"},
+  {"nome":"Grey Wolf Bow","categoria":"Arco","ataque":10,"confianca":"baixa"},
+  {"nome":"Balgran Shield","categoria":"Escudo","defesa":5,"confianca":"baixa"},
+  {"nome":"Balton Large Shield","categoria":"Escudo","defesa":6,"confianca":"baixa"},
+  {"nome":"Shield of Conviction","categoria":"Escudo","defesa":8,"confianca":"baixa"}
+ ]
+}

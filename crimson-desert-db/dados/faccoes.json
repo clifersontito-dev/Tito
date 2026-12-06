@@ -1,0 +1,11 @@
+[
+ {"nome":"Greymanes","tipo":"clã mercenário","nota":"Facção de Kliff; terra natal em Pailune."},
+ {"nome":"Black Bears","tipo":"inimigos jurados dos Greymanes","nota":"Liderados por Myurdin; atacam os Greymanes na abertura."},
+ {"nome":"House Serkis","tipo":"casa nobre","nota":"Missão de facção inclui o chefe Saigord, o Staglord."},
+ {"nome":"Goldleaf Merchant Guild","tipo":"guilda mercantil","nota":""},
+ {"nome":"Ironflame Orcs","tipo":"orcs","nota":""},
+ {"nome":"Jackals","tipo":"?","nota":""},
+ {"nome":"Righteous Inquisitors","tipo":"ordem","nota":""},
+ {"nome":"Antumbra Order","tipo":"ordem","nota":""},
+ {"nome":"Bleed Bandits","tipo":"bandidos","nota":""}
+]

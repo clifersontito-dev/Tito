@@ -1,0 +1,32 @@
+#!/usr/bin/env python3
+"""Gera crimson_desert.sqlite a partir de dados/*.json. Uso: python3 build_db.py"""
+import json, sqlite3, pathlib
+D = pathlib.Path(__file__).parent
+L = lambda n: json.loads((D/"dados"/f"{n}.json").read_text(encoding="utf-8"))
+out = D/"crimson_desert.sqlite"
+out.unlink(missing_ok=True)
+db = sqlite3.connect(out)
+db.executescript("""
+CREATE TABLE regioes(id TEXT PRIMARY KEY,nome,tipo,descricao,nexus_abismo INT,confianca,nota);
+CREATE TABLE locais(regiao_id,nome);
+CREATE TABLE personagens(nome PRIMARY KEY,papel,faccao,descricao,confianca);
+CREATE TABLE faccoes(nome PRIMARY KEY,tipo,nota);
+CREATE TABLE chefes(nome PRIMARY KEY,regiao,local,tipo,recompensa,confianca,nota);
+CREATE TABLE armas(nome PRIMARY KEY,categoria,ataque INT,defesa INT,confianca,nota);
+CREATE TABLE habilidades(nome PRIMARY KEY,ramo,nota,variantes);
+CREATE TABLE sistemas(sistema PRIMARY KEY,detalhe);
+CREATE TABLE fontes(id INT PRIMARY KEY,nome,url);
+""")
+for r in L("regioes"):
+    db.execute("INSERT INTO regioes VALUES(?,?,?,?,?,?,?)",(r["id"],r["nome"],r["tipo"],r["descricao"],r["nexus_abismo"],r["confianca"],r["nota"]))
+    db.executemany("INSERT INTO locais VALUES(?,?)",[(r["id"],x) for x in r["locais"]])
+for p in L("personagens"): db.execute("INSERT INTO personagens VALUES(?,?,?,?,?)",(p["nome"],p["papel"],p["faccao"],p["descricao"],p["confianca"]))
+for f in L("faccoes"): db.execute("INSERT INTO faccoes VALUES(?,?,?)",(f["nome"],f["tipo"],f["nota"]))
+for c in L("chefes"): db.execute("INSERT INTO chefes VALUES(?,?,?,?,?,?,?)",(c["nome"],c["regiao"],c["local"],c["tipo"],c["recompensa"],c["confianca"],c.get("nota")))
+for a in L("armas")["exemplos"]: db.execute("INSERT INTO armas VALUES(?,?,?,?,?,?)",(a["nome"],a["categoria"],a.get("ataque"),a.get("defesa"),a["confianca"],a.get("nota")))
+for h in L("habilidades")["habilidades"]: db.execute("INSERT INTO habilidades VALUES(?,?,?,?)",(h["nome"],h["ramo"],h["nota"],", ".join(h.get("variantes",[]))))
+for s in L("sistemas"): db.execute("INSERT INTO sistemas VALUES(?,?)",(s["sistema"],s["detalhe"]))
+for f in L("fontes"): db.execute("INSERT INTO fontes VALUES(?,?,?)",(f["id"],f["nome"],f["url"]))
+db.commit()
+for t in ["regioes","locais","personagens","faccoes","chefes","armas","habilidades","sistemas","fontes"]:
+    print(t, db.execute(f"SELECT count(*) FROM {t}").fetchone()[0])

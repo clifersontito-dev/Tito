@@ -1,0 +1,18 @@
+{
+ "moeda":"Abyss Artifacts (pontos de habilidade). Faded Abyss Artifact reseta a árvore.",
+ "ramos":[
+  {"cor":"Azul","atributo":"Stamina"},
+  {"cor":"Verde","atributo":"Spirit (14 ou 12 níveis conforme a fonte)"},
+  {"cor":"Vermelho","atributo":"Health"}
+ ],
+ "convergencia":"Falling Palm (os três ramos convergem no centro)",
+ "habilidades":[
+  {"nome":"Force Palm","ramo":"Verde","nota":"Base do ramo Spirit; aprendida de holograma na missão 'Abyss Without Balance'.","variantes":["Aerial Force Palm","Healing Force Palm","Additional Strikes I/II","Focused Force Palm","Force Palm Pulse","Force Current","Diving Force Palm"]},
+  {"nome":"Nature's Echo","ramo":"Verde","nota":"Clones fantasma replicam ataques."},
+  {"nome":"Nature's Snare","ramo":"Verde","nota":"Barreira contra projéteis."},
+  {"nome":"Nature's Grasp","ramo":"Verde","nota":"Levanta e move objetos pesados."},
+  {"nome":"Blinding Flash Finisher","ramo":"Verde","nota":""},
+  {"nome":"Falling Palm","ramo":"Centro","nota":""}
+ ],
+ "mecanica":"Sistema 'Watch & Learn': vários chefes ensinam habilidades."
+}
