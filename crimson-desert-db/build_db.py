@@ -15,7 +15,8 @@ CREATE TABLE chefes(nome PRIMARY KEY,regiao,local,missao,tipo,recompensa,confian
 CREATE TABLE armas(nome PRIMARY KEY,categoria,ataque INT,defesa INT,vel_ataque INT,vel_movimento INT,taxa_critica INT,raridade,unica INT,tipo_geral,como_obter,nota,fonte,confianca);
 CREATE TABLE armas_abyss_gear(arma,gear);
 CREATE TABLE acessorios(nome PRIMARY KEY,tipo,defesa INT,ataque INT,extra,fonte,confianca);
-CREATE TABLE abyss_gear(nome PRIMARY KEY,efeito,encaixa_em,fonte,confianca);
+CREATE TABLE abyss_gear(nome PRIMARY KEY,familia,nivel INT,categoria,categoria_origem,efeito,encaixa_em,usado_em_armas INT,usado_em_pecas INT,fontes,confianca);
+CREATE TABLE abyss_gear_receitas(gear,receita,ingrediente,qtd INT,truncada INT);
 CREATE TABLE consumiveis(nome PRIMARY KEY,categoria,efeitos,preco_venda,fonte,confianca);
 CREATE TABLE ferramentas(nome PRIMARY KEY,uso,fonte,confianca);
 CREATE TABLE coletaveis(nome PRIMARY KEY,tipo,como_obter,fonte,confianca);
@@ -56,7 +57,10 @@ for s in L("sistemas"): db.execute("INSERT INTO sistemas VALUES(?,?)",(s["sistem
 for c in L("capitulos"): db.execute("INSERT INTO capitulos VALUES(?,?,?,?,?)",(c["ordem"],c["capitulo"],c["titulo"],c["nota"],c["confianca"]))
 for a in L("armaduras")["conjuntos"]: db.execute("INSERT INTO conjuntos_armadura VALUES(?,?,?,?)",(a["nome"],", ".join(a.get("personagens",[])),a.get("detalhe"),a["confianca"]))
 for a in L("acessorios"): db.execute("INSERT INTO acessorios VALUES(?,?,?,?,?,?,?)",(a["nome"],a["tipo"],a["defesa"],a["ataque"],a["extra"],a["fonte"],a["confianca"]))
-for a in L("abyss_gear"): db.execute("INSERT INTO abyss_gear VALUES(?,?,?,?,?)",(a["nome"],a["efeito"],", ".join(a["encaixa_em"]),a["fonte"],a["confianca"]))
+for a in L("abyss_gear_completo"):
+    db.execute("INSERT INTO abyss_gear VALUES(?,?,?,?,?,?,?,?,?,?,?)",(a["nome"],a["familia"],a["nivel"],a["categoria"],a["categoria_origem"],a["efeito"],", ".join(a["encaixa_em"]),a["usado_em_armas"],a["usado_em_pecas"],"; ".join(a["fontes"]),a["confianca"]))
+    for r in a["receitas"]:
+        db.executemany("INSERT INTO abyss_gear_receitas VALUES(?,?,?,?,?)",[(a["nome"],r["receita"],i["item"],i["qtd"],int(r["ingredientes_truncados"])) for i in r["ingredientes"]])
 for a in L("consumiveis"): db.execute("INSERT INTO consumiveis VALUES(?,?,?,?,?,?)",(a["nome"],a["categoria"],"; ".join(a["efeitos"]),a["preco_venda"],a["fonte"],a["confianca"]))
 for a in L("ferramentas"): db.execute("INSERT INTO ferramentas VALUES(?,?,?,?)",(a["nome"],a["uso"],a["fonte"],a["confianca"]))
 for a in L("coletaveis"): db.execute("INSERT INTO coletaveis VALUES(?,?,?,?,?)",(a["nome"],a["tipo"],a["como_obter"],a["fonte"],a["confianca"]))
@@ -84,5 +88,5 @@ for e in L("chefes_detalhe"):
     db.executemany("INSERT INTO chefes_dicas VALUES(?,?,?)",[(e["chefe"],i+1,x) for i,x in enumerate(py.get("dicas",[]))])
 for f in L("fontes"): db.execute("INSERT INTO fontes VALUES(?,?,?)",(f["id"],f["nome"],f["url"]))
 db.commit()
-for t in ["regioes","locais","personagens","faccoes","chefes","armas","habilidades","sistemas","capitulos","armas_abyss_gear","acessorios","abyss_gear","consumiveis","ferramentas","coletaveis","conjuntos_armadura","montarias","pets","constelacoes","receitas","receita_ingredientes","manuais","pecas_armadura","pecas_abyss_gear","missoes","subquests","chefes_detalhe","chefes_estrategia","chefes_golpes","chefes_fraquezas","chefes_dicas","missoes_faccao","missoes_pcgamesn","fontes"]:
+for t in ["regioes","locais","personagens","faccoes","chefes","armas","habilidades","sistemas","capitulos","armas_abyss_gear","acessorios","abyss_gear","abyss_gear_receitas","consumiveis","ferramentas","coletaveis","conjuntos_armadura","montarias","pets","constelacoes","receitas","receita_ingredientes","manuais","pecas_armadura","pecas_abyss_gear","missoes","subquests","chefes_detalhe","chefes_estrategia","chefes_golpes","chefes_fraquezas","chefes_dicas","missoes_faccao","missoes_pcgamesn","fontes"]:
     print(t, db.execute(f"SELECT count(*) FROM {t}").fetchone()[0])

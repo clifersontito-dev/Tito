@@ -378,8 +378,8 @@
    "taxa_critica": 2,
    "raridade": "Unique",
    "abyss_gear": [
-    "Critical Rate II",
-    "Attack Speed I",
+    "Insight II",
+    "Swift I",
     "4.0% damage to Walkers"
    ],
    "como_obter": null,
@@ -1515,9 +1515,9 @@
    "taxa_critica": 3,
    "raridade": "Unique",
    "abyss_gear": [
-    "Eclispsed Thorn (Final Blow)",
-    "Attack 1",
-    "Attack Speed 1"
+    "Eclipsed Thorn",
+    "Destruction I",
+    "Swift I"
    ],
    "como_obter": "Defeat Satyros",
    "tipo_geral": "Two-Handed Weapon",
@@ -3067,7 +3067,7 @@
    "abyss_gear": [
     "Destruction I",
     "Insight I",
-    "Life Transference I"
+    "Life Transference"
    ],
    "como_obter": "Defeat Ravok in Master of the Wetlands Quest",
    "tipo_geral": "Ranged Weapon",

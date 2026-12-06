@@ -17,9 +17,7 @@
   "defesa": 11,
   "ataque": 0,
   "efeitos": "Move Speed : 1",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Architect's Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -57,9 +55,7 @@
   "defesa": 6,
   "ataque": 0,
   "efeitos": "Daze Immunity",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Ator's Will Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -217,9 +213,7 @@
   "defesa": 17,
   "ataque": 0,
   "efeitos": "Daze Immunity; Increase Max Breathing",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Charter's Light Diving Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -243,9 +237,7 @@
   "defesa": 11,
   "ataque": 0,
   "efeitos": "Move Speed : 1 Special Effect :; Master's Dignity",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Cook's Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -317,9 +309,7 @@
   "defesa": 21,
   "ataque": 0,
   "efeitos": null,
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Elegant Carmine Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -355,9 +345,7 @@
   "defesa": 11,
   "ataque": 0,
   "efeitos": "Move Speed : 1 Special Effect :; Fisherman's Focus",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Fisherman's Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -396,7 +384,7 @@
   "ataque": 0,
   "efeitos": "Daze Immunity",
   "abyss_gear": [
-   "Health +0.2 every 1 sec"
+   "Vitality I"
   ],
   "conjunto": "Frostcursed Armor Set",
   "conjunto_origem": "página do conjunto",
@@ -720,7 +708,7 @@
   "ataque": 0,
   "efeitos": "Daze Immunity; Glacial Domain",
   "abyss_gear": [
-   "Defense 3"
+   "Fortification I"
   ],
   "conjunto": "Shadows Armor Set",
   "conjunto_origem": "página do conjunto",
@@ -819,9 +807,7 @@
   "defesa": 18,
   "ataque": 0,
   "efeitos": "Lightning Res : Lv. 1",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Scholastone Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -834,7 +820,7 @@
   "ataque": 0,
   "efeitos": null,
   "abyss_gear": [
-   "Fire Resistance Lv 1"
+   "Flameward I"
   ],
   "conjunto": "Scorchflame Set",
   "conjunto_origem": "página do conjunto",
@@ -909,9 +895,7 @@
   "defesa": 3,
   "ataque": 0,
   "efeitos": "Move Speed : 1",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "St. Halssius Priest Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -1051,9 +1035,7 @@
   "defesa": 19,
   "ataque": 0,
   "efeitos": "Move Speed : 1",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Architect's Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -1093,9 +1075,7 @@
   "defesa": 32,
   "ataque": 0,
   "efeitos": "Lightning Res : Lv. 1",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Ashen Wolf's Leather Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -1107,9 +1087,7 @@
   "defesa": 4,
   "ataque": 0,
   "efeitos": "Move Speed : 1",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Ator's Will Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -1269,9 +1247,7 @@
   "defesa": 38,
   "ataque": 0,
   "efeitos": "Increase Max Breathing",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Charter's Light Diving Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -1283,9 +1259,7 @@
   "defesa": 19,
   "ataque": 0,
   "efeitos": "Move Speed : 1 Special Effect :; Master's Dignity",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Cook's Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -1349,9 +1323,7 @@
   "defesa": 20,
   "ataque": 0,
   "efeitos": "Move Speed : 1",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Demenissian Council Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -1376,9 +1348,9 @@
   "ataque": 0,
   "efeitos": null,
   "abyss_gear": [
-   "Food Effect Lv 1",
-   "Climb Speed Multiplier 2.0%",
-   "Fire Resistance Lv 1"
+   "Gourmet I",
+   "Ascent I",
+   "Flameward I"
   ],
   "conjunto": "Duskfang Armor Set",
   "conjunto_origem": "página do conjunto",
@@ -1391,9 +1363,7 @@
   "defesa": 32,
   "ataque": 0,
   "efeitos": "Lightning Res : Lv. 1",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Elegant Carmine Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -1405,9 +1375,7 @@
   "defesa": 19,
   "ataque": 0,
   "efeitos": "Move Speed : 1 Special Effect :; Fisherman's Focus",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Fisherman's Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -1435,9 +1403,7 @@
   "defesa": 14,
   "ataque": 0,
   "efeitos": "Move Speed : 2 Ice Resistance : Lv. 7",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Frostcursed Armor Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -1610,8 +1576,8 @@
   "ataque": 0,
   "efeitos": "Lightning Res : Lv. 1",
   "abyss_gear": [
-   "+ 10.0% Silver Gain",
-   "Stamina Regen +2%",
+   "Fortune I",
+   "Vigor I",
    "Swim Speed Multiplier 2.0%"
   ],
   "conjunto": "Fallen Kingdom Set",
@@ -1735,8 +1701,8 @@
   "efeitos": null,
   "abyss_gear": [
    "Petrification Immunity",
-   "Defense 3",
-   "Stamina Regen +2%"
+   "Fortification I",
+   "Vigor I"
   ],
   "conjunto": "Shadows Armor Set",
   "conjunto_origem": "página do conjunto",
@@ -1777,9 +1743,7 @@
   "defesa": 2,
   "ataque": 0,
   "efeitos": "Move Speed : 1",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Scholastone Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -1791,9 +1755,7 @@
   "defesa": 14,
   "ataque": 0,
   "efeitos": "Crit. Hit Chance : 2 Fire Resistance : Lv. 7",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Scorchflame Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -1845,9 +1807,7 @@
   "defesa": 2,
   "ataque": 0,
   "efeitos": "Move Speed : 1",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "St. Halssius Priest Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -1995,9 +1955,7 @@
   "defesa": 18,
   "ataque": 29,
   "efeitos": "Crit. Hit Chance : 3 Lightning Res : Lv. 1",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Architect's Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -2024,9 +1982,7 @@
   "defesa": 18,
   "ataque": 29,
   "efeitos": "Crit. Hit Chance : 3 Lightning Res : Lv. 1",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Ashen Wolf's Leather Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -2038,9 +1994,7 @@
   "defesa": 2,
   "ataque": 13,
   "efeitos": "Lightning Res : Lv. 1",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Ator's Will Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -2139,9 +2093,7 @@
   "defesa": 33,
   "ataque": 21,
   "efeitos": "Swim Speed Multiplier",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Charter's Light Diving Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -2165,9 +2117,7 @@
   "defesa": 18,
   "ataque": 29,
   "efeitos": "Crit. Hit Chance : 3 Lightning Res : Lv. 1 Special Effect :; Master's Dignity",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Cook's Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -2242,9 +2192,7 @@
   "defesa": 12,
   "ataque": 30,
   "efeitos": "Atk Speed : 1",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Demenissian Council Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -2295,9 +2243,7 @@
   "defesa": 19,
   "ataque": 35,
   "efeitos": null,
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Elegant Carmine Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -2349,8 +2295,8 @@
   "ataque": 17,
   "efeitos": null,
   "abyss_gear": [
-   "Ice Resistance Lv 1",
-   "Damage Reduction 1.0"
+   "Frostward I",
+   "Aegis I"
   ],
   "conjunto": "Frostcursed Armor Set",
   "conjunto_origem": "página do conjunto",
@@ -2562,8 +2508,8 @@
   "ataque": 13,
   "efeitos": null,
   "abyss_gear": [
-   "Food Effect Lv 1",
-   "Health +0.2 every 1 sec"
+   "Gourmet I",
+   "Vitality I"
   ],
   "conjunto": "Fallen Kingdom Set",
   "conjunto_origem": "página do conjunto",
@@ -2577,7 +2523,7 @@
   "ataque": 18,
   "efeitos": null,
   "abyss_gear": [
-   "Climb Speed Multiplier 2.0%",
+   "Ascent I",
    "Swim Speed Multiplier 2.0%"
   ],
   "conjunto": "Shadows Armor Set",
@@ -2608,7 +2554,7 @@
   "efeitos": null,
   "abyss_gear": [
    "Volcanic Eruption",
-   "Spirit +0.1 every 1 sec"
+   "Composure I"
   ],
   "conjunto": "Scorchflame Set",
   "conjunto_origem": "página do conjunto",
@@ -2726,9 +2672,7 @@
   "defesa": 16,
   "ataque": 28,
   "efeitos": "Move Speed : 2 Lightning Res : Lv. 1",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Architect's Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -2755,9 +2699,7 @@
   "defesa": 18,
   "ataque": 29,
   "efeitos": "Crit. Hit Chance : 3 Lightning Res : Lv. 1",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Ashen Wolf's Leather Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -2769,9 +2711,7 @@
   "defesa": 18,
   "ataque": 33,
   "efeitos": "Lightning Res : Lv. 1",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Ator's Will Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -2846,9 +2786,7 @@
   "defesa": 33,
   "ataque": 21,
   "efeitos": "Swim Speed Multiplier",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Charter's Light Diving Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -2875,9 +2813,7 @@
   "defesa": 18,
   "ataque": 33,
   "efeitos": "Lightning Res : Lv. 1",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Demenissian Council Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -2939,9 +2875,7 @@
   "defesa": 18,
   "ataque": 29,
   "efeitos": "Crit. Hit Chance : 2 Lightning Res : Lv. 1 Special Effect :; Fisherman's Focus",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Fisherman's Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -3223,8 +3157,8 @@
   "ataque": 12,
   "efeitos": null,
   "abyss_gear": [
-   "Stamina Regen +2%",
-   "Climb Speed Multiplier 2.0%"
+   "Vigor I",
+   "Ascent I"
   ],
   "conjunto": "Fallen Kingdom Set",
   "conjunto_origem": "página do conjunto",
@@ -3238,8 +3172,8 @@
   "ataque": 16,
   "efeitos": null,
   "abyss_gear": [
-   "+10% Skill EXP Gain",
-   "Climb Speed Multiplier 2.0%"
+   "Aptitude I",
+   "Ascent I"
   ],
   "conjunto": "Shadows Armor Set",
   "conjunto_origem": "página do conjunto",
@@ -3279,9 +3213,7 @@
   "defesa": 18,
   "ataque": 33,
   "efeitos": "Lightning Res : Lv. 1",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "Scholastone Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",
@@ -3332,9 +3264,7 @@
   "defesa": 2,
   "ataque": 9,
   "efeitos": "Move Speed : 1 Lightning Res : Lv. 1",
-  "abyss_gear": [
-   "None"
-  ],
+  "abyss_gear": [],
   "conjunto": "St. Halssius Priest Set",
   "conjunto_origem": "página do conjunto",
   "fonte": "Game8",

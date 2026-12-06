@@ -42,5 +42,9 @@
  {
   "sistema": "Constelações",
   "detalhe": "13 constelações para examinar com o Constellation Helm (obtido no Scholastone Institute, missão Troll Studying Steles, da série de facção 'What the Stars Left Behind'). Equipar o elmo no menu de função e usar Stargaze (controle: LB+RB; PC: B). Examinar as 13 dá a conquista Navigator of the Stars e conta para Expert Explorer."
+ },
+ {
+  "sistema": "Abyss Gear (Abyss Cores)",
+  "detalhe": "Itens encaixáveis em armas e armaduras para bônus. Sistema liberado no Capítulo 3 pela missão 'The Hermit Witch' (visitar Sylvia na Shadow's Whisper Cave); Elowen (Capítulo 5, Witchwoods) faz criação avançada. É preciso criar um socket no equipamento (serviço Create Socket) e depois embutir; dá para extrair, mas gears de nível baixo podem ser destruídos. Obtenção: criar com Sylvia/Elowen (receitas na estação Witch), drops de inimigos/chefes do Abismo e baús. Categorias: Ofensivo, Defensivo, Resistência, Habilidade, Utilidade. (Pywel.app, confiança média)"
  }
 ]
