@@ -11,7 +11,7 @@ CREATE TABLE regioes(id TEXT PRIMARY KEY,nome,tipo,descricao,nexus_abismo INT,co
 CREATE TABLE locais(regiao_id,nome);
 CREATE TABLE personagens(nome PRIMARY KEY,papel,faccao,descricao,confianca);
 CREATE TABLE faccoes(nome PRIMARY KEY,tipo,nota);
-CREATE TABLE chefes(nome PRIMARY KEY,regiao,local,tipo,recompensa,confianca,nota);
+CREATE TABLE chefes(nome PRIMARY KEY,regiao,local,missao,tipo,recompensa,confianca,fonte,nota);
 CREATE TABLE armas(nome PRIMARY KEY,categoria,ataque INT,defesa INT,confianca,nota);
 CREATE TABLE habilidades(nome PRIMARY KEY,ramo,nota,variantes);
 CREATE TABLE sistemas(sistema PRIMARY KEY,detalhe);
@@ -25,7 +25,7 @@ for r in L("regioes"):
     db.executemany("INSERT INTO locais VALUES(?,?)",[(r["id"],x) for x in r["locais"]])
 for p in L("personagens"): db.execute("INSERT INTO personagens VALUES(?,?,?,?,?)",(p["nome"],p["papel"],p["faccao"],p["descricao"],p["confianca"]))
 for f in L("faccoes"): db.execute("INSERT INTO faccoes VALUES(?,?,?)",(f["nome"],f["tipo"],f["nota"]))
-for c in L("chefes"): db.execute("INSERT INTO chefes VALUES(?,?,?,?,?,?,?)",(c["nome"],c["regiao"],c["local"],c["tipo"],c["recompensa"],c["confianca"],c.get("nota")))
+for c in L("chefes"): db.execute("INSERT INTO chefes VALUES(?,?,?,?,?,?,?,?,?)",(c["nome"],c["regiao"],c["local"],c.get("missao"),c["tipo"],c["recompensa"],c["confianca"],c.get("fonte"),c.get("nota")))
 for a in L("armas")["exemplos"]: db.execute("INSERT INTO armas VALUES(?,?,?,?,?,?)",(a["nome"],a["categoria"],a.get("ataque"),a.get("defesa"),a["confianca"],a.get("nota")))
 for h in L("habilidades")["habilidades"]: db.execute("INSERT INTO habilidades VALUES(?,?,?,?)",(h["nome"],h["ramo"],h["nota"],", ".join(h.get("variantes",[]))))
 for s in L("sistemas"): db.execute("INSERT INTO sistemas VALUES(?,?)",(s["sistema"],s["detalhe"]))
