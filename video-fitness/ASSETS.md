@@ -51,3 +51,18 @@ Não existe ranking oficial público; os sinais abaixo vêm de selos "MAIS VENDI
 - Tênis de treino: Adidas Dropset Trainer, Nike Metcon 10, Nike Air Max Alpha Trainer, Reebok Nano X5 (guias editoriais, não vendas); Olympikus como opção barata.
 - Acessórios (blog da Shopee): carteira, relógio, óculos de sol, cinto, boné; cueca boxer e meias estão entre os mais vendidos da Shopee.
 - Mercado: moda masculina adulta = 33,6% das unidades do varejo de vestuário (IEMI, 2025).
+
+## Mais vídeos (Mixkit, uso comercial liberado) — conferidos em prévia
+| ID | Cena |
+|---|---|
+| 43241 / 43242 | barbearia: cliente cortando cabelo (vertical) |
+| 40129 | barbeiro contornando barba, close |
+| 20766 | spray de perfume em fundo preto (dourado) |
+| 3525 | tênis casual de homem, close nos pés |
+| 15060 | amarrando tênis de corrida, garrafa ao lado |
+| 40640 / 41375 | cidade à noite, pôr do sol sobre a cidade (muito escuros) |
+Baixar: https://assets.mixkit.co/videos/ID/ID-1080.mp4 (alguns só têm 720; se der AccessDenied, trocar por -720).
+
+## Filmes de domínio público (Internet Archive, Prelinger)
+- "How to Be Well Groomed" (1949, domínio público): preto e branco, 320x240, educativo. Poucas cenas úteis (homem se vestindo, gravata, paletó); baixa resolução, só serve como efeito vintage curto.
+- Não usar trechos de filmes comerciais (copyright; anúncio pago "publi" pode ser derrubado/gerar processo).
