@@ -35,6 +35,11 @@ CREATE TABLE receita_ingredientes(receita,item,qtd INT);
 CREATE TABLE manuais(nome PRIMARY KEY,tipo,como_obter,receita,fonte,confianca);
 CREATE TABLE pets(nome PRIMARY KEY,tipo,local,comida_favorita,fonte,confianca);
 CREATE TABLE constelacoes(nome PRIMARY KEY,local,fonte,confianca);
+CREATE TABLE chefes_detalhe(chefe PRIMARY KEY,guia_game8,local_texto,habilidades_desbloqueadas,drops,barras_de_vida INT,capitulo_pywel,nota);
+CREATE TABLE chefes_estrategia(chefe,ordem INT,titulo,texto);
+CREATE TABLE chefes_golpes(chefe,golpe,detalhe);
+CREATE TABLE chefes_fraquezas(chefe,texto,fonte,confianca);
+CREATE TABLE chefes_dicas(chefe,ordem INT,texto);
 CREATE TABLE fontes(id INT PRIMARY KEY,nome,url);
 """)
 for r in L("regioes"):
@@ -70,7 +75,14 @@ for r in L("receitas"):
 for m in L("manuais")["manuais"]: db.execute("INSERT INTO manuais VALUES(?,?,?,?,?,?)",(m["nome"],m["tipo"],m["como_obter"],m["receita"],m["fonte"],m["confianca"]))
 for a in L("pets"): db.execute("INSERT INTO pets VALUES(?,?,?,?,?,?)",(a["nome"],a["tipo"],a["local"],a["comida_favorita"],a["fonte"],a["confianca"]))
 for a in L("constelacoes"): db.execute("INSERT INTO constelacoes VALUES(?,?,?,?)",(a["nome"],a["local"],a["fonte"],a["confianca"]))
+for e in L("chefes_detalhe"):
+    py=e.get("pywel") or {}
+    db.execute("INSERT INTO chefes_detalhe VALUES(?,?,?,?,?,?,?,?)",(e["chefe"],e["guia_game8"],e["local_texto"],", ".join(e["habilidades_desbloqueadas"]),"; ".join(e["drops"]),py.get("barras_de_vida"),py.get("capitulo"),e.get("fases_nota") or e.get("nota_nome")))
+    db.executemany("INSERT INTO chefes_estrategia VALUES(?,?,?,?)",[(e["chefe"],i+1,x["titulo"],x["texto"]) for i,x in enumerate(e["estrategias"])])
+    db.executemany("INSERT INTO chefes_golpes VALUES(?,?,?)",[(e["chefe"],g["golpe"],g["detalhe"]) for g in e["golpes"]])
+    db.executemany("INSERT INTO chefes_fraquezas VALUES(?,?,?,?)",[(e["chefe"],x["texto"],x["fonte"],x.get("confianca","media")) for x in e["notas_fraqueza"]])
+    db.executemany("INSERT INTO chefes_dicas VALUES(?,?,?)",[(e["chefe"],i+1,x) for i,x in enumerate(py.get("dicas",[]))])
 for f in L("fontes"): db.execute("INSERT INTO fontes VALUES(?,?,?)",(f["id"],f["nome"],f["url"]))
 db.commit()
-for t in ["regioes","locais","personagens","faccoes","chefes","armas","habilidades","sistemas","capitulos","armas_abyss_gear","acessorios","abyss_gear","consumiveis","ferramentas","coletaveis","conjuntos_armadura","montarias","pets","constelacoes","receitas","receita_ingredientes","manuais","pecas_armadura","pecas_abyss_gear","missoes","subquests","missoes_faccao","missoes_pcgamesn","fontes"]:
+for t in ["regioes","locais","personagens","faccoes","chefes","armas","habilidades","sistemas","capitulos","armas_abyss_gear","acessorios","abyss_gear","consumiveis","ferramentas","coletaveis","conjuntos_armadura","montarias","pets","constelacoes","receitas","receita_ingredientes","manuais","pecas_armadura","pecas_abyss_gear","missoes","subquests","chefes_detalhe","chefes_estrategia","chefes_golpes","chefes_fraquezas","chefes_dicas","missoes_faccao","missoes_pcgamesn","fontes"]:
     print(t, db.execute(f"SELECT count(*) FROM {t}").fetchone()[0])

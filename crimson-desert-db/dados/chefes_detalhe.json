@@ -1,0 +1,1915 @@
+[
+ {
+  "chefe": "Myurdin",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/585726",
+  "estrategias": [],
+  "golpes": [],
+  "habilidades_desbloqueadas": [],
+  "drops": [],
+  "local_texto": null,
+  "notas_fraqueza": [
+   {
+    "texto": "Estratégia-chave: Use Grappling Skills in the first phase and wear fire-resistant armor",
+    "fonte": "Pywel.app"
+   }
+  ],
+  "pywel": {
+   "capitulo": "Chapter 7",
+   "barras_de_vida": null,
+   "habilidade_aprendivel": null,
+   "estrategia_chave": "Use Grappling Skills in the first phase and wear fire-resistant armor",
+   "dicas": [
+    "Use Heavy Attacks and Grapple",
+    "Equip Fire Resistant Armor",
+    "Avoid Flammable Barrels and Lava Areas"
+   ],
+   "resistencias_citadas": [
+    "Fire Resist"
+   ]
+  },
+  "confianca": "media"
+ },
+ {
+  "chefe": "Kailok the Hornsplitter",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/585808",
+  "estrategias": [
+   {
+    "titulo": "Use Force Palm to Disable His Follow-up Counter Attack",
+    "texto": "The best way to defeat Kailok the Hornsplitter is by parrying his attacks during the fight to disable his combo. After parrying, attack him twice until he recovers from the flinch and counter his red glint attack with a Force Palm to stagger him, leaving him vulnerable and giving you an opening for burst damage."
+   },
+   {
+    "titulo": "Move Side to Side to Evade His Wind Slash",
+    "texto": "Kailok the Hornsplitter typically fights with his sword to execute a Wind Slash that releases a wind projectile to your direction. Try to roll sideways and keep your distance to avoid damage as this can easily shave off a huge chunk of your health."
+   },
+   {
+    "titulo": "Obtain Better Gear via Contribution or Armor Vendor",
+    "texto": "Make sure to start upgrading your armor before fighting Kailok the Hornsplitter as he can easily chip through your health when wearing subpar armor. Although easy to deal with, his flurry attacks and evasive maneuvers can provide a challenge. We also highly recommend refining weapons first as this should give you enough damage to shorten the fight and defeat Hornsplitter."
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Wind Slash Flurry",
+    "detalhe": "Kailok the Hornsplitter briefly winds up and charges a Wind Slash combo that he can cast consecutively or chain with his basic attacks. Observe his stance and watch out for his sword so you can keep your distance and dodge as soon as he performs the attack."
+   },
+   {
+    "golpe": "Evasive Roll",
+    "detalhe": "Kailok the Hornsplitter performs a long dodge roll towards your blindspot whenever he gets hit for too long. Make sure to bring your shield up when he does this to lock on to his location and keep in him your sights in case he performs more deadly moves."
+   }
+  ],
+  "habilidades_desbloqueadas": [
+   "Evasive Roll"
+  ],
+  "drops": [
+   "Sword of the Lord x1 Seal of Greed - Goldleaf Merchant Guild x1 Iron Ore x7"
+  ],
+  "local_texto": "Kailok the Hornsplitter can be located at the Goldleaf Guildhouse during The End of Greed main questline after entering the Goldleaf Guildhouse. Doing so will immediately start a cutscene that results into Kailok, the Hornsplitter attacking you. List of All Main Quests and Chapters",
+  "notas_fraqueza": [
+   {
+    "texto": "After parrying, attack him twice until he recovers from the flinch and counter his red glint attack with a Force Palm to stagger him, leaving him vulnerable and giving you an opening for burst damage.",
+    "fonte": "Game8"
+   },
+   {
+    "texto": "Estratégia-chave: Use Force Palm to stagger him after parrying",
+    "fonte": "Pywel.app"
+   }
+  ],
+  "pywel": {
+   "capitulo": "Chapter 1",
+   "barras_de_vida": null,
+   "habilidade_aprendivel": "Evasive Roll",
+   "estrategia_chave": "Use Force Palm to stagger him after parrying",
+   "dicas": [
+    "Use Force Palm to Disable His Follow-up Counter Attack",
+    "Move Side to Side to Evade His Wind Slash",
+    "Obtain Better Gear via Contribution or Armor Vendor"
+   ],
+   "resistencias_citadas": []
+  },
+  "confianca": "media"
+ },
+ {
+  "chefe": "Matthias",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/585185",
+  "estrategias": [
+   {
+    "titulo": "Use His Pump Kick Against Him",
+    "texto": "The best way to defeat Matthias is by using the Watch and Learn mechanic to learn his Pump Kick during the fight and using it against him. Make sure to distance yourself first, as this move requires you to charge up before you can execute it. Successfully hitting Matthias with the Pump Kick should leave him completely vulnerable , giving you a huge opening to attack and whittle down his health."
+   },
+   {
+    "titulo": "Let Him Attack First Before You Retaliate",
+    "texto": "Aside from his Pump Kick, Matthias typically fights with his sword to execute various slashes that can catch you off guard if you are too close. Try to keep your distance and let him attack first since his moves can be easily telegraphed due to their long recovery times , then start retaliating after he finishes his combo to slowly whittle down his health."
+   },
+   {
+    "titulo": "Keep Your Shield Up to Block Attacks",
+    "texto": "Lastly, we highly recommend keeping your shield up during the fight since Matthias does not have any high stamina consumption attacks that you cannot block. Observe his movements while holding your shield up so you can easily block any unsuspected attacks that can knock you down and leave you vulnerable."
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Pump Kick",
+    "detalhe": "Matthias briefly winds up and charges at you to perform a double flying knee kick that can easily knock you down. Observe his stance and watch out for his left knee so you can dodge away as soon as he performs the attack."
+   },
+   {
+    "golpe": "Double Slash",
+    "detalhe": "Matthias winds up his sword behind him to perform a wide sweeping slash and immediately follows up with an overhead slash. Keep your distance when he performs this move as it has a long wind up animation that gives you enough time to roll backwards and avoid getting hit."
+   }
+  ],
+  "habilidades_desbloqueadas": [
+   "Pump Kick"
+  ],
+  "drops": [
+   "Pump Kick x1"
+  ],
+  "local_texto": "Matthias can be located at the City of Hernan during the Hernand in Chaos main questline after approaching the group talking about Greymanes. Doing so will immediately start a cutscene that results into Matthias challenging you to a fight. List of All Main Quests and Chapters",
+  "notas_fraqueza": [
+   {
+    "texto": "Successfully hitting Matthias with the Pump Kick should leave him completely vulnerable , giving you a huge opening to attack and whittle down his health.",
+    "fonte": "Game8"
+   },
+   {
+    "texto": "Observe his movements while holding your shield up so you can easily block any unsuspected attacks that can knock you down and leave you vulnerable.",
+    "fonte": "Game8"
+   },
+   {
+    "texto": "Estratégia-chave: Use his Pump Kick move against him",
+    "fonte": "Pywel.app"
+   }
+  ],
+  "pywel": {
+   "capitulo": "Prologue",
+   "barras_de_vida": 2,
+   "habilidade_aprendivel": "Pump Kick",
+   "estrategia_chave": "Use his Pump Kick move against him",
+   "dicas": [
+    "Use His Pump Kick Against Him",
+    "Let Him Attack First Before You Retaliate",
+    "Keep Your Shield Up to Block Attacks"
+   ],
+   "resistencias_citadas": []
+  },
+  "confianca": "media"
+ },
+ {
+  "chefe": "Reed Devil",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/585774",
+  "estrategias": [
+   {
+    "titulo": "Destroy All 5 Totems During 2nd Phase",
+    "texto": "The best way to defeat Reed Devil is by destroying all 5 of his totems once he reaches his 2nd phase. During this phase, he will summon multiple copies of himself that performs different moves and create 5 totems throughout the field. Make sure to focus on destroying all 5 totems first, as the Reed Devil is completely immune for the entire duration until you destroy them. We recommend using the Focused Shot or Charged Shot skills since these are effective at destroying the totems from a far and keep you away from his copies. Take note that all Reed Devil clones will attack you simultaneously in the 2nd phase so try to dodge and parry whenever you can to avoid taking damage."
+   },
+   {
+    "titulo": "Focus on Parrying His Swift Attacks",
+    "texto": "Initially, you can defeat Reed Devil during his 1st phase by parrying his melee attacks to stagger him and provide you with openings to deal damage. Since most of his melee attacks hit multiple times, Reed Devil can be easy to parry as you only need to parry at least one melee attack to cancel his combo. Additionally, you can also use the Block button to lock on to his location whenever he teleports. This should allow you to automatically adjust your camera and focus on your parry timings during the boss fight."
+   },
+   {
+    "titulo": "Dodge the Sword Waves at Range",
+    "texto": "Aside from his melee attacks, Reed Devil is also capable of throwing out multiple projectiles and sword waves at ranged that can easily whittle down your health if you are not careful. We highly recommend dodging side to side whenever he sends out his sword waves to make use of your invulnerability windows and avoid the projectiles. Make sure to avoid dodging forward since Reed Devil can send out consecutive sword waves that can still hit you when you dodge towards him."
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Shadow Strike",
+    "detalhe": "Reed Devil disappears and teleports behind you to execute a swift upward slash, which he can perform multiple times. Make sure to parry this move whenever you can as it can easily fill up his stagger bar to provide you an opening for damage."
+   },
+   {
+    "golpe": "Sword Wave",
+    "detalhe": "Reed Devil teleports behind you and starts charging up his sword behind him to unleash multiple sword waves at ranged up to four times. Try to dodge towards him or dodge to the side to avoid the attack since blocking or parrying this move can take a huge chunk of stamina."
+   },
+   {
+    "golpe": "Crescent Slash",
+    "detalhe": "Reed Devil winds up his blade behind him to dash towards you and quickly executes three slashes at close range. Parry as soon as the first slash hits when he is within your range to cancel his combo and briefly stagger him."
+   }
+  ],
+  "habilidades_desbloqueadas": [
+   "Swift Stab"
+  ],
+  "drops": [
+   "Sunset Reed Cloth Gloves x1"
+  ],
+  "local_texto": "You can find Reed Devil during the Chapter 3 End of Greed main quest in the Hernand region at the top of the Mountain of Frozen Souls . Take note that going near the tree in the middle of the open field will immediately start the cutscene for the Boss fight so make sure you are prepared beforehand. List of All Main Quests and Chapters",
+  "notas_fraqueza": [
+   {
+    "texto": "Make sure to parry this move whenever you can as it can easily fill up his stagger bar to provide you an opening for damage.",
+    "fonte": "Game8"
+   },
+   {
+    "texto": "Estratégia-chave: Destroy all 5 totems with Focused Shot and Charged Shot",
+    "fonte": "Pywel.app"
+   }
+  ],
+  "pywel": {
+   "capitulo": "Chapter 1",
+   "barras_de_vida": null,
+   "habilidade_aprendivel": "Swift Stab",
+   "estrategia_chave": "Destroy all 5 totems with Focused Shot and Charged Shot",
+   "dicas": [
+    "Destroy All",
+    "Totems During 2nd Phase",
+    "Focus on Parrying His Swift Attacks",
+    "Dodge the Sword Waves at Range"
+   ],
+   "resistencias_citadas": []
+  },
+  "confianca": "media"
+ },
+ {
+  "chefe": "Tenebrum",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/586802",
+  "estrategias": [
+   {
+    "titulo": "Glide and Use Force Palm Three Times",
+    "texto": "The best way to defeat Tenebrum is by gliding towards him and hitting with Force Palm three times to deal huge damage. Keep in mind that the whirlwind in the middle of the arena allows you to glide upwards so you can use Force Palm to practically shave off a third of his health , making the fight trivial. Make sure to hold the block button while gliding to lock on to Tenebrum himself so you can accurately hit him with Force Palm. How to Unlock Force Palm"
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Rain of Shadows",
+    "detalhe": "Tenebrum swiftly starts firing multiple shadow projectiles at the same time towards your location that deals damage. Use the nearby pillars as cover to avoid the projectiles and start climbing to glide towards him for burst damage."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Key to the Spire of the Stars"
+  ],
+  "local_texto": "In order to find and fight Tenebrum, you have to progress to Chapter 4 and take on the Forbidden Knowledge main questline at Scholastone Institute in the southwest side of the Hernand region. List of All Main Quests and Chapters",
+  "notas_fraqueza": [
+   {
+    "texto": "Estratégia-chave: Use Force Palm while gliding mid-air",
+    "fonte": "Pywel.app"
+   }
+  ],
+  "pywel": {
+   "capitulo": "Chapter 2",
+   "barras_de_vida": null,
+   "habilidade_aprendivel": null,
+   "estrategia_chave": "Use Force Palm while gliding mid-air",
+   "dicas": [
+    "Glide and Use Force Palm Three Times"
+   ],
+   "resistencias_citadas": []
+  },
+  "confianca": "media"
+ },
+ {
+  "chefe": "Kearush the Slayer",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/586808",
+  "estrategias": [
+   {
+    "titulo": "Use Back Hang to Deal Huge Damage",
+    "texto": "In order to defeat Kearush the Slayer, you first have to learn the Back Hang skill which is a sub-skill under the Grappling main skill. Once you learn the skill, try to circle around and stay behind Kearush so you can start using Back Hang to deal huge damage per stab and whittle down his health. Take note that Back Hang cannot be spammed too frequently as it only works after an enemy attack . This skill also requires you to be at the enemy's side or back , so position yourself accordingly before executing the skill. List of All Skills"
+   },
+   {
+    "titulo": "Grapple to Walls to Avoid His Slam Attacks",
+    "texto": "Kearush tends to do a ton of slam attacks that can easily catch you off guard due to their quick timings. We highly recommend using the Axiom Bracelet so you can grapple to walls and take the high ground to easily avolid all of Kearush's slam attacks. If Kearush starts performing his slam attacks before you take the high ground, you can always time your dodge rolls away from him since his slam attacks have a short range but hits in a AoE around him."
+   },
+   {
+    "titulo": "Play Defensively During His 3rd Phase",
+    "texto": "Once you reach his 3rd phase, Kearush will start chaining more combos and get more aggressive throughout the fight. Try to play defensively and be patient when looking for openings as most of his moves are incredibly fast and can hit an additional time."
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Rapid Slam",
+    "detalhe": "Kearush the Slayer slams the ground with both his hands and rushes towards you while repeatedly slamming with ground to deal AoE damage until he jumps up high to perform a body slam. We recommend using the grappling hook to take the high ground and avoid the entire attack, but in case you are not able to grapple, you can always dodge roll away from him to avoid each attack and keep your distance."
+   },
+   {
+    "golpe": "Body Slam",
+    "detalhe": "Kearush the Slayer quickly jumps towards a high wall and hangs on it, only to jump down and perform a body slam towards your position. It is relatively easy to avoid this move as you only need to dodge to the side , which gives you a huge opening to perform a Back Hang and shave off a big chunk of his health."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "The Grove's Thorn ・Gale I ・Howling of Chaos"
+  ],
+  "local_texto": "Kearush the Slayer can be found at Hernand Castle during Chapter 5 of the Uninvited Guest main questline in the Hernand region. List of All Main Quests and Chapters",
+  "notas_fraqueza": [
+   {
+    "texto": "Estratégia-chave: Use the Back Hang skill to safely deal damage",
+    "fonte": "Pywel.app"
+   }
+  ],
+  "pywel": {
+   "capitulo": "Chapter 2",
+   "barras_de_vida": null,
+   "habilidade_aprendivel": null,
+   "estrategia_chave": "Use the Back Hang skill to safely deal damage",
+   "dicas": [
+    "Use Back Hang to Deal Huge Damage",
+    "Grapple to Walls to Avoid His Slam Attacks",
+    "Play Defensively During His 3rd Phase"
+   ],
+   "resistencias_citadas": []
+  },
+  "confianca": "media"
+ },
+ {
+  "chefe": "Crowcaller",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/586915",
+  "estrategias": [
+   {
+    "titulo": "Use Grappling Skills for High Stagger Buildup",
+    "texto": "The best way to defeat Crowcaller is by using Grappling moves to deal big damage and inflict high Stagger buildup to easily stun him and provide you with an opening for burst damage. We highly recommend using the Lariat Follow-Up skill upgrade as this allows you to perform the Lariat skill multiple times so you can quickly fill up Crowcaller's Stagger bar and stun him for an opening."
+   },
+   {
+    "titulo": "Jump to Avoid His Shadow Dance",
+    "texto": "Crowcaller has a move where he initiates a stance to perform 3 teleporting strikes from the air that can be difficult to telegraph. Make sure to use your Aerial Force Palm skill to double jump, and possibly triple jump, to easily avoid this attack without having to worry about any timings. Keep a look out whenever he points his blades upward as this will be the tell for you to start jumping and avoid the attack all together."
+   },
+   {
+    "titulo": "Bring Up Your Shield on His 3rd Phase",
+    "texto": "Once you reach his 3rd phase, Crowcaller will start switching this up and perform a flurry of melee combos throughout the battlefield. Always bring your shield up and hold the Block button whenever you can as most of his melee combos can be blocked due to the small amount of stamina damage it inflicts. Take note that blocking his melee attacks can provide you a small opening to Grapple him to the ground and start building up his Stagger bar."
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Shadow Dance",
+    "detalhe": "Crowcaller enters a quick stance with his blades and disappears upwards to dash around the field mid-air up to three times. Your safest bet for dodging this move is by executing a triple jump with your Aerial Force Palm as soon as his blades point upward to avoid all three attacks."
+   },
+   {
+    "golpe": "Cross Slash",
+    "detalhe": "Crowcaller quickly dashes towards you and jumps into the air to execute a crossing slash. This move can be easily blocked and once successful, provides you with a short opening to Grapple him and buildup his Stagger bar."
+   }
+  ],
+  "habilidades_desbloqueadas": [
+   "Aerial Roll"
+  ],
+  "drops": [
+   "Blackwing Leather Armor ・Blackwing Mask ・Tauria Curved Sword"
+  ],
+  "local_texto": "Crowcaller can be found at the end of Chapter 5 during the Black and White main questline at the Crow's Nest in the Abyss region. List of All Main Quests and Chapters",
+  "notas_fraqueza": [
+   {
+    "texto": "We highly recommend using the Lariat Follow-Up skill upgrade as this allows you to perform the Lariat skill multiple times so you can quickly fill up Crowcaller's Stagger bar and stun him for an opening.",
+    "fonte": "Game8"
+   },
+   {
+    "texto": "Take note that blocking his melee attacks can provide you a small opening to Grapple him to the ground and start building up his Stagger bar.",
+    "fonte": "Game8"
+   },
+   {
+    "texto": "This move can be easily blocked and once successful, provides you with a short opening to Grapple him and buildup his Stagger bar.",
+    "fonte": "Game8"
+   },
+   {
+    "texto": "Estratégia-chave: Use Grappling moves to stagger him",
+    "fonte": "Pywel.app"
+   }
+  ],
+  "pywel": {
+   "capitulo": "Chapter 5",
+   "barras_de_vida": null,
+   "habilidade_aprendivel": "Aerial Roll",
+   "estrategia_chave": "Use Grappling moves to stagger him",
+   "dicas": [
+    "Use Grappling Skills for High Stagger Buildup",
+    "Use Turning Slash After He Gets Staggered",
+    "Jump to Avoid His Shadow Dance",
+    "Bring Up Your Shield on His 3rd Phase"
+   ],
+   "resistencias_citadas": []
+  },
+  "confianca": "media"
+ },
+ {
+  "chefe": "Cassius Morten",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/587064",
+  "estrategias": [
+   {
+    "titulo": "Use the Pillars to Deal Huge Damage",
+    "texto": "The best way to defeat Cassius Morten is by using the Nature's Grasp skill on the broken off pillars and carrying it as a blunt weapon to deal huge burst damage. This allows you to knock him down briefly and shave off practically 25% of Cassius' health , making the fight trivial whenever you have a pillar to use. List of All Skills"
+   },
+   {
+    "titulo": "Keep Your Distance and Dodge His Attacks",
+    "texto": "Cassius Morten has a wide variety of melee attacks and a few ranged attacks that can easily catch you off guard if you are not prepared. Make sure to keep your distance and lure him towards the pillars since most of his attacks can destroy them, allowing you to use more pillars for damage. Additionally, whenever he performs the Demon Fangs move, the last attack will break off most of the pillars in the room. This should allow you to use Nature's Grasp on every pillar in the area, giving us more opportunities to bring his health down."
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Demon Fangs",
+    "detalhe": "Cassius Morten thrusts his tower shield on the ground and starts winding up his mace only to throw out multiple dark spikes towards you, then moves towards the center of the arena to send out dark spikes around him. We recommend keeping your distance during this move while dodging to the side whenever he summons dark spikes. The last dark spikes attack will bring down most of the pillars in the room, allowing you to use them to deal damage."
+   },
+   {
+    "golpe": "Wild Swing",
+    "detalhe": "Cassius Morten briefly winds up and executes a 3-hit combo with his mace while moving forward. As soon as he winds up his mace behind him, run away and keep you distance as this move can easily take off a chunk of your stamina. If he gets too close to you, dodge roll to the opposite side of the swing to avoid the attack."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Shield of Betrayal x1"
+  ],
+  "local_texto": "You can find Cassius Morten at the end of Chapter 6 during The Unyielding Shields main questline at the City of Calphade in the Hernand region. List of All Main Quests and Chapters",
+  "notas_fraqueza": [
+   {
+    "texto": "Estratégia-chave: Use Nature's Grasp on the pillars to deal huge damage",
+    "fonte": "Pywel.app"
+   }
+  ],
+  "pywel": {
+   "capitulo": "Chapter 6",
+   "barras_de_vida": null,
+   "habilidade_aprendivel": null,
+   "estrategia_chave": "Use Nature's Grasp on the pillars to deal huge damage",
+   "dicas": [
+    "Use the Pillars to Deal Huge Damage",
+    "Keep Your Distance and Dodge His Attacks"
+   ],
+   "resistencias_citadas": []
+  },
+  "confianca": "media"
+ },
+ {
+  "chefe": "Black Bear Captain",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/594422",
+  "estrategias": [
+   {
+    "titulo": "Use Whistling Arrows to Deal Huge Damage",
+    "texto": "The best way to defeat the Black Bear Captain is by using the Whistling Arrows provided during the quest to easily one-shot the enemy. Make sure keep your distance since Black Bear Captain tends to perform his superarmor leaping attack to close gaps, which can prevent you from firing your Whistling Arrows consistently."
+   }
+  ],
+  "golpes": [],
+  "habilidades_desbloqueadas": [],
+  "drops": [],
+  "local_texto": "You can find Black Bear Captain at the Deepfog Basin to the north of Calphade Farmhouse during the Turning Tides main questline. List of All Main Quests and Chapters",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Lava Myurdin",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/587676",
+  "estrategias": [
+   {
+    "titulo": "Use Heavy Attacks and Grapple",
+    "texto": "You can breeze through Myurdin's first phase by using heavy attack combos following by a Lariat combo. This combination takes off a huge chunk of health on Myurdin, allowing you to move on to the second phase without much damage. Keep in mind that you cannot use Grappling Skills against Myurdin in the second phase . List of All Skills"
+   },
+   {
+    "titulo": "Equip Fire Resistant Armor",
+    "texto": "Myurdin is able to imbue his attacks with the fire element that can easily whittle down your health. We highly recommend using Fire Resistant Armor to mitigate the burn damage you take. List of Armor"
+   },
+   {
+    "titulo": "Avoid Flammable Barrels and Lava Areas",
+    "texto": "Myurdin will be covered in Lava in the second phase, being able to burn most things he comes in contact with. Be sure to stay away from flammable barrels to avoid damage from the explosions. He will also be able to summon lava springs from the ground which can deal massive DoT when exposed for long. Be sure to immediately roll after getting in contact with it."
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Slam",
+    "detalhe": "Myurdin raises his arms for a decent time of wind up, then slams on the ground for an AoE attack. In the second phase, spikes sprout out of this slam towards your direction. Be sure to dodge sideways just as soon as Myurdin slams his arms."
+   },
+   {
+    "golpe": "Bear Slams",
+    "detalhe": "Myurdin warps for a brief second and repositions, then slams on the ground multiple times, summoning bears that charge to your direction. Make sure to keep your distance and dodge sideways."
+   },
+   {
+    "golpe": "Molten Slams",
+    "detalhe": "Myurdin summons lava from the ground, he then follows it up with continous slams on your position. As with the rest of his slam attacks, make sure to keep your distance and dodge sideways."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Melted Ambition ・Pailunese Contribution EXP x3000"
+  ],
+  "local_texto": null,
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Ludvig",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/587740",
+  "estrategias": [
+   {
+    "titulo": "Use Lariat Follow-Up to Buildup Stagger",
+    "texto": "The best way to defeat Ludvig is by using the Lariat Follow-Up skill upgrade to inflict high Stagger buildup and easily stun him to provide you with an opening for burst damage. Ideally, we want to use two heavy attacks and a Force Palm before we use the Lariat Follow-Up as our last combo to optimize our damage output throughout the fight. Once you stagger him, charge up and use Turning Slash to deal huge burst damage and shave off a chunk of his health. Make sure you have the Momentum abyss core equipped to further maximize the damage output of Turning Slash. List of Abyss Cores"
+   },
+   {
+    "titulo": "Deflect with Nature's Snare During His 2nd Phase",
+    "texto": "Once you reach his 2nd phase, Ludvig will become difficult to track as he imbues himself with lightning to quickly dash around arena. We recommend using Nature's Snare Lv. 3 whenever he performs his Double Lightning Bolt with his hands so you can easily deflect his attacks and return them back to him for damage. It is also ideal to use Focus during his 2nd phase since it allows you to regenerate Spirit and slow down time to help you react to his next attack. Additionally, make sure to follow-up with Force Palm after deflecting with Nature's Retribution so you can cancel his combo and send out a high stagger damage attack . Best Skills"
+   },
+   {
+    "titulo": "Use Blinding Flash to Cancel His Superarmor Move",
+    "texto": "Blinding Flash is an incredibly useful skill for canceling Superarmor moves that can not be typically cancelled by regular attacks and skills. Make sure to perform this move often even during the Superarmor move itself as this is a great way to avoid any powerful attacks. How to Unlock Blinding Flash"
+   },
+   {
+    "titulo": "Equip and Use Lightning Resistance Items",
+    "texto": "Most of Ludvig's attacks can deal lightning damage to inflict you with a long stun for around 4 seconds. Make sure to equip gear and use food items that provides Lightning Resistance so you can reach at least a Lightning Resistance Lv. 5 to help you become immune to the lightning buildup and survive his relentless attacks."
+   }
+  ],
+  "golpes": [],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Hungering Fang Leather Cloak ・Hungering Fang Leather Boots"
+  ],
+  "local_texto": "You can find Ludvig inside Pailune Castle near the end of Chapter 7 during the Dawn main questline in the Pailune region. List of All Main Quests and Chapters",
+  "notas_fraqueza": [
+   {
+    "texto": "Estratégia-chave: Use Lariat to stagger him and deflect his lightning with Nature's Snare",
+    "fonte": "Pywel.app"
+   }
+  ],
+  "pywel": {
+   "capitulo": "Chapter 7",
+   "barras_de_vida": null,
+   "habilidade_aprendivel": null,
+   "estrategia_chave": "Use Lariat to stagger him and deflect his lightning with Nature's Snare",
+   "dicas": [
+    "Use Lariat Follow-Up to Buildup Stagger",
+    "Deflect with Nature's Snare During His 2nd Phase",
+    "Use Blinding Flash to Cancel His Superarmor Move",
+    "Equip and Use Lightning Resistance Items"
+   ],
+   "resistencias_citadas": [
+    "Lightning Resistance"
+   ]
+  },
+  "fases_nota": "Pywel.app: campo 'Phase Count 4', mas o texto da mesma página diz 'boss de 2 fases'.",
+  "confianca": "media"
+ },
+ {
+  "chefe": "One-Armed Ludvig",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/588168",
+  "estrategias": [
+   {
+    "titulo": "Use Quick Grab to Parry for Big Damage",
+    "texto": "The best way to defeat One-Armed Ludvig is by using Oongka's Quick Grab skill on him as he attacks you to parry his attack and deal burst damage. This allows you to knock him down briefly and deal a good amount of stagger damage . Take note that the Quick Grab skills acts as a parry . Try to time it against One-Armed Ludwig's attacks to trigger the skill and deal good stagger damage. How to Unlock Oongka"
+   },
+   {
+    "titulo": "Avoid His Lightning Sword Attacks",
+    "texto": "Be careful whenever One-Armed Ludwig summons his great lightning sword as this means he will perform a 3-hit combo in a wide range across the area. Watch and observe his greatsword carefully and dodge to the opposite direction of his swing to make full use of the iframes and avoid taking damage. How to Unlock Dodge"
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Great Lightning Combo",
+    "detalhe": "One-Armed Ludvig charges himself briefly with lightning and dashes around to perform three sweeping slashes with his great lightning sword. As soon as he dashes around into a lightning ball, prepare to dodge once he leaps towards you and swings his great lightning sword."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [],
+  "local_texto": "You can find One-Armed Ludvig at Kingshield Mountain by the end of Chapter 7 during the Twisted Fate main questline in the Pailune region. List of All Main Quests and Chapters",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Lucian Bastier",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/591763",
+  "estrategias": [
+   {
+    "titulo": "Parry His Melee Attacks and Dodge His Fire Attacks During 1st Phase",
+    "texto": "During his 1st phase, it is best to stay in close range to parry his melee attacks as they are easily telegraphed and can stagger him for a counter attack. Make sure to keep a look out for his Fire-imbued attacks as they typically cannot be parried , so we recommend dodging to the side to avoid the attack."
+   },
+   {
+    "titulo": "Keep Your Distance and Spam Smite During 2nd Phase",
+    "texto": "Once you reach his 2nd phase, Awakened Lucian Bastier will start to get more aggressive and have access to a completely different moveset. We highly recommend making use of Smite (Heavy Attack) for the 2nd phase due to the long range and high damage output it provides. Additionally, Shield Watcher can also be helpful to deal consistent damage while keeping your distance and spamming Smite throughout the fight."
+   },
+   {
+    "titulo": "Use Blinding Flash to Cancel His Combos",
+    "texto": "Awakened Lucian Bastier tends to teleport to your blindspot often to perform various melee and mid-ranged attacks. Since we know he always teleports behind, you can make use of this and preemptively use Blinding Flash to briefly blind him and cancel most of his combos. How to Unlock Blinding Flash"
+   }
+  ],
+  "golpes": [],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Official Knight's Plate Armor ・Official Knight's Leather Boots ・Official Knight's Leather Gloves ・Eclipsed Solas Plate Gloves ・Spire of Clockwork Key"
+  ],
+  "local_texto": "You can find Lucian Bastier at the Spire of Clockwork during the last part of the Chapter 8 main questline. Take note that this fight requires you to use Damiane so make sure she is well-equipped beforehand. List of All Main Quests and Chapters",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Fortain the Cursed Knight",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/591740",
+  "estrategias": [
+   {
+    "titulo": "Spam Blinding Flash Finisher for Huge Damage",
+    "texto": "The best way to defeat Fortain is by blinding him with Blinding Flash and following up with Blinding Flash Finisher to deal huge damage and buildup the stagger bar. Keep in mind that Blinding Flash Finisher consumes 5 Spirit each use, so try to manage your Spirit by using Items or entering Focus mode so you can continue to spam the skill throughout the fight. Additionally, having Focused Insight ( Focus Lv. 3 ) will also help with this fight since this allows you to slow down time while recovering Spirit, and give you a prompt to parry the enemy attack for easier timings. How to Unlock Blinding Flash Finisher"
+   },
+   {
+    "titulo": "Dodge His Spirit Summon Attacks",
+    "texto": "Watch out for when Fortain shouts and raises his shield as this means he will start summoning consecutive giant spirits throughout the battlefield to perform melee and ranged attacks for a duration. We highly recommend to focus on dodging during this move as they cannot be parried and blocking will consume too much stamina. How to Perfect Dodge"
+   },
+   {
+    "titulo": "Prepare Food for Healing and Recovering Spirit",
+    "texto": "Fortain is an aggressive boss that tends get up close and personal. We suggest preparing healing items beforehand such as Grilled Meat to recover health mid fight, and Grilled Fruit to quickly maintain your Spirit and continue spamming Blinding Flash Finisher . How to Heal"
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Cursed Calling",
+    "detalhe": "Fortain sends out a warcry to raise his shield and slam it on the ground to summon multiple giant spirits that can attack you throughout the arena. As soon as he starts shouting, you can use Force Palm to stagger him and cancel the entire move. In case you were not able to cancel the move, try to focus on dodging for the duration of the move as each of the spirit attacks can easily knock you down."
+   },
+   {
+    "golpe": "Shield Charge",
+    "detalhe": "Fortain briefly winds up and quickly charges towards you to bash you with his tower shield. This move can be canceled with Blinding Flash as soon as your left arm starts glowing red."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Shackle of Might ・Abyss Artifact x1 ・Demeniss Refinement Token x1"
+  ],
+  "local_texto": "You can find Fortain at Thornbriar Fortress during the second part of the Chapter 8 main questline. Take note that you can also fight him outside of the Fortress but will eventually disappear once you deal enough damage to him. List of All Main Quests and Chapters",
+  "notas_fraqueza": [
+   {
+    "texto": "The best way to defeat Fortain is by blinding him with Blinding Flash and following up with Blinding Flash Finisher to deal huge damage and buildup the stagger bar.",
+    "fonte": "Game8"
+   }
+  ],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Gregor the Halberd of Carnage",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/591724",
+  "estrategias": [
+   {
+    "titulo": "Parry His Melee Attacks for An Opening",
+    "texto": "The best way to defeat Gregor is by parrying his melee attacks to cancel his combos and provide you with an opening to retaliate with Heavy Attacks. If you are having trouble with the parry timings, we recommend getting Focused Insight ( Focus Lv. 3 ) as this allows you to slow down time and give you a prompt to parry the attack for easier timings. Best Skills to Get First"
+   },
+   {
+    "titulo": "Use Blinding Flash to Cancel His Charging Attack",
+    "texto": "Gregor has a charging attack that can be annoying to track since he dashes around the arena multiple times. As soon as your left hand starts glowing red, using Blinding Flash to cancel his charging attack and provide you with another opening to retaliate. If you have Blinding Flash Finisher unlocked, make sure to use this move whenever you cancel his charging attack as this is an excellent gap closer and deals a good amount of damage and stagger buildup. How to Unlock Blinding Flash"
+   },
+   {
+    "titulo": "Lure His Attacks to Destroy the Traps",
+    "texto": "When taking on Gregor, there will be traps on both sides of the arena that fires projectiles throughout the fight to catch you off guard. At the start of the fight, try to lure Gregor's attacks towards the traps by the wall to destroy them and alleviate you of any hindrances while fighting him."
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Carnage Rush",
+    "detalhe": "Gregor starts spinning his halberd to wind up and perform multiple dashing thrusts towards you across the arena. We recommend dodging to the side to avoid each dashing thrust throughout the entire move."
+   },
+   {
+    "golpe": "Triple Uppercut",
+    "detalhe": "Gregor briefly winds up and starts swinging his halberd upward three times while moving towards you. Once he points his halberd to the ground, dodge and circle around him to easily avoid the attack."
+   },
+   {
+    "golpe": "Skyward Slam",
+    "detalhe": "Gregor leaps into the air to slam down his halberd towards you. As soon as he starts decending mid-air, dodge away from him or to the side to avoid the attack and keep your distance."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Golden Vanguard ・Abyss Artifact x1 ・Radiant Necklace"
+  ],
+  "local_texto": "You can find Gregor at Fort Ironclad during the first part of the Chapter 8 main questline. Take note that you can also fight him outside of the Fort but will eventually disappear once you deal enough damage to him. List of All Main Quests and Chapters",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "T'rukan the Ascended",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/592476",
+  "estrategias": [
+   {
+    "titulo": "Stay Close and Reposition Behind Him",
+    "texto": "The best way to beat T'rukan is to stick close and use dodges to reposition behind him . T'rukan is a straightforward boss fight without too much exploits available, you need to dodge or parry most of his attacks and retaliate after his combos ."
+   }
+  ],
+  "golpes": [],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Wooden Mask of Lost Justice ・Wanderer of Faith Leather Gloves ・T'rukan's Fighting Spirit"
+  ],
+  "local_texto": "You can find T'rukan at the lowest level of the temple in Serpent Marsh during the True Strength quest in chapter 9. Before facing T'rukan you must first complete the trials and fix all statues throughout the temple. List of All Main Quests and Chapters",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Goyen",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/592477",
+  "estrategias": [
+   {
+    "titulo": "Parry His Attacks and Avoid the Turning Slash and Meteor Kick",
+    "texto": "The easiest way to defeat Goyen is to use sweeps to knock him off the ground and interrupt his combos. This strategy allows you to deal significant damage while holding off Goyen's key pattern moves. Whenever Goyen flies to use his Meteor Kick or Force Palm, be sure to jump high and use Aerial Roll to avoid damage."
+   }
+  ],
+  "golpes": [],
+  "habilidades_desbloqueadas": [
+   "Meteor Kick"
+  ],
+  "drops": [
+   "Witch's Ring ・Greymane's Earring"
+  ],
+  "local_texto": "Goyen is located at the Nest of Valor atop the Spire of the Sun. This location only becomes available in Chapter 9, during the Unwavering Steps quest. List of All Main Quests and Chapters",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Hexe Marie",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/596419",
+  "estrategias": [
+   {
+    "titulo": "Eliminate Her Minions First",
+    "texto": "It is best not to ignore Hexe Marie's minions as they can easily pile up and make the fight more difficult than it has to be. Try to use AoE attacks such as Ator's Orb and Crow's Pursuit to easily clear the minions and possibly cancel some of Hexe Marie's attacks as well."
+   },
+   {
+    "titulo": "Build Up Her Stagger Bar With Heavy Attacks",
+    "texto": "The best way to defeat Hexe Marie is by building up her stagger bar with Heavy Attacks to eventually stun her for a huge Turning Slash attack. Make sure to have the Momentum abyss gear equipped to maximize your damage output, while Greysoul Howling and Groundsurge will help with adding more stagger damage whenever we perform a Turning Slash. Additionally, Blinding Flash Finisher can also be helpful for building up her stagger bar since it can easily cancel her attacks and deal increased stagger damage at the cost of 5 Spirit per use."
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Shadow Crows",
+    "detalhe": "Hexe Marie charges up and teleports to your blind spot to send out a series of crow projectiles towards you multiple times. As soon as she disappears, stick towards the tree in the middle and circle around to easily avoid the crow projectiles."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Earring of Dark Magic ・Crow Whisperer"
+  ],
+  "local_texto": "You can find Hexe Marie at the Hexe Sanctuary during the Veiled Witch Chapter 9 main questline in the Demeniss region. Make sure to destroy all the nearby totems first around the area to access her boss fight. Once you arrive at her area, use the Wait function to automatically pass the time and initiate the boss fight. List of All Main Quests and Chapters",
+  "notas_fraqueza": [
+   {
+    "texto": "The best way to defeat Hexe Marie is by building up her stagger bar with Heavy Attacks to eventually stun her for a huge Turning Slash attack.",
+    "fonte": "Game8"
+   },
+   {
+    "texto": "Additionally, Blinding Flash Finisher can also be helpful for building up her stagger bar since it can easily cancel her attacks and deal increased stagger damage at the cost of 5 Spirit per use.",
+    "fonte": "Game8"
+   }
+  ],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Master Du",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/596450",
+  "estrategias": [
+   {
+    "titulo": "Enter Focus Mode to Dodge His Superarmor Attack",
+    "texto": "The best way to defeat Master Du is by using Focus mode to slow down time and easily dodge his attacks to position yourself for an opening. Try to enter Focus mode often, especially when he performs his superarmor attack as you can easily time your dodge once your arm starts glowing red. How to Unlock Focus"
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Master's Slice",
+    "detalhe": "Master Du jumps onto one of the pillars and dashes around the air multiple times until he finishes the attack with a quick thrust attack towards you. As soon as he perches on the pillar, enter Focus mode and wait until your arm starts glowing red to easily time your dodge and avoid the attack."
+   }
+  ],
+  "habilidades_desbloqueadas": [
+   "Blinding Flash Finisher"
+  ],
+  "drops": [],
+  "local_texto": "You can find Master Du at the Cloister of Enlightenment during the Enlightenment Chapter 9 main questline in the Crimson Desert region. Take note that you need at least Level 6 Health and Stamina , and Level 5 Spirit stats to demonstrate your Strength, Spirit, and Vitality to the doors to unlock the area and access the boss fight. List of All Main Quests and Chapters",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Golden Star",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/601808",
+  "estrategias": [
+   {
+    "titulo": "Use the Marni Disruptor Special Ammunition in the Arena",
+    "texto": "When the fight starts, you'll notice glowing blue pillars scattered throughout Golden Star's arena. These all contain one Marni Disruptor Special Ammunition - special electro spears that you can throw once picked up. Once one of the towers is charged up, approach it and pick up the ammunition. Then, throw it at Golden Star to inflict damage and build up its stagger meter . When the stagger meter is full, Golden Star will go down and you will be able to hit it with your melee weapon. Note : You'll have an infinite supply of these throwing spears. All you really need to do is wait for the towers to charge up (or recharge) before you can pick one up to throw."
+   },
+   {
+    "titulo": "Perform Your Best Attack Once Staggered",
+    "texto": "Once Golden Star is staggered, you can then get close to it and rain it down with your best skills and attacks to deplete its HP fast. If it's not enough to beat Golden Star, repeat the process with the Marni Disruptor Special Ammunition until you kill it."
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Fireball",
+    "detalhe": "Golden Star can shoot out multiple fireballs in a specific location in the arena. You can identify the location by looking at the ground that is glowing red before the attack hits."
+   },
+   {
+    "golpe": "Fire Breath",
+    "detalhe": "Golden Star can breath fire that can obliterate you if you don't dodge it. You can know if the attack is coming once it braces itself onto the wall for a few seconds."
+   },
+   {
+    "golpe": "Summon Mechanical Allies",
+    "detalhe": "Golden Star can let other mechanical enemies join the fight while it fly around the arena. Defeat them fast before Golden Star joins the fight."
+   },
+   {
+    "golpe": "Insect Suicide Attack",
+    "detalhe": "The mechanical insects can do a suicidal attack on you during the battle. Simply roll away from them to avoid taking damage."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Golden Fire ・Blueprint II: Abyssal Fusion"
+  ],
+  "local_texto": "Golden Star will appear in Chapter 11 , specifically during the Foreboding Shadow Questline . You will need to defeat it to get its core, which is extremely crucial for bringing down the Flying Fortress in the story. Chapter 11 Truth and Reality Walkthrough",
+  "notas_fraqueza": [
+   {
+    "texto": "Skycoach: 'Golden Star é fraco a dano elétrico' (Game8 recomenda Marni Disruptor Special Ammunition para abrir o stagger; não confirmado).",
+    "fonte": "Skycoach",
+    "confianca": "baixa"
+   }
+  ],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Storm Crusher",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/599251",
+  "estrategias": [
+   {
+    "titulo": "Use Nature's Snare (Lv 2) to Build Up Stagger",
+    "texto": "You can fight Storm Crusher without the risk of dying by keeping your distance and returning all of its projectile back using Nature's Snare (Lv 2). You will be able to build up its stagger meter fast and without a risk using this method. Prepare food that can restore Spirit as it consumes a lot when used over time."
+   },
+   {
+    "titulo": "Destroy the Core",
+    "texto": "Once the stagger bar of Storm Crusher gets to full, its core at the top will be exposed for an attack. Climb Storm Crusher and destroy the core to finish the boss fight immediately , even if its health is still around 70%."
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Ram",
+    "detalhe": "Storm Crusher can spam its ramming move against you if you get too close. It's best to keep your distance to avoid getting hit and knocked back by it."
+   },
+   {
+    "golpe": "Scatter Bombs",
+    "detalhe": "If you're around 15 to 20 meters from Storm Crusher, it will use the cannons in its body and scatter bombs. Some of these bombs will explode immediately and some won't, so watch your step!"
+   },
+   {
+    "golpe": "Bullet Barrage",
+    "detalhe": "Going far away from Storm Crusher will allow it to attack you with a barrage of bullets. These bullets will swing to the side first before hitting your location."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Delesyian Ornamental Shield ・Marni Musket"
+  ],
+  "local_texto": "You can find the Storm Crusher in Aeronautical Research Base in Delesyia . You can only fight it while you're on Chapter 11 . It will not spawn into its location if you're not on Chapter 11 yet, specifically on the Brave New World questline. Chapter 11 Truth and Reality Walkthrough",
+  "notas_fraqueza": [
+   {
+    "texto": "Once the stagger bar of Storm Crusher gets to full, its core at the top will be exposed for an attack.",
+    "fonte": "Game8"
+   }
+  ],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Thunder Crusher",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/601875",
+  "estrategias": [
+   {
+    "titulo": "Use Nature's Snare (Lv 2) to Build Stagger",
+    "texto": "Use Nature’s Snare (Lv 2) to protect yourself from Thunder Crusher’s bombs and projectiles while building energy. Once built up, unleash it to help stagger the boss. Nature’s Snare costs 2 Spirit per second , so make sure to upgrade your Spirit and bring food that replenishes Spirit. How to Unlock Nature's Snare"
+   },
+   {
+    "titulo": "Use Pierce to Destroy the Core",
+    "texto": "Once Thunder Crusher is staggered, its core will be exposed on top of it. Climb onto it and use Pierce while hanging to destroy the core and finish the fight immediately."
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Ram",
+    "detalhe": "Thunder Crusher can repeatedly use its ramming attack while also firing projectiles in multiple directions. Keep your distance to avoid getting hit."
+   },
+   {
+    "golpe": "Scatter Bombs",
+    "detalhe": "Thunder Crusher will use the cannons on its body to scatter electric bombs around the area, which explode immediately on contact."
+   },
+   {
+    "golpe": "Ground Slam and Bullet Barrage",
+    "detalhe": "Thunder Crusher will slam the ground in a red AoE indicator, then launch a barrage of homing bullets. These bullets will first swing to the side before tracking toward your location."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Mechanical Clockwork Blaster ・Abyss Artifact x1"
+  ],
+  "local_texto": "Thunder Crusher is located in Valvegard Garrison, in the southeastern part of Delesyia . The garrison is protected by a force field that prevents entry at any point in the game until it is liberated. You will be able to access and liberate the area during the Fortress Keys quest in the Brave New World main questline in Chapter 11 . Brave New World Walkthrough",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Marni's Excavatron",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/585803",
+  "estrategias": [
+   {
+    "titulo": "Use Force Palm Whenever He Tries to Dig",
+    "texto": "The best way to defeat Marni's Excavatron is by using the Force Palm skill to stagger it as soon as the drills light up. This is a huge opening to execute your most powerful combos and deal damage as it not only staggers the boss, but also cancels the Dig attack which is a huge part of the Boss mechanic. Take note that Force Palm spends 5 Spirit per use so make sure you have enough Spirit to perform the skill through the use of items , killing enemies , parrying , and using your Focus skill. You can also get Force Palm Lv. 3 so you can consecutively use Force Palm and start building up his Stagger bar to stun him for an opening. List of All Skills"
+   },
+   {
+    "titulo": "Distance Yourself and Wait for an Opening",
+    "texto": "Most of Excavatron's moves are typically slow but can hit you for huge damage if you are not careful. We recommend keeping your distance and wait for it to attack before you start executing your combos and dish out damage. The Drill attacks it frequently performs can be a good opening to safely deal damage from behind without getting hit."
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Drill Line",
+    "detalhe": "Marni's Excavatron briefly winds up its drills to thrust them into the ground and runs towards you in a straight line. Keep your distance and dodge to the side to avoid getting hit since blocking this attack consumes a large amount of stamina."
+   },
+   {
+    "golpe": "Dig",
+    "detalhe": "Marni's Excavatron lights up both its drills to bury itself underground and follow you throughout the arena where it eventually emerges to deal huge damage. Use Force Palm just as soon as its drills start lighting up to cancel the attack and prevent it burrowing underground, giving you a huge opening to deal damage."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Gold Vein Map ・Mining Knuckledrill (II)"
+  ],
+  "local_texto": "Marni's Excavatron can be located at Karin Quarry to the north of Hernand town during the Estate in Dismay questline. The Excavatron quarry boss can be found at the far west side of Karin Quarry, behind two large wooden doors. Defeating Excavatron will help progress the liberation gauge of Karin Quarry, which is needed to complete the Stolen Quarry sub-quest. How to Liberate Karin Quarry",
+  "notas_fraqueza": [
+   {
+    "texto": "3 so you can consecutively use Force Palm and start building up his Stagger bar to stun him for an opening.",
+    "fonte": "Game8"
+   },
+   {
+    "texto": "Estratégia-chave: Use Force Palm to stagger it when it tries to dig",
+    "fonte": "Pywel.app"
+   }
+  ],
+  "pywel": {
+   "capitulo": null,
+   "barras_de_vida": null,
+   "habilidade_aprendivel": null,
+   "estrategia_chave": "Use Force Palm to stagger it when it tries to dig",
+   "dicas": [
+    "Use Force Palm Whenever He Tries to Dig",
+    "Distance Yourself and Wait for an Opening",
+    "Use the Bow and Campfire to Attack from A Distance"
+   ],
+   "resistencias_citadas": []
+  },
+  "confianca": "media"
+ },
+ {
+  "chefe": "Crimson Nightmare",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/586648",
+  "estrategias": [
+   {
+    "titulo": "Clear the Enemy Mobs First",
+    "texto": "When you first start the fight against Crimson Nightmare, there will multiple enemy soldiers surrounding the area that can make the fight difficult. Make sure to focus on eliminating the enemy mobs first before you start focusing on Crimson Nightmare to alleviate any contigencies. Once you have cleared all the nearby enemies, you can now focus on Crimson Nightmare itself with a much easier time as there will no longer be any enemies to interfere with the fight."
+   },
+   {
+    "titulo": "Equip the Scarlet Blades Gas Mask",
+    "texto": "The Scarlet Blades Gas Mask allows you to become immune to confusion , which is a damage over time status effect that Crimson Nightmare frequently inflicts throughout the fight. Make sure to equip the Gas Mask before the fight so you no longer have to worry about getting inflicted with confusion. Take note that the Scarlet Blades Gas Mask can drop from the nearby enemies in Fort Perwin . Try to target farm the Scarlet Blades Gas Mask before taking on Crimson Nightmare to make this boss fight easier. List of Armor"
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Crimson Dive",
+    "detalhe": "Crimson Nightmare launches itself into the air and dives into the ground to deliver a slam attack that can knock you down. Try to dodge roll to the side once it jumps into the air to avoid this move since it can easily leave you vulnerable to other attacks."
+   },
+   {
+    "golpe": "Crushing Shot",
+    "detalhe": "Crimson Nightmare winds up and slams the ground to send out multiple projectiles in a cone in front of it. Watch out for the mist and make sure to jump as soon as it slams the ground to avoid the projectiles."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Hernandian Contribution EXP x100 ・Freya's Elixir x1 ・Apollonia's Lesser Elixir x2 ・Meliara's Lesser Elixir x2"
+  ],
+  "local_texto": "You can find Crimson Nightmare at Fort Perwin in the Hernand region where you need to defeat the boss to complete the Continuing Concern faction quest and liberate the area. List of Faction Quests (Side Quests)",
+  "notas_fraqueza": [
+   {
+    "texto": "Try to dodge roll to the side once it jumps into the air to avoid this move since it can easily leave you vulnerable to other attacks.",
+    "fonte": "Game8"
+   },
+   {
+    "texto": "Estratégia-chave: Use Force Current to bring down the cube",
+    "fonte": "Pywel.app"
+   }
+  ],
+  "pywel": {
+   "capitulo": null,
+   "barras_de_vida": null,
+   "habilidade_aprendivel": null,
+   "estrategia_chave": "Use Force Current to bring down the cube",
+   "dicas": [
+    "Clear the Enemy Mobs First",
+    "Use Force Current to Bring the Cube Down",
+    "Equip the Scarlet Blades Gas Mask"
+   ],
+   "resistencias_citadas": []
+  },
+  "confianca": "media"
+ },
+ {
+  "chefe": "Saigord the Staglord",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/586812",
+  "estrategias": [
+   {
+    "titulo": "Take Advantage of Force Palm",
+    "texto": "Force Palm can easily stagger and cancel most of Staglord's combos so make sure to use this whenever you can while also maintaining your Spirit throughout the fight. We recommend using our combo setup as this allows you to consistently deal damage while also staggering Staglord to continue your combo without getting damaged. How to Unlock Force Palm"
+   },
+   {
+    "titulo": "Equip and Use Ice Resistance Items",
+    "texto": "Staglord's boss area is located far up north where it has cold temperatures that can greatly hinder your stamina regeneration for the fight. Make sure to equip a Cloak and prepare Food that provides Ice Resistance so you can reach at least a Lv. 5 Ice Resistance to help you become immune to cold temperatures throughout the fight. List of All Items"
+   },
+   {
+    "titulo": "Use Turning Slash Against Him for Big Damage",
+    "texto": "Saigord the Staglord is incredibly weak to his own attack, Turning Slash Expertise , which is a sword skill you can learn during the boss fight. Try to keep your distance and use the Watch and Learn mechanic to learn the skill and start using it on him to deal burst damage. Take note that Staglord can still retaliate when you hit him with Expertise so try to avoid spamming the skill too much and only use it when you have an opening. List of All Skills"
+   },
+   {
+    "titulo": "Avoid His Red Glint Attacks",
+    "texto": "Staglord has a wide variety of red glint attacks that can easily shave off your stamina if you try to block it. Focus on dodging and keeping your distance as he starts getting aggressive, while also keeping a look out for his 3-hit combo and whenever he sweeps his shield in front of him as these are red glint attacks that deals huge stamina damage."
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Expertise",
+    "detalhe": "Staglord winds up his sword behind him to execute a large overhead slash and follows-up with another ovehead slash to finish the combo. We recommend keeping your distance from this move and dodging to the side as it can track your position and reach a long range."
+   },
+   {
+    "golpe": "Royal Combo",
+    "detalhe": "Staglord performs a 3-hit combo with a wide slash into a shield bash, and follows-up into a strong overhead slash while slightly moving forward. This move is a good opportunity to parry and cancel his combo so we can execute our recommended combo setup and shave off a chunk of his health."
+   },
+   {
+    "golpe": "Shield Charge",
+    "detalhe": "Staglord brings his shield and charges towards you to deal damage and knock you down. You can counter this move by using your own Shield Charge skill to cancel his move and avoid any damage."
+   }
+  ],
+  "habilidades_desbloqueadas": [
+   "Turning Slash Expertise"
+  ],
+  "drops": [
+   "Staglord's Shield"
+  ],
+  "local_texto": "You can find Saigord the Staglord during the Lord Amidst the Ruins faction quest at Icemoor Castle Ruins in the Hernand region. List of Faction Quests (Side Quests)",
+  "notas_fraqueza": [
+   {
+    "texto": "Saigord the Staglord is incredibly weak to his own attack, Turning Slash Expertise , which is a sword skill you can learn during the boss fight.",
+    "fonte": "Game8"
+   },
+   {
+    "texto": "Estratégia-chave: Stagger him with Force Palm and Turning Slash Expertise",
+    "fonte": "Pywel.app"
+   }
+  ],
+  "pywel": {
+   "capitulo": null,
+   "barras_de_vida": null,
+   "habilidade_aprendivel": "Turning Slash Expertise",
+   "estrategia_chave": "Stagger him with Force Palm and Turning Slash Expertise",
+   "dicas": [
+    "Take Advantage of Force Palm",
+    "Equip and Use Ice Resistance Items",
+    "Use Turning Slash Against Him for Big Damage",
+    "Avoid His Red Glint Attacks"
+   ],
+   "resistencias_citadas": [
+    "Ice Resistance"
+   ]
+  },
+  "confianca": "media"
+ },
+ {
+  "chefe": "Antumbra's Sword",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/586913",
+  "estrategias": [
+   {
+    "titulo": "Use Blinding Flash to Cancel His Attacks",
+    "texto": "The best way to defeat Antumbra's Sword is by using Blinding Flash on him to cancel his Ground Thrust and triple Shadow Strike. For his Ground Thrust that sends out multiple sword waves around him, use Blinding Flash as soon as he lifts up his sword with both of his hands. For his triple Shadow Strike that teleports around, use Blinding Flash on him after dodging the third teleport attack to cancel his combo. How to Unlock Blinding Flash"
+   },
+   {
+    "titulo": "Dodge the Triple Illusion Strike",
+    "texto": "Antumbra's Sword can be a difficult boss due to his multiple sword attacks that can summon apparitions and send out sword waves throughout the arena. We highly recommmend perfect dodging the Triple Illusion Strike or any illusion attacks he performs as this can easily shave off a huge chunk of your health and possibly one-shot you if you are not prepared. Additionally, having the Keen Senses Lv. 2 skill unlocked should help you perform dodges easier as it allows you to slow down time whenever you perfectly time a dodge. List of All Skills"
+   },
+   {
+    "titulo": "Use Stab For Inflicting Bleed",
+    "texto": "Whenever you have an opening against Antumbra's Sword, you can make use of the Stab skill which is incredibly useful for inflicting damage over time for a duration. As soon as you parry one of his melee attacks, charge up your Stab skill and execute it to deal consistent damage while waiting for another opening. How to Unlock Stab"
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Triple Illusion Strike",
+    "detalhe": "Antumbra's Sword performs a wide sweeping slash in front of him and sends out three apparitions to leap towards you and perform a downward slash that sends out sword waves. You can block his first sweeping slash, but we recommend dodging the three apparition attacks since it can deal a large amount of damage."
+   },
+   {
+    "golpe": "Shadow Strike",
+    "detalhe": "Antumbra's Sword emits a black mist and teleports to a different positions within the arena to perform a wide sweeping slash. Watch for his sword and as soon as he lifts it behind him, start parrying to completely cancel the attack and provide you a short opening for damage."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Abyss Artifact x1 ・Vessel of Dark Pursuit"
+  ],
+  "local_texto": "Antumbra's Sword can be found at the Sanctum of Absolution in the southwest region of Hernand between the Witchwoods and Sunset Valley. You will need to defeat the boss to progress the Cloister of Ruination faction quest and complete the sanctum. List of Faction Quests (Side Quests)",
+  "notas_fraqueza": [
+   {
+    "texto": "Estratégia-chave: Use Blinding Flash to cancel his attacks",
+    "fonte": "Pywel.app"
+   }
+  ],
+  "pywel": {
+   "capitulo": null,
+   "barras_de_vida": null,
+   "habilidade_aprendivel": null,
+   "estrategia_chave": "Use Blinding Flash to cancel his attacks",
+   "dicas": [
+    "Use Blinding Flash to Cancel His Attacks",
+    "Use the Pillar to Bait Him for a Blinding Flash Finisher",
+    "Dodge the Triple Illusion Strike",
+    "Use Stab to Inflict Bleed"
+   ],
+   "resistencias_citadas": []
+  },
+  "confianca": "media"
+ },
+ {
+  "chefe": "Priscus the Ancient",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/588211",
+  "estrategias": [
+   {
+    "titulo": "Use Nature's Snare Retribution to Bring Him Down",
+    "texto": "The fastest way to beat Priscus the Ancient is by using Nature's Snare to block his laser projectiles, then follow it up by using Nature's Snare Retribution to bring him down. Afterwards, spam your attacks and make sure to use Turning Slash for high damage. Keep in mind that Nature's Snare does not block Priscus' shadow and spear attacks. How to Unlock Nature's Snare"
+   }
+  ],
+  "golpes": [],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Delesyian Contribution EXP x100 ・Blessing of the Immortal ・Ancient's Necklace ・Ancient Retribution"
+  ],
+  "local_texto": "You can find Priscus the Ancient by exploring Pailune and delving into the Spire of Ringing Truth .",
+  "notas_fraqueza": [],
+  "pywel": {
+   "capitulo": null,
+   "barras_de_vida": null,
+   "habilidade_aprendivel": null,
+   "estrategia_chave": null,
+   "dicas": [],
+   "resistencias_citadas": []
+  },
+  "nota_nome": "Pywel.app usa 'Priscus'; Game8 lista 'Praevus the Ancient' e 'Primus the Ancient' como chefes separados. Pode ser o mesmo chefe com grafia diferente; não resolvido.",
+  "confianca": "media"
+ },
+ {
+  "chefe": "Abyss Kutum",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/588259",
+  "estrategias": [
+   {
+    "titulo": "Use Focused Shot to Knock Down The Eye",
+    "texto": "The normal way to defeat Abyss Kutum is by using your Bow to buildup the Stagger bar and knock down the eye. Once the eye has been knocked down, run towards its location and start executing your most powerful combos to whittle down its health and eventually defeat the boss. We highly recommend using Focused Shot before it starts shooting lasers as this is a good opening to get some damage in and buildup its Stagger bar. Take note that you need to stay at mid-range and force the boss to spam its laser attack , giving you an opening to shoot the eye before it attacks. How to Unlock Focused Shot"
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Laser Shower",
+    "detalhe": "Abyss Kutum charges up its eye and sends out a flurry of lasers towards your location. This move is a great opening to damage its eye with your Bow and buildup the Stagger bar to eventually knock down the eye."
+   },
+   {
+    "golpe": "Lightning Slam",
+    "detalhe": "Abyss Kutum burrows into the ground and appears near you to attack you with a lightning slam. Try to keep your distance and dodge to the side as soon as it pops up to avoid the attack."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Abyss Artifact x1 ・Power Core - Spire of Defiance"
+  ],
+  "local_texto": "You can find Abyss Kutum at the Twisted Thicketway in the Abyss region after a series of puzzles. All Abyss Challenge Locations and Solutions",
+  "notas_fraqueza": [
+   {
+    "texto": "The normal way to defeat Abyss Kutum is by using your Bow to buildup the Stagger bar and knock down the eye.",
+    "fonte": "Game8"
+   },
+   {
+    "texto": "We highly recommend using Focused Shot before it starts shooting lasers as this is a good opening to get some damage in and buildup its Stagger bar.",
+    "fonte": "Game8"
+   },
+   {
+    "texto": "This move is a great opening to damage its eye with your Bow and buildup the Stagger bar to eventually knock down the eye.",
+    "fonte": "Game8"
+   }
+  ],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Ogre",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/589148",
+  "estrategias": [
+   {
+    "titulo": "Attack After his Combos",
+    "texto": "The Ogre has limited attack combinations, all of which end with a double hand slam . After his combo ends, make sure to attack at most three times before getting ready to dodge again. When dodging his attacks, make sure to dodge diagonally forward to not get hit by the AoE of his slams."
+   },
+   {
+    "titulo": "Stay Close for Easier Dodge Timings",
+    "texto": "It's best to stay close to the Ogre to dodge his attacks effectively. His AoE hitbox is spread like a cone shape , so getting close and dodging forward allows you to avoid the AoE."
+   },
+   {
+    "titulo": "Be Careful When Using Back Hang",
+    "texto": "Despite being a larger foe, Back Hang is not really effective against the Ogre. Make sure to release once you no longer see an attack option to avoid being thrown ."
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Slam Combinations",
+    "detalhe": "The Ogre slams the ground with his hands, creating an AoE zone in front of him. Dodge forward to avoid the first hit and the AoE."
+   },
+   {
+    "golpe": "Jump Slams",
+    "detalhe": "The Ogre jumps high and slams on your location four times. Avoid damage by immediately running towards him once the area darkens, then dodge forward right as he slams down."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Ogre's Necklace ・Colossal Might"
+  ],
+  "local_texto": "You can find the Ogre at the Desolate Megalith Altar near Tashkalp in the Crimson Desert. List of Faction Quests (Side Quests) Crimson Desert Interactive Map",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Crookrock Walker",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/589390",
+  "estrategias": [
+   {
+    "titulo": "Keep Attacking from its Flank",
+    "texto": "You can beat the Crookrock Walker by staying on its flank to avoid damage from its attacks. It has very slow wind ups, allowing you to continously commit to your combos. Once the staggered, Crookrock Walker scatters to pieces, simply attack any of its stones to finish the boss fight."
+   }
+  ],
+  "golpes": [],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Abyss Cell ・Composure I ・Power Core - Spire of Defiance ・Destruction I"
+  ],
+  "local_texto": "The Crookrock Walker can be found on top of an Abyss Nexus in the Forebearer's Barrens area in the Crimson Desert.",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Desert Marauder Rusten",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/589393",
+  "estrategias": [
+   {
+    "titulo": "Use Nature's Snare Retribution to Destroy its Wheels",
+    "texto": "Regular attacks will not work on Desert Marauder Rusten's wheels. You must use Nature's Snare Retribution to redirect the cannon fire to its wheel. After destroying two wheels on one side, Desert Marauder Rusten will halt and open the hatch in front; use that as an entrance and destroy the core with a stab ."
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Cannon Fire",
+    "detalhe": "Desert Marauder Rusten uses its cannons to fire at your location. Once you're close the cannons will face in your direction, use Nature's Snare Retribution to collect the projectiles and redirect it to its wheels."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Plunderer's Gold Chest ・Pillager's Leather Boots"
+  ],
+  "local_texto": "You can encounter Desert Marauder Rusten roaming the Forebearer's Barren in the Crimson Desert. This area is located to the north east of Tashkalp. List of Faction Quests (Side Quests)",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Queen Spider",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/590085",
+  "estrategias": [
+   {
+    "titulo": "Use Nature's Retribution on Her Poison Projectiles",
+    "texto": "The best way to defeat Queen Spider is by using Nature's Retribution to block and deflect her poison projectiles. This should allow you to easily avoid getting poisoned and focus on damaging the Queen Spider with your most powerful combos to whittle down her health. Take note that Nature's Retribution requires you to have Nature's Snare Level 2 , which you can unlock by spending an Abyss Artifact . How to Unlock Nature's Retribution"
+   },
+   {
+    "titulo": "Focus on Queen Spider and Ignore the Spider Minions",
+    "texto": "We highly recommend ignoring the small spiders around the arena as Queen Spider herself has low health and they are not a huge threat towards you. Focus on damaging Queen Spider by using your Bow when she is latched onto the wall, and using your most powerful combos whenever she jumps down to the ground."
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Spider Bite",
+    "detalhe": "Queen Spider winds up her legs and fangs to lunge at with a quick spider bite. This move can be performed multiple times , so we recommend keeping your distance and dodging away from her due to the short range of the attack."
+   },
+   {
+    "golpe": "Toxic Shower",
+    "detalhe": "Queen Spider latches on to the wall above and starts sending out multiple poison projectiles towards your location. Once she starts shedding glowing particles around her, activate Nature's Retribution immediately to deflect the projectiles and avoid getting inflicted with poison."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Stirrups of the Open Sky ・Queen's Fangs ・Abyss Artifact x1"
+  ],
+  "local_texto": "You can find Queen Spider at the Arboria Castle in the northern region of Hernand. Take note that you will need to progress the Hernand faction quests to unlock the Queen of the Silkspun Citadel questline for House Serkis and take on the boss inside the castle. List of Faction Quests (Side Quests)",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Walter Lanford",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/590131",
+  "estrategias": [
+   {
+    "titulo": "Use Nature's Snare Retribution on his Shotgun Attacks",
+    "texto": "Walter Lanford uses a shotgun for most of his attacks. You can counter this by using Nature's Snare Retribution during his key attacks, which are signified by his smoke grenades. We recommend guarding the normal shotgun attacks as they are fast and harder to read."
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Smoke Assault",
+    "detalhe": "Walter Lanford uses a smoke grenade to evade and reposition. Once you see the smoke, move away and start using Nature's Snare Retribution to collect the bullets and send it back."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Golden Piggy Bank ・Dane Shotgun ・Rhonda Leather Boots"
+  ],
+  "local_texto": "Walter Lanford is located in Fort Warspike to the west of Hernand and north of the Witch Woods. Keep in mind that he will only appear in Fort Warspike if you have progressed the House Serkis Faction quest in Hernand. List of Faction Quests (Side Quests)",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Hemon Beindel",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/590464",
+  "estrategias": [
+   {
+    "titulo": "Focus On Hemon Beindel",
+    "texto": "Your fight with Hemon Beindel takes place in an arena with many onlookers, most of whom will shoot arrows at you or attack you if you get too close. While it may be tempting to take them all down, we recommend focusing on Hemon Beindel instead, as he will always stay close to you and make taking down the onlookers difficult."
+   },
+   {
+    "titulo": "Parry Or Dodge His Attacks",
+    "texto": "Parrying Hemon Beindel's slash attacks will break his combo and stagger him , opening him for counterattack. If you are not confident in parrying, focus on dodging his attacks instead, as trying to block his multi-hit attacks can quickly drain your stamina."
+   },
+   {
+    "titulo": "Avoid His Spin Attacks",
+    "texto": "Hemon Beindel's spin attacks deal a lot of damage thanks to their large AoE and multiple hits . If you see him preparing a spin attack, try to dodge away and create some distance ."
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Attack Combo",
+    "detalhe": "Hemon Beindel's main attacks include a slash combo and a spin attack . He can either do these attacks on their own , or combo them in any order. Try to parry his slash attacks and dodge his spin attacks . A small window to attack will present itself whenever he finishes a combo, so take advantage of it and attack while he is resting."
+   },
+   {
+    "golpe": "Jump",
+    "detalhe": "After you finish a combo, Hemon Beindel will usually jump away and reposition. He will usually perform an attack combo right after, so don't rush into melee distance when he jumps away."
+   },
+   {
+    "golpe": "Chasing Combo",
+    "detalhe": "If you dodge away from Hemon Beindel's combo, he will sometimes chase after you by rolling before continuing his combo. If you plan to focus on dodging, make sure to pay attention to Hemon Beindel . Be prepared to dodge or block his follow-up attacks if he decides to chase you."
+   },
+   {
+    "golpe": "Low Health Spin Attack",
+    "detalhe": "Once Hemon Beindel's health is low enough, he will perform a continuous spin attack that is faster and has a larger radius than his regular spin attacks. When he performs this attack, make sure to keep dodging to the side , as he cannot make sharp turns while spinning."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Hound ・Abyss Artifact x1"
+  ],
+  "local_texto": "You will encounter Hemon Beindel inside Fort Hellwood , located to the west of Glenbright Manor in Hernand . This is also part of the The Hellhounds quest chain . List of Faction Quests (Side Quests)",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Queen Stoneback Crab",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/590761",
+  "estrategias": [
+   {
+    "titulo": "Break the Ores using Force Palm and Stab the Weak Spots",
+    "texto": "You can beat the Queen Stoneback Crab by using force palm to remove the ores on its back, afterwards you must cling to it and stab the green weakpoints that will appear after removing the ores. After clearing the blue health bar, use regular attacks on the stack of pots to kill the Queen Stoneback Crab."
+   }
+  ],
+  "golpes": [],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Diamond x2 ・Garnet x3 ・Azurite x5"
+  ],
+  "local_texto": "You can find Queen Stoneback Crab at the Stoneback Crab Wetlands in Delesyia. To fight the boss, you must progress the Red Fox Merchants faction quest. List of Faction Quests (Side Quests)",
+  "notas_fraqueza": [
+   {
+    "texto": "You can beat the Queen Stoneback Crab by using force palm to remove the ores on its back, afterwards you must cling to it and stab the green weakpoints that will appear after removing the ores.",
+    "fonte": "Game8"
+   }
+  ],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Black Fang",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/591874",
+  "estrategias": [
+   {
+    "titulo": "Use Meteor Kick to Eliminate the Wolves",
+    "texto": "When you first encounter Black Fang, he will be surrounded by a large pack of wolves that can easily catch you off guard if you are not careful. Make sure to use Meteor Kick to clear out the wolf minions and alleviate any hindrances to help you focus on Black Fang himself. How to Unlock Meteor Kick"
+   },
+   {
+    "titulo": "Use Nature's Grasp on the Trees for Huge Damage",
+    "texto": "The best way to defeat Black Fang is by using Nature's Grasp on the trees to deplete his health. This should easily take off more than half his health, making the fight trivial as long as you can hit him with the tree. To bring down a tree for you to use, you can either lure Black Fang's attacks towards them until the tree falls, or use Force Palm to bring down the tree yourself at a cost of 5 Spirit . How to Unlock Nature's Grasp"
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Shadow Claw",
+    "detalhe": "Black Fang unleashes two claw attacks in front of him and lunges towards you to for another claw attack. As soon as you see Black Fang start standing up, dodge away from him to avoid the attack and perform another dodge towards him to avoid the third claw attack."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Shadow Claw ・Leebur's Soul"
+  ],
+  "local_texto": "You can find Black Fang at the Forest of Wolves in Hernand during the Legendary Wolf questline. Take note that you will need to progress the Hernand faction quests to unlock the Legendary Wolf quest for House Celeste and take on the boss. List of Faction Quests (Side Quests)",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Muskan",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/591912",
+  "estrategias": [
+   {
+    "titulo": "Retaliate After His Attacks and Combos",
+    "texto": "The best way to defeat Muskan is by retaliating with your own combo after he performs his attacks. Try to be patient when going against him as most of his attacks have Superarmor , which prevents you from staggering him with your own attacks. We highly suggest using our recommended combo setup that mixes between Light and Heavy attacks, Stab and Swift Stab, and the Turning Slash equivalent for unarmed combat to deal a good amount of damage. Keep in mind that spamming Flying Punch and Rising Dragon can also work as a shorter combo since Muskan has trouble avoiding these attacks."
+   },
+   {
+    "titulo": "Use the Pillars to Avoid His Superarmor Moves",
+    "texto": "If you are having trouble dodging his attacks, you can make use of the nearby pillars within the arena to block his attacks and prevent him from getting too close. This is especially useful for when he performs his superarmor move , Champion's Combo, which should allow you to keep your distance without needing to time your dodges."
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Champion's Combo",
+    "detalhe": "Muskan enters a brief stance and winds up to leap towards you while spinning in the air for an axe kick and follows up with an uppercut into a flying knee. As soon as his fists start glowing, run towards any nearby pillar and stay behind it to easily avoid the attack."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Combat God's Plate Gloves"
+  ],
+  "local_texto": "You can find Muskan inside The Bonepit at the City of Tommaso in the Crimson Desert region. Take note that you will need to defeat Drakane and Jaleel first before you can take on Muskan himself. List of Faction Quests (Side Quests)",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Cubewalker Lithus",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/592057",
+  "estrategias": [
+   {
+    "titulo": "Use Axiom Force to Bring Down the Head",
+    "texto": "The best way to defeat Cubewalker Lithus is by using Axiom Force on the cube head to bring it down for damage openings. Make sure to use the pull button while Axiom Force is attached to bring down the cube head and whittle down its health. How to Unlock Axiom Force"
+   },
+   {
+    "titulo": "Use Nature's Retribution on the Stone Projectiles",
+    "texto": "Another way to defeat Cubewalker Lithus is by using Nature's Retribution on the rock projectiles it tends to throw around. Once you have the rock projectiles spinning around, make sure to unleash them back to the Cubewalker, allowing you to deal damage without the need to bring down the cube head. Keep in mind that deflecting the rocks back to Cubewalker Lithus provides high stagger damage , which should automatically bring down the cube head once the stagger bar is full. How to Unlock Nature's Retribution"
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Rock Throw",
+    "detalhe": "Cubewalker Lithus brings up both of its arms while generating multiple rocks around it to launch towards you at the same time. As soon as it arms raising both its arms, enter Focus mode and immediately use Nature's Retribution to deflect the projectiles and return it back for damage."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Secret of the Abandoned Mine ・Rune-Engraved Rock ・Abyss Artifact x1"
+  ],
+  "local_texto": "Cubewalker Lithus can be located at the Southern Quarry during the A Rumor in the Southern Quarry questline at the south side of the Hernand region. Take note that you need to progress the Embers of Return greymane questline until you can upgrade your camp to unlock this quest. List of Faction Quests (Side Quests)",
+  "notas_fraqueza": [
+   {
+    "texto": "Keep in mind that deflecting the rocks back to Cubewalker Lithus provides high stagger damage , which should automatically bring down the cube head once the stagger bar is full.",
+    "fonte": "Game8"
+   }
+  ],
+  "confianca": "media"
+ },
+ {
+  "chefe": "White Bearclaw",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/592480",
+  "estrategias": [
+   {
+    "titulo": "Avoid His Ice Attacks and Attack from Behind",
+    "texto": "White Bearclaw's attacks are mostly projected forward; be sure to use dodges to reposition behind him and attack from that blind spot. Whenever he jumps to use his Ice Shard attack be sure to keep your distance and stay in the space between the ice to avoid damage."
+   }
+  ],
+  "golpes": [],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Ashad Plate Helm"
+  ],
+  "local_texto": "You can find White Bearclaw in the Vat'nholl Fortress in Pailune . Defeating this boss and liberating this fortress is part of the Shadows of Beasts faction quest for the Pailune Militia. List of Faction Quests (Side Quests)",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "White Bear of the High Mountains",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/592481",
+  "estrategias": [
+   {
+    "titulo": "Keep Your Distance and Attack After his Combo",
+    "texto": "You can easily beat the White Bear of the High Mountain by keeping your distance and attacking after his combos. Although you can dodge and attack from behind, he mostly does spin attacks which may hit you mid-animation."
+   }
+  ],
+  "golpes": [],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Split Tooth"
+  ],
+  "local_texto": "You can find White Bear of the High Mountains in Fort Askelund in Pailune . Defeating this boss and liberating this fortress is part of the The Unending Threat of the Black Bears faction quest for the Pailune Militia. List of Faction Quests (Side Quests)",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Crimson Warden",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/592482",
+  "estrategias": [
+   {
+    "titulo": "Use Nature's Snare Retribution Against her Attacks",
+    "texto": "Crimson Warden uses a bow for most of her attacks. You can counter this by using Nature's Snare Retribution during her key attacks, which are signified by her evasive maneuvers like repositioning. We recommend using Nature's Snare everytime she repositions and getting close to her once she finishes her volley."
+   }
+  ],
+  "golpes": [],
+  "habilidades_desbloqueadas": [
+   "Evasive Shot"
+  ],
+  "drops": [
+   "Crimson Chaser Mail ・Arrow Rain ・Dark Red Goblet"
+  ],
+  "local_texto": "You can find Crimson Warden in the Demeniss Wildlife Park in Demeniss . Defeating this boss is part of the Corrupted Greymane faction quest for House Thorel. List of Faction Quests (Side Quests)",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Gwen Kraber",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/593981",
+  "estrategias": [
+   {
+    "titulo": "Avoid her Dashes and Use Heavy Attacks",
+    "texto": "Avoid her dashes by dodging forward or to the side. Gwen Kraber is quite fast but you can easily stunlock her through heavy attacks until you completely deplete her health."
+   }
+  ],
+  "golpes": [],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Abyss Artifact x1"
+  ],
+  "local_texto": "You can find Gwen Kraber in the Eldertree in Hernand. Defeating this boss is part of the Frozen Eldertree faction quest for House Celeste. List of Faction Quests (Side Quests)",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Antumbra's Spear",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/594226",
+  "estrategias": [
+   {
+    "titulo": "Glide to Avoid His Superarmor Dash Attack",
+    "texto": "The best way to defeat Antumbra's Spear is by gliding in the air to avoid his series of dash attacks throughout the arena. As soon as the arena darkens and Antumbra's Spear disappears, use triple jump with Aerial Force Palm so you can reach the maximum height you can get and prolong your gliding. Additionally, try to use Axiom Force on the nearby high pillar to prolong your gliding even further since this dash attacks can last longer than your average gliding time."
+   },
+   {
+    "titulo": "Dodge Toward His Melee Attacks",
+    "texto": "Aside from his superarmor dash attacks, Antumbra's Spear also has a wide variety of melee attacks that can be difficult to avoid. We highly recommend dodging towards him to avoid his attacks since most of them tend to lunge forward, giving you a better window for dodging and allowing you to position yourself for a counterattack ."
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Shadow Pierce",
+    "detalhe": "Antumbra's Spear leaps into the air and slams his spear on the ground to disappear and follow up with a series of teleporting dash thrusts across the battlefield. As soon as he disappears, jump and use Aerial Force Palm three times to reach the maximum height and glide to avoid the attack."
+   },
+   {
+    "golpe": "Antumbra's Phalanx",
+    "detalhe": "Antumbra's Spear briefly turns around to deliver quick sweep with his spear and follows up by summoning four apparitions to perform a dash thrust forward with him. Once he brings his spear behind him, dodge roll towards him to avoid both his sweep attack and the apparitions since they can only attack forward."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Abyss Artifact x1"
+  ],
+  "local_texto": "You can find Antumbra's Spear at Sanctum of Revelation in the Demeniss region where you need to defeat the boss to progress the Cloister of Ruination faction quest and liberate the area. List of Faction Quests (Side Quests)",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Antumbra's Staff",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/594245",
+  "estrategias": [
+   {
+    "titulo": "Use Nature's Retribution to Deflect His Projectiles",
+    "texto": "The best way to defeat Antumbra's Staff is by using Nature's Retribution to deflect the projectiles he summons during his superarmor move. As soon as he raises his staff, enter Focus Mode and start using Nature's Retribution to deflect the coming projectiles and unleash them back to him for more damage and stagger buildup . How to Unlock Nature's Retribution"
+   },
+   {
+    "titulo": "Stay Close and Circle Around Him for Counterattacks",
+    "texto": "Most of Antumbra's Staff attacks can be easily telegraphed due to the obvious timings and slow animations. We recommend dodging towards him to position yourself behind his attacks and provide you an opening to perform your most powerful combos. Make sure to pace yourself and avoid extending your combo for too long since Antumbra's Staff tends to teleport around the arena to perform counterattacks as well."
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Shadow Bolt",
+    "detalhe": "Antumbra's Staff raises his staff and slams it onto the ground to send out three homing projectiles towards you. Once he starts raising his staff, use Nature's Retribution to deflect all coming projectiles and unleash it back at him for huge stagger damage."
+   },
+   {
+    "golpe": "Teleporting Shadow Bolts",
+    "detalhe": "Antumbra's Staff spins his staff around and disppears to follow up with series of shadow bolts that he send outs every time he teleports. We still recommend using Nature's Retribution to deflect the projectiles, but make sure your back is against the wall to avoid getting hit from behind and cancel your skill."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Abyss Artifact x1 ・Guidance of Pursuit"
+  ],
+  "local_texto": "You can find Antumbra's Staff at Sanctum of Solace in the Pailune region where you need to defeat the boss to progress the Cloister of Ruination faction quest and liberate the area. List of Faction Quests (Side Quests)",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Tristan the Flame Knight",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/594290",
+  "estrategias": [
+   {
+    "titulo": "Use Force Palm to Stagger Him",
+    "texto": "The best way to defeat Tristan is by using Force Palm between your combos to build up his stagger bar for a Turning Slash . Keep in mind that Force Palm costs 5 Spirit , so make sure to enter Focus mode often to recover Spirit and allow you to continue spamming your skills. Keep in mind that Tristan will tend to jump away with a slight knock back if your combo is too long. Try to anticipate this beforehand and use evade to create a small distance so you can avoid being hit when he jumps. How to Unlock Force Palm"
+   },
+   {
+    "titulo": "Keep Your Distance and Dodge His Fire Attacks",
+    "texto": "Tristan the Flame Knight has two superamor Fire moves that can easily shave off a huge chunk of your health, Phoenix Dive and Great Flame Explosion. We highly recommend keeping your distance and dodging away from him whenever he performs these attacks as they have a large AoE that can be difficult to avoid if you are too close."
+   },
+   {
+    "titulo": "Lure His Attacks and Use Nature's Grasp on the Pillars",
+    "texto": "When fighting Tristan, try to lure his attacks towards the nearby pillars at the edge of the arena to break them off. Once one of the pillars have fallen, quickly use Nature's Grasp as soon as he closes in on you and slam it onto him to shave off practically a third of his health ."
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Phoenix Dive",
+    "detalhe": "Tristan the Flame Knight leaps high into the air and slams the ground towards you to trigger a volcanic explosion. You can make use of Focus mode to slow down time and allow you to dodge or evade at the precise moment before he lands to avoid the attack."
+   },
+   {
+    "golpe": "Great Flame Explosion",
+    "detalhe": "Tristan the Flame Knight ignites his sword and starts thrusting it into the ground to send out lines of flames in all directions while triggereing volcanic explosions. This move has a small window to be cancelled with Blinding Flash as soon as he ignites his sword. If you are not able to cancel the move, make sure to dodge roll away from him to create some distance while staying between the lines of fire to avoid getting damaged."
+   }
+  ],
+  "habilidades_desbloqueadas": [
+   "Multishot"
+  ],
+  "drops": [
+   "Seal of Devotion ・Scorchflame Plate Gloves ・Abyss Artifact x1"
+  ],
+  "local_texto": "You can find Tristan the Flame Knight at Flame Knights Castle in the Demeniss region where you need to progress the Flame Knight faction quest of House Azerian and liberate the area. List of Faction Quests (Side Quests)",
+  "notas_fraqueza": [
+   {
+    "texto": "The best way to defeat Tristan is by using Force Palm between your combos to build up his stagger bar for a Turning Slash .",
+    "fonte": "Game8"
+   }
+  ],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Keglord Garnier Mk. XXIII",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/594655",
+  "estrategias": [
+   {
+    "titulo": "Use Nature's Retribution to Deflect His Rockets",
+    "texto": "The best way to defeat Keglord is by using Nature's Retribution to deflect his rockets and projectiles for huge stagger damage . Make sure to stay outside of the arena to force the boss to consistently send out rockets towards you and unleash them back until you fill up his stagger bar. Take note that unleashing the rockets back at him will automatically target his weakspot , which deals the most stagger damage to knock him down faster. How to Unlock Nature's Retribution"
+   },
+   {
+    "titulo": "Stab The Weakspots After Staggering Him",
+    "texto": "After filling up his stagger bar and knocking him down, make sure get close and use your Stab skill on one of his weakspots (green glow) and Pierce it to deal huge damage to his health. For his 1st phase, his weakspots consist of both his hands and shoulders , while the 2nd phase weakspot will be his head . How to Unlock Stab"
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Rocketworks",
+    "detalhe": "Keglord opens his missile caches by his shoulders and sends out a flurry of rockets towards your location. As soon as you see his missle caches open, enter Focus mode and start using Nature's Retribution to deflect all of his rockets and unleash them back to him for stagger damage."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Tech Hat ・Official Knight's Cloth Cloak ・Wrecked Keglord"
+  ],
+  "local_texto": "Keglord Garnier can be located at the Laughing Marionette in Demeniss during the Midnight Circus House Marshell faction quest. Take note that in order to unlock the Midnight Circus quest, you first have to complete the Flame Knights and The Crimson Warden questlines under House Azerian and House Thorel respectively. List of Faction Quests (Side Quests)",
+  "notas_fraqueza": [
+   {
+    "texto": "Make sure to stay outside of the arena to force the boss to consistently send out rockets towards you and unleash them back until you fill up his stagger bar.",
+    "fonte": "Game8"
+   },
+   {
+    "texto": "Take note that unleashing the rockets back at him will automatically target his weakspot , which deals the most stagger damage to knock him down faster.",
+    "fonte": "Game8"
+   },
+   {
+    "texto": "How to Unlock Nature's Retribution After filling up his stagger bar and knocking him down, make sure get close and use your Stab skill on one of his weakspots (green glow) and Pierce it to deal huge damage to his health.",
+    "fonte": "Game8"
+   },
+   {
+    "texto": "For his 1st phase, his weakspots consist of both his hands and shoulders , while the 2nd phase weakspot will be his head .",
+    "fonte": "Game8"
+   }
+  ],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Ator, Archon of Antumbra",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/594370",
+  "estrategias": [
+   {
+    "titulo": "Use Nature's Retribution to Deflect His Orbs",
+    "texto": "The best way to defeat Ator is by using Nature's Retribution to deflect his orbs and unleash it back at him for a good amount of stagger damage . Use this often whenever he sends out his orbs as they can be annoying to deal with whenever you are performing your combos. Take note that Ator tends to follow up with his golden hammer once you deflect his orbs. Make sure to unleash them back immediately so you have enough time to dodge away from his hammer attacks. How to Unlock Nature's Retribution"
+   },
+   {
+    "titulo": "Use Our Recommended Kliff Build",
+    "texto": "We highly suggest using our Longsword Build with a mix of the Infinite Arrows Build for Kliff when taking on Ator so you can maximize your damage output to whittle down his health faster. Keep in mind that this build's playstyle makes use of Spinning Slash and Forward Slash as your melee damage skills, while Evasive Shot and Charged Shot will be your ranged damage skills until you stagger the boss for a Turning Slash that deals huge damage."
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Vortex Orb",
+    "detalhe": "Ator faces his sword down and lifts its up while sending out various orbs, only to thrust his into the ground while orbs he sent out earlier would converge to your position. As soon as Ator lifts his sword up, enter Focus mode and use Nature's Retribution to deflect all the orbs and unleash it back at him. You can also cancel this move with a quick Force Palm but make sure you trigger it before he sends out his orbs to avoid getting hit."
+   },
+   {
+    "golpe": "Golden Smash",
+    "detalhe": "Ator conjures a large golden hammer and leaps into the air to deliver a downward slam with a large AoE. Once he summons his hammer, try to stay close so you can dodge towards him and circle around since the AoE mostly hits his front."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Seal of Pitch-Black Darkness ・Darkbringer ・Ator's Will Helm ・Ator's Will Cloth Armor ・Ator's Will Leather Gloves ・Ator's Will Leather Boots ・Abyss Artifact x1"
+  ],
+  "local_texto": "You can find Ator at the Cloister of Ruination in the Pailune region after defeating all Antumbra bosses in the Antumbra Order questline. List of Faction Quests (Side Quests)",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Beloth the Darksworn",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/594376",
+  "estrategias": [
+   {
+    "titulo": "Equip Level 15 Ice Resistance",
+    "texto": "Before you take on Beloth, make sure you have at least Level 15 Ice Resistance to prevent you from being frozen as you step into his arena. Try to get the Frostcursed Plate Armor and upgrade it to the Kuku Ice-Resistant Armor to achieve a Level 10 Ice Resistance for a single piece of equipment. After that, you can focus on equipping an Ice Resistant cloak or slot in a Frostward III abyss gear on any of your equipment to achieve the desired effect. Take note that although Level 5 Ice Resistance make you resistant to the cold temperatures, you will still be frozen by his ice attacks and the surrounding frozen lake in his arena."
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Frozen Rage",
+    "detalhe": "Beloth conjures a ice halberd in his left hand to slam it on the ground repeatedly and leaps forward with the last hit. As soon as he summons his ice halberd, circle around him to avoid the attacks as he only tends to strike forward."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Plate Armor of the Shadows ・Plate Cloak of the Shadows ・Plate Gloves of the Shadows ・Plate Boots of the Shadows ・Plate Helm of the Shadows"
+  ],
+  "local_texto": "You can find Beloth at the Hoenmark Ruins in the Hernand region during the White Blizzard questline. Keep in mind that you can still find Beloth at the ruins without needing to trigger the start of the White Blizzard questline. List of Faction Quests (Side Quests)",
+  "notas_fraqueza": [
+   {
+    "texto": "Take note that although Level 5 Ice Resistance make you resistant to the cold temperatures, you will still be frozen by his ice attacks and the surrounding frozen lake in his arena.",
+    "fonte": "Game8"
+   }
+  ],
+  "confianca": "media"
+ },
+ {
+  "chefe": "The Forgotten General",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/594380",
+  "estrategias": [
+   {
+    "titulo": "Use Aerial Force Palm to Avoid His Summons",
+    "texto": "The best way to defeat The Forgotten General is by using Aerial Force Palm to avoid her arena-wide summon attacks . Once you are high up in the air, make sure to use Meteor Kick to close the gap between you two and stagger her for a brief moment. How to Unlock Aerial Force Palm"
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Odeck's Army",
+    "detalhe": "The Forgotten General raises her spear and slams it on the ground to summons an illusionary army that first comes from north and south, and follows up from east and west to cover thhe entire arena. Once he raises his spear, immediately jump and use Aerial Force Palm three times to reach the maximum height and avoid the attack. Follow up with a Meteor Kick to prolong your hang time and aim towards The Forgotten General to close the gap."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Awakened Spirit ・Odeck's Protector Plate Helm ・Odeck's Protector Plate Armor ・Odeck's Protector Plate Gloves ・Odeck's Protector Plate Boots ・Odeck's Protector Plate Cloak ・Mysterious Gift ・Abyss Artifact x1"
+  ],
+  "local_texto": "You can find the Forgotten General by completing all Crossroads of Succession quests under the Pailune Militia faction quests. Doing so will unlock the Skoghorn Tribe faction questline, which you need to complete in order to unlock the Longleaf faction quests. Complete the Longleaf faction quests to unlock Odeck's faction quests where you will need to take on the Slumbering Soul sub-quest that leads to you directly to The Forgotten General herself at The General's Tomb in Pailune. List of Pailune Militia Quests",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Sir Catfish",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/594377",
+  "estrategias": [
+   {
+    "titulo": "Avoid the Bubbles in the Pond",
+    "texto": "You can easily beat Sir Catfish by dodging through his attacks and attacking him from his flank. What prolongs the fight is the water sprouts in the area, you can avoid these sprouts by staying clear of the bubbles in the pond."
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Water Splash",
+    "detalhe": "Sir Catfish takes a sumo stance and continously slams the ground, with each slam water sprouts from your location. Avoid this move by continously moving in the arena."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Voyages of Sir Catfish ・Catfish Plate Helm ・Abyss Artifact x1"
+  ],
+  "local_texto": "You can find Sir Catfish on a large pond in Vellua in Hernand. Defeating this boss is part of the Beyond the Silent Waves faction quest for the Vellua Fishermen's Guild. List of Faction Quests (Side Quests)",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "White Horn",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/594411",
+  "estrategias": [],
+  "golpes": [
+   {
+    "golpe": "Ice Fall",
+    "detalhe": "White Horn roars and summons ice to fall in the arena. You can avoid damage by moving constantly and dodging White Horn's dash attacks."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Frost Hail ・White Horn's Earring ・Abyss Artifact x1"
+  ],
+  "local_texto": "You can find White Horn in the Snowhaven Hearth in Skoghorn. Defeating this boss is part of the Soul Shepherd faction quest for the Skoghorn Tribe. List of Faction Quests (Side Quests)",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Titan",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/594413",
+  "estrategias": [
+   {
+    "titulo": "Equip Lightning Resistance Items",
+    "texto": "Before you take on Titan, make sure you have a good amount of Lightning Resistance as most of his attacks will deal lightning damage and possibly inflict you with Shock , a DoT effect that can stun you for a duration. Always keep a look out for the thunderbolts around the arena and avoid their AoE effects while trying to whittle down Titan's health. Best Armor Sets"
+   },
+   {
+    "titulo": "Attack His Hands Against Gigantified Titan",
+    "texto": "When facing against Gigantified Titan, watch out for when he slams his arm into the ground as this will be your opening to perform your most powerful combos. Make sure you attack the hand itself to deal damage as hitting his bracers will prevent you from reducing his health."
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Giant Smash (Gigantified Titan)",
+    "detalhe": "Gigantified Titan raises his arm and slam it into the ground to deal lightning damage in a wide area. Once he raises his arm, wait until he swings it down to perfectly time your dodge and avoid the AoE attack all together."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Lightning Bolt Plate Armor ・Reckoning ・Abyss Artifact x1"
+  ],
+  "local_texto": "You can find Titan at the Windsong Peaks by the northeastern edge of the Pailune region during the Master of Thunder Stjar Clan faction questline. List of Faction Quests (Side Quests)",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "One-Eyed Jackal Captain",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/594426",
+  "estrategias": [
+   {
+    "titulo": "Focus on One-Eyed Jackal Captain and Ignore the Mobs",
+    "texto": "One-Eyed Jackal Captain is a fairly easy fight as he only has a few attacks that he uses repeatedly and works similiar to Antumbra's Sword with less damage. Make sure to focus on One-Eyed Jackal Captain and ignore the surrounding mobs as they will endlessly spawn unless you defeat the captain himself."
+   }
+  ],
+  "golpes": [],
+  "habilidades_desbloqueadas": [],
+  "drops": [],
+  "local_texto": "You can find One-Eyed Jackal Captain at Skallcove to the north of the City of Pailune during the Where Lightning Strikes Stjar Clan faction quest. List of Faction Quests (Side Quests)",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Tarandus the Ashen",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/594479",
+  "estrategias": [
+   {
+    "titulo": "Keep Your Distance During his Combo",
+    "texto": "You can defeat Tarandus by staying clear of his attack range during his combo and attacking after the sequence. This is because Tarandus uses a greathammer that swings wide. Alternatively, you can try dodging through his attacks and hit him from behind."
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Jump Slams",
+    "detalhe": "Tarandus the Ashen jumps and slams his greathammer multiple times, each tracking your location. Move constantly to avoid getting hit, or dodge forward with precise timing."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Ashen Execution ・Abyss Artifact x1"
+  ],
+  "local_texto": "You fight Tarandus at multiple locations throughout the Executioner of Justice faction quest in Pailune. He is located in the Volvior, Verheim, and Volstein Ruins, but your final face-off with Tarandus will be at Odeck. List of Faction Quests (Side Quests)",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Moren the Mistwood Huntmaster",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/594428",
+  "estrategias": [
+   {
+    "titulo": "Use Turning Slash to Dismount Moren",
+    "texto": "You can beat Moren by using Turning Slash to dismount him from his Elk. From there simply fight him through conventional means like weaving through his attacks and attacking him from his flanks."
+   }
+  ],
+  "golpes": [],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Icicle Edge Alpine Ibex Horn"
+  ],
+  "local_texto": "You can track Moren the Mistwood Hunter in the Ridgehunter Tannery, close to the Wayward Woods in Pailune. Defeating this boss is part of the Bright Longleaf Forest faction quest from the Longleaf Tribe. List of Faction Quests (Side Quests)",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Ice Walker",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/594420",
+  "estrategias": [
+   {
+    "titulo": "Use Axiom Force to Pull its Power Core",
+    "texto": "You can beat the Ice Walker by pulling its Power Core twice and attacking its scattered rocks. For an easier time dealing with both Ice Walkers, it's best to take one aggro at a time."
+   }
+  ],
+  "golpes": [
+   {
+    "golpe": "Rock Swirl",
+    "detalhe": "Ice Walker scatters its parts in a swirl then pieces itself back together to slam the ground. You can avoid damage by moving away from the entire move."
+   }
+  ],
+  "habilidades_desbloqueadas": [],
+  "drops": [],
+  "local_texto": "You can find the Ice Walker above the Frostclaw Cave waterfall in the Everfrost region of Hernand. There are two Ice Walkers, one for each side of the river.",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ },
+ {
+  "chefe": "Mountain God Boar",
+  "guia_game8": "https://game8.co/games/Crimson-Desert/archives/598632",
+  "estrategias": [
+   {
+    "titulo": "Use Fire Skills to Build Up Stagger",
+    "texto": "Using Fire skills is the most effective way to beat the Mountain God Boar. Use Elemental Turning Slash imbued with Fire to fill its stagger meter quickly. Once it's staggered, perform a Finisher to deal massive damage. Repeat this process until its health falls to 0. Abyss gears such as Flames of Judgement and Volcanic Eruption are also solid options to equip for this boss, as both provide additional Fire attacks when using Elemental Turning Slash. However, you'll need to have the Flame Strike skill unlocked to use these abyss gears. Volcanic Eruption can be found inside a treasure chest in the Twilight Grotto cave, and Flames of Judgement can be obtained by getting the Eclipsed Solas Plate Gloves as a reward for beating Lucian Bastier in Chapter 8 . If you do not have access to Fire skills or abyss gears, simply using Turning Slash will also build up its stagger meter, albeit slower. How to Unlock Fire Element (Flame Strike)"
+   }
+  ],
+  "golpes": [],
+  "habilidades_desbloqueadas": [],
+  "drops": [
+   "Flawless Timber x2"
+  ],
+  "local_texto": "You can summon the Mountain God Boar by cutting down at least 15 to 20 trees around the Pailune region. The Mountain God Boar will immediately spawn and attack upon cutting the last tree. It will also be accompanied by a group of significantly smaller Mountain God Boars . The Mountain God Boar cannot be summoned outside of Pailune. Additionally, it will not respawn after being defeated, even if you cut down trees again. How to Log Trees",
+  "notas_fraqueza": [],
+  "confianca": "media"
+ }
+]
