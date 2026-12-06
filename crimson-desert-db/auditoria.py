@@ -71,7 +71,7 @@ for s,msg in [("select nome,ataque from armas where ataque>200","arma com ataque
 # 8. README: números citados vs reais
 rd = (D/"README.md").read_text(encoding="utf-8")
 cont = {t:q(f"select count(*) from {t}")[0][0] for t in tabelas}
-checks = [("280 armas","armas",280),("288 peças","pecas_armadura",288),("330 receitas","receitas",330),("186 missões de facção","missoes_faccao",186),("282 habilidades","habilidades",282),("20 pets","pets",20),("13 constelações","constelacoes",13),("48 conjuntos","conjuntos_armadura",48),("74 acessórios","acessorios",74),("201 Abyss Gear","abyss_gear",201),("155 coletáveis","coletaveis",155),("20 ferramentas","ferramentas",20),("46 missões principais","missoes",46),("66 chefes","chefes_detalhe",66)]
+checks = [("280 armas","armas",280),("288 peças","pecas_armadura",288),("330 receitas","receitas",330),("186 missões de facção","missoes_faccao",186),("282 habilidades","habilidades",282),("20 pets","pets",20),("13 constelações","constelacoes",13),("48 conjuntos","conjuntos_armadura",48),("74 acessórios","acessorios",74),("201 Abyss Gear","abyss_gear",201),("155 coletáveis","coletaveis",155),("20 ferramentas","ferramentas",20),("46 missões principais","missoes",46),("66 chefes","chefes_detalhe",66),("141 desafios","artefatos_selados",141),("97 cavernas","cavernas",97),("37 entradas","tesouros_enterrados",37)]
 for frase,t,n in checks:
     if frase in rd and cont[t]!=n: P("README desatualizado", f"'{frase}' mas tabela {t} tem {cont[t]}")
     if frase not in rd: P("README desatualizado", f"frase '{frase}' não encontrada")

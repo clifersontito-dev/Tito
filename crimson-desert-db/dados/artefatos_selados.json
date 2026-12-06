@@ -1,0 +1,989 @@
+[
+ {
+  "desafio": "Sword of Trials I",
+  "serie": "Sword of Trials",
+  "localizacao": "Following the road north from Hernand Castle to Meandering Hills, you'll find this artifact just before crossing the great bridge in Three Saints' Falls.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Sword of Trials II",
+  "serie": "Sword of Trials",
+  "localizacao": "Found beside the southern main path of the Steel Mountains.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Sword of Trials III",
+  "serie": "Sword of Trials",
+  "localizacao": "At the crossing in front of the Goldleaf Trading Post, you'll find this Sealed Abyss Artifact on the stone altar.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Sword of Trials IV",
+  "serie": "Sword of Trials",
+  "localizacao": "Find this Sealed Abyss Artifact on the main path west of the Kilnden Workshop.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Sword of Trials V",
+  "serie": "Sword of Trials",
+  "localizacao": "It can be found just to the left of the road when facing north toward Reventine Monastery.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Sword of Trials VI",
+  "serie": "Sword of Trials",
+  "localizacao": "Head to the road leading south of Jijeong Temple, and you'll find it.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Shield of Unchanging Will I",
+  "serie": "Shield of Unchanging Will",
+  "localizacao": "Unlock this challenge by getting the Sealed Abyss Artifact beside the road in Meandering Hills, north of Hernand Castle.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Shield of Unchanging Will II",
+  "serie": "Shield of Unchanging Will",
+  "localizacao": "You'll find this Sealed Abyss Artifact surrounded by goats and oxen by the roads of Kharonso in Scholastone.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Shield of Unchanging Will III",
+  "serie": "Shield of Unchanging Will",
+  "localizacao": "You can find this Sealed Abyss Artifact on a small altar with a stack of stones just beside the road.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Shield of Unchanging Will IV",
+  "serie": "Shield of Unchanging Will",
+  "localizacao": "Grab the Sealed Abyss Artifact from the altar beside the tree near the 3-point crossing in Rocca's Hill to unlock this challenge.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Shield of Unchanging Will V",
+  "serie": "Shield of Unchanging Will",
+  "localizacao": "If you head west from Demeniss Castle, you will find it on the side of the road.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Shield of Unchanging Will VI",
+  "serie": "Shield of Unchanging Will",
+  "localizacao": "Found beside the bridge by the river leading west of Deepfog Basin.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Bow Aimed at Fate I",
+  "serie": "Bow Aimed at Fate",
+  "localizacao": "You can unlock this challenge by obtaining the Sealed Abyss Artifact found at the intersection west of Glenbright Farm in the Hernand Highlands, located south of Hernand.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Bow Aimed at Fate II",
+  "serie": "Bow Aimed at Fate",
+  "localizacao": "You can find this along the river just south of Calphade South Gate in the Deepfog Basin, near the waterfalls.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Bow Aimed at Fate III",
+  "serie": "Bow Aimed at Fate",
+  "localizacao": "Head southeast from Beighen Candlery, and you will find it near the side of the road on a shrine.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Bow Aimed at Fate IV",
+  "serie": "Bow Aimed at Fate",
+  "localizacao": "Head east of the Spire of Frost and north of the Deadfire Mountain, and you'll find it on the side of the road.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Bow Aimed at Fate V",
+  "serie": "Bow Aimed at Fate",
+  "localizacao": "You'll find it on the side of the road south of the Gate of Truth in the Deminiss region.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Bow Aimed at Fate VI",
+  "serie": "Bow Aimed at Fate",
+  "localizacao": "Head west of Ridgepath Post in Pailune, and you'll find it near the broken log.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Sharpened Spear I",
+  "serie": "Sharpened Spear",
+  "localizacao": "Found by the southern intersection outside of Calphade Gate.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Sharpened Spear II",
+  "serie": "Sharpened Spear",
+  "localizacao": "Head southeast from Hernand Castle and cross the Nas River to reach the red Greymane Shrine. You'll find the Sealed Abyss Artifact that unlocks this challenge there.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Sharpened Spear III",
+  "serie": "Sharpened Spear",
+  "localizacao": "Found west of Hook Rapids Hearth.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Sharpened Spear IV",
+  "serie": "Sharpened Spear",
+  "localizacao": "The Sealed Abyss Artifact for Sharpened Spear IV is found on a small rock shrine on the intersection west of Flame Knights Castle in the Demeniss region.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Sharpened Spear V",
+  "serie": "Sharpened Spear",
+  "localizacao": "Obtain the Sealed Abyss Artifact along the northeast path in the Hills of No Return.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Overwhelming Slash I",
+  "serie": "Overwhelming Slash",
+  "localizacao": "Head west from Drake's Fall Watchtower and you'll find it near the road.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Overwhelming Slash II",
+  "serie": "Overwhelming Slash",
+  "localizacao": "Head to Deminiss and travel north through the Golden Plains.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Overwhelming Slash III",
+  "serie": "Overwhelming Slash",
+  "localizacao": "Obtain the Sealed Abyss Artifact along the road just south of the western lake of Haunted Hill.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Ground-Shaking Impact I",
+  "serie": "Ground-Shaking Impact",
+  "localizacao": "Head south of Fort Perwin and you'll find it close to the road.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Ground-Shaking Impact II",
+  "serie": "Ground-Shaking Impact",
+  "localizacao": "Follow the road south of Skoghorn Farm.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Ground-Shaking Impact III",
+  "serie": "Ground-Shaking Impact",
+  "localizacao": "This Sealed Abyss artifact can be found just outside the Trovak Camp in Hernand.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Dancing Blade, Shining Shield I",
+  "serie": "Dancing Blade, Shining Shield",
+  "localizacao": "Found next to the road just south of the Meshley Trapsmith.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Dancing Blade, Shining Shield II",
+  "serie": "Dancing Blade, Shining Shield",
+  "localizacao": "Found on Deminiss Road, just south of Golden Plains.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Dancing Blade, Shining Shield III",
+  "serie": "Dancing Blade, Shining Shield",
+  "localizacao": "Found on the Deminiss Road, southeast of Bamboo Forest Seonangdang.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Dancing Blade, Shining Shield IV",
+  "serie": "Dancing Blade, Shining Shield",
+  "localizacao": "Found on the road west of the Forgotten Wyvern's Nest.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Dancing Blade, Shining Shield V",
+  "serie": "Dancing Blade, Shining Shield",
+  "localizacao": "This Sealed Abyss Artifact can be found on the road East of Demeniss Supply Camp.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "When Lightning Strikes I",
+  "serie": "When Lightning Strikes",
+  "localizacao": "You can find this Sealed Abyss artifact on the Tashkalp road, east of the Sovereign Wastes.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "When Lightning Strikes II",
+  "serie": "When Lightning Strikes",
+  "localizacao": "Head East of Dywind Valley, and you'll find it in the road intersection.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "When Lightning Strikes III",
+  "serie": "When Lightning Strikes",
+  "localizacao": "If you follow the road north of Urdavah, you'll find the shrine containing the Sealed Abyss Artifact on your left.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "When Lightning Strikes IV",
+  "serie": "When Lightning Strikes",
+  "localizacao": "Follow the road west of the Denn River to find this Sealed Abyss Artifact.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "When Lightning Strikes V",
+  "serie": "When Lightning Strikes",
+  "localizacao": "You'll find the Artifact in the main road in Steel Mountains between the path from Ruined Chapel and the Grace Manor.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Steel Grip Against the Chest",
+  "serie": "Steel Grip Against the Chest",
+  "localizacao": "This can be found in the middle of the forest along the road just northeast of Pororin, on the southern side of the Hernand region.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Stepping On Clouds",
+  "serie": "Stepping On Clouds",
+  "localizacao": "This can be found near a shrine in Bloodsteel South Gate, south of Steel Mountains.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Sliding Down the Slope",
+  "serie": "Sliding Down the Slope",
+  "localizacao": "Unlock the Sliding Down the Slope Challenge by obtaining the Sealed Abyss Artifact at the junction in Anvil Riverside Terrace.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Rainbow Across the Sky",
+  "serie": "Rainbow Across the Sky",
+  "localizacao": "This can be found at the end of the road on the east side of Fort Warspike in Hernand, just south of the river.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Keeping Balance on the Wind",
+  "serie": "Keeping Balance on the Wind",
+  "localizacao": "This can be found along the road on the northwest side of Unicorn Cliff in the Hernand region.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Clash of a Protector",
+  "serie": "Clash of a Protector",
+  "localizacao": "This Sealed Abyss Artifact is contained within a shrine located at the intersection on the northeastern side of the Golden Plains.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Tornado of Steel",
+  "serie": "Tornado of Steel",
+  "localizacao": "Found in the intersection near Dewhaven Logging Camp in Delesyia.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Like a Butterfly, Like a Storm",
+  "serie": "Like a Butterfly, Like a Storm",
+  "localizacao": "Can be found Northeast of the Blue Thicket, just north of the nerest Abyss Nexus.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Through the Current",
+  "serie": "Through the Current",
+  "localizacao": "Found outside the Tashkalp Research Institute, which is located south of Urdavah.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "On a Storm of Beasts",
+  "serie": "On a Storm of Beasts",
+  "localizacao": "This Sealed Abyss artifact is located on the side of the road east of Odeck and north of the Volvior Ruins.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Waves of Lightning",
+  "serie": "Waves of Lightning",
+  "localizacao": "Follow the road Southwest of Mount Benus to find this artifact.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Hidden Banner Pike",
+  "serie": "Hidden Banner Pike",
+  "localizacao": "You can find this artifact by following the road north of the Trader's Expanse, south of Varnia.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "End of the Shadow",
+  "serie": "End of the Shadow",
+  "localizacao": "Follow the road heading north near River Breeze Hearth.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Judgement of the Storm",
+  "serie": "Judgement of the Storm",
+  "localizacao": "Head southwest from the Riverward Outpost and you will find it positioned next to the cliff.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Seeds of Discord",
+  "serie": "Seeds of Discord",
+  "localizacao": "Follow the road North of Delesyia South Gate.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Touch of Darkness",
+  "serie": "Touch of Darkness",
+  "localizacao": "This can be found along the road before reaching the house northeast of Vilkom Outpost in the Hernand region.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Disruption",
+  "serie": "Disruption",
+  "localizacao": "This can be found across the river, surrounded by trees on the west side of Stormtalon Ridge in the Hernand region.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Gunshot",
+  "serie": "Gunshot",
+  "localizacao": "Unlock this challenge by finding the Sealed Abyss Artifact near the Scorchrock Castle in the Riverbed Terrace of Demeniss.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Meteor Run in the Dark",
+  "serie": "Meteor Run in the Dark",
+  "localizacao": "Follow the road South of Varnia and you'll find it near the road, close to a rock formation.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Dirge Beyond the Border",
+  "serie": "Dirge Beyond the Border",
+  "localizacao": "Head east of Fullharvest Farm to find the Sealed Abyss Artifact near the road in Deminiss.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Feather of the Earth",
+  "serie": "Feather of the Earth",
+  "localizacao": "Along the road in Karin Quarry, you'll find an altar made of rocks. Grab the Sealed Abyss Artifact at the altar to unlock this challenge.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Wild Showdown",
+  "serie": "Wild Showdown",
+  "localizacao": "It is located on the right side of the road, east of Gorthak and south of Marni's Outpost.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Hunter's Discipline",
+  "serie": "Hunter's Discipline",
+  "localizacao": "It is located on the side of the road north of Tomasso and south of the Desert Ruins.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Mystical Ecosystem",
+  "serie": "Mystical Ecosystem",
+  "localizacao": "It is located on the side of the road south of Pailune Camp and north of Frostwind Cave.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "A Will Harder than Rock",
+  "serie": "A Will Harder than Rock",
+  "localizacao": "It is located on the side of the road to the east of the Kingshield Mountains and to the southeast of the Kingshield Dig Site.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Small Predator",
+  "serie": "Small Predator",
+  "localizacao": "Head West of Demeniss Castle, and you'll find this Sealed Abyss Artifact beside a tree.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Apex of the Food Chain",
+  "serie": "Apex of the Food Chain",
+  "localizacao": "This Sealed Abyss Artifact can be found just east of the Cloister of Enlightenment, near the road.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Song of the Moon-Swallowing Sword",
+  "serie": "Song of the Moon-Swallowing Sword",
+  "localizacao": "Head north of Gearmelt Confectionary in Drywind Valley, and follow the road.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Pine Broom",
+  "serie": "Pine Broom",
+  "localizacao": "Head directly south of Thornbriar Guard Post and folllow the road.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "The End of the Myth",
+  "serie": "The End of the Myth",
+  "localizacao": "Follow the road North of the Desert Ruins.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "When Animals Die",
+  "serie": "When Animals Die",
+  "localizacao": "Head outside the Duskway Camp Ironcrawler Station, and follow the road.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Between Herbs and Poisons",
+  "serie": "Between Herbs and Poisons",
+  "localizacao": "It can be found north of Scallcove and west of the Dangsan Tree.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Crystals in the Veins",
+  "serie": "Crystals in the Veins",
+  "localizacao": "This Sealed Abyss artifact can be found north of the Burnhand Quarry and west of Secluded Private Property.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Animal Meat",
+  "serie": "Animal Meat",
+  "localizacao": "The Sealed Artifact can be found along the northern main path of The Sage's Peak.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Tiny Citizens of Grasslands",
+  "serie": "Tiny Citizens of Grasslands",
+  "localizacao": "Follow the northern road outside Beast Hunter's Camp North of Silver Wolf Mountain.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Acquire Timber",
+  "serie": "Acquire Timber",
+  "localizacao": "Follow the road to the west of the Well of Anguish.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "The Underwater Ecosystem",
+  "serie": "The Underwater Ecosystem",
+  "localizacao": "Follow the road leading east of Musket First Outpost.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Provisions",
+  "serie": "Provisions",
+  "localizacao": "Head east of Outlaw Canyon and follow the road.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Equipment",
+  "serie": "Equipment",
+  "localizacao": "You can find the Sealed Abyss Artifact next to the road just before you arrive at Sunset Valley.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Pets",
+  "serie": "Pets",
+  "localizacao": "Follow the road from Delesyia South Gate and continue heading east.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "The Fruit of Patience",
+  "serie": "The Fruit of Patience",
+  "localizacao": "The artifact is found on the crossroads south of the Coast Windmill Watchtower.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Bounty of Meadows",
+  "serie": "Bounty of Meadows",
+  "localizacao": "The artifact can be found south of the Silverbrook Ruins.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Caves Exploration Log",
+  "serie": "Caves Exploration Log",
+  "localizacao": "The artifact can be found north of Moss Hollow Cabin.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Night of the Silent Banner Pike",
+  "serie": "Night of the Silent Banner Pike",
+  "localizacao": "You'll find the Sealed Abyss Artifact for this challenge at a crossing in Anvil Riverside Terrace. This spot will be west of the Halssius Trading Post and St. Halssius's House of Healing.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "The Herder's Lament",
+  "serie": "The Herder's Lament",
+  "localizacao": "Head North of Torchlight beacon, and keep following the road leading up to the sealed abyss artifact.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "The Vanished Wagon",
+  "serie": "The Vanished Wagon",
+  "localizacao": "This can be found along the road just west of the Calphade Logging Camp, on the north side of the Hernand region.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Back Alley Cleanup",
+  "serie": "Back Alley Cleanup",
+  "localizacao": "Found south of Five-Finger Mountain Bandit Camp.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "The Hand That Brushes Past All",
+  "serie": "The Hand That Brushes Past All",
+  "localizacao": "Follow the road East of Hyena Den in the Tashkalp region.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Worth Its Weight",
+  "serie": "Worth Its Weight",
+  "localizacao": "Found along the path in the farmlands of the Deepfog Basin.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Hands Quicker than Eyes",
+  "serie": "Hands Quicker than Eyes",
+  "localizacao": "Head to the road west of the Trader's Expanse.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Trespassing",
+  "serie": "Trespassing",
+  "localizacao": "Head west of the Church of Vellua, and you can find it on the side of the road.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "The Dark Pilgrim Who Stole the Ember",
+  "serie": "The Dark Pilgrim Who Stole the Ember",
+  "localizacao": "Head west of the road leading to Thornbriar Fortress. You'll find it perched on a cliff right beisde the gate.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "The Crow's Crown and the Last Chivalry",
+  "serie": "The Crow's Crown and the Last Chivalry",
+  "localizacao": "This artifact can be found south of the Masterium Northeast Gate",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Abyssal Star That Cleaves the Heavens",
+  "serie": "Abyssal Star That Cleaves the Heavens",
+  "localizacao": "Found on a stone altar at the crossroads along the main path, directly south of Haunted Hill.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Well-Informed Greymane",
+  "serie": "Well-Informed Greymane",
+  "localizacao": "Found by a roadside stone altar south of the Windrose Farm.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Under the Ashen Banner Pike",
+  "serie": "Under the Ashen Banner Pike",
+  "localizacao": "Obtain the Sealed Abyss Artifact for this challenge on an altar found at the crossing in Phoniel Ranch in the Alfonso Estate.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Return of the Greymane",
+  "serie": "Return of the Greymane",
+  "localizacao": "Head east of Bloodsteel camp, and you'll find it across the watchtower near the base of the mountain.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "A Voyage Without Wind or Sails",
+  "serie": "A Voyage Without Wind or Sails",
+  "localizacao": "This artifact can be found on the road north of the Chittering Forest Ironcrawler Station.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Greymane's Vow",
+  "serie": "Greymane's Vow",
+  "localizacao": "This artifact can be found on the crossroads south of Tinkerton.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Duo Win Streak",
+  "serie": "Duo Win Streak",
+  "localizacao": "Follow the road East of Spire of Clockwerk. An Abyss Nexus will be available up north, making this artifact easier to access if you have already unlocked it.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "4-Player Duo Champion",
+  "serie": "4-Player Duo Champion",
+  "localizacao": "This artifact can be found west of the Dewhaven North Gate.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Spot the Trickery in Duo",
+  "serie": "Spot the Trickery in Duo",
+  "localizacao": "Head Northwest of the Wild Raider's camp, and you'll find it near a rock at the intersection that leads to the Wild Raider's Outpost.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Slam Master",
+  "serie": "Slam Master",
+  "localizacao": "Head north directly of Varnia, to find this artifact near the side of the road.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Flash",
+  "serie": "Flash",
+  "localizacao": "Proceed in a southwestern direction from the Abyss Impact Site, following the road until you arrive at a fork in the road.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Seven Consecutive Striikes",
+  "serie": "Seven Consecutive Striikes",
+  "localizacao": "Head West of Saltroad Camp, and you'll find it close to the road just outside the camp.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Sinking Fort",
+  "serie": "Sinking Fort",
+  "localizacao": "Follow the road North of Tomasso, and east of Tomasso Fork Posthouse.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Single Spark, Seven Strikes",
+  "serie": "Single Spark, Seven Strikes",
+  "localizacao": "This artifact is found in the crossroads south of the Chittering Forest Ironcrawler Station.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Into the Barrage",
+  "serie": "Into the Barrage",
+  "localizacao": "Follow the road north of Calphade Outpost until you reach a fork in the road.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Desperate Rescue",
+  "serie": "Desperate Rescue",
+  "localizacao": "Found just beside the road leading to the top of the Mountain of Frozen Souls.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Judgement Cast Upon the Sleeping",
+  "serie": "Judgement Cast Upon the Sleeping",
+  "localizacao": "Follow the road East of Camp Bjornlund.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Giant Windmill",
+  "serie": "Giant Windmill",
+  "localizacao": "Head the road west of the Aeronautical Research Base in southeastern Delesyia.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Bare Courage",
+  "serie": "Bare Courage",
+  "localizacao": "Head south of Greenfield Bandit Camp until you reach a fork in the road.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Harmonious Hooves I",
+  "serie": "Harmonious Hooves",
+  "localizacao": "Head north of Reventine Monastery, just before the bridge.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Harmonious Hooves II",
+  "serie": "Harmonious Hooves",
+  "localizacao": "Follow the road that leads north of St. Halssiu's House of Healing.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Harmonious Hooves III",
+  "serie": "Harmonious Hooves",
+  "localizacao": "Follow the road east of Ironwood Farm.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Harmonious Hooves IV",
+  "serie": "Harmonious Hooves",
+  "localizacao": "The Sealed Abyss Artifact can be found next to a tree past the open field where you fight the Reed Devil.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Harmonious Hooves V",
+  "serie": "Harmonious Hooves",
+  "localizacao": "If you head west of the Honeywood Apiary, you'll find it on the side of the road.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Harmonious Hooves VI",
+  "serie": "Harmonious Hooves",
+  "localizacao": "From the Church of West Deminiss, head outside and follow the road heading east.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Harmonious Hooves VII",
+  "serie": "Harmonious Hooves",
+  "localizacao": "Proceed westward on the road that runs alongside Ironwood Farm until you come to a fork in the road, which is located to the west of the Goldleaf trading post.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Harmonious Hooves VIII",
+  "serie": "Harmonious Hooves",
+  "localizacao": "This artifact can be found next to a house in the outskirts of Ridgehunter Tannery.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Harmonious Hooves IX",
+  "serie": "Harmonious Hooves",
+  "localizacao": "Proceed north of Dewhaven Keep along the road, then take the left fork in the first and second road. You will find it near the third fork in the road.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Harmonious Hooves X",
+  "serie": "Harmonious Hooves",
+  "localizacao": "Head east from the fortress of Crimson Mountain to reach the road south of Timeworn Ruins Ironcrawler Station.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Traveler with Oak Barrels",
+  "serie": "Traveler with Oak Barrels",
+  "localizacao": "It is located in the center of Pailune, just north of the Abyss Nexus.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Rainbow Mane",
+  "serie": "Rainbow Mane",
+  "localizacao": "If you follow the road south of Alabaster Bridge, you'll find it near a rocky wall on the side of the road.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Mysterious Accessory Shop",
+  "serie": "Mysterious Accessory Shop",
+  "localizacao": "Find this Sealed Abyss Artifact at the crossroad right outside the southern main gate of Demeniss.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Contract of the Golden Crown",
+  "serie": "Contract of the Golden Crown",
+  "localizacao": "Head west of Arcosa, and keep following the road east of the Desert Freesword Camp Hearth.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Magnate of the Golden Desert",
+  "serie": "Magnate of the Golden Desert",
+  "localizacao": "Found close to the Western Outpost in Delesyia",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Barraging Cannon I",
+  "serie": "Barraging Cannon",
+  "localizacao": "The artifact can be found on the road in front of the Redfox Trading Post.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Barraging Cannon II",
+  "serie": "Barraging Cannon",
+  "localizacao": "Follow the road leading southeast of Demeniss Castle, and you'll find this artifact near the road close to Shadow's Slope.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Barraging Cannon III",
+  "serie": "Barraging Cannon",
+  "localizacao": "This artifact is found near a tower south of the Sweetbloom Plantation.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Barraging Cannon IV",
+  "serie": "Barraging Cannon",
+  "localizacao": "This artifact is found along the road west of Stoneward Harbor.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Barraging Cannon V",
+  "serie": "Barraging Cannon",
+  "localizacao": "Head to the southwestern edge of Tomasso and you will find this artifact near the western road.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Special Weapon: Flamespitter",
+  "serie": "Special Weapon: Flamespitter",
+  "localizacao": "Head east of the Desert Ruins to find this artifact on the eastern side of the road.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Special Weapon: Propeller Spear",
+  "serie": "Special Weapon: Propeller Spear",
+  "localizacao": "Head north on the road to Desert Lake Gold Mine to find this artifact.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Special Weapon: Knuckledrill",
+  "serie": "Special Weapon: Knuckledrill",
+  "localizacao": "To find this artifact, follow the road west of Izfatu Fortress.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Special Weapon: Lightning Spear",
+  "serie": "Special Weapon: Lightning Spear",
+  "localizacao": "Proceed north of Arcosa until you arrive at the fork in the road.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Special Weapon: Bismuth Spear",
+  "serie": "Special Weapon: Bismuth Spear",
+  "localizacao": "Follow the road west of Svinholt Ranch.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Special Weapon: Lightning Bolt Plate Armor",
+  "serie": "Special Weapon: Lightning Bolt Plate Armor",
+  "localizacao": "This artifact can be found south of Marni's Laboratorium Gate.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Special Weapon: Gale Shield",
+  "serie": "Special Weapon: Gale Shield",
+  "localizacao": "Follow the road leading North of Demeniss Armory.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Special Weapon: Marni Laser Helm",
+  "serie": "Special Weapon: Marni Laser Helm",
+  "localizacao": "The artifact can be found east of the Timberdale Abyss Nexus.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Special Weapon: Shotgun Shield",
+  "serie": "Special Weapon: Shotgun Shield",
+  "localizacao": "Head to the far west road out of Eastern Court to get to this artifact.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ },
+ {
+  "desafio": "Special Weapon: Vessel of Dark Pursuit",
+  "serie": "Special Weapon: Vessel of Dark Pursuit",
+  "localizacao": "Head north from Totemfelt and you will find the artifact just before reaching the fork in the road.",
+  "fonte": "Game8 archives/587218",
+  "confianca": "alta"
+ }
+]

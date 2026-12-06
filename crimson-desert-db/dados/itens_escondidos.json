@@ -1,0 +1,110 @@
+[
+ {
+  "item": "Hidden Treasure Map Piece 7",
+  "categoria": "mapa_do_tesouro",
+  "localizacao": "Mini castelo ao sul da Church of Hernand, em elevação baixa junto ao muro da igreja (Hernand)",
+  "como_obter": "Pegar o fragmento no local",
+  "nota": "O baú marcado fica numa sala escondida do Delesyia Castle (Delesyia): subir o muro, segurar Resist e usar Force Palm. Contém Frozen Heart Plate Armor (peça do conjunto Frozen Heart, equipável por Kliff).",
+  "fonte": "Game8 archives/587713",
+  "confianca": "alta"
+ },
+ {
+  "item": "Gold Bar",
+  "categoria": "moeda",
+  "localizacao": "Lioncrest Manor (Hernand): lareira, roubar com máscara; reaparece após alguns dias",
+  "como_obter": "Roubo na lareira do Lioncrest Manor; bater carteira de nobres no Demeniss Wildlife Park; criar com Witch/Blacksmith",
+  "nota": "Troca por 500 Silver no banco (e vice-versa); mercadores pagam só 190. Receitas: Brimstone x3+Mercury x3+Silver Ore x10; Golden Apple x1+Gold Ore x3; Gold Ore x100 (Blacksmith). Completar o pedido de Bruna remove NPCs da frente da lareira.",
+  "fonte": "Game8 archives/588335",
+  "confianca": "alta"
+ },
+ {
+  "item": "Crude Gold Bar",
+  "categoria": "moeda",
+  "localizacao": "Vault of Vengeance (Abyss, sul do Path of Providence); Harpy Nest (sul de Pailune); armazém em Golden Plains (Demeniss); sala secreta atrás da estante em Delesyia Castle; alçapão em ilha do Horseshoe Lake; Grey Forest Sea Cave (Delesyia)",
+  "como_obter": "Coletar nos 6 locais",
+  "nota": "Vendem por 5 Silver cada (7,90 com Wolfram, pescador de Vellua); 100–200 por local. Sala de Delesyia Castle exige disfarce Visione; alçapão do Horseshoe Lake exige Blinding Flash para queimar as vinhas.",
+  "fonte": "Game8 archives/598375",
+  "confianca": "alta"
+ },
+ {
+  "item": "+10 Inventory Slot Bag (Extra Large Bag)",
+  "categoria": "bolsa",
+  "localizacao": "Hills of No Return (nordeste de Hernand Town), ao lado de uma carroça arruinada a sudoeste da Arboria Craftshop",
+  "como_obter": "Pegar no chão",
+  "nota": "Adiciona 10 slots ao inventário automaticamente; precisa de 1 slot livre. Fast travel mais próximo: Abyss Nexus perto da Karin Quarry.",
+  "fonte": "Game8 archives/588559",
+  "confianca": "alta"
+ },
+ {
+  "item": "Peddler's Pack",
+  "categoria": "material",
+  "localizacao": "Atrás do vendedor de rua em Totesmith Tannery; NPCs carregando pacotes",
+  "como_obter": "Comprar por 85 Copper (só o pacote atrás do vendedor) ou roubar/intimidar NPCs com a arma sacada",
+  "nota": "Preço de venda 32 Copper. Usado para criar o Kuku Pack de Grimnir (coleta clockwork bugs); pode ser trocado por outros pacotes.",
+  "fonte": "Game8 archives/594482",
+  "confianca": "alta"
+ },
+ {
+  "item": "Faded Abyss Artifact",
+  "categoria": "abyss_item",
+  "localizacao": "Baús do Abyss; Sealed Abyss Artifacts; vendedores Witch; missões/exploração",
+  "como_obter": "Baús do Abyss (muitos); recompensa de Sealed Abyss Artifacts; comprar de Witches; criar no caldeirão de Witch (1x Abyss Cell + 2x Mercury) após a pesquisa Research on the Abyss Energy Restoration Phenomenon no Scholarstone Research Institute",
+  "nota": "Serve para respec da árvore de habilidades (botão Reset All); consome 1 por respec. Abyss acessível a partir da missão Forbidden Knowledge (Capítulo 4).",
+  "fonte": "Game8 archives/587750",
+  "confianca": "alta"
+ },
+ {
+  "item": "Supply Chest (Royal Trading Post)",
+  "categoria": "bau_de_suprimentos",
+  "localizacao": "Royal Trading Post, cidade de Hernand — dentro da tenda do Kliff",
+  "como_obter": "Usar o baú",
+  "nota": "Guarda loot não coletado e recompensas de missões; não serve para guardar itens.",
+  "fonte": "Game8 archives/588166",
+  "confianca": "alta"
+ },
+ {
+  "item": "Supply Chest (Howling Hill)",
+  "categoria": "bau_de_suprimentos",
+  "localizacao": "Greymane Camp em Howling Hill — dentro da tenda do Kliff",
+  "como_obter": "Disponível após restaurar o Greymane Camp (Capítulo 3: Howling Hill)",
+  "nota": "Mesma função do baú do Royal Trading Post.",
+  "fonte": "Game8 archives/588166",
+  "confianca": "alta"
+ },
+ {
+  "item": "Claw Machine",
+  "categoria": "minigame",
+  "localizacao": "Laughing Marionette, noroeste da City of Demeniss (3 máquinas numa tenda de circo, perto da pequena roda-gigante)",
+  "como_obter": "Jogar (mín. 1 Silver: 1 Silver=1 tentativa, 5=6, 10=12; 30 s para posicionar)",
+  "nota": "Adicionada no Patch 1.06. Prêmios renovam diariamente: 12 tipos de itens de iluminação, 1 cadeira, 1 acessório de cabeça especial, Abyss Artifacts, Abyss Gears. Demeniss tem Righteous Inquisitors hostis antes do Capítulo 9.",
+  "fonte": "Game8 archives/599227",
+  "confianca": "alta"
+ },
+ {
+  "item": "Black Market (Trade Goods / Back Alley / Wagon / Livestock Fence)",
+  "categoria": "mercado_negro",
+  "localizacao": "Trade Goods Black Market nos Goldleaf Trading Posts; Back Alley Shops; Wagon Black Markets; Edmond (Livestock Fencer) a oeste do Muckroot Ranch",
+  "como_obter": "Vender",
+  "nota": "Trade goods sem embalagem e itens roubados vendem no Black Market/Back Alley; gado roubado só com Edmond. Posições exatas só no mapa interativo.",
+  "fonte": "Game8 archives/588580",
+  "confianca": "alta"
+ },
+ {
+  "item": "Abyss Nexus",
+  "categoria": "viagem_rapida",
+  "localizacao": "Pontos de viagem rápida; aparecem como 'Mysterious Energy' no mapa conforme se explora",
+  "como_obter": "Ficar sobre o círculo central até brilhar azul",
+  "nota": "Lista de locais individuais NÃO disponível em texto (só mapa interativo do Game8).",
+  "fonte": "Game8 archives/587135",
+  "confianca": "alta"
+ },
+ {
+  "item": "Abyss Cresset",
+  "categoria": "viagem_rapida",
+  "localizacao": "Pontos de viagem rápida; aparecem como 'Mysterious Energy' no mapa",
+  "como_obter": "Interagir com o pilar pequeno e usar 'Take' (às vezes exige resolver puzzle próximo)",
+  "nota": "Dá Abyss Artifacts. Lista de locais individuais NÃO disponível em texto (só mapa interativo do Game8).",
+  "fonte": "Game8 archives/587221",
+  "confianca": "alta"
+ }
+]

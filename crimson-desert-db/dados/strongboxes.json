@@ -1,0 +1,202 @@
+[
+ {
+  "nome": "Bluemont Manor Strongbox 1",
+  "localizacao": "Found on the second floor of Bluemont Manor, in the bedroom of Leon Roberts.",
+  "solucao": "Press the buttons in this order: 2; 2; 2; 4; 3; 3; 3; 3; 2; 1; 1; 1; 1",
+  "recompensa": "Oath of Darnkess",
+  "fonte": "Game8 archives/587754; Game8 archives/587688",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Bluemont Manor Strongbox 2",
+  "localizacao": "Found on the 2nd floor of the southern Bluemont Manor house in the City of Hernand.",
+  "solucao": "Scroll the wheels from left to right: 1st Wheel: 5 Scrolls; 2nd Wheel: 2 Scrolls; 3rd Wheel: 4 Scrolls; 4th Wheel: 3 Scrolls; 5th Wheel: 5 Scrolls",
+  "recompensa": "Finely Crafted Gold Necklace",
+  "fonte": "Game8 archives/587754; Game8 archives/587688",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Hillside Manor Strongbox",
+  "localizacao": "Found on the 2nd floor, in the southwestern room of the Hillside Manor in the City of Hernand.",
+  "solucao": "Scroll the wheels from left to right: 1st Wheel: 2 Scrolls; 2nd Wheel: 3 Scrolls; 3rd Wheel: 4 Scrolls; 4th Wheel: 5 Scrolls; 5th Wheel: 5 Scrolls",
+  "recompensa": "Saint's Necklace",
+  "fonte": "Game8 archives/587754; Game8 archives/587688",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Church of West Demeniss Strongbox",
+  "localizacao": "Obtained as part of the Secret at the Church main quest, at the Church of West Demeniss in Byron Estate",
+  "solucao": "Press the boxes in this order: 1. Press the lower right box.; 2. Press the upper left box.; 3. Press the lower left box.; 4. Press the upper right box.",
+  "recompensa": "Dagger of Radiance",
+  "fonte": "Game8 archives/587754; Game8 archives/587688",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Hernand Castle Strongbox",
+  "localizacao": "Found in the locked room at the top floor of Hernand Castle. To unlock the door to this room, steal a Key or purchase it from the Back Alley Shop.",
+  "solucao": "Press the keys in this order: 1. Top 1st Key; 2. Bottom 4th Key; 3. Bottom 3rd Key; 4. Bottom 4th Key; 5. Top 3rd Key; 6. Bottom 1st Key; 7. Top 3rd Key",
+  "recompensa": "Recipe: Lavish Meal",
+  "fonte": "Game8 archives/587754; Game8 archives/587688",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Lioncrest Manor Strongbox",
+  "localizacao": "Found on the 2nd floor of the eastern room of Lioncrest Manor. You can get up here by climbing up the side of the manor and entering through the 2nd floor window.",
+  "solucao": "This puzzle may be arranged differently for other players so there is no one solution, but this puzzle is simple, as you only need to rotate each square to match the final image above. You can take as many turns as you need to solve this.",
+  "recompensa": "Engraved Gold Earring",
+  "fonte": "Game8 archives/587754; Game8 archives/587688",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Mudridge Cabin Strongbox",
+  "localizacao": "Found in Mudridge Cabin in Pororin Forest, Hernand. Southeast of Unicorn Cliff. Climb up the posts of the cabin to get up, then defeat the bandits. The Strongbox will be in the higher cabin.",
+  "solucao": "Move the squares: 1. Move center right square down; 2. Move center square right; 3. Move center left square right; 4. Move bottom left square up; 5. Move bottom center square left; 6. Move center square down; 7. Move center left square right; 8. Move bottom left square up; 9. Move bottom center square left; 10. Move bottom right square left",
+  "recompensa": "Flower Petal Earring",
+  "fonte": "Game8 archives/587754; Game8 archives/587688",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Southern Court Strongbox",
+  "localizacao": "Found in Southern Court in Demeniss, in a room on the 2nd floor. You can enter through the back of the area, where there are no guards and sneak up undetected.",
+  "solucao": "Press the buttons in this order: 1. Press 1st button; 2. Press 2nd button",
+  "recompensa": "Witch's Earring",
+  "fonte": "Game8 archives/587754; Game8 archives/587688",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Azerian Manor Strongbox",
+  "localizacao": "This strongbox can be found on the 2nd floor of Azerian Manor, behind a rotating wall that leads you into a room.",
+  "solucao": "Press the buttons in this order: 1; 1; 2; 2; 2; 3; 3; 3",
+  "recompensa": "Ancient Earring",
+  "fonte": "Game8 archives/587754; Game8 archives/587688",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Sungrove Manor Strongbox",
+  "localizacao": "Found on the 2nd floor of the Sungrove Manor in Demeniss, northwest of the city of Demeniss.",
+  "solucao": "This puzzle spawns in a random formation every time, so there is no one solution. However, this puzzle is simple, as you only need to rotate each square to match the final image above. You can take as many turns as you need to solve this.",
+  "recompensa": "Sungrove Manor Key",
+  "fonte": "Game8 archives/587754; Game8 archives/587688",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Western Court Strongbox",
+  "localizacao": "This strongbox can be found underground, in the basement of Western Court, which is northwest of the city of Demeniss.",
+  "solucao": "Bottom center square →; Bottom left square →; Center left square ↓; Center square ←; Center right square ←; Bottom right square ↑; Bottom center square →; Bottom left square →; Center left square ↓; Center square ←; Bottom center square ↑; Bottom left square →; Center left square ↓; Center square ←; Bottom center square ↑; Bottom right square ←",
+  "recompensa": "Karanda's Necklace",
+  "fonte": "Game8 archives/587754; Game8 archives/587688",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Reventine Monastery Strongbox",
+  "localizacao": "This strongbox can be found behind a revolving bookshelf in the Reventine Monastery, far west of Demeniss city, on the western edge of the Demeniss region.",
+  "solucao": "Move the squares: Center right square ↓; Center square →; Bottom center square ↑; Bottom left square →; Center left square ↓; Center square ←; Bottom center square ↑; Bottom right square ←; Center right square ↓; Center square →; Bottom center square ↑; Bottom left square →; Center left square ↓; Center square ←; Center right square ←; Bottom right square ↑",
+  "recompensa": "Reventine Monastery Exclusive Document",
+  "fonte": "Game8 archives/587754; Game8 archives/587688",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Stellen Manor Strongbox 1",
+  "localizacao": "The first Strongbox of Stellen Manor can be found in the 2nd floor dining room of Stellen Manor in Pailune, which is located northeast of Drakesfall Gorge. Climb in through the window.",
+  "solucao": "Press the keys in this order: 1. Bottom 1st Key; 2. Bottom 3rd Key; 3. Bottom 4th Key; 4. Bottom 2nd Key; 5. Bottom 1st Key; 6. Bottom 3rd Key; 7. Bottom 4th Key",
+  "recompensa": "Stellen Manor Closet Key",
+  "fonte": "Game8 archives/587754; Game8 archives/587688",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Stellen Manor Strongbox 2",
+  "localizacao": "The second strongbox is Stellen Manor can be found in the room of the tower at Stellen Manor. Climb up here through the window.",
+  "solucao": "Scroll each wheel the specified amount of times, then hit the switch on the right.; 1st Wheel: Scroll 2 times; 2nd Wheel: Scroll 5 times; 3rd Wheel: Scroll 5 times; 4th Wheel: Scroll 4 times; 5th Wheel: Scroll 3 times",
+  "recompensa": "Finely Crafted Gold Ring",
+  "fonte": "Game8 archives/587754; Game8 archives/587688",
+  "confianca": "alta"
+ },
+ {
+  "nome": "City of Demeniss Strongbox 1",
+  "localizacao": "This strongbox can be found within the walls of the City of Demeniss, in the manor along the north inner wall. It is hidden behind a bookshelf on the first floor. The city will be defended by hostile guards but you can enter stealthily from the north.",
+  "solucao": "Scroll the wheels as indicated then hit the switch on the right: 1st Wheel: Scroll 3 times; 2nd Wheel: Scroll 4 times; 3rd Wheel: Scroll 2 times; 4th Wheel: Scroll 5 times; 5th Wheel: Scroll 2 times",
+  "recompensa": "Recipe: Meal",
+  "fonte": "Game8 archives/587754; Game8 archives/587688",
+  "confianca": "alta"
+ },
+ {
+  "nome": "City of Demeniss Strongbox 2",
+  "localizacao": "This strongbox can be found in the manor at the center of the City of Demeniss, just to the right of the castle moat walls. It is hidden behind a rotating bookshelf.",
+  "solucao": "Strike the keys in this order: 1. Top 1st key; 2. Bottom 2nd key; 3. Top 2nd key; 4. Bottom 3rd key; 5. Bottom 2nd key",
+  "recompensa": "Tarivian Necklace",
+  "fonte": "Game8 archives/587754; Game8 archives/587688",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Arboria Castle Strongbox",
+  "localizacao": "This strongbox can be found at the bottom of Arboria Castle, in the basement at the center, full of spider webs.",
+  "solucao": "Scroll each wheel the specified amount of times, then hit the switch on the right.; 1st Wheel: Scroll 3 times; 2nd Wheel: Scroll 4 times; 3rd Wheel: Scroll 5 times; 4th Wheel: Scroll 4 times; 5th Wheel: Scroll 2 times",
+  "recompensa": "Equipment Manual",
+  "fonte": "Game8 archives/587754; Game8 archives/587688",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Brookfield Manor Strongbox",
+  "localizacao": "This strongbox can be found inside a rotating bookshelf on the second floor of Brookfield Manor inside the City of Demeniss, on the northeastern side of the city.",
+  "solucao": "Hit the keys in this order: 1. Top 3rd key; 2. Bottom 3rd key; 3. Bottom 4th key; 4. Bottom 5th key; 5. Bottom 4th key; 6. Bottom 3rd key; 7. Bottom 5th key",
+  "recompensa": "Recipe: Extravagant Meal",
+  "fonte": "Game8 archives/587754; Game8 archives/587688",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Demeniss Castle Strongbox",
+  "localizacao": "Found on the first floor of Demeniss Castle, at the southwestern corner of the castle, behind a rotating bookshelf.",
+  "solucao": "Press the buttons in this order: 4; 4; 4; 4; 1; 1; 1; 1; 2; 2; 3; 3; 3; 3",
+  "recompensa": "Ogre's Ring",
+  "fonte": "Game8 archives/587754; Game8 archives/587688",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Demeniss Tribunal Strongbox",
+  "localizacao": "This strongbox can be found in a hidden 2nd floor room at the Demeniss Tribunal at the southwest side of the City of Demeniss. To get in here, you must climb in through the window of the room connected to the tower.",
+  "solucao": "Hit the keys in this order: 1. Bottom 3rd key; 2. Bottom 1st key; 3. Top 2nd key; 4. Bottom 3rd key; 5. Bottom 2nd key; 6. Top 3rd key; 7. Top 1st key",
+  "recompensa": "Golden Deer's Tear",
+  "fonte": "Game8 archives/587754; Game8 archives/587688",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Windmere Manor Strongbox",
+  "localizacao": "This strongbox can be found on the 2nd floor or Windmere Manor, north of the City of Demeniss, along the river that flows northward.",
+  "solucao": "This puzzle may be arranged differently for other players so there is no one solution, but this puzzle is simple, as you only need to rotate each square to match the final image above. You can take as many turns as you need to solve this.",
+  "recompensa": "Mark of Darkness",
+  "fonte": "Game8 archives/587754; Game8 archives/587688",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Eastern Court Strongbox",
+  "localizacao": "This strongbox can be found underground, in the basement of Eastern Court, east of the City of Demeniss.",
+  "solucao": "Turn the dial in the indicated directions until the strongbox opens: 1. Turn the dial right until you hear a light clicking which ends in a loud clack.; 2. Turn the dial left until you hear the same thing. This should open the strongbox.",
+  "recompensa": "Necklace of Lightning",
+  "fonte": "Game8 archives/587754; Game8 archives/587688",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Delesyia Castle Strongbox",
+  "localizacao": "This strongbox can be found in the dining hall of Delesyia Castle, behind a rotating bookshelf You can enter the castle by equipping the Visione helmet and climbing up the walls of the castle and enter via the door at the roof.",
+  "solucao": "Turn the dial in the indicated directions until the strongbox opens: 1. Turn the dial right until you hear a light clicking which ends in a loud clack.; 2. Turn the dial left until you hear the same thing. This should open the strongbox.",
+  "recompensa": "White Horn's Earring",
+  "fonte": "Game8 archives/587754; Game8 archives/587688",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Eastern Hills Strongbox",
+  "localizacao": "This strongbox can be found in a lone, unmarked house in the Eastern Hills at Delesyia. It is behind a rotating bookshelf on the first floor of the house.",
+  "solucao": "Scroll the wheels the indicated amount of times, then hit the switch on the right to open: 1st Wheel: Scroll down 6 times; 2nd Wheel: Scroll down 5 times; 3rd Wheel: Scroll down 4 times; 4th Wheel: Scroll down 3 times; 5th Wheel: Scroll down 2 times",
+  "recompensa": "Relic of Darkness",
+  "fonte": "Game8 archives/587754; Game8 archives/587688",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Whisperleaf Fortress Strongbox",
+  "localizacao": "This strongbox can be found at Whisperleaf Fortress, west of Silver Wolf Mountain in the Pailune region. It is hidden under a rotating tombstone, which you can rotate by using Force Palm on it.",
+  "solucao": "Make sure all 9 buttons are pressed down and lighting up. Press the following buttons to solve: 1. Press top left button; 2. Press top right button; 3. Press bottom left button",
+  "recompensa": "Ring of Lightning",
+  "fonte": "Game8 archives/587754; Game8 archives/587688",
+  "confianca": "alta"
+ }
+]
