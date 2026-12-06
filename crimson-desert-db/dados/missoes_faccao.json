@@ -9,7 +9,7 @@
  {
   "nome": "Record of the Greymanes",
   "faccao": "Scattered Embers",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
@@ -23,7 +23,7 @@
  {
   "nome": "Strongbox with Wheels",
   "faccao": "Scattered Embers",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
@@ -37,7 +37,7 @@
  {
   "nome": "Chance to Make a Fortune",
   "faccao": "Scattered Embers",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
@@ -79,7 +79,7 @@
  {
   "nome": "A Taste of Home",
   "faccao": "Scattered Embers",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
@@ -93,7 +93,7 @@
  {
   "nome": "Favorable Trade",
   "faccao": "Scattered Embers",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
@@ -107,7 +107,7 @@
  {
   "nome": "Gathered Will",
   "faccao": "Grounds of the Sunrise",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
@@ -121,7 +121,7 @@
  {
   "nome": "Land of Dreams",
   "faccao": "Grounds of the Sunrise",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
@@ -135,7 +135,7 @@
  {
   "nome": "Kamu's Request",
   "faccao": "Grounds of the Sunrise",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
@@ -149,14 +149,14 @@
  {
   "nome": "To the Rescue",
   "faccao": "Scattered Embers",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
  {
   "nome": "Ben's Request",
   "faccao": "Grounds of the Sunrise",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
@@ -177,7 +177,7 @@
  {
   "nome": "Solid Foundation",
   "faccao": "Grounds of the Sunrise",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
@@ -205,7 +205,7 @@
  {
   "nome": "Mystic Falls",
   "faccao": "Pororin Forest Guardians",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
@@ -219,7 +219,7 @@
  {
   "nome": "Expanding the Camp",
   "faccao": "Grounds of the Sunrise",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
@@ -233,21 +233,21 @@
  {
   "nome": "Ambition in the Ruins",
   "faccao": "Hernand Commissions",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
  {
   "nome": "Stolen Supplies",
   "faccao": "Hernand Commissions",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
  {
   "nome": "Search for Leads",
   "faccao": "Hernand Commissions",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
@@ -261,7 +261,7 @@
  {
   "nome": "Strength Held in the Fingertips",
   "faccao": "Scattered Embers",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
@@ -275,14 +275,14 @@
  {
   "nome": "Reconstructing Pailune",
   "faccao": "Grounds of the Sunrise",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
  {
   "nome": "For a Better Tomorrow",
   "faccao": "Grounds of the Sunrise",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
@@ -569,14 +569,14 @@
  {
   "nome": "Loop of Siege",
   "faccao": "House Serkis",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
  {
   "nome": "Traces of Intruder",
   "faccao": "House Serkis",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
@@ -681,7 +681,7 @@
  {
   "nome": "What the Stars Left Behind",
   "faccao": "Scholastone Institute",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
@@ -709,7 +709,7 @@
  {
   "nome": "Pororin Research Institute",
   "faccao": "Pororin Forest Guardians",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
@@ -737,7 +737,7 @@
  {
   "nome": "Wagon in the Skies",
   "faccao": "House Grace",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
@@ -765,14 +765,14 @@
  {
   "nome": "Plague Over the Wall",
   "faccao": "Beggars' Alliance",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
  {
   "nome": "Refined Power",
   "faccao": "Witches",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
@@ -821,7 +821,7 @@
  {
   "nome": "Missing Relic",
   "faccao": "Hernandian Parish of Solumen",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
@@ -842,7 +842,7 @@
  {
   "nome": "The Bandits' Trap",
   "faccao": "Hernand Requests",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
@@ -1045,28 +1045,28 @@
  {
   "nome": "Trouble by the River",
   "faccao": "Hernand's Politics",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
  {
   "nome": "Torn Encirclement",
   "faccao": "Hernand's Politics",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
  {
   "nome": "Savage Horde",
   "faccao": "Hernand's Politics",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
  {
   "nome": "Blindfolded Threat",
   "faccao": "Hernand's Politics",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
@@ -1080,7 +1080,7 @@
  {
   "nome": "Bandits of Anvil Hill",
   "faccao": "Hernand's Politics",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
@@ -1094,7 +1094,7 @@
  {
   "nome": "Gunshots Heard Throughout the Mountains",
   "faccao": "Hernand's Politics",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
@@ -1108,7 +1108,7 @@
  {
   "nome": "Deathchime",
   "faccao": "House Wells",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
@@ -1122,14 +1122,14 @@
  {
   "nome": "Crossroads of Succession",
   "faccao": "Pailune Militia",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
  {
   "nome": "Darkness Over the Sanctum",
   "faccao": "Antumbra Order",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
@@ -1150,7 +1150,7 @@
  {
   "nome": "The Faceless",
   "faccao": "Lords of Unclaimed Lands",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
@@ -1185,7 +1185,7 @@
  {
   "nome": "Flame of Helmara",
   "faccao": "Lords of Unclaimed Lands",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },
@@ -1199,7 +1199,7 @@
  {
   "nome": "Longleaf Forest Lost to Darkness",
   "faccao": "Longleaf Tribe",
-  "recompensa": "None",
+  "recompensa": null,
   "fonte": "Game8",
   "confianca": "media"
  },

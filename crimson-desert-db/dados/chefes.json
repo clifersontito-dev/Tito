@@ -93,7 +93,7 @@
   "local": "Deepfog Basin",
   "missao": "Turning Tides",
   "tipo": "campanha",
-  "recompensa": "None",
+  "recompensa": null,
   "confianca": "media",
   "fonte": "Game8",
   "nota": ""
@@ -126,7 +126,7 @@
   "local": "Kingshield Mountain",
   "missao": "Twisted Fate",
   "tipo": "campanha",
-  "recompensa": "None",
+  "recompensa": null,
   "confianca": "media",
   "fonte": "Game8",
   "nota": ""
@@ -148,7 +148,7 @@
   "local": "Demeniss Castle",
   "missao": "Demeniss Bound",
   "tipo": "campanha",
-  "recompensa": "None",
+  "recompensa": null,
   "confianca": "media",
   "fonte": "Game8",
   "nota": ""
@@ -214,7 +214,7 @@
   "local": "Cloister of Enlightenment",
   "missao": "Enlightenment",
   "tipo": "campanha",
-  "recompensa": "None",
+  "recompensa": null,
   "confianca": "media",
   "fonte": "Game8",
   "nota": ""
@@ -225,7 +225,7 @@
   "local": "Regent's Rise",
   "missao": "Greater Firepower",
   "tipo": "campanha",
-  "recompensa": "None",
+  "recompensa": null,
   "confianca": "media",
   "fonte": "Game8",
   "nota": ""
@@ -280,7 +280,7 @@
   "local": "Umbra Abyss",
   "missao": "The Void",
   "tipo": "campanha",
-  "recompensa": "None",
+  "recompensa": null,
   "confianca": "media",
   "fonte": "Game8",
   "nota": ""
@@ -291,7 +291,7 @@
   "local": "Umbra Abyss",
   "missao": "The Void",
   "tipo": "campanha",
-  "recompensa": "None",
+  "recompensa": null,
   "confianca": "media",
   "fonte": "Game8",
   "nota": ""
@@ -632,7 +632,7 @@
   "local": "Skallcove",
   "missao": "Where Lightning Strikes",
   "tipo": "opcional",
-  "recompensa": "None",
+  "recompensa": null,
   "confianca": "media",
   "fonte": "Game8",
   "nota": ""
@@ -665,7 +665,7 @@
   "local": "Everfrost",
   "missao": "",
   "tipo": "opcional",
-  "recompensa": "None",
+  "recompensa": null,
   "confianca": "media",
   "fonte": "Game8",
   "nota": ""
@@ -720,7 +720,7 @@
   "local": "Silent Falls Hideout",
   "missao": "",
   "tipo": "opcional",
-  "recompensa": "None",
+  "recompensa": null,
   "confianca": "media",
   "fonte": "Game8",
   "nota": ""
@@ -811,7 +811,7 @@
   "recompensa": "Wheel of the Last Toll The Ivory Messenger Delegation Leather Hat Abyss Artifact x1",
   "confianca": "media",
   "fonte": "Game8",
-  "nota": ""
+  "nota": "Beebom coloca a região em Demeniss; Game8 diz Pailune. Não resolvido."
  },
  {
   "nome": "Clockwork White Horn",
@@ -822,7 +822,7 @@
   "recompensa": "White Horn's Ring Cogwheel x250 Small Battery x200 Lubricant x200",
   "confianca": "media",
   "fonte": "Game8",
-  "nota": ""
+  "nota": "Beebom coloca a região em Delesyia; Game8 diz Abyss. Não resolvido."
  },
  {
   "nome": "Giath",
@@ -874,7 +874,7 @@
   "local": "Marni's Steel Factory",
   "missao": "",
   "tipo": "opcional",
-  "recompensa": "None",
+  "recompensa": null,
   "confianca": "media",
   "fonte": "Game8",
   "nota": ""
@@ -918,7 +918,7 @@
   "local": "Eye of Ice",
   "missao": "",
   "tipo": "opcional",
-  "recompensa": "None",
+  "recompensa": null,
   "confianca": "media",
   "fonte": "Game8",
   "nota": ""
@@ -1005,9 +1005,10 @@
   "regiao": "Pailune",
   "local": "Icemoor Castle Ruins",
   "tipo": "missão de facção (House Serkis)",
-  "recompensa": "?",
+  "recompensa": "Staglord's Shield",
   "confianca": "media",
   "missao": "",
-  "fonte": "outras (GameRant/Beebom/Vulkk)"
+  "fonte": "outras (GameRant/Beebom/Vulkk)",
+  "nota": "Recompensa 'Staglord's Shield' vem do Beebom; o Pywel.app diz que o chefe guarda o Balgran Shield. Beebom coloca a região em Hernand; Game8 e Pywel dizem Pailune (Icemoor Castle Ruins)."
  }
 ]

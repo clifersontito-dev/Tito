@@ -279,7 +279,9 @@
   ],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "The Grove's Thorn ・Gale I ・Howling of Chaos"
+   "The Grove's Thorn",
+   "Gale I",
+   "Howling of Chaos"
   ],
   "local_texto": "Kearush the Slayer can be found at Hernand Castle during Chapter 5 of the Uninvited Guest main questline in the Hernand region. List of All Main Quests and Chapters",
   "notas_fraqueza": [
@@ -333,7 +335,9 @@
    "Aerial Roll"
   ],
   "drops": [
-   "Blackwing Leather Armor ・Blackwing Mask ・Tauria Curved Sword"
+   "Blackwing Leather Armor",
+   "Blackwing Mask",
+   "Tauria Curved Sword"
   ],
   "local_texto": "Crowcaller can be found at the end of Chapter 5 during the Black and White main questline at the Crow's Nest in the Abyss region. List of All Main Quests and Chapters",
   "notas_fraqueza": [
@@ -465,7 +469,8 @@
   ],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Melted Ambition ・Pailunese Contribution EXP x3000"
+   "Melted Ambition",
+   "Pailunese Contribution EXP x3000"
   ],
   "local_texto": null,
   "notas_fraqueza": [],
@@ -495,7 +500,8 @@
   "golpes": [],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Hungering Fang Leather Cloak ・Hungering Fang Leather Boots"
+   "Hungering Fang Leather Cloak",
+   "Hungering Fang Leather Boots"
   ],
   "local_texto": "You can find Ludvig inside Pailune Castle near the end of Chapter 7 during the Dawn main questline in the Pailune region. List of All Main Quests and Chapters",
   "notas_fraqueza": [
@@ -567,7 +573,11 @@
   "golpes": [],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Official Knight's Plate Armor ・Official Knight's Leather Boots ・Official Knight's Leather Gloves ・Eclipsed Solas Plate Gloves ・Spire of Clockwork Key"
+   "Official Knight's Plate Armor",
+   "Official Knight's Leather Boots",
+   "Official Knight's Leather Gloves",
+   "Eclipsed Solas Plate Gloves",
+   "Spire of Clockwork Key"
   ],
   "local_texto": "You can find Lucian Bastier at the Spire of Clockwork during the last part of the Chapter 8 main questline. Take note that this fight requires you to use Damiane so make sure she is well-equipped beforehand. List of All Main Quests and Chapters",
   "notas_fraqueza": [],
@@ -602,7 +612,9 @@
   ],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Shackle of Might ・Abyss Artifact x1 ・Demeniss Refinement Token x1"
+   "Shackle of Might",
+   "Abyss Artifact x1",
+   "Demeniss Refinement Token x1"
   ],
   "local_texto": "You can find Fortain at Thornbriar Fortress during the second part of the Chapter 8 main questline. Take note that you can also fight him outside of the Fortress but will eventually disappear once you deal enough damage to him. List of All Main Quests and Chapters",
   "notas_fraqueza": [
@@ -646,7 +658,9 @@
   ],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Golden Vanguard ・Abyss Artifact x1 ・Radiant Necklace"
+   "Golden Vanguard",
+   "Abyss Artifact x1",
+   "Radiant Necklace"
   ],
   "local_texto": "You can find Gregor at Fort Ironclad during the first part of the Chapter 8 main questline. Take note that you can also fight him outside of the Fort but will eventually disappear once you deal enough damage to him. List of All Main Quests and Chapters",
   "notas_fraqueza": [],
@@ -664,7 +678,9 @@
   "golpes": [],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Wooden Mask of Lost Justice ・Wanderer of Faith Leather Gloves ・T'rukan's Fighting Spirit"
+   "Wooden Mask of Lost Justice",
+   "Wanderer of Faith Leather Gloves",
+   "T'rukan's Fighting Spirit"
   ],
   "local_texto": "You can find T'rukan at the lowest level of the temple in Serpent Marsh during the True Strength quest in chapter 9. Before facing T'rukan you must first complete the trials and fix all statues throughout the temple. List of All Main Quests and Chapters",
   "notas_fraqueza": [],
@@ -684,7 +700,8 @@
    "Meteor Kick"
   ],
   "drops": [
-   "Witch's Ring ・Greymane's Earring"
+   "Witch's Ring",
+   "Greymane's Earring"
   ],
   "local_texto": "Goyen is located at the Nest of Valor atop the Spire of the Sun. This location only becomes available in Chapter 9, during the Unwavering Steps quest. List of All Main Quests and Chapters",
   "notas_fraqueza": [],
@@ -711,7 +728,8 @@
   ],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Earring of Dark Magic ・Crow Whisperer"
+   "Earring of Dark Magic",
+   "Crow Whisperer"
   ],
   "local_texto": "You can find Hexe Marie at the Hexe Sanctuary during the Veiled Witch Chapter 9 main questline in the Demeniss region. Make sure to destroy all the nearby totems first around the area to access her boss fight. Once you arrive at her area, use the Wait function to automatically pass the time and initiate the boss fight. List of All Main Quests and Chapters",
   "notas_fraqueza": [
@@ -782,7 +800,8 @@
   ],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Golden Fire ・Blueprint II: Abyssal Fusion"
+   "Golden Fire",
+   "Blueprint II: Abyssal Fusion"
   ],
   "local_texto": "Golden Star will appear in Chapter 11 , specifically during the Foreboding Shadow Questline . You will need to defeat it to get its core, which is extremely crucial for bringing down the Flying Fortress in the story. Chapter 11 Truth and Reality Walkthrough",
   "notas_fraqueza": [
@@ -823,7 +842,8 @@
   ],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Delesyian Ornamental Shield ・Marni Musket"
+   "Delesyian Ornamental Shield",
+   "Marni Musket"
   ],
   "local_texto": "You can find the Storm Crusher in Aeronautical Research Base in Delesyia . You can only fight it while you're on Chapter 11 . It will not spawn into its location if you're not on Chapter 11 yet, specifically on the Brave New World questline. Chapter 11 Truth and Reality Walkthrough",
   "notas_fraqueza": [
@@ -863,7 +883,8 @@
   ],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Mechanical Clockwork Blaster ・Abyss Artifact x1"
+   "Mechanical Clockwork Blaster",
+   "Abyss Artifact x1"
   ],
   "local_texto": "Thunder Crusher is located in Valvegard Garrison, in the southeastern part of Delesyia . The garrison is protected by a force field that prevents entry at any point in the game until it is liberated. You will be able to access and liberate the area during the Fortress Keys quest in the Brave New World main questline in Chapter 11 . Brave New World Walkthrough",
   "notas_fraqueza": [],
@@ -894,7 +915,8 @@
   ],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Gold Vein Map ・Mining Knuckledrill (II)"
+   "Gold Vein Map",
+   "Mining Knuckledrill (II)"
   ],
   "local_texto": "Marni's Excavatron can be located at Karin Quarry to the north of Hernand town during the Estate in Dismay questline. The Excavatron quarry boss can be found at the far west side of Karin Quarry, behind two large wooden doors. Defeating Excavatron will help progress the liberation gauge of Karin Quarry, which is needed to complete the Stolen Quarry sub-quest. How to Liberate Karin Quarry",
   "notas_fraqueza": [
@@ -946,7 +968,10 @@
   ],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Hernandian Contribution EXP x100 ・Freya's Elixir x1 ・Apollonia's Lesser Elixir x2 ・Meliara's Lesser Elixir x2"
+   "Hernandian Contribution EXP x100",
+   "Freya's Elixir x1",
+   "Apollonia's Lesser Elixir x2",
+   "Meliara's Lesser Elixir x2"
   ],
   "local_texto": "You can find Crimson Nightmare at Fort Perwin in the Hernand region where you need to defeat the boss to complete the Continuing Concern faction quest and liberate the area. List of Faction Quests (Side Quests)",
   "notas_fraqueza": [
@@ -1071,7 +1096,8 @@
   ],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Abyss Artifact x1 ・Vessel of Dark Pursuit"
+   "Abyss Artifact x1",
+   "Vessel of Dark Pursuit"
   ],
   "local_texto": "Antumbra's Sword can be found at the Sanctum of Absolution in the southwest region of Hernand between the Witchwoods and Sunset Valley. You will need to defeat the boss to progress the Cloister of Ruination faction quest and complete the sanctum. List of Faction Quests (Side Quests)",
   "notas_fraqueza": [
@@ -1107,7 +1133,10 @@
   "golpes": [],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Delesyian Contribution EXP x100 ・Blessing of the Immortal ・Ancient's Necklace ・Ancient Retribution"
+   "Delesyian Contribution EXP x100",
+   "Blessing of the Immortal",
+   "Ancient's Necklace",
+   "Ancient Retribution"
   ],
   "local_texto": "You can find Priscus the Ancient by exploring Pailune and delving into the Spire of Ringing Truth .",
   "notas_fraqueza": [],
@@ -1143,7 +1172,8 @@
   ],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Abyss Artifact x1 ・Power Core - Spire of Defiance"
+   "Abyss Artifact x1",
+   "Power Core - Spire of Defiance"
   ],
   "local_texto": "You can find Abyss Kutum at the Twisted Thicketway in the Abyss region after a series of puzzles. All Abyss Challenge Locations and Solutions",
   "notas_fraqueza": [
@@ -1191,7 +1221,8 @@
   ],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Ogre's Necklace ・Colossal Might"
+   "Ogre's Necklace",
+   "Colossal Might"
   ],
   "local_texto": "You can find the Ogre at the Desolate Megalith Altar near Tashkalp in the Crimson Desert. List of Faction Quests (Side Quests) Crimson Desert Interactive Map",
   "notas_fraqueza": [],
@@ -1209,7 +1240,10 @@
   "golpes": [],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Abyss Cell ・Composure I ・Power Core - Spire of Defiance ・Destruction I"
+   "Abyss Cell",
+   "Composure I",
+   "Power Core - Spire of Defiance",
+   "Destruction I"
   ],
   "local_texto": "The Crookrock Walker can be found on top of an Abyss Nexus in the Forebearer's Barrens area in the Crimson Desert.",
   "notas_fraqueza": [],
@@ -1232,7 +1266,8 @@
   ],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Plunderer's Gold Chest ・Pillager's Leather Boots"
+   "Plunderer's Gold Chest",
+   "Pillager's Leather Boots"
   ],
   "local_texto": "You can encounter Desert Marauder Rusten roaming the Forebearer's Barren in the Crimson Desert. This area is located to the north east of Tashkalp. List of Faction Quests (Side Quests)",
   "notas_fraqueza": [],
@@ -1263,7 +1298,9 @@
   ],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Stirrups of the Open Sky ・Queen's Fangs ・Abyss Artifact x1"
+   "Stirrups of the Open Sky",
+   "Queen's Fangs",
+   "Abyss Artifact x1"
   ],
   "local_texto": "You can find Queen Spider at the Arboria Castle in the northern region of Hernand. Take note that you will need to progress the Hernand faction quests to unlock the Queen of the Silkspun Citadel questline for House Serkis and take on the boss inside the castle. List of Faction Quests (Side Quests)",
   "notas_fraqueza": [],
@@ -1286,7 +1323,9 @@
   ],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Golden Piggy Bank ・Dane Shotgun ・Rhonda Leather Boots"
+   "Golden Piggy Bank",
+   "Dane Shotgun",
+   "Rhonda Leather Boots"
   ],
   "local_texto": "Walter Lanford is located in Fort Warspike to the west of Hernand and north of the Witch Woods. Keep in mind that he will only appear in Fort Warspike if you have progressed the House Serkis Faction quest in Hernand. List of Faction Quests (Side Quests)",
   "notas_fraqueza": [],
@@ -1329,7 +1368,8 @@
   ],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Hound ・Abyss Artifact x1"
+   "Hound",
+   "Abyss Artifact x1"
   ],
   "local_texto": "You will encounter Hemon Beindel inside Fort Hellwood , located to the west of Glenbright Manor in Hernand . This is also part of the The Hellhounds quest chain . List of Faction Quests (Side Quests)",
   "notas_fraqueza": [],
@@ -1347,7 +1387,9 @@
   "golpes": [],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Diamond x2 ・Garnet x3 ・Azurite x5"
+   "Diamond x2",
+   "Garnet x3",
+   "Azurite x5"
   ],
   "local_texto": "You can find Queen Stoneback Crab at the Stoneback Crab Wetlands in Delesyia. To fight the boss, you must progress the Red Fox Merchants faction quest. List of Faction Quests (Side Quests)",
   "notas_fraqueza": [
@@ -1379,7 +1421,8 @@
   ],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Shadow Claw ・Leebur's Soul"
+   "Shadow Claw",
+   "Leebur's Soul"
   ],
   "local_texto": "You can find Black Fang at the Forest of Wolves in Hernand during the Legendary Wolf questline. Take note that you will need to progress the Hernand faction quests to unlock the Legendary Wolf quest for House Celeste and take on the boss. List of Faction Quests (Side Quests)",
   "notas_fraqueza": [],
@@ -1433,7 +1476,9 @@
   ],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Secret of the Abandoned Mine ・Rune-Engraved Rock ・Abyss Artifact x1"
+   "Secret of the Abandoned Mine",
+   "Rune-Engraved Rock",
+   "Abyss Artifact x1"
   ],
   "local_texto": "Cubewalker Lithus can be located at the Southern Quarry during the A Rumor in the Southern Quarry questline at the south side of the Hernand region. Take note that you need to progress the Embers of Return greymane questline until you can upgrade your camp to unlock this quest. List of Faction Quests (Side Quests)",
   "notas_fraqueza": [
@@ -1494,7 +1539,9 @@
    "Evasive Shot"
   ],
   "drops": [
-   "Crimson Chaser Mail ・Arrow Rain ・Dark Red Goblet"
+   "Crimson Chaser Mail",
+   "Arrow Rain",
+   "Dark Red Goblet"
   ],
   "local_texto": "You can find Crimson Warden in the Demeniss Wildlife Park in Demeniss . Defeating this boss is part of the Corrupted Greymane faction quest for House Thorel. List of Faction Quests (Side Quests)",
   "notas_fraqueza": [],
@@ -1574,7 +1621,8 @@
   ],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Abyss Artifact x1 ・Guidance of Pursuit"
+   "Abyss Artifact x1",
+   "Guidance of Pursuit"
   ],
   "local_texto": "You can find Antumbra's Staff at Sanctum of Solace in the Pailune region where you need to defeat the boss to progress the Cloister of Ruination faction quest and liberate the area. List of Faction Quests (Side Quests)",
   "notas_fraqueza": [],
@@ -1611,7 +1659,9 @@
    "Multishot"
   ],
   "drops": [
-   "Seal of Devotion ・Scorchflame Plate Gloves ・Abyss Artifact x1"
+   "Seal of Devotion",
+   "Scorchflame Plate Gloves",
+   "Abyss Artifact x1"
   ],
   "local_texto": "You can find Tristan the Flame Knight at Flame Knights Castle in the Demeniss region where you need to progress the Flame Knight faction quest of House Azerian and liberate the area. List of Faction Quests (Side Quests)",
   "notas_fraqueza": [
@@ -1643,7 +1693,9 @@
   ],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Tech Hat ・Official Knight's Cloth Cloak ・Wrecked Keglord"
+   "Tech Hat",
+   "Official Knight's Cloth Cloak",
+   "Wrecked Keglord"
   ],
   "local_texto": "Keglord Garnier can be located at the Laughing Marionette in Demeniss during the Midnight Circus House Marshell faction quest. Take note that in order to unlock the Midnight Circus quest, you first have to complete the Flame Knights and The Crimson Warden questlines under House Azerian and House Thorel respectively. List of Faction Quests (Side Quests)",
   "notas_fraqueza": [
@@ -1691,7 +1743,13 @@
   ],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Seal of Pitch-Black Darkness ・Darkbringer ・Ator's Will Helm ・Ator's Will Cloth Armor ・Ator's Will Leather Gloves ・Ator's Will Leather Boots ・Abyss Artifact x1"
+   "Seal of Pitch-Black Darkness",
+   "Darkbringer",
+   "Ator's Will Helm",
+   "Ator's Will Cloth Armor",
+   "Ator's Will Leather Gloves",
+   "Ator's Will Leather Boots",
+   "Abyss Artifact x1"
   ],
   "local_texto": "You can find Ator at the Cloister of Ruination in the Pailune region after defeating all Antumbra bosses in the Antumbra Order questline. List of Faction Quests (Side Quests)",
   "notas_fraqueza": [],
@@ -1714,7 +1772,11 @@
   ],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Plate Armor of the Shadows ・Plate Cloak of the Shadows ・Plate Gloves of the Shadows ・Plate Boots of the Shadows ・Plate Helm of the Shadows"
+   "Plate Armor of the Shadows",
+   "Plate Cloak of the Shadows",
+   "Plate Gloves of the Shadows",
+   "Plate Boots of the Shadows",
+   "Plate Helm of the Shadows"
   ],
   "local_texto": "You can find Beloth at the Hoenmark Ruins in the Hernand region during the White Blizzard questline. Keep in mind that you can still find Beloth at the ruins without needing to trigger the start of the White Blizzard questline. List of Faction Quests (Side Quests)",
   "notas_fraqueza": [
@@ -1742,7 +1804,14 @@
   ],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Awakened Spirit ・Odeck's Protector Plate Helm ・Odeck's Protector Plate Armor ・Odeck's Protector Plate Gloves ・Odeck's Protector Plate Boots ・Odeck's Protector Plate Cloak ・Mysterious Gift ・Abyss Artifact x1"
+   "Awakened Spirit",
+   "Odeck's Protector Plate Helm",
+   "Odeck's Protector Plate Armor",
+   "Odeck's Protector Plate Gloves",
+   "Odeck's Protector Plate Boots",
+   "Odeck's Protector Plate Cloak",
+   "Mysterious Gift",
+   "Abyss Artifact x1"
   ],
   "local_texto": "You can find the Forgotten General by completing all Crossroads of Succession quests under the Pailune Militia faction quests. Doing so will unlock the Skoghorn Tribe faction questline, which you need to complete in order to unlock the Longleaf faction quests. Complete the Longleaf faction quests to unlock Odeck's faction quests where you will need to take on the Slumbering Soul sub-quest that leads to you directly to The Forgotten General herself at The General's Tomb in Pailune. List of Pailune Militia Quests",
   "notas_fraqueza": [],
@@ -1765,7 +1834,9 @@
   ],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Voyages of Sir Catfish ・Catfish Plate Helm ・Abyss Artifact x1"
+   "Voyages of Sir Catfish",
+   "Catfish Plate Helm",
+   "Abyss Artifact x1"
   ],
   "local_texto": "You can find Sir Catfish on a large pond in Vellua in Hernand. Defeating this boss is part of the Beyond the Silent Waves faction quest for the Vellua Fishermen's Guild. List of Faction Quests (Side Quests)",
   "notas_fraqueza": [],
@@ -1783,7 +1854,9 @@
   ],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Frost Hail ・White Horn's Earring ・Abyss Artifact x1"
+   "Frost Hail",
+   "White Horn's Earring",
+   "Abyss Artifact x1"
   ],
   "local_texto": "You can find White Horn in the Snowhaven Hearth in Skoghorn. Defeating this boss is part of the Soul Shepherd faction quest for the Skoghorn Tribe. List of Faction Quests (Side Quests)",
   "notas_fraqueza": [],
@@ -1810,7 +1883,9 @@
   ],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Lightning Bolt Plate Armor ・Reckoning ・Abyss Artifact x1"
+   "Lightning Bolt Plate Armor",
+   "Reckoning",
+   "Abyss Artifact x1"
   ],
   "local_texto": "You can find Titan at the Windsong Peaks by the northeastern edge of the Pailune region during the Master of Thunder Stjar Clan faction questline. List of Faction Quests (Side Quests)",
   "notas_fraqueza": [],
@@ -1849,7 +1924,8 @@
   ],
   "habilidades_desbloqueadas": [],
   "drops": [
-   "Ashen Execution ・Abyss Artifact x1"
+   "Ashen Execution",
+   "Abyss Artifact x1"
   ],
   "local_texto": "You fight Tarandus at multiple locations throughout the Executioner of Justice faction quest in Pailune. He is located in the Volvior, Verheim, and Volstein Ruins, but your final face-off with Tarandus will be at Odeck. List of Faction Quests (Side Quests)",
   "notas_fraqueza": [],

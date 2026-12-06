@@ -196,41 +196,26 @@
  },
  {
   "id": 40,
-  "nome": "Beebom - Skills (ramos azul/verde/vermelho)",
-  "url": "https://beebom.com/crimson-desert-skills/"
- },
- {
-  "id": 41,
-  "nome": "Game8 - guias individuais de chefes (57 páginas, ver campo guia_game8)",
-  "url": "https://game8.co/games/Crimson-Desert/archives/583946"
- },
- {
-  "id": 42,
-  "nome": "Pywel.app - 14 chefes",
-  "url": "https://www.pywel.app/en/database/bosses/"
- },
- {
-  "id": 43,
   "nome": "Skycoach - All Bosses",
   "url": "https://skycoach.gg/blog/crimson-desert/articles/all-bosses-guide"
  },
  {
-  "id": 44,
+  "id": 41,
   "nome": "Gfinityesports - Stonewalker Antiquum",
   "url": "https://www.gfinityesports.com/article/how-to-beat-stonewalker-antiquum-in-crimson-desert"
  },
  {
-  "id": 45,
+  "id": 42,
   "nome": "Gfinityesports - Kutum",
   "url": "https://www.gfinityesports.com/article/how-to-beat-kutum-in-crimson-desert"
  },
  {
-  "id": 46,
+  "id": 43,
   "nome": "Nerdschalk - Queen Bismuth",
   "url": "https://nerdschalk.com/crimson-desert-queen-bismuth-location-combat-tips-and-rewards-explained/"
  },
  {
-  "id": 47,
+  "id": 44,
   "nome": "allthings.how - Balthazar the Wyvernflame",
   "url": "https://allthings.how/crimson-desert-how-to-defeat-balthazar-the-wyvernflame/"
  }

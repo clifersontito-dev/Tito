@@ -2,6 +2,13 @@
 
 Banco de conhecimento sobre **Crimson Desert** (Pearl Abyss, lançado em 19/03/2026), montado a partir de pesquisa na web em 06/12/2026.
 
+## Qualidade (auditoria de 06/12/2026)
+`python3 auditoria.py` roda 34 tabelas / ~3.600 registros por checagens automáticas: JSON válido, build, texto sujo (bullets '・', entidades HTML, espaços), duplicatas, placeholders, vínculos entre tabelas, valores fora de faixa, confiança/fonte e se os números deste README batem com os dados. Sai com código 1 se achar erro.
+- **Estado atual: 0 erros.** Corrigidos nesta auditoria: 147 células com bullets '・' restantes do HTML do Game8; 3 fontes com URL repetida; 53 placeholders 'None'/'?' em recompensas (agora NULL); 9 armas Kuku com velocidades/crítico presos no texto da receita (agora nas colunas); a Axe of the Apocalypse (ATK 99999) marcada como placeholder.
+- **Exatidão (comparação com o Beebom, fonte independente, 84 chefes):** local 29/29 iguais; recompensa 27/28 (a diferença era o Saigord, corrigido); região 53/74, mas 18 das diferenças são ruído do Beebom ('Deleysia' é grafia de Delesyia; 'Continent of Pywel' é genérico). Conflitos reais: Saigord, Bradie Gu, Clockwork White Horn e Queen Bismuth, anotados no campo `nota` de cada chefe. O teste só valida o que as duas fontes têm em comum; não prova que o dado bate com o jogo.
+- **Lacunas de cobertura (não são erros):** 26 de 92 chefes sem guia; 41 chefes com missão que não está nas listas coletadas (principais, subquests e facção são parciais); 31 nomes de Abyss Gear usados em armas e 25 em peças que não estão no catálogo de 67 (inclui efeitos escritos de outras formas, como '4.0% damage to Walkers'); 31 de 39 facções sem tipo; 40 missões de facção e 13 chefes sem recompensa listada; ramos de 27 habilidades indefinidos.
+- **Limite principal:** quase tudo vem de um único site (Game8) e de fan wikis; só chefes foram cruzados com uma segunda fonte. Valores de stats são base, sem refinamento.
+
 ## Estrutura
 - `dados/*.json` — fonte da verdade, editável à mão
 - `build_db.py` — gera `crimson_desert.sqlite` (`python3 build_db.py`)

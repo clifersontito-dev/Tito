@@ -279,7 +279,7 @@
   {
    "nome": "Recipe: Braised Ribs",
    "tipo": "Food Recipe",
-   "como_obter": "Looted in Hernand Castle. ・Bought at the Calphade Inn.",
+   "como_obter": "Looted in Hernand Castle.; Bought at the Calphade Inn.",
    "fonte": "Game8",
    "confianca": "media",
    "receita": "Recipe: Braised Ribs"

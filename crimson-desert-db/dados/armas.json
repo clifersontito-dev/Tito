@@ -4237,7 +4237,8 @@
    "tipo_geral": "Key Item | Two-Handed Weapon",
    "fonte": "Game8",
    "confianca": "media",
-   "unica": true
+   "unica": true,
+   "nota": "Valor de ataque 99999 é placeholder (item de conclusão da história, 'Complete the Main Story'); não usar em comparações."
   },
   {
    "nome": "Kuku Spear",
@@ -4253,7 +4254,7 @@
    "tipo_geral": null,
    "fonte": "Game8",
    "confianca": "media",
-   "nota": "Receita: ・Kuku Pot x1 ・Small Battery x10"
+   "nota": "Receita: Kuku Pot x1; Small Battery x10"
   },
   {
    "nome": "Kuku Lightning Spear",
@@ -4261,7 +4262,7 @@
    "ataque": 20,
    "defesa": null,
    "vel_ataque": 1,
-   "vel_movimento": null,
+   "vel_movimento": 1,
    "taxa_critica": null,
    "raridade": null,
    "abyss_gear": [],
@@ -4269,7 +4270,7 @@
    "tipo_geral": null,
    "fonte": "Game8",
    "confianca": "media",
-   "nota": "Receita: Attack Speed : Lv.1 Movement Speed : Lv.1 ・Kuku Spear x1 ・LIghtning Spear x1 ・Small Battery x10 ・Electrical Component x2"
+   "nota": "Receita: Kuku Spear x1; Lightning Spear x1; Small Battery x10; Electrical Component x2"
   },
   {
    "nome": "Kuku Flame Spear",
@@ -4285,7 +4286,7 @@
    "tipo_geral": null,
    "fonte": "Game8",
    "confianca": "media",
-   "nota": "Receita: Attack Speed : Lv.1 Critical Rate : Lv.1 ・Kuku Spear x1 ・Flame Spear x1 ・Small Battery x10 ・Lubricant x50"
+   "nota": "Receita: Kuku Spear x1; Flame Spear x1; Small Battery x10; Lubricant x50"
   },
   {
    "nome": "Kuku Bismuth Spear",
@@ -4301,7 +4302,7 @@
    "tipo_geral": null,
    "fonte": "Game8",
    "confianca": "media",
-   "nota": "Receita: Attack Speed : Lv.1 ・Kuku Spear x1 ・Bismuth Spear x1 ・Small Battery x10 ・Bismuth Ore x4"
+   "nota": "Receita: Kuku Spear x1; Bismuth Spear x1; Small Battery x10; Bismuth Ore x4"
   },
   {
    "nome": "Kuku Propeller Spear",
@@ -4317,7 +4318,7 @@
    "tipo_geral": null,
    "fonte": "Game8",
    "confianca": "media",
-   "nota": "Receita: Attack Speed : Lv.2 ・Kuku Spear x1 ・Propeller Spear x1 ・Small Battery x5 ・Electrical Component x2 ・Cogwheel x10"
+   "nota": "Receita: Kuku Spear x1; Propeller Spear x1; Small Battery x5; Electrical Component x2; Cogwheel x10"
   },
   {
    "nome": "Kuku Laser Cannon Spear",
@@ -4333,7 +4334,7 @@
    "tipo_geral": null,
    "fonte": "Game8",
    "confianca": "media",
-   "nota": "Receita: Attack Speed : Lv.1 ・Kuku Spear x1 ・Laser Cannon Spear x1 ・Small Battery x5 ・Electrical Component x3 ・Cogwheel x10"
+   "nota": "Receita: Kuku Spear x1; Laser Cannon Spear x1; Small Battery x5; Electrical Component x3; Cogwheel x10"
   },
   {
    "nome": "Kuku Flamespitter",
@@ -4349,7 +4350,7 @@
    "tipo_geral": null,
    "fonte": "Game8",
    "confianca": "media",
-   "nota": "Receita: ・Kuku Pack x1 ・Electromagnetic Flamespitter x1 ・Electrical Component x1 ・Core of Renunciation x1 ・Cogwheel x100"
+   "nota": "Receita: Kuku Pack x1; Electromagnetic Flamespitter x1; Electrical Component x1; Core of Renunciation x1; Cogwheel x100"
   },
   {
    "nome": "Kuku Frostspitter",
@@ -4365,7 +4366,7 @@
    "tipo_geral": null,
    "fonte": "Game8",
    "confianca": "media",
-   "nota": "Receita: ・Kuku Pack x1 ・Electromagnetic Frostspitter x1 ・Electrical Component x1 ・Core of Revelation x1 ・Cogwheel x100"
+   "nota": "Receita: Kuku Pack x1; Electromagnetic Frostspitter x1; Electrical Component x1; Core of Revelation x1; Cogwheel x100"
   },
   {
    "nome": "Kuku Boltspitter",
@@ -4381,7 +4382,7 @@
    "tipo_geral": null,
    "fonte": "Game8",
    "confianca": "media",
-   "nota": "Receita: ・Kuku Pack x1 ・Electromagnetic Boltspitter x1 ・Electrical Component x1 ・Core of Deliverance x1 ・Cogwheel x100"
+   "nota": "Receita: Kuku Pack x1; Electromagnetic Boltspitter x1; Electrical Component x1; Core of Deliverance x1; Cogwheel x100"
   },
   {
    "nome": "Balgran Shield",
