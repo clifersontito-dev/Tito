@@ -15,6 +15,7 @@ Jogo, regiões, personagens, facções, chefes (92: 91 do Game8 + 1 de outra fon
 - **Armas/armaduras**: stats conflitam entre sites; só exemplos. Falta armadura, itens, receitas, comidas.
 - **Habilidades**: só ramo Verde parcialmente; faltam Azul e Vermelho e os custos.
 - **Montarias**: total 25 vs 29 (e 9/58 em fontes antigas); faltam várias e as de wyvern/dragão têm origem conflitante.
+- **Cruzamento de missões**: VULKK (~849 side quests) e thegameswiki **bloqueiam acesso automatizado** (Cloudflare/Vercel); não foram usados. PCGamesN cobre só Prólogo–Cap. 5: 75 nomes em lista corrida (tabela `missoes_pcgamesn`), dos quais 13 batem com missões principais e 12 com subquests do Game8; 50 são nomes novos (provavelmente subquests/secundárias, sem classificação confiável). A segmentação dos nomes foi feita à mão e 'Kilnden workshop' pode ser local, não missão. Game8 tem 'Uninvited Guest' e 'Black and White' (Cap. 5) que o PCGamesN não lista. Para ampliar, pedir ao Tito exportar as páginas do VULKK manualmente.
 - **Missões de facção**: 186 do Game8 (só nome, facção e recompensa; sem local/objetivo; 'None' em muitas). O VULKK lista ~849 side quests, então a cobertura é parcial. Falta cruzar com VULKK e thegameswiki.
 - **Facções**: 33 nomes, mas só 9 têm tipo/descrição.
 - **Missões principais**: só as 46 principais (Game8) e nomes de subquests. Faltam descrição, objetivos e recompensas. Nomes divergem entre fontes (ex.: prólogo 'Unknown Space' no Game8 vs 'The Great Unknown' no VULKK). Missões 11 e 13 têm separação nome/subquest inferida.
