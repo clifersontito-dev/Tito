@@ -8,14 +8,14 @@ Banco de conhecimento sobre **Crimson Desert** (Pearl Abyss, lançado em 19/03/2
 - Cada registro tem `confianca` (alta/media/baixa) porque as fontes são majoritariamente wikis de fãs e **divergem entre si**.
 
 ## Cobertura atual (v0.2)
-Jogo, regiões, personagens, facções, chefes (92: 91 do Game8 + 1 de outra fonte), capítulos da história (prólogo ao epílogo), armas (exemplos), conjuntos de armadura (5), habilidades (parcial), montarias (14 de 25-29), sistemas, fontes.
+Jogo, regiões, personagens, facções, chefes (92: 91 do Game8 + 1 de outra fonte), capítulos da história e 46 missões principais com subquests, armas (exemplos), conjuntos de armadura (5), habilidades (parcial), montarias (14 de 25-29), sistemas, fontes.
 
 ## Lacunas conhecidas (próximos passos)
 - **Chefes**: tabela do Game8 tem 91 linhas (27 de campanha, 64 opcionais), embora o texto da página diga 87; GameRant diz 75 e thegameswiki 76. Algumas linhas podem ser variantes (ex.: Lava Myurdin). Falta cruzar com Beebom/GameRant, e preencher HP, fraquezas e estratégia. Várias linhas têm recompensa `None`/`?`.
 - **Armas/armaduras**: stats conflitam entre sites; só exemplos. Falta armadura, itens, receitas, comidas.
 - **Habilidades**: só ramo Verde parcialmente; faltam Azul e Vermelho e os custos.
 - **Montarias**: total 25 vs 29 (e 9/58 em fontes antigas); faltam várias e as de wyvern/dragão têm origem conflitante.
-- **Capítulos**: títulos ok, mas faltam as missões de cada capítulo (VULKK e thegameswiki têm).
+- **Missões**: só as 46 principais (Game8) e nomes de subquests. Faltam descrição, objetivos e recompensas, e as missões de facção/secundárias. Nomes divergem entre fontes (ex.: prólogo 'Unknown Space' no Game8 vs 'The Great Unknown' no VULKK). Missões 11 e 13 têm separação nome/subquest inferida.
 - **Missões, NPCs, lojas, coordenadas do mapa**: não coletados.
 - Nada foi verificado dentro do jogo. Dados de DLC e roadmap vêm de fontes secundárias.
 

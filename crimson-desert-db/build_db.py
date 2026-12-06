@@ -18,6 +18,8 @@ CREATE TABLE sistemas(sistema PRIMARY KEY,detalhe);
 CREATE TABLE capitulos(ordem INT PRIMARY KEY,capitulo,titulo,nota,confianca);
 CREATE TABLE conjuntos_armadura(nome PRIMARY KEY,detalhe,confianca);
 CREATE TABLE montarias(nome PRIMARY KEY,tipo,obtencao,confianca);
+CREATE TABLE missoes(ordem INT PRIMARY KEY,capitulo,nome,nota,fonte,confianca);
+CREATE TABLE subquests(missao_ordem INT,nome);
 CREATE TABLE fontes(id INT PRIMARY KEY,nome,url);
 """)
 for r in L("regioes"):
@@ -32,7 +34,10 @@ for s in L("sistemas"): db.execute("INSERT INTO sistemas VALUES(?,?)",(s["sistem
 for c in L("capitulos"): db.execute("INSERT INTO capitulos VALUES(?,?,?,?,?)",(c["ordem"],c["capitulo"],c["titulo"],c["nota"],c["confianca"]))
 for a in L("armaduras")["conjuntos"]: db.execute("INSERT INTO conjuntos_armadura VALUES(?,?,?)",(a["nome"],a["detalhe"],a["confianca"]))
 for m in L("montarias")["lista"]: db.execute("INSERT INTO montarias VALUES(?,?,?,?)",(m["nome"],m["tipo"],m["obtencao"],m["confianca"]))
+for m in L("missoes"):
+    db.execute("INSERT INTO missoes VALUES(?,?,?,?,?,?)",(m["ordem"],m["capitulo"],m["nome"],m["nota"],m["fonte"],m["confianca"]))
+    db.executemany("INSERT INTO subquests VALUES(?,?)",[(m["ordem"],x) for x in m["subquests"]])
 for f in L("fontes"): db.execute("INSERT INTO fontes VALUES(?,?,?)",(f["id"],f["nome"],f["url"]))
 db.commit()
-for t in ["regioes","locais","personagens","faccoes","chefes","armas","habilidades","sistemas","capitulos","conjuntos_armadura","montarias","fontes"]:
+for t in ["regioes","locais","personagens","faccoes","chefes","armas","habilidades","sistemas","capitulos","conjuntos_armadura","montarias","missoes","subquests","fontes"]:
     print(t, db.execute(f"SELECT count(*) FROM {t}").fetchone()[0])

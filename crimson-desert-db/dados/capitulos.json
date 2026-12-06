@@ -3,7 +3,7 @@
   "ordem": 1,
   "capitulo": "Prólogo",
   "titulo": "Dead of Night",
-  "nota": "Quests: Ambush, The Great Unknown",
+  "nota": "Game8: Ambush, Unknown Space (VULKK: Ambush, The Great Unknown)",
   "confianca": "media"
  },
  {
@@ -87,14 +87,14 @@
   "ordem": 13,
   "capitulo": "12",
   "titulo": "The Abyss",
-  "nota": "Uma fonte (crimson-desert.xyz) chama de 'Final Confrontation & Legacy'",
+  "nota": "Uma fonte (crimson-desert.xyz) chama de 'Final Confrontation & Legacy'; Game8 coloca 'Journey's End' dentro deste capítulo.",
   "confianca": "media"
  },
  {
   "ordem": 14,
   "capitulo": "Epílogo",
   "titulo": "Journey's End",
-  "nota": "",
+  "nota": "Game8 lista 'Journey's End' como a missão 46, última do Capítulo 12; o 'Epílogo' como capítulo vem de outra fonte.",
   "confianca": "media"
  }
 ]
