@@ -1,0 +1,31 @@
+{
+ "nota": "Sem bônus de conjunto, exceto disfarces (Urso, Lobo, Bandido). Stats escalam com refinamento e variam entre sites.",
+ "conjuntos": [
+  {
+   "nome": "Ashad Plate",
+   "detalhe": "Luvas ATK 11-35/DEF 2-19, 2 sockets; botas ATK 10-34/DEF 4-21. Capa DEF 1 ou 12 conforme a fonte.",
+   "confianca": "baixa"
+  },
+  {
+   "nome": "Valortread",
+   "detalhe": "Citado em guia; Radiant Plate Boots DEF 7/ATK 19 (conjunto Scorchflame).",
+   "confianca": "baixa"
+  },
+  {
+   "nome": "Frostcursed",
+   "detalhe": "Capa DEF 3, Ice Res 3.",
+   "confianca": "baixa"
+  },
+  {
+   "nome": "Crimson Chaser",
+   "detalhe": "Elmo DEF 21, imunidade a Daze, Vigor I.",
+   "confianca": "baixa"
+  },
+  {
+   "nome": "Void Plate Armor (DLC)",
+   "detalhe": "Armadura, elmo, capa, luvas e botas; 5 baús escondidos na região de tempestade de areia.",
+   "confianca": "baixa"
+  }
+ ],
+ "total_conjuntos": "8 completos e 120 peças em baús (mapmaster.io); outras fontes divergem."
+}

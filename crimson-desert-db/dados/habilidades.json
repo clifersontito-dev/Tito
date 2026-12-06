@@ -1,18 +1,122 @@
 {
- "moeda":"Abyss Artifacts (pontos de habilidade). Faded Abyss Artifact reseta a árvore.",
- "ramos":[
-  {"cor":"Azul","atributo":"Stamina"},
-  {"cor":"Verde","atributo":"Spirit (14 ou 12 níveis conforme a fonte)"},
-  {"cor":"Vermelho","atributo":"Health"}
+ "moeda": "Abyss Artifacts (pontos de habilidade). Faded Abyss Artifact reseta a árvore.",
+ "ramos": [
+  {
+   "cor": "Azul",
+   "atributo": "Stamina",
+   "descricao": "Combate físico: desarmado, chutes, agarrões, arco, técnicas armadas (Forward Slash, Turning Slash, Stab, Sword Flurry, Shield Bash, Blinding Flash). ~37 skills (Fextralife).",
+   "confianca": "media"
+  },
+  {
+   "cor": "Verde",
+   "atributo": "Spirit",
+   "descricao": "~29 skills (Fextralife). Tamanho do ramo: 12 ou 14 níveis conforme fonte.",
+   "confianca": "media"
+  },
+  {
+   "cor": "Vermelho",
+   "atributo": "Health",
+   "descricao": "Vida até nível 18, skills elementais Axiom Force (Flame Strike, Frost Mantle, Lightning Surge, Storm Veil) e travessia (planar, rolamento aéreo).",
+   "confianca": "media"
+  }
  ],
- "convergencia":"Falling Palm (os três ramos convergem no centro)",
- "habilidades":[
-  {"nome":"Force Palm","ramo":"Verde","nota":"Base do ramo Spirit; aprendida de holograma na missão 'Abyss Without Balance'.","variantes":["Aerial Force Palm","Healing Force Palm","Additional Strikes I/II","Focused Force Palm","Force Palm Pulse","Force Current","Diving Force Palm"]},
-  {"nome":"Nature's Echo","ramo":"Verde","nota":"Clones fantasma replicam ataques."},
-  {"nome":"Nature's Snare","ramo":"Verde","nota":"Barreira contra projéteis."},
-  {"nome":"Nature's Grasp","ramo":"Verde","nota":"Levanta e move objetos pesados."},
-  {"nome":"Blinding Flash Finisher","ramo":"Verde","nota":""},
-  {"nome":"Falling Palm","ramo":"Centro","nota":""}
+ "convergencia": "Falling Palm (os três ramos convergem no centro)",
+ "habilidades": [
+  {
+   "nome": "Force Palm",
+   "ramo": "Verde",
+   "nota": "Base do ramo Spirit; aprendida de holograma na missão 'Abyss Without Balance'.",
+   "variantes": [
+    "Aerial Force Palm",
+    "Healing Force Palm",
+    "Additional Strikes I/II",
+    "Focused Force Palm",
+    "Force Palm Pulse",
+    "Force Current",
+    "Diving Force Palm"
+   ]
+  },
+  {
+   "nome": "Nature's Echo",
+   "ramo": "Verde",
+   "nota": "Clones fantasma replicam ataques."
+  },
+  {
+   "nome": "Nature's Snare",
+   "ramo": "Verde",
+   "nota": "Barreira contra projéteis."
+  },
+  {
+   "nome": "Nature's Grasp",
+   "ramo": "Verde",
+   "nota": "Levanta e move objetos pesados."
+  },
+  {
+   "nome": "Blinding Flash Finisher",
+   "ramo": "Verde",
+   "nota": ""
+  },
+  {
+   "nome": "Falling Palm",
+   "ramo": "Centro",
+   "nota": ""
+  },
+  {
+   "nome": "Forward Slash",
+   "ramo": "Azul",
+   "nota": ""
+  },
+  {
+   "nome": "Turning Slash",
+   "ramo": "Azul",
+   "nota": ""
+  },
+  {
+   "nome": "Stab",
+   "ramo": "Azul",
+   "nota": ""
+  },
+  {
+   "nome": "Sword Flurry",
+   "ramo": "Azul",
+   "nota": ""
+  },
+  {
+   "nome": "Shield Bash",
+   "ramo": "Azul",
+   "nota": ""
+  },
+  {
+   "nome": "Flame Strike",
+   "ramo": "Vermelho",
+   "nota": "Axiom Force"
+  },
+  {
+   "nome": "Frost Mantle",
+   "ramo": "Vermelho",
+   "nota": "Axiom Force"
+  },
+  {
+   "nome": "Lightning Surge",
+   "ramo": "Vermelho",
+   "nota": "Axiom Force"
+  },
+  {
+   "nome": "Storm Veil",
+   "ramo": "Vermelho",
+   "nota": "Axiom Force"
+  },
+  {
+   "nome": "Gliding",
+   "ramo": "Vermelho",
+   "nota": "Travessia"
+  },
+  {
+   "nome": "Aerial Roll",
+   "ramo": "Vermelho",
+   "nota": "Travessia"
+  }
  ],
- "mecanica":"Sistema 'Watch & Learn': vários chefes ensinam habilidades."
+ "mecanica": "Sistema 'Watch & Learn': vários chefes ensinam habilidades.",
+ "aviso": "Lista incompleta: Fextralife (Kliff_Skills) tem a tabela completa."
 }

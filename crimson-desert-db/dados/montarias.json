@@ -1,5 +1,90 @@
 {
- "tipos":["Cavalos","Ursos","Raptors","Wyverns","Dragões","Mechs"],
- "exemplos":[{"nome":"Forest Stalker","tipo":"Raptor","nota":"Ataque de bote prende inimigos pequenos."}],
- "nota":"Contagens conflitam: 9 vs 58 montarias. Montarias voadoras (wyvern/dragão) funcionam em todas as regiões. Combate montado com lança, arco e corpo a corpo."
+ "total": "25 permanentes ou 29 (fontes divergem; antes 9 e 58 também citados)",
+ "lista": [
+  {
+   "nome": "Plains Stallion",
+   "tipo": "Cavalo",
+   "obtencao": "Montaria inicial",
+   "confianca": "media"
+  },
+  {
+   "nome": "Dappled Palfrey",
+   "tipo": "Cavalo",
+   "obtencao": "Side quest Hernand Horse Breeder",
+   "confianca": "media"
+  },
+  {
+   "nome": "Noble Destrier",
+   "tipo": "Cavalo",
+   "obtencao": "Compra nos Royal Stables de Demeniss",
+   "confianca": "media"
+  },
+  {
+   "nome": "Camora",
+   "tipo": "Cavalo",
+   "obtencao": "Redtree Forest, perto do Red River (sul do deserto)",
+   "confianca": "baixa"
+  },
+  {
+   "nome": "Black Bear War Mount",
+   "tipo": "Urso",
+   "obtencao": "Capturado na fortaleza dos Black Bears",
+   "confianca": "media"
+  },
+  {
+   "nome": "Ironhide Cave Bear",
+   "tipo": "Urso",
+   "obtencao": "Derrotar e domar em Ironhide Den (Hernand)",
+   "confianca": "baixa"
+  },
+  {
+   "nome": "Pailune Snow Bear",
+   "tipo": "Urso",
+   "obtencao": "Cavernas das montanhas de Pailune",
+   "confianca": "baixa"
+  },
+  {
+   "nome": "Red-Feathered Raptor",
+   "tipo": "Raptor",
+   "obtencao": "Roubar de cavaleiros hostis e domar com carne crua (Crimson Mountain Fortress)",
+   "confianca": "baixa"
+  },
+  {
+   "nome": "Forest Stalker",
+   "tipo": "Raptor",
+   "obtencao": "?",
+   "confianca": "baixa"
+  },
+  {
+   "nome": "Golden Star Mech",
+   "tipo": "Mech",
+   "obtencao": "Drop do chefe Golden Star",
+   "confianca": "media"
+  },
+  {
+   "nome": "Scout Automaton",
+   "tipo": "Mech",
+   "obtencao": "Crafting por blueprint na Delesyia Workshop",
+   "confianca": "baixa"
+  },
+  {
+   "nome": "ATAG",
+   "tipo": "Mech",
+   "obtencao": "Cap. 10 (cerco mecha) ou cap. 11 (quest New Designs) conforme a fonte",
+   "confianca": "baixa"
+  },
+  {
+   "nome": "Wyvern (várias fontes)",
+   "tipo": "Wyvern",
+   "obtencao": "Conflito: Highland Wyvern (quest do ovo, Dragon Ridge), Pywelian Wyvern (cap. 4, ninho) ou progressão tardia",
+   "confianca": "baixa"
+  },
+  {
+   "nome": "Blackstar Dragon",
+   "tipo": "Dragão",
+   "obtencao": "Capítulo 11 (uma fonte)",
+   "confianca": "baixa"
+  }
+ ],
+ "descartado": "crimsondesertstrats.com lista nomes (Shadowmere, Pack Mule, Thunderclap, Rokade) que nenhuma outra fonte confirma; não incluídos."
 }

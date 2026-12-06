@@ -1,9 +1,131 @@
 [
- {"nome":"Myurdin","regiao":"Hernand","local":"Hills of No Return","tipo":"campanha","recompensa":"Axiom Bracelet","confianca":"media"},
- {"nome":"Reed Devil","regiao":"Hernand","local":"Frozen Soul Mountain","tipo":"campanha","recompensa":"Sunset Reed Cloth Gloves","confianca":"media"},
- {"nome":"Saigord, the Staglord","regiao":"Pailune","local":"Icemoor Castle Ruins","tipo":"missão de facção (House Serkis)","recompensa":"?","confianca":"media"},
- {"nome":"Queen Bismuth Oreback Crab","regiao":"Demeniss?","local":"Valley of Grief (GameRant) ou Well of Enlightenment (Game8)","tipo":"colosso","recompensa":"?","confianca":"baixa","nota":"Localização conflita. Citada como uma das lutas mais difíceis."},
- {"nome":"Golden Star","regiao":"?","local":"?","tipo":"campanha","recompensa":"?","confianca":"baixa"},
- {"nome":"One-Armed Ludvig","regiao":"?","local":"?","tipo":"campanha","recompensa":"?","confianca":"baixa"},
- {"nome":"White Bear of the High Mountains","regiao":"?","local":"?","tipo":"?","recompensa":"?","confianca":"baixa"}
+ {
+  "nome": "Myurdin",
+  "regiao": "Hernand",
+  "local": "Hills of No Return",
+  "tipo": "campanha",
+  "recompensa": "Axiom Bracelet",
+  "confianca": "media"
+ },
+ {
+  "nome": "Reed Devil",
+  "regiao": "Hernand",
+  "local": "Frozen Soul Mountain",
+  "tipo": "campanha",
+  "recompensa": "Sunset Reed Cloth Gloves",
+  "confianca": "media"
+ },
+ {
+  "nome": "Saigord, the Staglord",
+  "regiao": "Pailune",
+  "local": "Icemoor Castle Ruins",
+  "tipo": "missão de facção (House Serkis)",
+  "recompensa": "?",
+  "confianca": "media"
+ },
+ {
+  "nome": "Queen Bismuth Oreback Crab",
+  "regiao": "Demeniss?",
+  "local": "Valley of Grief (GameRant) ou Well of Enlightenment (Game8)",
+  "tipo": "colosso",
+  "recompensa": "?",
+  "confianca": "baixa",
+  "nota": "Localização conflita. Citada como uma das lutas mais difíceis."
+ },
+ {
+  "nome": "Golden Star",
+  "regiao": "?",
+  "local": "?",
+  "tipo": "campanha",
+  "recompensa": "?",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "One-Armed Ludvig",
+  "regiao": "?",
+  "local": "?",
+  "tipo": "campanha",
+  "recompensa": "?",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "White Bear of the High Mountains",
+  "regiao": "?",
+  "local": "?",
+  "tipo": "?",
+  "recompensa": "?",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Goyen",
+  "regiao": "?",
+  "local": "Nest of Valor",
+  "tipo": "?",
+  "recompensa": "Witch's Ring, Greymane's Earring",
+  "confianca": "media",
+  "nota": "Fonte: Game8"
+ },
+ {
+  "nome": "Kailok the Hornsplitter",
+  "regiao": "Hernand",
+  "local": "Goldleaf Guildhouse",
+  "tipo": "?",
+  "recompensa": "Sword of the Lord",
+  "confianca": "media",
+  "nota": "Fonte: Beebom"
+ },
+ {
+  "nome": "Gregor the Halberd of Carnage",
+  "regiao": "Demeniss",
+  "local": "Fort Ironclad",
+  "tipo": "?",
+  "recompensa": "?",
+  "confianca": "media",
+  "nota": "Fonte: Beebom"
+ },
+ {
+  "nome": "Abyss Kutum",
+  "regiao": "?",
+  "local": "Twisted Thicketway",
+  "tipo": "?",
+  "recompensa": "?",
+  "confianca": "media",
+  "nota": "Fonte: Beebom"
+ },
+ {
+  "nome": "Crimson Nightmare",
+  "regiao": "Hernand",
+  "local": "Fort Perwin",
+  "tipo": "missão de facção (House Roberts)",
+  "recompensa": "Freya's Elixir (entre outros)",
+  "confianca": "media",
+  "nota": "Missão 'The Crimson Nightmare'"
+ },
+ {
+  "nome": "Praevus the Ancient",
+  "regiao": "?",
+  "local": "?",
+  "tipo": "opcional",
+  "recompensa": "?",
+  "confianca": "baixa",
+  "nota": ""
+ },
+ {
+  "nome": "Half Moon Reaper",
+  "regiao": "?",
+  "local": "?",
+  "tipo": "opcional",
+  "recompensa": "?",
+  "confianca": "baixa",
+  "nota": ""
+ },
+ {
+  "nome": "Full Moon Reaper",
+  "regiao": "?",
+  "local": "?",
+  "tipo": "opcional",
+  "recompensa": "?",
+  "confianca": "baixa",
+  "nota": ""
+ }
 ]
