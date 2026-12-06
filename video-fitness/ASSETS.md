@@ -41,3 +41,13 @@ Licença Mixkit: uso comercial liberado, sem crédito obrigatório (não pode re
 | 40766 | homem correndo na ponte (de costas) | corrida |
 
 Lacunas: nenhum clipe mostra terno com colete (3 peças) nem camisa slim em destaque; sem vídeo de luta; Pexels/Pixabay seguem bloqueados na rede.
+
+## Pesquisa: o que homens compram no lifestyle (relógio, terno, sapato, acessórios)
+Não existe ranking oficial público; os sinais abaixo vêm de selos "MAIS VENDIDO" e listagens de marketplace (evidência fraca). Para o ranking real, abrir "mais vendidos" na categoria Moda Masculina da Shopee/Mercado Livre no dia.
+
+- Relógio: Casio, Technos, Orient (Mondaine em automáticos) aparecem com selo "Mais vendido" no Mercado Livre.
+- Terno/colete: corte slim segue dominante; conjuntos de 2 e 3 peças aparecem entre os mais vendidos na Amazon; colete é tendência 2026.
+- Sapato social: Democrata e Ferracini mais visíveis.
+- Tênis de treino: Adidas Dropset Trainer, Nike Metcon 10, Nike Air Max Alpha Trainer, Reebok Nano X5 (guias editoriais, não vendas); Olympikus como opção barata.
+- Acessórios (blog da Shopee): carteira, relógio, óculos de sol, cinto, boné; cueca boxer e meias estão entre os mais vendidos da Shopee.
+- Mercado: moda masculina adulta = 33,6% das unidades do varejo de vestuário (IEMI, 2025).
