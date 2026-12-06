@@ -22,6 +22,12 @@ CREATE TABLE cavernas(nome,tipo,regiao,descricao,fonte,confianca,PRIMARY KEY(nom
 CREATE TABLE strongboxes(nome PRIMARY KEY,localizacao,solucao,recompensa,fonte,confianca);
 CREATE TABLE baus(id INTEGER PRIMARY KEY,tipo,localizacao,fonte,confianca);
 CREATE TABLE tesouros_enterrados(categoria,item,descricao,fonte,confianca);
+CREATE TABLE builds(id INT,nome PRIMARY KEY,personagem,estilo,nota,fonte,confianca);
+CREATE TABLE builds_equipamento(build,ordem INT,tipo,nome,stats);
+CREATE TABLE builds_abyss_gear(build,equipamento,gear,efeito,qtd INT);
+CREATE TABLE builds_habilidades(build,arvore,ordem INT,habilidade,indentacao INT);
+CREATE TABLE builds_texto(build,secao,ordem INT,texto);
+CREATE TABLE habilidades_iniciais(rank INT PRIMARY KEY,habilidade,descricao,nota,fonte,confianca);
 CREATE TABLE itens_escondidos(item PRIMARY KEY,categoria,localizacao,como_obter,nota,fonte,confianca);
 CREATE TABLE consumiveis(nome PRIMARY KEY,categoria,efeitos,preco_venda,fonte,confianca);
 CREATE TABLE ferramentas(nome PRIMARY KEY,uso,fonte,confianca);
@@ -98,7 +104,17 @@ for a in L("strongboxes"): db.execute("INSERT INTO strongboxes VALUES(?,?,?,?,?,
 for i,a in enumerate(L("baus"),1): db.execute("INSERT INTO baus VALUES(?,?,?,?,?)",(i,a["tipo"],a["localizacao"],a["fonte"],a["confianca"]))
 for a in L("tesouros_enterrados"): db.execute("INSERT INTO tesouros_enterrados VALUES(?,?,?,?,?)",(a["categoria"],a["item"],a["descricao"],a["fonte"],a["confianca"]))
 for a in L("itens_escondidos"): db.execute("INSERT INTO itens_escondidos VALUES(?,?,?,?,?,?,?)",(a["item"],a["categoria"],a["localizacao"],a["como_obter"],a["nota"],a["fonte"],a["confianca"]))
+for b in L("builds"):
+    db.execute("INSERT INTO builds VALUES(?,?,?,?,?,?,?)",(b["id"],b["nome"],b["personagem"],b["estilo"],b["nota"],b["fonte"],b["confianca"]))
+    for i,e in enumerate(b["equipamento"],1):
+        db.execute("INSERT INTO builds_equipamento VALUES(?,?,?,?,?)",(b["nome"],i,e["tipo"],e["nome"],"; ".join(e["stats"])))
+        db.executemany("INSERT INTO builds_abyss_gear VALUES(?,?,?,?,?)",[(b["nome"],e["nome"],g["gear"],g["efeito"],g["qtd"]) for g in e["abyss_gear"]])
+    for t in b["arvores"]:
+        db.executemany("INSERT INTO builds_habilidades VALUES(?,?,?,?,?)",[(b["nome"],t["arvore"],i,x["habilidade"],x["nivel"]) for i,x in enumerate(t["itens"],1)])
+    for sec,ls in b["texto"].items():
+        db.executemany("INSERT INTO builds_texto VALUES(?,?,?,?)",[(b["nome"],sec,i,x) for i,x in enumerate(ls,1)])
+for a in L("habilidades_iniciais"): db.execute("INSERT INTO habilidades_iniciais VALUES(?,?,?,?,?,?)",(a["rank"],a["habilidade"],a["descricao"],a["nota"],a["fonte"],a["confianca"]))
 for f in L("fontes"): db.execute("INSERT INTO fontes VALUES(?,?,?)",(f["id"],f["nome"],f["url"]))
 db.commit()
-for t in ["regioes","locais","personagens","faccoes","chefes","armas","habilidades","sistemas","capitulos","armas_abyss_gear","acessorios","abyss_gear","abyss_gear_receitas","consumiveis","ferramentas","coletaveis","conjuntos_armadura","montarias","pets","constelacoes","receitas","receita_ingredientes","manuais","pecas_armadura","pecas_abyss_gear","missoes","subquests","chefes_detalhe","chefes_estrategia","chefes_golpes","chefes_fraquezas","chefes_dicas","missoes_faccao","missoes_pcgamesn","artefatos_selados","cavernas","strongboxes","baus","tesouros_enterrados","itens_escondidos","fontes"]:
+for t in ["regioes","locais","personagens","faccoes","chefes","armas","habilidades","sistemas","capitulos","armas_abyss_gear","acessorios","abyss_gear","abyss_gear_receitas","consumiveis","ferramentas","coletaveis","conjuntos_armadura","montarias","pets","constelacoes","receitas","receita_ingredientes","manuais","pecas_armadura","pecas_abyss_gear","missoes","subquests","chefes_detalhe","chefes_estrategia","chefes_golpes","chefes_fraquezas","chefes_dicas","missoes_faccao","missoes_pcgamesn","artefatos_selados","cavernas","strongboxes","baus","tesouros_enterrados","itens_escondidos","builds","builds_equipamento","builds_abyss_gear","builds_habilidades","builds_texto","habilidades_iniciais","fontes"]:
     print(t, db.execute(f"SELECT count(*) FROM {t}").fetchone()[0])

@@ -35,7 +35,7 @@ for t,c in [("chefes","recompensa"),("chefes","local"),("chefes","regiao"),("mis
 for t in tabelas:
     cols = [c[1] for c in q(f"pragma table_info({t})")]
     if "nome" in cols:
-        grp = "lower(nome), personagem, descricao" if t=="habilidades" else "lower(nome)"
+        grp = {"habilidades":"lower(nome), personagem, descricao","builds_equipamento":"lower(nome), build, tipo"}.get(t,"lower(nome)")
         for k in q(f"select {grp},count(*) from {t} group by {grp} having count(*)>1"): P("duplicata", f"{t}: {k}")
 # 6. vínculos soltos
 chk = {
@@ -71,7 +71,7 @@ for s,msg in [("select nome,ataque from armas where ataque>200","arma com ataque
 # 8. README: números citados vs reais
 rd = (D/"README.md").read_text(encoding="utf-8")
 cont = {t:q(f"select count(*) from {t}")[0][0] for t in tabelas}
-checks = [("280 armas","armas",280),("288 peças","pecas_armadura",288),("330 receitas","receitas",330),("186 missões de facção","missoes_faccao",186),("282 habilidades","habilidades",282),("20 pets","pets",20),("13 constelações","constelacoes",13),("48 conjuntos","conjuntos_armadura",48),("74 acessórios","acessorios",74),("201 Abyss Gear","abyss_gear",201),("155 coletáveis","coletaveis",155),("20 ferramentas","ferramentas",20),("46 missões principais","missoes",46),("66 chefes","chefes_detalhe",66),("141 desafios","artefatos_selados",141),("97 cavernas","cavernas",97),("37 entradas","tesouros_enterrados",37)]
+checks = [("280 armas","armas",280),("288 peças","pecas_armadura",288),("330 receitas","receitas",330),("186 missões de facção","missoes_faccao",186),("282 habilidades","habilidades",282),("20 pets","pets",20),("13 constelações","constelacoes",13),("48 conjuntos","conjuntos_armadura",48),("74 acessórios","acessorios",74),("201 Abyss Gear","abyss_gear",201),("155 coletáveis","coletaveis",155),("20 ferramentas","ferramentas",20),("46 missões principais","missoes",46),("66 chefes","chefes_detalhe",66),("141 desafios","artefatos_selados",141),("97 cavernas","cavernas",97),("37 entradas","tesouros_enterrados",37),("12 builds","builds",12)]
 for frase,t,n in checks:
     if frase in rd and cont[t]!=n: P("README desatualizado", f"'{frase}' mas tabela {t} tem {cont[t]}")
     if frase not in rd: P("README desatualizado", f"frase '{frase}' não encontrada")

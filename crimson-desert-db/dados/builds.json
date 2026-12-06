@@ -1,0 +1,2932 @@
+[
+ {
+  "id": 583797,
+  "personagem": "Kliff",
+  "nome": "Kliff Sword and Shield",
+  "estilo": "Sword and Shield",
+  "equipamento": [
+   {
+    "tipo": "Weapon",
+    "nome": "Sword of the Lord",
+    "stats": [
+     "ATK : 30",
+     "ATK Spd : 2"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Crow's Pursuit",
+      "efeito": "Summons a murder of crows to viciously attack nearby enemies.",
+      "qtd": 1
+     },
+     {
+      "gear": "Stamina Transference",
+      "efeito": "Stamina Siphon Lv1",
+      "qtd": 1
+     },
+     {
+      "gear": "Wind Slash",
+      "efeito": "Unleashes forward a blade of wind that cuts through enemies.",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Weapon",
+    "nome": "Staglord's Shield",
+    "stats": [
+     "ATK Spd : 2",
+     "DEF : 6"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Fortification I",
+      "efeito": "Defense 3",
+      "qtd": 1
+     },
+     {
+      "gear": "Aegis I",
+      "efeito": "Damage Reduction 1.0",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Leather Helm of the Fallen Kingdom",
+    "stats": [
+     "DEF : 3",
+     "Lightning Res : 1"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Gourmet III",
+      "efeito": "Food Effect Lv +3",
+      "qtd": 1
+     },
+     {
+      "gear": "Vigor I",
+      "efeito": "Stamina Regen +2%",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Bolton Plate Armor",
+    "stats": [
+     "DEF : 8"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Vigor I",
+      "efeito": "Stamina Regen +2%",
+      "qtd": 1
+     },
+     {
+      "gear": "Haste I",
+      "efeito": "Movement Speed Lv 1",
+      "qtd": 1
+     },
+     {
+      "gear": "Frostward I",
+      "efeito": "Ice Resistance Lv 1",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Blackwing Leather Gloves",
+    "stats": [
+     "DEF : 3",
+     "ATK : 13",
+     "CRIT : 2",
+     "Lightning Res : 1"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Swift I",
+      "efeito": "Attack Speed Lv 1",
+      "qtd": 1
+     },
+     {
+      "gear": "Malicebane I",
+      "efeito": "+4.0% damage to mighty foes",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Odeck's Protector Plate Boots",
+    "stats": [
+     "DEF : 5",
+     "ATK : 16",
+     "ATK Spd : 1",
+     "Move Spd : 1"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Swift I",
+      "efeito": "Attack Speed Lv 1",
+      "qtd": 1
+     },
+     {
+      "gear": "Swift I",
+      "efeito": "Attack Speed Lv 1",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Leather Cloak of the Fallen Kingdom",
+    "stats": [
+     "DEF : 1",
+     "Lightning Res : 3"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Engraved Gold Earring",
+    "stats": [
+     "DEF : 3",
+     "Move Spd : 2"
+    ],
+    "abyss_gear": []
+   }
+  ],
+  "arvores": [
+   {
+    "arvore": "Stamina",
+    "itens": [
+     {
+      "habilidade": "Armed Combat",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Quick Swap",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Charge",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Blinding Flash",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Grappling",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Back Hang",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Lariat",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Lariat Follow-up",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Throw",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Restrain",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Giant Swing",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Stab",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Swift Stab",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Forward Slash",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Forward Slash Proficiency",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Forward Slash Sure Hit",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Turning Slash",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Turning Slash Proficiency",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Turning Slash Expertise",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Turning Slash Rend Armor",
+      "nivel": 1
+     }
+    ]
+   },
+   {
+    "arvore": "Spirit",
+    "itens": [
+     {
+      "habilidade": "Force Palm",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Force Palm Proficiency",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Focused Shot",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Nature's Grasp",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Force Current",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Keen Senses",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Dodge",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Parry",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Evasive Roll",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Nature's Snare",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Nature's Retribution",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Nature's Echo",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Echoing Forward Slash",
+      "nivel": 1
+     }
+    ]
+   },
+   {
+    "arvore": "Health",
+    "itens": [
+     {
+      "habilidade": "Axiom Force",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Aerial Maneuver",
+      "nivel": 1
+     }
+    ]
+   }
+  ],
+  "texto": {
+   "resumo": [
+    "The goal of this Kliff starter build is create a viable gear and skill setup for players starting their journey. What makes the build special is that it's easy to setup, providing players with a working build that they can progress the early chapters with.",
+    "The build performs well in the early chapters of the game, where enemies are a lot squishier but punishing at the same time. The build is also easy to use, provided that players are familiar with the game's weapon and skill combination mechanics."
+   ],
+   "armas": [
+    "Summons a murder of crows to viciously attack nearby enemies.",
+    "Unleashes forward a blade of wind that cuts through enemies.",
+    "The Sword of the Wolf is the primary weapon of the build, used in tandem with the Staglord's shield . This weapon is chosen due to its accessibility and general use.",
+    "Other Abyss gear Slotted on the Sword of the Lord are obtained from the Tauria Curved Sword and the Hwando ."
+   ],
+   "armaduras_e_acessorios": [
+    "The armor for this starter build is chosen for its accessibility and ease of setup. Majority of these pieces can be obtained through chests without having to fight anyone. This set also grants adequate defences relative to the early chapters of the game, providing you with reliable gear until you reach the mid-game.",
+    "For the accessories, although it is not required to have in the early game, they are extremely helpful for the build as a layer of extra defense. The Leather Cloth of the Fallen Kingdom is used for extra Ice Resistance , while the Engraved Gold Earring provides movement speed. Additionally, upgrading the Engraved Gold Earring provides a special health bonus."
+   ],
+   "habilidades": [
+    "For your Stamina Skills, it's best to invest on Armed Combat and Grappling as they provide the best combos for your attacks. Blinding Flash grants a good opener and reveals enemy weaknesses, while Stab and Forward Slash are great punish moves.",
+    "The Spirit skills are mostly used for countering in combat, particularly Keen Senses. Force Palm gives you extra spacing, while Focused Shot and Nature's Retribution are great against enemies with high mobility.",
+    "Health skills are entirely optional for the build, but Aerial Maneuver is extremely helpful for dodging AoE attacks for bosses.",
+    "For your stats, it's important to invest at least 5 points to Stamina to efficiently execute your combos and move around the map. It's also recommended to upgrade your health to at least 4 points for reliable survivability."
+   ],
+   "como_jogar": [
+    "This Sword and Shield Kliff build focuses on overwhelming mobs and bosses through Heavy Attacks, Quick Swapping, and Grappling. The playstyle is as follows:",
+    "Use two heavy attacks , followed by a Force Palm to give you another opening for two more heavy attacks .",
+    "Upon staggering a boss, use Quick Swap to immediately use a Spear for heavier damage.",
+    "You can also use Turning Slash to deal more damage.",
+    "When fighting against mobs, utilize Lariat or Meteor Kick for AoE damage."
+   ]
+  },
+  "nota": "O resumo da página lista peças que a tabela detalhada não traz (ou troca): Sunset Reed Cloth Gloves",
+  "fonte": "Game8 archives/583797",
+  "confianca": "alta"
+ },
+ {
+  "id": 588120,
+  "personagem": "Kliff",
+  "nome": "Kliff Dual-Wield",
+  "estilo": "Dual-Wield",
+  "equipamento": [
+   {
+    "tipo": "Weapon",
+    "nome": "Melted Ambition",
+    "stats": [
+     "ATK : 30",
+     "ATK Spd : 2"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Swift III",
+      "efeito": "Attack Speed Lv 3",
+      "qtd": 1
+     },
+     {
+      "gear": "Destruction III",
+      "efeito": "Attack +3",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Weapon",
+    "nome": "Legionary's Gladius",
+    "stats": [
+     "ATK : 12",
+     "ATK Spd : 1"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Destruction III",
+      "efeito": "Attack +3",
+      "qtd": 1
+     },
+     {
+      "gear": "Swift III",
+      "efeito": "Attack Speed Lv 3",
+      "qtd": 1
+     },
+     {
+      "gear": "Destruction III",
+      "efeito": "Attack +3",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Skyblazer Cloth Helm",
+    "stats": [
+     "DEF : 12",
+     "Move Spd : 1"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Gourmet III",
+      "efeito": "Food Effect Lv +3",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Skyblazer Cloth Armor",
+    "stats": [
+     "DEF : 21",
+     "Move Spd : 1"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Vigor III",
+      "efeito": "Stamina Regen +6%",
+      "qtd": 1
+     },
+     {
+      "gear": "Vigor III",
+      "efeito": "Stamina Regen +6%",
+      "qtd": 1
+     },
+     {
+      "gear": "Fortification III",
+      "efeito": "Defense 9",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Tariv Cloth Gloves",
+    "stats": [
+     "DEF : 12",
+     "ATK : 27",
+     "ATK Spd : 3"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Dark Marksman's Plate Boots",
+    "stats": [
+     "DEF : 4",
+     "ATK : 14",
+     "Move Spd : 1"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Plate Cloak of the Shadows",
+    "stats": [
+     "DEF : 3",
+     "Fire Res : 7"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Ogre's Ring",
+    "stats": [
+     "ATK : 5"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Green Coral Reef Earring",
+    "stats": [
+     "DEF : 1",
+     "Move Spd : 1"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Faded Earring",
+    "stats": [
+     "DEF : 3",
+     "Move Spd : 1"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Mark of Darkness",
+    "stats": [
+     "ATK : 2",
+     "ATK Spd : 2"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Tarnished Ring",
+    "stats": [
+     "ATK : 2",
+     "ATK Spd : 1"
+    ],
+    "abyss_gear": []
+   }
+  ],
+  "arvores": [
+   {
+    "arvore": "Stamina",
+    "itens": [
+     {
+      "habilidade": "Armed Combat",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Evasive Slash",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Charge",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Rush",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Quick Swap",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Forward Slash",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Forward Slash Proficiency",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Forward Slash Sure Hit",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Turning Slash",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Turning Slash Proficiency",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Turning Slash Expertise",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Spinning Slash",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Spinning Slash Proficiency",
+      "nivel": 1
+     }
+    ]
+   },
+   {
+    "arvore": "Spirit",
+    "itens": [
+     {
+      "habilidade": "Force Palm",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Nature's Grasp",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Keen Senses",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Parry",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Dodge",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Counter",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Nature's Echo",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Echoing Forward Slash",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Echoing Spinning Slash",
+      "nivel": 1
+     }
+    ]
+   },
+   {
+    "arvore": "Health",
+    "itens": [
+     {
+      "habilidade": "Axiom Force",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Aerial Maneuver",
+      "nivel": 1
+     }
+    ]
+   }
+  ],
+  "texto": {
+   "resumo": [
+    "The goal of this Kliff Dual-Wield build is to make an easy build to play that can also decimate bosses and survive large mob groups. The build performs well against bosses in the later chapters of the game, making it viable for most combat-related content."
+   ],
+   "armas": [
+    "The Melted Ambition and Legionary's Gladius are two of the weapons chosen for the build due to their innate Attack Speed stat. Each weapon will be stacked with Destruction and Swift abyss gears, although Melted Ambition will retain its Ground Surge for stagger damage."
+   ],
+   "armaduras_e_acessorios": [
+    "The armor for the build is chosen for the mobility it offers despite the low defense. The most important piece is the Tariv Cloth Gloves as it grants the highest attack speed bonus. The Abyss Gear for the armor set focuses increasing its defenses, stamina regeneration, and attack speed.",
+    "The accessories on the build aim to increase stats such as Damage, Attack Speed, and Movement Speed. The Plate Cloak of the Shadows is the best for cloak for fire resistance though it can be changed into another cloak with high elemental resistance."
+   ],
+   "habilidades": [
+    "Be sure to get Forward Slash, Spinning Slash, and Turning Slash, as these skills will be your main attacks for the build. Max out your Keen Senses to efficiently use counter and take Echoing Forward Slash and Spinning Slash for more damage.",
+    "For your stats, invest at least 10 points in each stat for reliable defenses and combo execution, but it would be great to increase the Stamina and Spirit further to prolong your combo chain."
+   ],
+   "como_jogar": [
+    "This Dual-Wield Kliff build focuses on pure offensive gameplay and staggering bosses. The playstyle is as follows:",
+    "Chain the Spinning Slash with two Forward Slashes and finish with a Turning Slash ."
+   ]
+  },
+  "nota": null,
+  "fonte": "Game8 archives/588120",
+  "confianca": "alta"
+ },
+ {
+  "id": 587755,
+  "personagem": "Kliff",
+  "nome": "Kliff Longsword",
+  "estilo": "Longsword",
+  "equipamento": [
+   {
+    "tipo": "Weapon",
+    "nome": "Righteous Verdict",
+    "stats": [
+     "ATK : 23",
+     "ATK Spd : 2",
+     "CRIT : 3"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Crow's Pursuit",
+      "efeito": "Summons a murder of crows to viciously attack nearby enemies.",
+      "qtd": 1
+     },
+     {
+      "gear": "Destruction III",
+      "efeito": "Attack +3",
+      "qtd": 1
+     },
+     {
+      "gear": "Insight III",
+      "efeito": "Critical Rate Lv 3",
+      "qtd": 1
+     },
+     {
+      "gear": "Insight III",
+      "efeito": "Critical Rate Lv 3",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Blackwing Mask",
+    "stats": [
+     "DEF : 4",
+     "Move Spd : 1"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Gourmet III",
+      "efeito": "Food Effect Lv +3",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Dark Marksman's Plate Armor",
+    "stats": [
+     "DEF : 9"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Vigor III",
+      "efeito": "Stamina Regen +6%",
+      "qtd": 1
+     },
+     {
+      "gear": "Vigor III",
+      "efeito": "Stamina Regen +6%",
+      "qtd": 1
+     },
+     {
+      "gear": "Fortification III",
+      "efeito": "Defense 9",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Dark Marksman's Plate Gloves",
+    "stats": [
+     "DEF : 5",
+     "ATK : 12",
+     "Move Spd : 1"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Dark Marksman's Plate Boots",
+    "stats": [
+     "DEF : 4",
+     "ATK : 14",
+     "Move Spd : 1"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Plate Cloak of the Shadows",
+    "stats": [
+     "DEF : 3",
+     "Fire Res : 7"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Surreal Necklace",
+    "stats": [
+     "ATK : 5",
+     "CRIT : 4"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Green Coral Reef Earring",
+    "stats": [
+     "DEF : 1",
+     "Move Spd : 1"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Faded Earring",
+    "stats": [
+     "DEF : 3",
+     "Move Spd : 1"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Mark of Darkness",
+    "stats": [
+     "ATK : 2",
+     "ATK Spd : 2"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Tarnished Ring",
+    "stats": [
+     "ATK : 2",
+     "ATK Spd : 1"
+    ],
+    "abyss_gear": []
+   }
+  ],
+  "arvores": [
+   {
+    "arvore": "Stamina",
+    "itens": [
+     {
+      "habilidade": "Armed Combat",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Evasive Slash",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Charge",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Rush",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Quick Swap",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Blinding Flash",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Blinding Flash Finisher",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Forward Slash",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Forward Slash Proficiency",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Forward Slash Sure Hit",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Turning Slash",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Turning Slash Proficiency",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Turning Slash Expertise",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Spinning Slash",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Spinning Slash Proficiency",
+      "nivel": 1
+     }
+    ]
+   },
+   {
+    "arvore": "Spirit",
+    "itens": [
+     {
+      "habilidade": "Force Palm",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Nature's Grasp",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Keen Senses",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Parry",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Dodge",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Counter",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Nature's Echo",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Echoing Forward Slash",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Echoing Spinning Slash",
+      "nivel": 1
+     }
+    ]
+   },
+   {
+    "arvore": "Health",
+    "itens": [
+     {
+      "habilidade": "Axiom Force",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Aerial Maneuver",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Imbue Element",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Flame Strike",
+      "nivel": 0
+     }
+    ]
+   }
+  ],
+  "texto": {
+   "resumo": [
+    "The goal of this Kliff Longsword build is to make an easy build to play that can also decimate bosses and survive large mob groups. The build performs well against bosses in the later chapters of the game, making it viable for most combat-related content."
+   ],
+   "armas": [
+    "Summons a murder of crows to viciously attack nearby enemies.",
+    "The Righteous Verdict is the only weapon of the build. This weapon is chosen due to its high damage output and critical rate bonus, which the build aims to amplify through its abyss gears. Ator's Orb can be replaced with another Insight III or Shadow Claw , while Crow's Pursuit remains viable for interrupting bosses and building stagger."
+   ],
+   "armaduras_e_acessorios": [
+    "The armor for the build is chosen for its high defensive stats and aesthetic. You can swap the entire set with any armor of your choosing, but keep in mind that Plate variants grant the highest defense stats.",
+    "The Abyss Gear for the armor set focuses entirely on defense with choices on Vigor for stamina regeneration, and Swift for faster attack speed.",
+    "The accessories on the build ramp up stats such as Critical Rate, Attack Speed, and Movement Speed. The Plate Cloak of the Shadows has the highest elemental resistance cloak in the game, though it can be changed into another cloak with high elemental resistance."
+   ],
+   "habilidades": [
+    "Be sure to get Forward Slash, Spinning Slash, and Turning Slash, as these skills will be your main attacks with the Longsword. Max out your Keen Senses for seamless combat defenses and take Echoing Forward Slash and Spinning Slash for more damage. Finally, take Imbue Element and Flame Strike to amplify the damage of your Turning Slash.",
+    "For your stats, invest at least 10 points in each stat for reliable defenses and combo execution."
+   ],
+   "como_jogar": [
+    "This Longsword Kliff build focuses on counterattacking and combo chaining Spinning Slash through Stab and Lariat. The playstyle is as follows:",
+    "Start with Spinning Slash and chain it with Forward Slash until the boss is staggered.",
+    "Use an Elemental Turning Slash to deal high damage against staggered opponents."
+   ]
+  },
+  "nota": null,
+  "fonte": "Game8 archives/587755",
+  "confianca": "alta"
+ },
+ {
+  "id": 588235,
+  "personagem": "Kliff",
+  "nome": "Kliff Spear",
+  "estilo": "Spear",
+  "equipamento": [
+   {
+    "tipo": "Weapon",
+    "nome": "Rhinard Cannon",
+    "stats": [
+     "ATK : 13",
+     "CRIT : 1"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Destruction I",
+      "efeito": "Attack +1",
+      "qtd": 1
+     },
+     {
+      "gear": "Destruction I",
+      "efeito": "Attack +1",
+      "qtd": 1
+     },
+     {
+      "gear": "Swift I",
+      "efeito": "Attack Speed Lv 1",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Canta Plate Helm",
+    "stats": [
+     "DEF : 3"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Canta Plate Armor",
+    "stats": [
+     "DEF : 6"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Vitality I",
+      "efeito": "Health +0.2 every 1 sec",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Canta Plate Gloves",
+    "stats": [
+     "DEF : 3",
+     "ATK : 13",
+     "ATK Spd : 1"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Canta Plate Boots",
+    "stats": [
+     "DEF : 3",
+     "ATK : 13",
+     "ATK Spd : 1"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Disguise Cloak",
+    "stats": [
+     "DEF : 3",
+     "Ice Res : 3"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Tarnished Necklace",
+    "stats": [
+     "ATK : 1"
+    ],
+    "abyss_gear": []
+   }
+  ],
+  "arvores": [
+   {
+    "arvore": "Stamina",
+    "itens": [
+     {
+      "habilidade": "Armed Combat",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Counter Stance",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Blinding Flash",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Blinding Flash Finisher",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Grappling",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Lariat",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Stab",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Tactical Stab",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Forward Slash",
+      "nivel": 0
+     }
+    ]
+   },
+   {
+    "arvore": "Spirit",
+    "itens": [
+     {
+      "habilidade": "Force Palm",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Nature's Grasp",
+      "nivel": 0
+     }
+    ]
+   },
+   {
+    "arvore": "Health",
+    "itens": [
+     {
+      "habilidade": "Axiom Force",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Aerial Maneuver",
+      "nivel": 1
+     }
+    ]
+   }
+  ],
+  "texto": {
+   "resumo": [
+    "This build is based on early game impressions of the game. More details on equipment annd Abyss Gears will be added here soon as we dive further into the game! Sign up or Log in and select under the page's title to be notified of any updates !",
+    "The goal of this Kliff Spear build is to create a powerful but easy setup for the Rhinard Cannon. The build is extremely easy to setup and upgrade, and even has a ranged option with slight AoE."
+   ],
+   "armas": [
+    "The Rhinard Cannon is the only weapon of the build. This weapon is chosen due to its early accessibility from crafting manuals and decent damage output with a ranged option bonus."
+   ],
+   "armaduras_e_acessorios": [
+    "The Canta armor set is chosen for its early accessibility and upgrades. This set can be bought immediately when you reach Hernand. This set can easily carry you through the early chapters of the game.",
+    "The accessories are not required to have in the early game, but they are extremely helpful for the build as a layer of extra defense. The Disguise Cloak is used extra Defense and no refinement needs, while the Tarnished Amulet provides attack bonuses."
+   ],
+   "habilidades": [
+    "For Stamina, be sure to get Counter Stance, Tactical Stab, and Forward Slash as these skills will be your main attacks with the Spear. You can still get Lariat for AoE in close combat.",
+    "Invest at least 5 points to Stamina to efficiently execute your combos and move around the map. Upgrade your health to at least 4 points for reliable survivability."
+   ],
+   "como_jogar": [
+    "This Spear Kliff build focuses on counter attacking and combo chaining Stab and Forward Slash, while also using the ranged option of Rhinard Cannon. The playstyle is as follows:",
+    "Start with Blinding Flash Finisher to immediately deal high damage.",
+    "Chain Tactical Stab and Forward Slash to overwhelm mobs.",
+    "Use the button combination for Stab to fire a projectile."
+   ]
+  },
+  "nota": null,
+  "fonte": "Game8 archives/588235",
+  "confianca": "alta"
+ },
+ {
+  "id": 588347,
+  "personagem": "Kliff",
+  "nome": "Kliff Unarmed",
+  "estilo": "Unarmed",
+  "equipamento": [
+   {
+    "tipo": "Weapon",
+    "nome": "Combat God's Plate Gloves",
+    "stats": [
+     "DEF : 7",
+     "ATK : 19",
+     "CRIT : 1"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "The Showstopper",
+      "efeito": "Knocks the enemy back with immense force, dealing damage.",
+      "qtd": 1
+     },
+     {
+      "gear": "Insight III",
+      "efeito": "Critical Rate Lv 3",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Weapon",
+    "nome": "Canta Plate Boots",
+    "stats": [
+     "DEF : 3",
+     "ATK : 13",
+     "ATK Spd : 1"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Swift III",
+      "efeito": "Attack Speed Lv 3",
+      "qtd": 1
+     },
+     {
+      "gear": "Swift III",
+      "efeito": "Attack Speed Lv 3",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Golden Greed Plate Helm",
+    "stats": [
+     "DEF : 24"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Gourmet III",
+      "efeito": "Food Effect Lv +3",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Dark Marksman's Plate Armor",
+    "stats": [
+     "DEF : 6"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Aegis III",
+      "efeito": "Damage Reduction 3.0",
+      "qtd": 1
+     },
+     {
+      "gear": "Momentum",
+      "efeito": "+35% Turning Slash Damage",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Combat God's Plate Gloves",
+    "stats": [
+     "DEF : 7",
+     "ATK : 19",
+     "CRIT : 1"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Destruction III",
+      "efeito": "Attack +3",
+      "qtd": 1
+     },
+     {
+      "gear": "Insight III",
+      "efeito": "Critical Rate Lv 3",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Dark Marksman's Plate Boots",
+    "stats": [
+     "DEF : 4",
+     "ATK : 14",
+     "Move Spd : 1"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Swift III",
+      "efeito": "Attack Speed Lv 3",
+      "qtd": 1
+     },
+     {
+      "gear": "Swift III",
+      "efeito": "Attack Speed Lv 3",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Plate Cloak of the Shadows",
+    "stats": [
+     "DEF : 3",
+     "Fire Res : 7"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Surreal Necklace",
+    "stats": [
+     "ATK : 5",
+     "CRIT : 4"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Green Coral Reef Earring",
+    "stats": [
+     "DEF : 1",
+     "Move Spd : 1"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Faded Earring",
+    "stats": [
+     "DEF : 3",
+     "Move Spd : 1"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Mark of Darkness",
+    "stats": [
+     "ATK : 2",
+     "ATK Spd : 2"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Tarnished Ring",
+    "stats": [
+     "ATK : 1"
+    ],
+    "abyss_gear": []
+   }
+  ],
+  "arvores": [
+   {
+    "arvore": "Stamina",
+    "itens": [
+     {
+      "habilidade": "Grappling",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Lariat",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Clothesline",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Pump Kick",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Roundhouse Kick",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Flying Punch",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Rising Dragon",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Repel",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Iron Fists",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Iron Fists Proficiency",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Iron Fists Sure Hit",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Tiger's Fury",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Tiger's Fury Proficiency",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Tiger's Fury Expertise",
+      "nivel": 1
+     }
+    ]
+   },
+   {
+    "arvore": "Spirit",
+    "itens": [
+     {
+      "habilidade": "Force Palm",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Nature's Grasp",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Keen Senses",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Parry",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Nature's Echo",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Echoing Iron Fists",
+      "nivel": 1
+     }
+    ]
+   },
+   {
+    "arvore": "Health",
+    "itens": [
+     {
+      "habilidade": "Axiom Force",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Aerial Maneuver",
+      "nivel": 1
+     }
+    ]
+   }
+  ],
+  "texto": {
+   "resumo": [
+    "The goal of this Kliff Unarmed build is to set up viable gear and skills for Unarmed use. The build is extremely easy to set up and upgrade, allowing players to breeze through the early chapters.",
+    "The build performs well in the early chapters of the game and is very easy to use. It can kill mobs easily and deals high physical and stagger damage to bosses."
+   ],
+   "armas": [
+    "Knocks the enemy back with immense force, dealing damage.",
+    "The Combat God's Plate Gloves are the best in slot gloves for unarmed builds do to its ability to inflict lightning attacks. The boots are chosen for higher defensive stats but the abyss gears slotted in the boots are for attack speed."
+   ],
+   "armaduras_e_acessorios": [
+    "The armor chosen for the build focuses on stacking plate armor for higher defensive stats as the abyss gears slotted will mostly be used for offensive purposes. The only defensive Abyss Gears used are Gourmet III for healing, and Aegis III for damage reduction.",
+    "The accessories on the build focus on building up stats like Critical Rate, Attack Speed, and Movement Speed. The Plate Cloak of the Shadows can be changed into another cloak with high elemental resistance."
+   ],
+   "habilidades": [
+    "For Stamina, be sure to get all skills and upgrades for Unarmed Combat and Grappling to be able to chain combos effectively. For Spirit, be sure to get Nature's Echo and Echoing Iron Fists; this adds extra damage to your combos, which is great for the build.",
+    "For your stats, it's important to invest at least 10 points in Stamina to efficiently execute your combos. It's also recommended to upgrade your health to at least 6 points for more survivability."
+   ],
+   "como_jogar": [
+    "This Unarmed Kliff build focuses on combo chaining unarmed attacks to overwhelm bosses. The playstyle is as follows:",
+    "Start with an Iron Fist and chain it with a light attack to trigger flurry.",
+    "Follow it up with two more heavy attacks and follow up with a Flying Punch.",
+    "Use grappling skills to deal slight AoE against mob groups."
+   ]
+  },
+  "nota": null,
+  "fonte": "Game8 archives/588347",
+  "confianca": "alta"
+ },
+ {
+  "id": 594007,
+  "personagem": "Kliff",
+  "nome": "Kliff Infinite Arrows",
+  "estilo": "Infinite Arrows",
+  "equipamento": [
+   {
+    "tipo": "Weapon",
+    "nome": "Noble Man's Bow",
+    "stats": [
+     "ATK : 34",
+     "CRIT : 1"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Destruction III",
+      "efeito": "Attack +3",
+      "qtd": 1
+     },
+     {
+      "gear": "Destruction III",
+      "efeito": "Attack +3",
+      "qtd": 1
+     },
+     {
+      "gear": "Destruction III",
+      "efeito": "Attack +3",
+      "qtd": 1
+     },
+     {
+      "gear": "Infinite Arrows III",
+      "efeito": "+60% chance to not consume arrows",
+      "qtd": 1
+     },
+     {
+      "gear": "Infinite Arrows III",
+      "efeito": "+60% chance to not consume arrows",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Skyblazer Cloth Helm",
+    "stats": [
+     "DEF : 12",
+     "Move Spd : 1"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Dark Ringleader's Cloth Armor",
+    "stats": [
+     "DEF : 3",
+     "Move Spd : 2"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Aegis III",
+      "efeito": "Damage Reduction 3.0",
+      "qtd": 1
+     },
+     {
+      "gear": "Fortification III",
+      "efeito": "Defense 9",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Sunset Reed Cloth Gloves",
+    "stats": [
+     "DEF : 12",
+     "ATK : 30",
+     "ATK Spd : 1"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Vigor III",
+      "efeito": "Stamina Regen +6%",
+      "qtd": 1
+     },
+     {
+      "gear": "Vigor III",
+      "efeito": "Stamina Regen +6%",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Dark Marksman's Plate Boots",
+    "stats": [
+     "DEF : 4",
+     "ATK : 14",
+     "Move Spd : 1"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Vigor III",
+      "efeito": "Stamina Regen +6%",
+      "qtd": 1
+     },
+     {
+      "gear": "Vigor III",
+      "efeito": "Stamina Regen +6%",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Plate Cloak of the Shadows",
+    "stats": [
+     "DEF : 3",
+     "Fire Res : 7"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Ogre's Ring",
+    "stats": [
+     "ATK : 5"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "White Horn's Earring",
+    "stats": [
+     "DEF : 2",
+     "Move Spd : 1"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Faded Earring",
+    "stats": [
+     "DEF : 3",
+     "Move Spd : 1"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Mark of Darkness",
+    "stats": [
+     "ATK : 2",
+     "ATK Spd : 2"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Tarnished Ring",
+    "stats": [
+     "ATK : 2",
+     "ATK Spd : 1"
+    ],
+    "abyss_gear": []
+   }
+  ],
+  "arvores": [
+   {
+    "arvore": "Stamina",
+    "itens": [
+     {
+      "habilidade": "Marksmanship",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Charged Shot",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Multishot",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Evasive Shot",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Evasive Shot Proficiency",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Evasive Shot Expertise",
+      "nivel": 1
+     }
+    ]
+   },
+   {
+    "arvore": "Spirit",
+    "itens": [
+     {
+      "habilidade": "Focused Shot",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Focused Evasive Shot",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Focused Charged Shot",
+      "nivel": 1
+     }
+    ]
+   },
+   {
+    "arvore": "Health",
+    "itens": [
+     {
+      "habilidade": "Axiom Force",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Aerial Maneuver",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Imbue Element",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Elemental Turning Slash",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Elemental Charged Shot",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Flame Strike",
+      "nivel": 0
+     }
+    ]
+   }
+  ],
+  "texto": {
+   "resumo": [
+    "The goal of this Kliff Infinite Arrows build is to set up an explosive arrow build that can easily work through bosses and mobs. The build is quite hard to set up and requires dispatch missions through dig site excavations for the Infinite Arrows Abyss gear.",
+    "The build is extremely strong from mid-game to endgame, able to kill bosses fast and clear mob groups in seconds."
+   ],
+   "armas": [
+    "The Noble Man's Bow or other pure attack bows are chosen for the build as it focuses on stacking raw damage instead of relying on Critical Strikes. For the abyss gear, the most important are stacks of Infinite Arrows to reach the 100% effect. You can then stack Destruction to amplify the damage."
+   ],
+   "armaduras_e_acessorios": [
+    "The armor for the build focuses on stacking movement speed to be able to reposition fast in between fights. You'll also want stacks of Vigor to increase your stamina regeneration as the playstyle involves spamming Evasive Shots .",
+    "The accessories on the build focus on building up stats like Damage, Attack Speed, and Movement Speed. The Plate Cloak of the Shadows can be changed into another cloak with high elemental resistance."
+   ],
+   "habilidades": [
+    "For Stamina, be sure to get and upgrade all marksmanship skills, especially the Evasive Shot. This should allow you to fire two arrows at once when using Evasive Shot.",
+    "For Spirit skills, the most important are Focused Shot and all its upgrades. This will allow you to stack multiple marks on an enemy and unleash multiple Focused Charged Shots.",
+    "Finally, obtain Imbue Element and upgrade it until you obtain Elemental Charged Shot for more damage. Invest heavily in Stamina to prolong your Evasive Shot spam. You can also upgrade Spirit to use Focused Shot multiple times."
+   ],
+   "como_jogar": [
+    "This Infinite Arrows Kliff build focuses on the offensive by spamming Evasive Shot and Focused Charged Shot. The playstyle is as follows:"
+   ]
+  },
+  "nota": "O resumo da página lista peças que a tabela detalhada não traz (ou troca): Blackwing Leather Gloves",
+  "fonte": "Game8 archives/594007",
+  "confianca": "alta"
+ },
+ {
+  "id": 592463,
+  "personagem": "Damiane",
+  "nome": "Damiane Fire Gunslinger",
+  "estilo": "Fire Gunslinger",
+  "equipamento": [
+   {
+    "tipo": "Weapon",
+    "nome": "Demenissian Hero's Musket",
+    "stats": [
+     "ATK : 13",
+     "Crit Rate : Lv 1"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Destruction III",
+      "efeito": "Attack +3",
+      "qtd": 3
+     },
+     {
+      "gear": "Insight III",
+      "efeito": "Critical Rate Lv 3",
+      "qtd": 1
+     },
+     {
+      "gear": "Malicebane III",
+      "efeito": null,
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Weapon",
+    "nome": "Shield of Radiance",
+    "stats": [
+     "ATK : 15",
+     "Guard Rate : 30",
+     "Movement Spd : Lv. 2"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Aegis III",
+      "efeito": "Damage Reduction 3.0",
+      "qtd": 3
+     }
+    ]
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Goldlight Plate Helm",
+    "stats": [
+     "DEF : 2",
+     "Daze Immunity"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Light of the Battlefield Plate Armor",
+    "stats": [
+     "DEF : 9"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Gourmet III",
+      "efeito": "Food Effect Lv +3",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Official Knight's Leather Gloves",
+    "stats": [
+     "ATK : 10",
+     "DEF : 1",
+     "Critical Rate : Lv 1"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Official Knight's Leather Boots",
+    "stats": [
+     "ATK : 9",
+     "DEF : 1",
+     "Critical Rate : Lv 2"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Light of the Battlefield Cloth Cloak",
+    "stats": [
+     "DEF : 4",
+     "Ice Res : 3"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "White Lion Necklace",
+    "stats": [
+     "ATK : 4",
+     "CRIT : 3"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Tigerfang Ring",
+    "stats": [
+     "ATK : 1"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "White Horn's Ring",
+    "stats": [
+     "ATK : 1",
+     "ATK Spd : Lv 1"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Witch's Earring",
+    "stats": [
+     "DEF : 3",
+     "Move Spd : 1"
+    ],
+    "abyss_gear": []
+   }
+  ],
+  "arvores": [
+   {
+    "arvore": "Stamina",
+    "itens": [
+     {
+      "habilidade": "Marksmanship",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Charged Shot",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Evasive Shot",
+      "nivel": 1
+     }
+    ]
+   },
+   {
+    "arvore": "Spirit",
+    "itens": [
+     {
+      "habilidade": "Focused Shot",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Focus",
+      "nivel": 1
+     }
+    ]
+   },
+   {
+    "arvore": "Health",
+    "itens": [
+     {
+      "habilidade": "Imbue Element",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Flame Rush",
+      "nivel": 1
+     }
+    ]
+   }
+  ],
+  "texto": {
+   "resumo": [
+    "This Damiane Fire Gunslinger build focuses on using her Elemental Charged Shot paired with Focused Shot to deal huge fire damage that can practically one-shot Bosses. Keep in mind that this build makes use of the Volcanic Eruption and Flames of Judgment abyss gears to capitalize on the increased fire damage for our Elemental Charged Shot."
+   ],
+   "armas": [
+    "The Demenissian Hero's Musket is the best musket you can get for Damiane as this provides as with 38 Attack and a Level 1 Critical Rate once you upgrade it to +10. Make sure to slot in at least Destruction III each so we can maximize our damage ouput for our charged shot. For the extra slots, you can add Insight III to increase Critical Rate further, or Malicebane III to have an increased damage against bosses.",
+    "As for your shield, this is mostly for improving our defenses in case we get hit. Focus on stacking Aegis III to boost our survivability against hard-hitting Bosses and mobs.",
+    "Take note that your other weapons can be flexible towards your preferences as this Gunslinger build does not rely on using melee weapons."
+   ],
+   "armaduras_e_acessorios": [
+    "The best armor for the Fire Gunslinger Damiane build primarily makes use of the Light of the Battlefield Plate Armor for high defenses, Official Knight's Leather Gloves and Boots to boost our attack damage and critical rate, and the Goldlight Plate Helm for that added daze immunity.",
+    "As for your Abyss Gears, make sure slot in Volcanic Eruption and Flames of Judgement to give us that added fire damage effect whenever we use Elemental Charged Shot. Gourmet III will be our failsafe to provide us with a huge boost to healing, while Composure III should help use regain our Spirit since we will be emptying our Spirit withh Elemental Charged Shot every chance we get.",
+    "Although these are not required , Damiane's accessories make use of the Light of the Battlefield Cloth Cloak for more ice resistance and the White Lion Necklace to maximize our critical rate and boost our damage output. The Tigerfang Ring and White Horn's Ring will mainly be used to further boost our attack damage and allow us to easily one-shot bosses.",
+    "Take note that upgrading the White Lion Necklace to +3 will provide us with +0.3 Spirit every second , which will help stack with our Composure III abyss gears."
+   ],
+   "habilidades": [
+    "The most important skill to use for the Fire Gunslinger Damiane build would be Elemental Charged Shot as this will enable the build to imbue your charged shots with fire, thus triggering our Volcanic Eruption and Flames of Judgement abyss gears for burst damage. Pair this up with Focused Shot and you can easily one-shot most early game bosses you can find throughout the game.",
+    "We also recommend getting Marksmanship Lv 5 to maximize the damage output of our Musket, while the rest of your skill points can be distributed based your preferences."
+   ],
+   "como_jogar": [
+    "This Fire Gunslinger Damiane build focuses on one-shotting mobs and bosses with the Elemental Charged Shot. The playstyle is as follows:",
+    "Take aim and enter Focused Shot to slow down time.",
+    "Charge up Elemental Charged Shot and release to deal huge burst damage."
+   ]
+  },
+  "nota": "O resumo da página lista peças que a tabela detalhada não traz (ou troca): Tarnished Necklace",
+  "fonte": "Game8 archives/592463",
+  "confianca": "alta"
+ },
+ {
+  "id": 587675,
+  "personagem": "Damiane",
+  "nome": "Damiane Rapier and Shield",
+  "estilo": "Rapier and Shield",
+  "equipamento": [
+   {
+    "tipo": "Weapon",
+    "nome": "White Wind Rapier",
+    "stats": [
+     "ATK : 10",
+     "ATK Spd : Lv. 2"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Swift I",
+      "efeito": "Attack Speed Lv 1",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Weapon",
+    "nome": "Demenissian Gold-Plated Shield",
+    "stats": [
+     "DEF : 6",
+     "Movement Speed : Lv. 2"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Fortification I",
+      "efeito": "Defense 3",
+      "qtd": 1
+     },
+     {
+      "gear": "Aegis I",
+      "efeito": "Damage Reduction 1.0",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Weapon",
+    "nome": "Spencer Pistol",
+    "stats": [
+     "ATK : 13",
+     "ATK Spd : Lv. 2"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Vigor I",
+      "efeito": "Stamina Regen +2%",
+      "qtd": 1
+     },
+     {
+      "gear": "Haste I",
+      "efeito": "Movement Speed Lv 1",
+      "qtd": 1
+     },
+     {
+      "gear": "Frostward I",
+      "efeito": "Ice Resistance Lv 1",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Demenissian Uniform Leather Gloves",
+    "stats": [
+     "DEF : 18",
+     "ATK : 29",
+     "CRIT : 3",
+     "Lightning Res : 1"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Aegis I",
+      "efeito": "Damage Reduction 1.0",
+      "qtd": 1
+     },
+     {
+      "gear": "Haste I",
+      "efeito": "Movement Speed Lv 1",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Demenissian Uniform Leather Cloak",
+    "stats": [
+     "DEF : 3",
+     "Lightning Res : 3"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Engraved Gold Earring",
+    "stats": [
+     "DEF : 1",
+     "Move Spd : 1"
+    ],
+    "abyss_gear": []
+   }
+  ],
+  "arvores": [
+   {
+    "arvore": "Stamina",
+    "itens": [
+     {
+      "habilidade": "Evasive Shot",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Evasive Shot Proficiency",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Evasive Shot Expertise",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Sword Flurry",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Sword Flurry Proficiency",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Piercing Light",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Uppercut",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Skewer",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Piercing Light Rend Armor",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Smiting Bolt",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Smiting Bolt Proficiency",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Smiting Bolt Sure Hit",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Evasive Shot",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Evasive Shot Proficiency",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Evasive Shot Expertise",
+      "nivel": 1
+     }
+    ]
+   },
+   {
+    "arvore": "Spirit",
+    "itens": [
+     {
+      "habilidade": "Focused Shot",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Focused Evasive Shot",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Focused Charged Shot",
+      "nivel": 1
+     }
+    ]
+   },
+   {
+    "arvore": "Health",
+    "itens": [
+     {
+      "habilidade": "Flight",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Swift Flight",
+      "nivel": 1
+     }
+    ]
+   }
+  ],
+  "texto": {
+   "resumo": [
+    "This Damiane starter build focuses on using her Rapier and Pistol skills to manipulate her positioning and attack from close to mid-range. Her rapier will allow you to execute multiple attacks in a short amount of time, while her Pistol will mainly be used to deal damage from afar .",
+    "This starter build is great for new players as it is completely easy to set up and allows you to deal damage from a safe distance."
+   ],
+   "armas": [
+    "Damiane's Rapier and Shield weapons should consist of her starter setup with White Wind Rapier paired with Demenissian Gold-Plated Shield for melee attacks and blocking, while the Spencer Pistol is mostly used for executing ranged attacks from a safe distance."
+   ],
+   "armaduras_e_acessorios": [
+    "The best armor for Damiane in the Rapier and Shield makes use of her starter equipment in Chapter 3 , which consists of the full Demenissian Elite Uniform set to provide us with more damage and defenses as you progress into mid-game. Make sure to refine your equipment whenever you can to prevent any damage fall-offs once you reach later Chapters.",
+    "Although these are not required , Damiane's accessories make use of her default cloak for more lightning resistance and any Earring to fill in the slot and provide us with a small defense and movement speed boost."
+   ],
+   "habilidades": [
+    "This early game Damiane build focuses on using Rapier and Pistol skills to help her deal damage from almost any range. Sword Flurry and Piercing Light are great for closing gaps and keeping yourself in melee range while performing fast hitting strikes.",
+    "On the other hand, Smiting Bolt and Evasive Shot are built for keeping your distance and dealing damage from afar respectively."
+   ],
+   "como_jogar": [
+    "This Rapier and Shield Damiane build focuses on dealing damage at mid to long-range with your Heavy Attack and Pistol to easily clear enemy mobs and Bosses. The playstyle is as follows:",
+    "Use a light attack to close the gap and follow up with two running attacks to execute four hits in a short amount of time.",
+    "Perform a dodge attack to deal a Smite attack and create some distance.",
+    "Spam heavy attack to deal ranged AoE damage until you run out of stamina.",
+    "Use her Pistol and activate Focused Shot . Spam light attack to mark them and release the aim button to trigger multiple shots."
+   ]
+  },
+  "nota": null,
+  "fonte": "Game8 archives/587675",
+  "confianca": "alta"
+ },
+ {
+  "id": 588176,
+  "personagem": "Damiane",
+  "nome": "Damiane Dual-Wield",
+  "estilo": "Dual-Wield",
+  "equipamento": [
+   {
+    "tipo": "Weapon",
+    "nome": "White Wind Rapier",
+    "stats": [
+     "ATK : 10",
+     "ATK Spd : Lv. 2"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Swift I",
+      "efeito": "Attack Speed Lv 1",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Weapon",
+    "nome": "Grace Rapier",
+    "stats": [
+     "ATK : 12",
+     "ATK Spd : Lv. 1"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Destruction I",
+      "efeito": "Attack +1",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Weapon",
+    "nome": "Spencer Pistol",
+    "stats": [
+     "ATK : 13",
+     "ATK Spd : Lv. 2"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Vigor I",
+      "efeito": "Stamina Regen +2%",
+      "qtd": 1
+     },
+     {
+      "gear": "Haste I",
+      "efeito": "Movement Speed Lv 1",
+      "qtd": 1
+     },
+     {
+      "gear": "Frostward I",
+      "efeito": "Ice Resistance Lv 1",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Demenissian Uniform Leather Gloves",
+    "stats": [
+     "DEF : 18",
+     "ATK : 29",
+     "CRIT : 3",
+     "Lightning Res : 1"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Aegis I",
+      "efeito": "Damage Reduction 1.0",
+      "qtd": 1
+     },
+     {
+      "gear": "Haste I",
+      "efeito": "Movement Speed Lv 1",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Demenissian Uniform Leather Cloak",
+    "stats": [
+     "DEF : 3",
+     "Lightning Res : 3"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Engraved Gold Earring",
+    "stats": [
+     "DEF : 1",
+     "Move Spd : 1"
+    ],
+    "abyss_gear": []
+   }
+  ],
+  "arvores": [
+   {
+    "arvore": "Stamina",
+    "itens": [
+     {
+      "habilidade": "Sword Flurry",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Sword Flurry Proficiency",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Piercing Light",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Uppercut",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Skewer",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Piercing Light Rend Armor",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Smiting Bolt",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Smiting Bolt Proficiency",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Smiting Bolt Sure Hit",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Armed Combat",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Evasive Smite",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Quick Swap",
+      "nivel": 1
+     }
+    ]
+   },
+   {
+    "arvore": "Spirit",
+    "itens": [
+     {
+      "habilidade": "Focus",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Keen Senses",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Dodge",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Parry",
+      "nivel": 1
+     }
+    ]
+   },
+   {
+    "arvore": "Health",
+    "itens": [
+     {
+      "habilidade": "Flight",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Swift Flight",
+      "nivel": 1
+     }
+    ]
+   }
+  ],
+  "texto": {
+   "resumo": [
+    "This build is based on early game impressions of the game. More details on equipment annd Abyss Gears will be added here soon as we dive further into the game! Sign up or Log in and select under the page's title to be notified of any updates !",
+    "This Damiane Dual-Wield build focuses on using her two Rapiers to quickly dish out melee damage while still staying mobile to dodge and parry attacks.",
+    "This build is great for new players as it is completely easy to set up and allows you to deal as much damage as you can as Damiane."
+   ],
+   "armas": [
+    "Damiane's early game weapons should consist of her starter setup with White Wind Rapier paired with Grace Rapier to double our damage and perform various melee attacks in quick succession. Attach a Swift I abyss core for more attack speed, while Destruction I is used to maximize our damage output in the early stages of the game."
+   ],
+   "armaduras_e_acessorios": [
+    "The best armor for Damiane in the early game makes use of her starter equipment in Chapter 3 , which consists of the full Demenissian Elite Uniform set to provide us with more damage and defenses as you progress into mid-game. Make sure to refine your equipment whenever you can to prevent any damage fall-offs once you reach later Chapters.",
+    "Although these are not required , Damiane's accessories make use of her default cloak for more lightning resistance and any Earring to fill in the slot and provide us with a small defense and movement speed boost."
+   ],
+   "habilidades": [
+    "This early game Damiane build focuses on using Rapier skills to help her deal damage from close-range. Sword Flurry and Piercing Light are great for closing gaps and keeping yourself in melee range while performing fast hitting strikes.",
+    "As for your Spirit tree, Focus is great for regaining Spirit, while Keen Senses will help you deal with powerful Boss attacks that you need to dodge or parry."
+   ],
+   "como_jogar": [
+    "This Dual-Wield Damiane build focuses on dealing damage at close range with your Stab and light attacks to deal with most enemies. The playstyle is as follows:",
+    "Use her fully charged Piercing Light to close the gap.",
+    "Execute a running attack to deal three attacks in quick succession.",
+    "Perform a dodge attack to deal a Smite attack and create some distance.",
+    "Use heavy attack twice to deal damage from mid-range."
+   ]
+  },
+  "nota": null,
+  "fonte": "Game8 archives/588176",
+  "confianca": "alta"
+ },
+ {
+  "id": 588195,
+  "personagem": "Damiane",
+  "nome": "Damiane Greatsword",
+  "estilo": "Greatsword",
+  "equipamento": [
+   {
+    "tipo": "Weapon",
+    "nome": "Absolute Justice Greatsword",
+    "stats": [
+     "ATK : 19"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Wind Slash",
+      "efeito": "Unleashes forward a blade of wind that cuts through enemies.",
+      "qtd": 1
+     },
+     {
+      "gear": "Destruction I",
+      "efeito": "Attack +1",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Weapon",
+    "nome": "Spencer Pistol",
+    "stats": [
+     "ATK : 13",
+     "ATK Spd : Lv. 2"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Vigor I",
+      "efeito": "Stamina Regen +2%",
+      "qtd": 1
+     },
+     {
+      "gear": "Haste I",
+      "efeito": "Movement Speed Lv 1",
+      "qtd": 1
+     },
+     {
+      "gear": "Frostward I",
+      "efeito": "Ice Resistance Lv 1",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Demenissian Uniform Leather Gloves",
+    "stats": [
+     "DEF : 18",
+     "ATK : 29",
+     "CRIT : 3",
+     "Lightning Res : 1"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Aegis I",
+      "efeito": "Damage Reduction 1.0",
+      "qtd": 1
+     },
+     {
+      "gear": "Haste I",
+      "efeito": "Movement Speed Lv 1",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Demenissian Uniform Leather Cloak",
+    "stats": [
+     "DEF : 3",
+     "Lightning Res : 3"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Engraved Gold Earring",
+    "stats": [
+     "DEF : 1",
+     "Move Spd : 1"
+    ],
+    "abyss_gear": []
+   }
+  ],
+  "arvores": [
+   {
+    "arvore": "Stamina",
+    "itens": [
+     {
+      "habilidade": "Sword Flurry",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Sword Flurry Proficiency",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Piercing Light",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Uppercut",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Skewer",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Piercing Light Rend Armor",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Smiting Bolt",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Smiting Bolt Proficiency",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Smiting Bolt Sure Hit",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Armed Combat",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Evasive Smite",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Quick Swap",
+      "nivel": 1
+     }
+    ]
+   },
+   {
+    "arvore": "Spirit",
+    "itens": [
+     {
+      "habilidade": "Focus",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Keen Senses",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Dodge",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Parry",
+      "nivel": 1
+     }
+    ]
+   },
+   {
+    "arvore": "Health",
+    "itens": [
+     {
+      "habilidade": "Flight",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Swift Flight",
+      "nivel": 1
+     }
+    ]
+   }
+  ],
+  "texto": {
+   "resumo": [
+    "This build is based on early game impressions of the game. More details on equipment and Abyss Gears will be added here soon as we dive further into the game! Sign up or Log in and select under the page's title to be notified of any updates !",
+    "This Damiane Greatsword build focuses on using her Absolute Justice Greatsword to execute melee combos in a wide range and eliminate enemy mobs with ease.",
+    "This build is great for new players as it is completely easy to set up and allows you to deal as much damage as you can as Damiane."
+   ],
+   "armas": [
+    "Unleashes forward a blade of wind that cuts through enemies.",
+    "Damiane's early game weapons should consist of her starter setup with a focus on using her Absolute Justice Greatsword to deal burst damage with her attacks. Attach a Wind Slash abyss core to enable your attacks with more range, while Destruction I is used to maximize our damage output in the early stages of the game."
+   ],
+   "armaduras_e_acessorios": [
+    "The best armor for Damiane in the early game makes use of her starter equipment in Chapter 3 , which consists of the full Demenissian Uniform set to provide us with more damage and defenses as you progress into mid-game. Make sure to refine your equipment whenever you can to prevent any damage fall-offs once you reach later Chapters.",
+    "Although these are not required , Damiane's accessories make use of her default cloak for more lightning resistance and any Earring to fill in the slot and provide us with a small defense and movement speed boost."
+   ],
+   "habilidades": [
+    "This early game Damiane build focuses on using Melee skills to help her deal damage from close-range. Sword Flurry and Piercing Light are great for closing gaps and keeping yourself in melee range while performing fast hitting strikes.",
+    "As for your Spirit tree, Focus is great for regaining Spirit, while Keen Senses will help you deal with powerful Boss attacks that you need to dodge or parry."
+   ],
+   "como_jogar": [
+    "This Greatsword Damiane build focuses on dealing parrying at knocking down your enemies with your Stab and Counter Stance. The playstyle is as follows:",
+    "Hold down running attack to deal three attacks in quick succession.",
+    "Follow up with a charged Smite Attack to seamlessly weave the combo."
+   ]
+  },
+  "nota": null,
+  "fonte": "Game8 archives/588195",
+  "confianca": "alta"
+ },
+ {
+  "id": 591811,
+  "personagem": "Oongka",
+  "nome": "Oongka Whirlwind Dual-Wield",
+  "estilo": "Whirlwind Dual-Wield",
+  "equipamento": [
+   {
+    "tipo": "Weapon",
+    "nome": "Patterned Stone Greataxe",
+    "stats": [
+     "ATK : 18",
+     "CRIT : 3"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Destruction III",
+      "efeito": "Attack +3",
+      "qtd": 1
+     },
+     {
+      "gear": "Swift III",
+      "efeito": "Attack Speed Lv 3",
+      "qtd": 1
+     },
+     {
+      "gear": "Stamina Transference",
+      "efeito": "Stamina Siphon Lv1",
+      "qtd": 1
+     },
+     {
+      "gear": "Relentless",
+      "efeito": "Damage increases with consecutive attacks",
+      "qtd": 1
+     },
+     {
+      "gear": "Hound's Claws",
+      "efeito": "Sweeps the surrounding area with bloodstained claws, dealing additional damage.",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Weapon",
+    "nome": "Bekker Greathammer",
+    "stats": [
+     "ATK : 45"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Destruction III",
+      "efeito": "Attack +3",
+      "qtd": 1
+     },
+     {
+      "gear": "Swift III",
+      "efeito": "Attack Speed Lv 3",
+      "qtd": 1
+     },
+     {
+      "gear": "Insight III",
+      "efeito": "Critical Rate Lv 3",
+      "qtd": 1
+     },
+     {
+      "gear": "Stamina Transference",
+      "efeito": "Stamina Siphon Lv1",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Ashad Plate Helm",
+    "stats": [
+     "DEF : 21"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Gourmet III",
+      "efeito": "Food Effect Lv +3",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Solas Plate Armor",
+    "stats": [
+     "DEF : 41"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Aegis III",
+      "efeito": "Damage Reduction 3.0",
+      "qtd": 1
+     },
+     {
+      "gear": "Aegis III",
+      "efeito": "Damage Reduction 3.0",
+      "qtd": 1
+     },
+     {
+      "gear": "Aegis III",
+      "efeito": "Damage Reduction 3.0",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Eclipsed Solas Plate Gloves",
+    "stats": [
+     "DEF : 17",
+     "ATK : 36"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Fortification III",
+      "efeito": "Defense 9",
+      "qtd": 1
+     },
+     {
+      "gear": "Fortification III",
+      "efeito": "Defense 9",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Armor",
+    "nome": "Solas Plate Boots",
+    "stats": [
+     "DEF : 17",
+     "ATK : 36",
+     "Move Spd : 3"
+    ],
+    "abyss_gear": [
+     {
+      "gear": "Haste III",
+      "efeito": "Movement Speed Lv 3",
+      "qtd": 1
+     },
+     {
+      "gear": "Vigor III",
+      "efeito": "Stamina Regen +6%",
+      "qtd": 1
+     }
+    ]
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Ashen Wolf's Leather Cloak",
+    "stats": [
+     "DEF : 12",
+     "Lightning Res : 3"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "White Lion Necklace",
+    "stats": [
+     "ATK : 4",
+     "CRIT : 3"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "White Horn's Earring",
+    "stats": [
+     "DEF : 2",
+     "Move Spd : 1"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Faded Earring",
+    "stats": [
+     "DEF : 3",
+     "Move Spd : 1"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Mark of Darkness",
+    "stats": [
+     "ATK : 2",
+     "ATK Spd : 2"
+    ],
+    "abyss_gear": []
+   },
+   {
+    "tipo": "Accessory",
+    "nome": "Tarnished Ring",
+    "stats": [
+     "ATK : 2",
+     "ATK Spd : 1"
+    ],
+    "abyss_gear": []
+   }
+  ],
+  "arvores": [
+   {
+    "arvore": "Stamina",
+    "itens": [
+     {
+      "habilidade": "Armed Combat",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Leaping Smash",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Charge",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Dual Wielding Mastery",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Slash",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Raging Lightning",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Raging Lightning Proficiency",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Rampage",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Rampage Proficiency",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Rampage Sure Hit",
+      "nivel": 1
+     }
+    ]
+   },
+   {
+    "arvore": "Spirit",
+    "itens": [
+     {
+      "habilidade": "Rage",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Keen Senses",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Parry",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Dodge",
+      "nivel": 1
+     },
+     {
+      "habilidade": "Counter",
+      "nivel": 1
+     }
+    ]
+   },
+   {
+    "arvore": "Health",
+    "itens": [
+     {
+      "habilidade": "Vertical Flight",
+      "nivel": 0
+     },
+     {
+      "habilidade": "Flight",
+      "nivel": 0
+     }
+    ]
+   }
+  ],
+  "texto": {
+   "resumo": [
+    "This Oongka Dual-Wield build sets up a fully offensive build focusing on attack initiatives with a mix of reactive gameplay. The build is extremely powerful even against bosses and mob groups alike, building stagger fast and damage increase from consecutive attacks."
+   ],
+   "armas": [
+    "Sweeps the surrounding area with bloodstained claws, dealing additional damage.",
+    "Unleashes three swipes forward, dealing additional damage.",
+    "The Patterned Stone Greataxe and the Bekker Greathammer are the weapon choices for the build. These are chosen for their accessibility and innate stats.",
+    "The Abyss Gear slotted for both weapons intends to increase their damage and attack speed, while taking special effects such as Hound's Claws and Relentless to increase the range and damage of Oongka's Raging Lightning . The build also uses Stamina Transference to mitigate the stamina consumption of the build."
+   ],
+   "armaduras_e_acessorios": [
+    "The build's armor focuses on increasing the armor's base defenses and damage reduction . All Armor pieces are obtained throughout the Main Story with the exception of the Ashad Plate Helm which is obtained through a faction quest in Pailune.",
+    "The accessories on the build focus on building up stats like Crit Rate, Attack Speed, and Movement Speed. Movement Speed and Attack Speed are important for the build to increase the hits you do with Raging Lightning and Rampage."
+   ],
+   "habilidades": [
+    "Make sure to invest in Raging Lightning and Rampage until you obtain Proficiency and Sure Hit, as it will be your main source of attack.",
+    "On your Spirit Tree, be sure to take Rage to remain uninterrupted while spamming Raging Lightning. Take all upgrades for Keen Senses to have a smoother combat experience. Dodge and Counter are great skills for the build, as they can mitigate your stamina consumption.",
+    "Invest at least 10 points to Stamina to prolong your spin with Raging Lightning. It's also recommended to upgrade your health to at least 6 points for reliable survivability in tougher regions."
+   ],
+   "como_jogar": [
+    "This Dual-Wield Oongka build focuses on overwhelming attacks through Raging Lightning and Rampage. The playstyle is as follows:"
+   ]
+  },
+  "nota": null,
+  "fonte": "Game8 archives/591811",
+  "confianca": "alta"
+ },
+ {
+  "id": 583162,
+  "personagem": "Damiane",
+  "nome": "Damiane Spear",
+  "estilo": "Spear",
+  "equipamento": [
+   {
+    "tipo": "Weapon",
+    "nome": "Warspike Spear",
+    "stats": [],
+    "abyss_gear": []
+   }
+  ],
+  "arvores": [],
+  "texto": {
+   "resumo": [
+    "This Damiane Spear build focuses on using her Warspike Spear to execute quick melee attacks in a wide range and eliminate enemy mobs with ease."
+   ]
+  },
+  "nota": "Só consta no hub de builds do Game8 (sem página própria): apenas a arma e o resumo.",
+  "fonte": "Game8 archives/583162",
+  "confianca": "media"
+ }
+]
