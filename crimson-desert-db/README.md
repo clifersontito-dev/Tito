@@ -8,12 +8,12 @@ Banco de conhecimento sobre **Crimson Desert** (Pearl Abyss, lançado em 19/03/2
 - Cada registro tem `confianca` (alta/media/baixa) porque as fontes são majoritariamente wikis de fãs e **divergem entre si**.
 
 ## Cobertura atual (v0.2)
-Jogo, regiões, personagens, facções, chefes (92: 91 do Game8 + 1 de outra fonte), capítulos da história 46 missões principais com subquests e 186 missões de facção (33 facções), 280 armas com stats (ATK/DEF, velocidades, crítico, raridade, Abyss Gear, 152 encaixes), 48 conjuntos de armadura (só nomes e personagem), 74 acessórios, 67 Abyss Gear, 59 consumíveis, 20 ferramentas, 155 coletáveis, habilidades (parcial), montarias (14 de 25-29), sistemas, fontes.
+Jogo, regiões, personagens, facções, chefes (92: 91 do Game8 + 1 de outra fonte), capítulos da história 46 missões principais com subquests e 186 missões de facção (33 facções), 280 armas com stats (ATK/DEF, velocidades, crítico, raridade, Abyss Gear, 152 encaixes), 48 conjuntos de armadura e 288 peças com DEF/ATK, efeitos e Abyss Gear (165 encaixes), 74 acessórios, 67 Abyss Gear, 59 consumíveis, 20 ferramentas, 155 coletáveis, habilidades (parcial), montarias (14 de 25-29), sistemas, fontes.
 
 ## Lacunas conhecidas (próximos passos)
 - **Chefes**: tabela do Game8 tem 91 linhas (27 de campanha, 64 opcionais), embora o texto da página diga 87; GameRant diz 75 e thegameswiki 76. Algumas linhas podem ser variantes (ex.: Lava Myurdin). Falta cruzar com Beebom/GameRant, e preencher HP, fraquezas e estratégia. Várias linhas têm recompensa `None`/`?`.
 - **Armas**: stats do Game8 são ATK/DEF base (sem refinamento). 'Axe of the Apocalypse' tem ATK 99999 (item de final de jogo/placeholder). 67 armas marcadas como únicas; 'como obter' só nelas. Páginas de armas 'Special' e Kuku trazem custo de receita em `nota`.
-- **Armaduras**: 48 conjuntos, mas sem stats por peça nem como obter (páginas por conjunto não coletadas). Acessórios têm só DEF/ATK e extras em texto livre.
+- **Armaduras**: 288 peças (elmo 83, peitoral 71, botas 58, luvas 56, capa 20) com stats do Game8. Ligação peça→conjunto: 121 pela página do conjunto, 53 inferidas pelo nome (`conjunto_origem`), 114 sem conjunto (avulsas ou de conjuntos sem página). 19 dos 48 conjuntos não têm página própria no Game8, então só têm as peças inferidas. Faltam como obter/receita das peças. Valores são base, sem refinamento (a mesma peça pode aparecer com DEF/ATK diferentes entre sites). Acessórios têm só DEF/ATK e extras em texto livre.
 - **Itens**: elixires só 2 (a página do Game8 está incompleta; há outros como Freya's Elixir nos chefes). Falta receitas, Crafting Manuals, tinturas, itens-chave, Ship Parts, Constelações e Pets.
 - **Habilidades**: só ramo Verde parcialmente; faltam Azul e Vermelho e os custos.
 - **Montarias**: total 25 vs 29 (e 9/58 em fontes antigas); faltam várias e as de wyvern/dragão têm origem conflitante.

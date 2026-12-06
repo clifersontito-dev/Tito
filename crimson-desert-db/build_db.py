@@ -28,6 +28,8 @@ CREATE TABLE missoes(ordem INT PRIMARY KEY,capitulo,nome,nota,fonte,confianca);
 CREATE TABLE subquests(missao_ordem INT,nome);
 CREATE TABLE missoes_faccao(nome PRIMARY KEY,faccao,recompensa,fonte,confianca);
 CREATE TABLE missoes_pcgamesn(capitulo,nome,cruzamento_game8,fonte,confianca);
+CREATE TABLE pecas_armadura(nome PRIMARY KEY,slot,defesa INT,ataque INT,efeitos,conjunto,conjunto_origem,fonte,confianca);
+CREATE TABLE pecas_abyss_gear(peca,gear);
 CREATE TABLE fontes(id INT PRIMARY KEY,nome,url);
 """)
 for r in L("regioes"):
@@ -54,7 +56,10 @@ for m in L("missoes"):
     db.executemany("INSERT INTO subquests VALUES(?,?)",[(m["ordem"],x) for x in m["subquests"]])
 for m in L("missoes_faccao"): db.execute("INSERT INTO missoes_faccao VALUES(?,?,?,?,?)",(m["nome"],m["faccao"],m["recompensa"],m["fonte"],m["confianca"]))
 for m in L("missoes_pcgamesn"): db.execute("INSERT INTO missoes_pcgamesn VALUES(?,?,?,?,?)",(m["capitulo"],m["nome"],m["cruzamento_game8"],m["fonte"],m["confianca"]))
+for a in L("pecas_armadura"):
+    db.execute("INSERT INTO pecas_armadura VALUES(?,?,?,?,?,?,?,?,?)",(a["nome"],a["slot"],a["defesa"],a["ataque"],a["efeitos"],a["conjunto"],a["conjunto_origem"],a["fonte"],a["confianca"]))
+    db.executemany("INSERT INTO pecas_abyss_gear VALUES(?,?)",[(a["nome"],g) for g in a["abyss_gear"]])
 for f in L("fontes"): db.execute("INSERT INTO fontes VALUES(?,?,?)",(f["id"],f["nome"],f["url"]))
 db.commit()
-for t in ["regioes","locais","personagens","faccoes","chefes","armas","habilidades","sistemas","capitulos","armas_abyss_gear","acessorios","abyss_gear","consumiveis","ferramentas","coletaveis","conjuntos_armadura","montarias","missoes","subquests","missoes_faccao","missoes_pcgamesn","fontes"]:
+for t in ["regioes","locais","personagens","faccoes","chefes","armas","habilidades","sistemas","capitulos","armas_abyss_gear","acessorios","abyss_gear","consumiveis","ferramentas","coletaveis","conjuntos_armadura","montarias","pecas_armadura","pecas_abyss_gear","missoes","subquests","missoes_faccao","missoes_pcgamesn","fontes"]:
     print(t, db.execute(f"SELECT count(*) FROM {t}").fetchone()[0])

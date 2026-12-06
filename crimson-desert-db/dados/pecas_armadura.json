@@ -1,0 +1,3724 @@
+[
+ {
+  "nome": "Alpha Wolf Helm",
+  "slot": "Elmo",
+  "defesa": 3,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Architect's Cloth Hat",
+  "slot": "Elmo",
+  "defesa": 11,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Architect's Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Arkhan Leather Helm",
+  "slot": "Elmo",
+  "defesa": 2,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Ashad Plate Helm",
+  "slot": "Elmo",
+  "defesa": 21,
+  "ataque": 0,
+  "efeitos": "Daze Immunity",
+  "abyss_gear": [
+   "Vigor I"
+  ],
+  "conjunto": "Ashad Plate Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Ator's Will Helm",
+  "slot": "Elmo",
+  "defesa": 6,
+  "ataque": 0,
+  "efeitos": "Daze Immunity",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Ator's Will Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Autumn Banquet Plate Helm",
+  "slot": "Elmo",
+  "defesa": 24,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [
+   "Fortification I"
+  ],
+  "conjunto": "Autumn Banquet Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Belkandor Plate Helm",
+  "slot": "Elmo",
+  "defesa": 5,
+  "ataque": 0,
+  "efeitos": "Daze Immunity",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Beltran Plate Helm",
+  "slot": "Elmo",
+  "defesa": 2,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Black Bear Gas Mask",
+  "slot": "Elmo",
+  "defesa": 3,
+  "ataque": 0,
+  "efeitos": "Brimstone Immunity",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Blackwing Mask",
+  "slot": "Elmo",
+  "defesa": 4,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1",
+  "abyss_gear": [],
+  "conjunto": "Blackwing Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Bolton Plate Helm",
+  "slot": "Elmo",
+  "defesa": 4,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": "Bolton Plate Armor Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Boren Leather Headgear",
+  "slot": "Elmo",
+  "defesa": 2,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Boss Bear Hat",
+  "slot": "Elmo",
+  "defesa": 3,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Canta Plate Helm",
+  "slot": "Elmo",
+  "defesa": 21,
+  "ataque": 0,
+  "efeitos": "Tinnitus Immunity",
+  "abyss_gear": [],
+  "conjunto": "Canta Plate Armor Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Carta Plate Helm",
+  "slot": "Elmo",
+  "defesa": 4,
+  "ataque": 0,
+  "efeitos": "Daze Immunity",
+  "abyss_gear": [],
+  "conjunto": "Carta Plate Armor Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Catfish Plate Helm",
+  "slot": "Elmo",
+  "defesa": 4,
+  "ataque": 0,
+  "efeitos": "Daze Immunity; Remove Heat",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Charter's Diving Helm",
+  "slot": "Elmo",
+  "defesa": 17,
+  "ataque": 0,
+  "efeitos": "Daze Immunity; Increase Max Breathing",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Charter's Light Diving Helm",
+  "slot": "Elmo",
+  "defesa": 17,
+  "ataque": 0,
+  "efeitos": "Daze Immunity; Increase Max Breathing",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Charter's Light Diving Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Constellation Helm",
+  "slot": "Elmo",
+  "defesa": 5,
+  "ataque": 0,
+  "efeitos": "Stargaze; Daze Immunity",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Cook's Cloth Hat",
+  "slot": "Elmo",
+  "defesa": 11,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1 Special Effect :; Master's Dignity",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Cook's Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Crude Devil Mask",
+  "slot": "Elmo",
+  "defesa": 2,
+  "ataque": 0,
+  "efeitos": "Poison Mist; Confusion Immunity",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Dark Ringleader's Cloth Helm",
+  "slot": "Elmo",
+  "defesa": 1,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1",
+  "abyss_gear": [],
+  "conjunto": "Dark Ring Leader's Armor Set",
+  "conjunto_origem": "inferido pelo nome (grafia diferente)",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Deceiver's Fedora",
+  "slot": "Elmo",
+  "defesa": 2,
+  "ataque": 0,
+  "efeitos": "Gambler's Sight",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Deepwater Carapace Helm",
+  "slot": "Elmo",
+  "defesa": 14,
+  "ataque": 0,
+  "efeitos": "Swim Speed Multiplier 4%; Increase max breathing by 300",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Deer Hat",
+  "slot": "Elmo",
+  "defesa": 2,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Elegant Carmine Plate Helm",
+  "slot": "Elmo",
+  "defesa": 21,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Elegant Carmine Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Executioner of Darkness Plate Helm",
+  "slot": "Elmo",
+  "defesa": 21,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": "Executioner of Darkness Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Ferman Plate Helm",
+  "slot": "Elmo",
+  "defesa": 21,
+  "ataque": 0,
+  "efeitos": "Daze Immunity",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Fisherman's Cloth Hat",
+  "slot": "Elmo",
+  "defesa": 11,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1 Special Effect :; Fisherman's Focus",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Fisherman's Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Flame Knight's Plate Helm",
+  "slot": "Elmo",
+  "defesa": 21,
+  "ataque": 0,
+  "efeitos": "Daze Immunity",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Forsaken Oath Plate Helm",
+  "slot": "Elmo",
+  "defesa": 14,
+  "ataque": 0,
+  "efeitos": "Daze Immunity; +0.1 Spirit every second; Increases max breathing by 120",
+  "abyss_gear": [
+   "Surge I"
+  ],
+  "conjunto": "Forsaken Oath Plate Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Frostcursed Plate Helm",
+  "slot": "Elmo",
+  "defesa": 5,
+  "ataque": 0,
+  "efeitos": "Daze Immunity",
+  "abyss_gear": [
+   "Health +0.2 every 1 sec"
+  ],
+  "conjunto": "Frostcursed Armor Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Goldbranch Plate Crown",
+  "slot": "Elmo",
+  "defesa": 21,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Golden Greed Plate Helm",
+  "slot": "Elmo",
+  "defesa": 24,
+  "ataque": 0,
+  "efeitos": "Daze Immunity",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Goldlight Plate Helm",
+  "slot": "Elmo",
+  "defesa": 21,
+  "ataque": 0,
+  "efeitos": "Daze Immunity",
+  "abyss_gear": [],
+  "conjunto": "Goldlight Plate Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Grace Plate Helm",
+  "slot": "Elmo",
+  "defesa": 2,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Grotevant Plate Helm",
+  "slot": "Elmo",
+  "defesa": 5,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": "Grotevant Plate Armor Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hartmann Plate Helm",
+  "slot": "Elmo",
+  "defesa": 2,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Helm of Ignition",
+  "slot": "Elmo",
+  "defesa": 2,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Helm of Knowledge",
+  "slot": "Elmo",
+  "defesa": 5,
+  "ataque": 0,
+  "efeitos": "Acquire Knowledge; Daze Immunity",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hernandian Crown",
+  "slot": "Elmo",
+  "defesa": 0,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hyena Helm",
+  "slot": "Elmo",
+  "defesa": 4,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Icewing Plate Helm",
+  "slot": "Elmo",
+  "defesa": 6,
+  "ataque": 0,
+  "efeitos": "Daze Immunity",
+  "abyss_gear": [
+   "Fortification I"
+  ],
+  "conjunto": "Icewing Plate Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Jackals' Leather Helm",
+  "slot": "Elmo",
+  "defesa": 3,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1",
+  "abyss_gear": [],
+  "conjunto": "Jackals' Leather Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Kairos Plate Helm",
+  "slot": "Elmo",
+  "defesa": 5,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": "Kairos Plate Armor Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Kuku Marni Laser Helm",
+  "slot": "Elmo",
+  "defesa": 5,
+  "ataque": 0,
+  "efeitos": "Laser; Daze Immunity",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Labrak Cloth Headgear",
+  "slot": "Elmo",
+  "defesa": 0,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Leather Helm of the Fallen Kingdom",
+  "slot": "Elmo",
+  "defesa": 3,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [
+   "Momentum"
+  ],
+  "conjunto": "Fallen Kingdom Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Light of the Battlefield Plate Helm",
+  "slot": "Elmo",
+  "defesa": 21,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Miner's Lantern Hat",
+  "slot": "Elmo",
+  "defesa": 2,
+  "ataque": 0,
+  "efeitos": "Detect Ore",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Mortain Plate Helm",
+  "slot": "Elmo",
+  "defesa": 2,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Naval Officer's Hat",
+  "slot": "Elmo",
+  "defesa": 18,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv. 1 Special Effect :; 20.0% chance to not consume arrows",
+  "abyss_gear": [
+   "Fortification I"
+  ],
+  "conjunto": "Naval Officer's Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Northern Fighter's Plate Helm",
+  "slot": "Elmo",
+  "defesa": 4,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Official Knight's Plate Helm",
+  "slot": "Elmo",
+  "defesa": 21,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [
+   "Composure I"
+  ],
+  "conjunto": "Official Knight's Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Old Navy Hat",
+  "slot": "Elmo",
+  "defesa": 11,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Pirate King Hat",
+  "slot": "Elmo",
+  "defesa": 3,
+  "ataque": 0,
+  "efeitos": "Detect Treasure",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Plate Helm of Cursed Soul",
+  "slot": "Elmo",
+  "defesa": 6,
+  "ataque": 0,
+  "efeitos": "Daze Immunity",
+  "abyss_gear": [
+   "Fortification I"
+  ],
+  "conjunto": "Cursed Soul Armor Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Plate Helm of the Shadows",
+  "slot": "Elmo",
+  "defesa": 8,
+  "ataque": 0,
+  "efeitos": "Daze Immunity; Glacial Domain",
+  "abyss_gear": [
+   "Defense 3"
+  ],
+  "conjunto": "Shadows Armor Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Plate Helm of Void",
+  "slot": "Elmo",
+  "defesa": 11,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1 Special Effect :; Daze Immunity; Spirit Siphon Lv 1",
+  "abyss_gear": [
+   "Fortification I"
+  ],
+  "conjunto": "Void Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Pororin Petal Hat",
+  "slot": "Elmo",
+  "defesa": 3,
+  "ataque": 0,
+  "efeitos": "Forest's Breath; 10% chance to gather additional items",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Rabbit Leather Mask",
+  "slot": "Elmo",
+  "defesa": 2,
+  "ataque": 0,
+  "efeitos": "Daze Immunity; +2 Trust Gain",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Radein Cloth Cap",
+  "slot": "Elmo",
+  "defesa": 0,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Rivellon Cloth Headgear",
+  "slot": "Elmo",
+  "defesa": 0,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Rueconec Cloth Cap",
+  "slot": "Elmo",
+  "defesa": 0,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Scarlet Blades Gas Mask",
+  "slot": "Elmo",
+  "defesa": 2,
+  "ataque": 0,
+  "efeitos": "Confusion Immunity",
+  "abyss_gear": [],
+  "conjunto": "Scarlet Blades Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Scholastone Cap",
+  "slot": "Elmo",
+  "defesa": 18,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Scholastone Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Scorchflame Plate Helmet",
+  "slot": "Elmo",
+  "defesa": 4,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [
+   "Fire Resistance Lv 1"
+  ],
+  "conjunto": "Scorchflame Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Sea Reaver's Hat",
+  "slot": "Elmo",
+  "defesa": 12,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv. 1 Special Effect :; Swim Speed Multiplier 2%",
+  "abyss_gear": [
+   "Surge I"
+  ],
+  "conjunto": "Sea Reaver Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Shadowleaf Helm",
+  "slot": "Elmo",
+  "defesa": 2,
+  "ataque": 0,
+  "efeitos": "Daze Immunity",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Silver Fang Helm",
+  "slot": "Elmo",
+  "defesa": 4,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Skyblazer Cloth Helm",
+  "slot": "Elmo",
+  "defesa": 12,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1",
+  "abyss_gear": [],
+  "conjunto": "Skyblazer Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Solas Plate Helm",
+  "slot": "Elmo",
+  "defesa": 21,
+  "ataque": 0,
+  "efeitos": "Daze Immunity",
+  "abyss_gear": [],
+  "conjunto": "Solas Plate Armor Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "St. Halssius Priest's Hat",
+  "slot": "Elmo",
+  "defesa": 3,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "St. Halssius Priest Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Stormlord Hat",
+  "slot": "Elmo",
+  "defesa": 12,
+  "ataque": 0,
+  "efeitos": "Swim Speed Multiplier 2%; 2% chance to disarm enemies on hit",
+  "abyss_gear": [
+   "Surge I"
+  ],
+  "conjunto": "Stormlord Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Straw Bale Helm",
+  "slot": "Elmo",
+  "defesa": 3,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Sunken Azuretide Plate Helm",
+  "slot": "Elmo",
+  "defesa": 14,
+  "ataque": 0,
+  "efeitos": "+0.2 Spirit every second; Increases max breathing by 300",
+  "abyss_gear": [
+   "Surge I"
+  ],
+  "conjunto": "Sunken Azuretide Plate Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Unyielding Warrior's Plate Helm",
+  "slot": "Elmo",
+  "defesa": 2,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": "Unyielding Warrior Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Valortread Plate Helm",
+  "slot": "Elmo",
+  "defesa": 21,
+  "ataque": 0,
+  "efeitos": "Daze Immunity",
+  "abyss_gear": [
+   "Frostward I"
+  ],
+  "conjunto": "Valortread Plate Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Visione",
+  "slot": "Elmo",
+  "defesa": 0,
+  "ataque": 0,
+  "efeitos": "Allows your character to view memory fragments",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Wanderer of Faith's Plate Helm",
+  "slot": "Elmo",
+  "defesa": 21,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [
+   "Vigor I"
+  ],
+  "conjunto": "Wanderer of Faith Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "White Bear Helm",
+  "slot": "Elmo",
+  "defesa": 4,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Witters Plate Helm",
+  "slot": "Elmo",
+  "defesa": 3,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Wooden Mask of Lost Justice",
+  "slot": "Elmo",
+  "defesa": 18,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Architect's Cloth Workwear",
+  "slot": "Peitoral",
+  "defesa": 19,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Architect's Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Ashad Plate Armor",
+  "slot": "Peitoral",
+  "defesa": 41,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [
+   "Shockward I",
+   "Aptitude I",
+   "Aegis I"
+  ],
+  "conjunto": "Ashad Plate Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Ashclaw Leather Armor",
+  "slot": "Peitoral",
+  "defesa": 32,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Ashen Wolf's Leather Armor",
+  "slot": "Peitoral",
+  "defesa": 32,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Ashen Wolf's Leather Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Ator's Will Cloth Armor",
+  "slot": "Peitoral",
+  "defesa": 4,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Ator's Will Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Autumn Banquet Leather Armor",
+  "slot": "Peitoral",
+  "defesa": 35,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1 Lightning Res : Lv. 1",
+  "abyss_gear": [
+   "Haste I",
+   "Blessing of Nature I",
+   "Fortification I"
+  ],
+  "conjunto": "Autumn Banquet Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Bandit Cloth Armor",
+  "slot": "Peitoral",
+  "defesa": 3,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Beekeeping Suit",
+  "slot": "Peitoral",
+  "defesa": 31,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv. 1 Special Effect :; Bee Swarm Immunity",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Belkandor Plate Armor",
+  "slot": "Peitoral",
+  "defesa": 8,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Blacksmith's Leather Armor",
+  "slot": "Peitoral",
+  "defesa": 31,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Blackwing Leather Armor",
+  "slot": "Peitoral",
+  "defesa": 12,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1 Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": "Blackwing Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Blinding Arrow's Leather Armor",
+  "slot": "Peitoral",
+  "defesa": 3,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Bolton Plate Armor",
+  "slot": "Peitoral",
+  "defesa": 8,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": "Bolton Plate Armor Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Camouflage Outfit",
+  "slot": "Peitoral",
+  "defesa": 7,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Canta Plate Armor",
+  "slot": "Peitoral",
+  "defesa": 41,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": "Canta Plate Armor Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Carta Plate Armor",
+  "slot": "Peitoral",
+  "defesa": 0,
+  "ataque": 41,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": "Carta Plate Armor Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Charter's Diving Suit",
+  "slot": "Peitoral",
+  "defesa": 38,
+  "ataque": 0,
+  "efeitos": "Increase Max Breathing",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Charter's Light Diving Suit",
+  "slot": "Peitoral",
+  "defesa": 38,
+  "ataque": 0,
+  "efeitos": "Increase Max Breathing",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Charter's Light Diving Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Cook's Cloth Uniform",
+  "slot": "Peitoral",
+  "defesa": 19,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1 Special Effect :; Master's Dignity",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Cook's Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Crimson Chaser Mail",
+  "slot": "Peitoral",
+  "defesa": 14,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Dancing Catfish Cloth Armor",
+  "slot": "Peitoral",
+  "defesa": 20,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Dark Marksman's Plate Armor",
+  "slot": "Peitoral",
+  "defesa": 9,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [
+   "Fortification I",
+   "Vitality I",
+   "Composure I"
+  ],
+  "conjunto": "Dark Marksman Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Dark Ringleader's Cloth Armor",
+  "slot": "Peitoral",
+  "defesa": 3,
+  "ataque": 0,
+  "efeitos": "Move Speed : 2",
+  "abyss_gear": [],
+  "conjunto": "Dark Ring Leader's Armor Set",
+  "conjunto_origem": "inferido pelo nome (grafia diferente)",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Demenissian Council Robes",
+  "slot": "Peitoral",
+  "defesa": 20,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Demenissian Council Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Demenissian Elite Uniform Leather Armor",
+  "slot": "Peitoral",
+  "defesa": 9,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": "Demenissian Armor Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Duskfang Leather Armor",
+  "slot": "Peitoral",
+  "defesa": 5,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [
+   "Food Effect Lv 1",
+   "Climb Speed Multiplier 2.0%",
+   "Fire Resistance Lv 1"
+  ],
+  "conjunto": "Duskfang Armor Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Elegant Carmine Leather Armor",
+  "slot": "Peitoral",
+  "defesa": 32,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Elegant Carmine Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Fisherman's Cloth Attire",
+  "slot": "Peitoral",
+  "defesa": 19,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1 Special Effect :; Fisherman's Focus",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Fisherman's Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Forsaken Oath Plate Armor",
+  "slot": "Peitoral",
+  "defesa": 37,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1 Special Effect :; Swim Speed Multiplier 4%; Increase max breathing by 105",
+  "abyss_gear": [
+   "Fortification II",
+   "Haste I",
+   "Vigor I"
+  ],
+  "conjunto": "Forsaken Oath Plate Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Frostcursed Plate Armor",
+  "slot": "Peitoral",
+  "defesa": 14,
+  "ataque": 0,
+  "efeitos": "Move Speed : 2 Ice Resistance : Lv. 7",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Frostcursed Armor Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Frozen Heart Plate Armor",
+  "slot": "Peitoral",
+  "defesa": 41,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": "Frozen Heart Plate Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Golden Greed Plate Armor",
+  "slot": "Peitoral",
+  "defesa": 14,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Grey Wolf Leather Armor",
+  "slot": "Peitoral",
+  "defesa": 9,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": "Grey Wolf Armor Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Greymane Apprentice Combat Armor",
+  "slot": "Peitoral",
+  "defesa": 26,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv. 1 Special Effect :; Health Regen",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Grotevant Plate Armor",
+  "slot": "Peitoral",
+  "defesa": 10,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": "Grotevant Plate Armor Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hernand Ceremonial Guard Armor",
+  "slot": "Peitoral",
+  "defesa": 5,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1",
+  "abyss_gear": [],
+  "conjunto": "Hernand Ceremonial Guard Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hernandian Attire",
+  "slot": "Peitoral",
+  "defesa": 3,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Icewing Plate Armor",
+  "slot": "Peitoral",
+  "defesa": 41,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [
+   "Shattering Frost",
+   "Composure I",
+   "Aegis I"
+  ],
+  "conjunto": "Icewing Plate Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Jackals' Leather Armor",
+  "slot": "Peitoral",
+  "defesa": 3,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": "Jackals' Leather Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Kairos Plate Armor",
+  "slot": "Peitoral",
+  "defesa": 10,
+  "ataque": 0,
+  "efeitos": "Daze Immunity",
+  "abyss_gear": [],
+  "conjunto": "Kairos Plate Armor Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Kuku Flame-Resistant Armor",
+  "slot": "Peitoral",
+  "defesa": 18,
+  "ataque": 0,
+  "efeitos": "Crit. Hit Chance : 2 Fire Resistance : Lv. 10",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Kuku Ice-Resistant Armor",
+  "slot": "Peitoral",
+  "defesa": 18,
+  "ataque": 0,
+  "efeitos": "Move Speed : 2 Ice Resistance : Lv. 10",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Kuku Lightning-Resistant Armor",
+  "slot": "Peitoral",
+  "defesa": 38,
+  "ataque": 0,
+  "efeitos": "Atk Speed : 3 Lightning Res : Lv. 10",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Leather Armor of the Fallen Kingdom",
+  "slot": "Peitoral",
+  "defesa": 7,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [
+   "+ 10.0% Silver Gain",
+   "Stamina Regen +2%",
+   "Swim Speed Multiplier 2.0%"
+  ],
+  "conjunto": "Fallen Kingdom Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Light of the Battlefield Plate Armor",
+  "slot": "Peitoral",
+  "defesa": 9,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Lightning Bolt Plate Armor",
+  "slot": "Peitoral",
+  "defesa": 14,
+  "ataque": 0,
+  "efeitos": "Atk Speed : 2 Lightning Res : Lv. 7",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Matana Leather Armor",
+  "slot": "Peitoral",
+  "defesa": 3,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Naval Officer's Armor",
+  "slot": "Peitoral",
+  "defesa": 28,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv. 1 Special Effect :; 20.0% chance to not consume arrows",
+  "abyss_gear": [
+   "Fortification II",
+   "Vigor I",
+   "Haste I"
+  ],
+  "conjunto": "Naval Officer's Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Nibrak Cloth Armor",
+  "slot": "Peitoral",
+  "defesa": 3,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Northern Fighter's Chain Mail",
+  "slot": "Peitoral",
+  "defesa": 4,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Official Knight's Plate Armor",
+  "slot": "Peitoral",
+  "defesa": 41,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [
+   "Vigor I",
+   "Service I",
+   "Fortification I"
+  ],
+  "conjunto": "Official Knight's Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Plate Armor of Cursed Soul",
+  "slot": "Peitoral",
+  "defesa": 6,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1",
+  "abyss_gear": [
+   "Vitality I",
+   "Composure I",
+   "Haste I"
+  ],
+  "conjunto": "Cursed Soul Armor Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Plate Armor of the Shadows",
+  "slot": "Peitoral",
+  "defesa": 13,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [
+   "Petrification Immunity",
+   "Defense 3",
+   "Stamina Regen +2%"
+  ],
+  "conjunto": "Shadows Armor Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Plate Armor of Void",
+  "slot": "Peitoral",
+  "defesa": 34,
+  "ataque": 0,
+  "efeitos": "Crit. Hit Chance : 2 Special Effect :; Damage Reduction 1",
+  "abyss_gear": [
+   "Fortification I",
+   "Haste I",
+   "Vigor I"
+  ],
+  "conjunto": "Void Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Scarlet Blades Cloth Armor",
+  "slot": "Peitoral",
+  "defesa": 5,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": "Scarlet Blades Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Scholastone Uniform",
+  "slot": "Peitoral",
+  "defesa": 2,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Scholastone Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Scorchflame Plate Armor",
+  "slot": "Peitoral",
+  "defesa": 14,
+  "ataque": 0,
+  "efeitos": "Crit. Hit Chance : 2 Fire Resistance : Lv. 7",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Scorchflame Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Sea Reaver's Combat Suit",
+  "slot": "Peitoral",
+  "defesa": 20,
+  "ataque": 0,
+  "efeitos": "Swim Speed Multiplier 2%; 2% chance to disarm enemies on hit",
+  "abyss_gear": [
+   "Surge I",
+   "Fortification I",
+   "Frostward I"
+  ],
+  "conjunto": "Sea Reaver Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Skyblazer Cloth Armor",
+  "slot": "Peitoral",
+  "defesa": 21,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1",
+  "abyss_gear": [],
+  "conjunto": "Skyblazer Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Solas Plate Armor",
+  "slot": "Peitoral",
+  "defesa": 41,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": "Solas Plate Armor Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "St. Halssius Priest Attire",
+  "slot": "Peitoral",
+  "defesa": 2,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "St. Halssius Priest Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Stormlord Combat Suit",
+  "slot": "Peitoral",
+  "defesa": 17,
+  "ataque": 0,
+  "efeitos": "Swim Speed Multiplier 2%; 2% chance to disarm enemies on hit",
+  "abyss_gear": [
+   "Surge I",
+   "Fortification I",
+   "Frostward I"
+  ],
+  "conjunto": "Stormlord Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Sunken Azuretide Plate Armor",
+  "slot": "Peitoral",
+  "defesa": 37,
+  "ataque": 0,
+  "efeitos": "Swim Speed Multiplier 4%; Increase max breathing by 105",
+  "abyss_gear": [
+   "Vigor I",
+   "Service I",
+   "Fortification I"
+  ],
+  "conjunto": "Sunken Azuretide Plate Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Unyielding Warrior's Plate Armor",
+  "slot": "Peitoral",
+  "defesa": 4,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": "Unyielding Warrior Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Valortread Plate Armor",
+  "slot": "Peitoral",
+  "defesa": 41,
+  "ataque": 0,
+  "efeitos": null,
+  "abyss_gear": [
+   "Vigor I",
+   "Gourmet I",
+   "Ascent I"
+  ],
+  "conjunto": "Valortread Plate Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Wanderer of Faith Leather Armor",
+  "slot": "Peitoral",
+  "defesa": 32,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [
+   "Flameward I",
+   "Aegis I",
+   "Fortune I"
+  ],
+  "conjunto": "Wanderer of Faith Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Weasel Leather Armor",
+  "slot": "Peitoral",
+  "defesa": 3,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Wolf Tracker Cloth Armor",
+  "slot": "Peitoral",
+  "defesa": 20,
+  "ataque": 0,
+  "efeitos": "Move Speed : 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Ynitium Leather Armor",
+  "slot": "Peitoral",
+  "defesa": 32,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": "Ynitium Armor Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Yrkabel Leather Armor",
+  "slot": "Peitoral",
+  "defesa": 5,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Ziggurat Leather Armor",
+  "slot": "Peitoral",
+  "defesa": 5,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Architect's Leather Gloves",
+  "slot": "Luvas",
+  "defesa": 18,
+  "ataque": 29,
+  "efeitos": "Crit. Hit Chance : 3 Lightning Res : Lv. 1",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Architect's Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Ashad Plate Gloves",
+  "slot": "Luvas",
+  "defesa": 19,
+  "ataque": 35,
+  "efeitos": null,
+  "abyss_gear": [
+   "Tempest of Destruction",
+   "Aegis I"
+  ],
+  "conjunto": "Ashad Plate Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Ashen Wolf's Leather Gloves",
+  "slot": "Luvas",
+  "defesa": 18,
+  "ataque": 29,
+  "efeitos": "Crit. Hit Chance : 3 Lightning Res : Lv. 1",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Ashen Wolf's Leather Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Ator's Will Leather Gloves",
+  "slot": "Luvas",
+  "defesa": 2,
+  "ataque": 13,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Ator's Will Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Autumn Banquet Leather Gloves",
+  "slot": "Luvas",
+  "defesa": 18,
+  "ataque": 33,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [
+   "Vigor I",
+   "Aegis I"
+  ],
+  "conjunto": "Autumn Banquet Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Belkandor Plate Gloves",
+  "slot": "Luvas",
+  "defesa": 4,
+  "ataque": 15,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Blackwing Leather Gloves",
+  "slot": "Luvas",
+  "defesa": 3,
+  "ataque": 13,
+  "efeitos": "Crit. Hit Chance : 2 Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": "Blackwing Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Bolin Leather Gloves",
+  "slot": "Luvas",
+  "defesa": 2,
+  "ataque": 13,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Canta Plate Gloves",
+  "slot": "Luvas",
+  "defesa": 19,
+  "ataque": 35,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": "Canta Plate Armor Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Carta Leather Gloves",
+  "slot": "Luvas",
+  "defesa": 18,
+  "ataque": 30,
+  "efeitos": "Crit. Hit Chance : 2 Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Charter's Diving Gloves",
+  "slot": "Luvas",
+  "defesa": 33,
+  "ataque": 21,
+  "efeitos": "Swim Speed Multiplier",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Charter's Light Diving Gloves",
+  "slot": "Luvas",
+  "defesa": 33,
+  "ataque": 21,
+  "efeitos": "Swim Speed Multiplier",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Charter's Light Diving Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Combat God's Plate Gloves",
+  "slot": "Luvas",
+  "defesa": 7,
+  "ataque": 19,
+  "efeitos": "Crit. Hit Chance : 1 Special Effect :; Lightning Affinity",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Cook's Leather Gloves",
+  "slot": "Luvas",
+  "defesa": 18,
+  "ataque": 29,
+  "efeitos": "Crit. Hit Chance : 3 Lightning Res : Lv. 1 Special Effect :; Master's Dignity",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Cook's Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Counterweight Leather Gloves",
+  "slot": "Luvas",
+  "defesa": 18,
+  "ataque": 33,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Dallaban Leather Gloves",
+  "slot": "Luvas",
+  "defesa": 2,
+  "ataque": 12,
+  "efeitos": "Crit. Hit Chance : 1 Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Dark Marksman's Plate Gloves",
+  "slot": "Luvas",
+  "defesa": 5,
+  "ataque": 12,
+  "efeitos": "Move Speed : 1",
+  "abyss_gear": [
+   "Haste I",
+   "Shockward I"
+  ],
+  "conjunto": "Dark Marksman Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Dark Ringleader's Leather Gloves",
+  "slot": "Luvas",
+  "defesa": 5,
+  "ataque": 12,
+  "efeitos": "Crit. Hit Chance : 1 Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": "Dark Ring Leader's Armor Set",
+  "conjunto_origem": "inferido pelo nome (grafia diferente)",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Demeniss Elite Soldier Plate Gloves",
+  "slot": "Luvas",
+  "defesa": 2,
+  "ataque": 11,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Demenissian Council Gloves",
+  "slot": "Luvas",
+  "defesa": 12,
+  "ataque": 30,
+  "efeitos": "Atk Speed : 1",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Demenissian Council Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Demenissian Uniform Leather Gloves",
+  "slot": "Luvas",
+  "defesa": 18,
+  "ataque": 29,
+  "efeitos": "Crit. Hit Chance : 3 Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": "Demenissian Armor Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Duskfang Leather Gloves",
+  "slot": "Luvas",
+  "defesa": 6,
+  "ataque": 14,
+  "efeitos": "Crit. Hit Chance : 1 Lightning Res : Lv. 1",
+  "abyss_gear": [
+   "Fortification I",
+   "Vitality I"
+  ],
+  "conjunto": "Duskfang Armor Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Eclipsed Solas Plate Gloves",
+  "slot": "Luvas",
+  "defesa": 17,
+  "ataque": 36,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Elegant Carmine Plate Gloves",
+  "slot": "Luvas",
+  "defesa": 19,
+  "ataque": 35,
+  "efeitos": null,
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Elegant Carmine Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Executioner of Darkness Plate Gloves",
+  "slot": "Luvas",
+  "defesa": 19,
+  "ataque": 35,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": "Executioner of Darkness Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Fluttering Radiance Plate Gloves",
+  "slot": "Luvas",
+  "defesa": 4,
+  "ataque": 15,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Forsaken Oath Plate Gloves",
+  "slot": "Luvas",
+  "defesa": 18,
+  "ataque": 34,
+  "efeitos": "Crit. Hit Chance : 1 Special Effect :; Swim Speed Multiplier 4%; Increases Max Breathing by 105",
+  "abyss_gear": [
+   "Destruction I",
+   "Insight I"
+  ],
+  "conjunto": "Forsaken Oath Plate Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Frostcursed Plate Gloves",
+  "slot": "Luvas",
+  "defesa": 5,
+  "ataque": 17,
+  "efeitos": null,
+  "abyss_gear": [
+   "Ice Resistance Lv 1",
+   "Damage Reduction 1.0"
+  ],
+  "conjunto": "Frostcursed Armor Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Golden Greed Plate Gloves",
+  "slot": "Luvas",
+  "defesa": 20,
+  "ataque": 11,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Goldlight Plate Gloves",
+  "slot": "Luvas",
+  "defesa": 19,
+  "ataque": 25,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": "Goldlight Plate Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Great Thief's Gloves",
+  "slot": "Luvas",
+  "defesa": 5,
+  "ataque": 15,
+  "efeitos": "Great Thief",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Grey Wolf Leather Gloves",
+  "slot": "Luvas",
+  "defesa": 4,
+  "ataque": 17,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": "Grey Wolf Armor Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Grotevant Plate Gloves",
+  "slot": "Luvas",
+  "defesa": 3,
+  "ataque": 18,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": "Grotevant Plate Armor Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hernand Ceremonial Guard Gloves",
+  "slot": "Luvas",
+  "defesa": 4,
+  "ataque": 17,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": "Hernand Ceremonial Guard Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Icewing Plate Gloves",
+  "slot": "Luvas",
+  "defesa": 1,
+  "ataque": 14,
+  "efeitos": null,
+  "abyss_gear": [
+   "Aegis I",
+   "Shockward I"
+  ],
+  "conjunto": "Icewing Plate Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Ironwilled Guardian's Leather Gloves",
+  "slot": "Luvas",
+  "defesa": 2,
+  "ataque": 13,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Jester Leather Gloves",
+  "slot": "Luvas",
+  "defesa": 1,
+  "ataque": 9,
+  "efeitos": "Crit. Hit Chance : 2 Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Kairos Plate Gloves",
+  "slot": "Luvas",
+  "defesa": 3,
+  "ataque": 18,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": "Kairos Plate Armor Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Light of the Battlefield Plate Gloves",
+  "slot": "Luvas",
+  "defesa": 19,
+  "ataque": 35,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Master Trainer's Touch",
+  "slot": "Luvas",
+  "defesa": 3,
+  "ataque": 11,
+  "efeitos": "Crit. Hit Chance : 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Melvin Leather Gloves",
+  "slot": "Luvas",
+  "defesa": 1,
+  "ataque": 11,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Northern Fighter's Leather Gloves",
+  "slot": "Luvas",
+  "defesa": 1,
+  "ataque": 9,
+  "efeitos": "Crit. Hit Chance : 2 Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Pavis Leather Gloves",
+  "slot": "Luvas",
+  "defesa": 2,
+  "ataque": 13,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Plate Gloves of Cursed Soul",
+  "slot": "Luvas",
+  "defesa": 6,
+  "ataque": 13,
+  "efeitos": null,
+  "abyss_gear": [
+   "Fortification I",
+   "Flameward I"
+  ],
+  "conjunto": "Cursed Soul Armor Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Plate Gloves of the Fallen Kingdom",
+  "slot": "Luvas",
+  "defesa": 3,
+  "ataque": 13,
+  "efeitos": null,
+  "abyss_gear": [
+   "Food Effect Lv 1",
+   "Health +0.2 every 1 sec"
+  ],
+  "conjunto": "Fallen Kingdom Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Plate Gloves of the Shadows",
+  "slot": "Luvas",
+  "defesa": 3,
+  "ataque": 18,
+  "efeitos": null,
+  "abyss_gear": [
+   "Climb Speed Multiplier 2.0%",
+   "Swim Speed Multiplier 2.0%"
+  ],
+  "conjunto": "Shadows Armor Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Plate Gloves of Void",
+  "slot": "Luvas",
+  "defesa": 18,
+  "ataque": 33,
+  "efeitos": "Health Siphon Lv 1",
+  "abyss_gear": [
+   "Destruction I",
+   "Swift I"
+  ],
+  "conjunto": "Void Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Scorchflame Plate Gloves",
+  "slot": "Luvas",
+  "defesa": 5,
+  "ataque": 12,
+  "efeitos": null,
+  "abyss_gear": [
+   "Volcanic Eruption",
+   "Spirit +0.1 every 1 sec"
+  ],
+  "conjunto": "Scorchflame Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Skyblazer Leather Gloves",
+  "slot": "Luvas",
+  "defesa": 18,
+  "ataque": 30,
+  "efeitos": "Crit. Hit Chance : 2 Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": "Skyblazer Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Sunken Azuretide Plate Gloves",
+  "slot": "Luvas",
+  "defesa": 18,
+  "ataque": 33,
+  "efeitos": "Swim Speed Multiplier 4%; Increase max breathing by 15",
+  "abyss_gear": [
+   "Vitality I",
+   "Blessing of the Earth I"
+  ],
+  "conjunto": "Sunken Azuretide Plate Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Sunset Reed Cloth Gloves",
+  "slot": "Luvas",
+  "defesa": 12,
+  "ataque": 30,
+  "efeitos": "Atk Speed : 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Tariv Cloth Gloves",
+  "slot": "Luvas",
+  "defesa": 12,
+  "ataque": 27,
+  "efeitos": "Atk Speed : 3",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "The Helms' Plate Gloves",
+  "slot": "Luvas",
+  "defesa": 4,
+  "ataque": 15,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Valortread Plate Gloves",
+  "slot": "Luvas",
+  "defesa": 17,
+  "ataque": 36,
+  "efeitos": null,
+  "abyss_gear": [
+   "Flameward I",
+   "Fortification I"
+  ],
+  "conjunto": "Valortread Plate Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Wanderer of Faith Leather Gloves",
+  "slot": "Luvas",
+  "defesa": 33,
+  "ataque": 18,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [
+   "Relentless",
+   "Kinetic Burst"
+  ],
+  "conjunto": "Wanderer of Faith Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Ynitium Leather Gloves",
+  "slot": "Luvas",
+  "defesa": 18,
+  "ataque": 33,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": "Ynitium Armor Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Architect's Leather Boots",
+  "slot": "Botas",
+  "defesa": 16,
+  "ataque": 28,
+  "efeitos": "Move Speed : 2 Lightning Res : Lv. 1",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Architect's Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Ashad Plate Boots",
+  "slot": "Botas",
+  "defesa": 21,
+  "ataque": 34,
+  "efeitos": null,
+  "abyss_gear": [
+   "Vitality I",
+   "Ascent I"
+  ],
+  "conjunto": "Ashad Plate Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Ashen Wolf's Leather Boots",
+  "slot": "Botas",
+  "defesa": 18,
+  "ataque": 29,
+  "efeitos": "Crit. Hit Chance : 3 Lightning Res : Lv. 1",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Ashen Wolf's Leather Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Ator's Will Leather Boots",
+  "slot": "Botas",
+  "defesa": 18,
+  "ataque": 33,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Ator's Will Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Autumn Banquet Leather Boots",
+  "slot": "Botas",
+  "defesa": 21,
+  "ataque": 30,
+  "efeitos": "Crit. Hit Chance : 2 Lightning Res : Lv. 1",
+  "abyss_gear": [
+   "Ascent I",
+   "Fortification I"
+  ],
+  "conjunto": "Autumn Banquet Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Belkandor Plate Boots",
+  "slot": "Botas",
+  "defesa": 2,
+  "ataque": 16,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Canta Plate Boots",
+  "slot": "Botas",
+  "defesa": 19,
+  "ataque": 35,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": "Canta Plate Armor Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Carta Plate Boots",
+  "slot": "Botas",
+  "defesa": 21,
+  "ataque": 34,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": "Carta Plate Armor Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Charter's Diving Boots",
+  "slot": "Botas",
+  "defesa": 33,
+  "ataque": 21,
+  "efeitos": "Swim Speed Multiplier",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Charter's Light Diving Boots",
+  "slot": "Botas",
+  "defesa": 33,
+  "ataque": 21,
+  "efeitos": "Swim Speed Multiplier",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Charter's Light Diving Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Dark Marksman's Plate Boots",
+  "slot": "Botas",
+  "defesa": 4,
+  "ataque": 14,
+  "efeitos": "Move Speed : 1",
+  "abyss_gear": [
+   "Haste I",
+   "Fortification I"
+  ],
+  "conjunto": "Dark Marksman Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Demenissian Council Boots",
+  "slot": "Botas",
+  "defesa": 18,
+  "ataque": 33,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Demenissian Council Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Demenissian Elite Uniform Leather Boots",
+  "slot": "Botas",
+  "defesa": 4,
+  "ataque": 13,
+  "efeitos": "Atk Speed : 1 Move Speed : 1 Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": "Demenissian Armor Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Elegant Carmine Plate Boots",
+  "slot": "Botas",
+  "defesa": 19,
+  "ataque": 35,
+  "efeitos": null,
+  "abyss_gear": [
+   "Vigor I"
+  ],
+  "conjunto": "Elegant Carmine Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Executioner of Darkness Plate Boots",
+  "slot": "Botas",
+  "defesa": 19,
+  "ataque": 35,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": "Executioner of Darkness Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Fire Walk Boots",
+  "slot": "Botas",
+  "defesa": 3,
+  "ataque": 11,
+  "efeitos": "Move Speed : 1 Special Effect :; Fiery Wake",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Fisherman's Leather Boots",
+  "slot": "Botas",
+  "defesa": 18,
+  "ataque": 29,
+  "efeitos": "Crit. Hit Chance : 2 Lightning Res : Lv. 1 Special Effect :; Fisherman's Focus",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Fisherman's Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Forsaken Oath Plate Boots",
+  "slot": "Botas",
+  "defesa": 18,
+  "ataque": 34,
+  "efeitos": "Move Speed : 1 Special Effect :; Swim Speed Multiplier 4%; Increases Max Breathing by 105",
+  "abyss_gear": [
+   "Destruction I",
+   "Haste I"
+  ],
+  "conjunto": "Forsaken Oath Plate Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Frostcursed Plate Boots",
+  "slot": "Botas",
+  "defesa": 5,
+  "ataque": 17,
+  "efeitos": null,
+  "abyss_gear": [
+   "+10.0% Contribution EXP Gain"
+  ],
+  "conjunto": "Frostcursed Armor Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Frozen Heart Plate Boots",
+  "slot": "Botas",
+  "defesa": 19,
+  "ataque": 35,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": "Frozen Heart Plate Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Golden Greed Plate Boots",
+  "slot": "Botas",
+  "defesa": 19,
+  "ataque": 35,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Grey Wolf Leather Boots",
+  "slot": "Botas",
+  "defesa": 2,
+  "ataque": 13,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": "Grey Wolf Armor Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Grotevant Plate Boots",
+  "slot": "Botas",
+  "defesa": 3,
+  "ataque": 18,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": "Grotevant Plate Armor Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Helms' Leather Boots",
+  "slot": "Botas",
+  "defesa": 2,
+  "ataque": 12,
+  "efeitos": "Crit. Hit Chance : 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hernand Ceremonial Guard Boots",
+  "slot": "Botas",
+  "defesa": 4,
+  "ataque": 17,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": "Hernand Ceremonial Guard Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hernandian Banquet Leather Boots",
+  "slot": "Botas",
+  "defesa": 1,
+  "ataque": 9,
+  "efeitos": "Move Speed : 1 Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hungering Fang Leather Boots",
+  "slot": "Botas",
+  "defesa": 4,
+  "ataque": 16,
+  "efeitos": "Crit. Hit Chance : 1 Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Icewing Plate Boots",
+  "slot": "Botas",
+  "defesa": 6,
+  "ataque": 13,
+  "efeitos": null,
+  "abyss_gear": [
+   "Surge I",
+   "Fortification I"
+  ],
+  "conjunto": "Icewing Plate Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Kairos Plate Boots",
+  "slot": "Botas",
+  "defesa": 3,
+  "ataque": 18,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": "Kairos Plate Armor Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Kuku Breeze-Step Boots",
+  "slot": "Botas",
+  "defesa": 4,
+  "ataque": 17,
+  "efeitos": "Lightning Res : Lv. 3 Special Effect :; Breeze Step",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Kuku Rishi's Boots",
+  "slot": "Botas",
+  "defesa": 3,
+  "ataque": 14,
+  "efeitos": "Lightning Res : Lv. 3 Special Effect :; Rishi's Footsteps",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Lascaux Leather Boots",
+  "slot": "Botas",
+  "defesa": 18,
+  "ataque": 30,
+  "efeitos": "Crit. Hit Chance : 2 Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Lauques Leather Boots",
+  "slot": "Botas",
+  "defesa": 2,
+  "ataque": 11,
+  "efeitos": "Crit. Hit Chance : 2",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Light of the Battlefield Plate Boots",
+  "slot": "Botas",
+  "defesa": 19,
+  "ataque": 35,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Odeck's Protector Plate Boots",
+  "slot": "Botas",
+  "defesa": 5,
+  "ataque": 16,
+  "efeitos": "Atk Speed : 1 Move Speed : 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Official Knight's Leather Boots",
+  "slot": "Botas",
+  "defesa": 18,
+  "ataque": 29,
+  "efeitos": "Crit. Hit Chance : 3 Lightning Res : Lv. 1",
+  "abyss_gear": [
+   "Frostward I",
+   "Ascent I"
+  ],
+  "conjunto": "Official Knight's Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Official Knight's Leather Gloves",
+  "slot": "Botas",
+  "defesa": 18,
+  "ataque": 30,
+  "efeitos": "Crit. Hit Chance : 2 Lightning Res : Lv. 1",
+  "abyss_gear": [
+   "Fortification I",
+   "Service I"
+  ],
+  "conjunto": "Official Knight's Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Plate Boots of Cursed Soul",
+  "slot": "Botas",
+  "defesa": 4,
+  "ataque": 14,
+  "efeitos": "Move Speed : 1",
+  "abyss_gear": [
+   "Haste I",
+   "Fortification I"
+  ],
+  "conjunto": "Cursed Soul Armor Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Plate Boots of the Fallen Kingdom",
+  "slot": "Botas",
+  "defesa": 5,
+  "ataque": 12,
+  "efeitos": null,
+  "abyss_gear": [
+   "Stamina Regen +2%",
+   "Climb Speed Multiplier 2.0%"
+  ],
+  "conjunto": "Fallen Kingdom Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Plate Boots of the Shadows",
+  "slot": "Botas",
+  "defesa": 7,
+  "ataque": 16,
+  "efeitos": null,
+  "abyss_gear": [
+   "+10% Skill EXP Gain",
+   "Climb Speed Multiplier 2.0%"
+  ],
+  "conjunto": "Shadows Armor Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Plate Boots of Void",
+  "slot": "Botas",
+  "defesa": 17,
+  "ataque": 34,
+  "efeitos": "Crit. Hit Chance : 2",
+  "abyss_gear": [
+   "Destruction I",
+   "Haste I"
+  ],
+  "conjunto": "Void Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Radiant Plate Boots",
+  "slot": "Botas",
+  "defesa": 19,
+  "ataque": 35,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Scholastone Boots",
+  "slot": "Botas",
+  "defesa": 18,
+  "ataque": 33,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "Scholastone Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Scorchflame Leather Boots",
+  "slot": "Botas",
+  "defesa": 18,
+  "ataque": 29,
+  "efeitos": "Crit. Hit Chance : 3 Lightning Res : Lv. 1",
+  "abyss_gear": [
+   "Aptitude I",
+   "Vitality I"
+  ],
+  "conjunto": "Scorchflame Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Sein Leather Boots",
+  "slot": "Botas",
+  "defesa": 1,
+  "ataque": 11,
+  "efeitos": "Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Solas Plate Boots",
+  "slot": "Botas",
+  "defesa": 17,
+  "ataque": 36,
+  "efeitos": "Move Speed : 3",
+  "abyss_gear": [],
+  "conjunto": "Solas Plate Armor Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "St. Halssius Priest's Leather Footwear",
+  "slot": "Botas",
+  "defesa": 2,
+  "ataque": 9,
+  "efeitos": "Move Speed : 1 Lightning Res : Lv. 1",
+  "abyss_gear": [
+   "None"
+  ],
+  "conjunto": "St. Halssius Priest Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Stirrups of the Open Sky",
+  "slot": "Botas",
+  "defesa": 3,
+  "ataque": 11,
+  "efeitos": "Move Speed : 1 Special Effect :; Increase Grip",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Sunken Azuretide Plate Boots",
+  "slot": "Botas",
+  "defesa": 18,
+  "ataque": 33,
+  "efeitos": "Move Speed : 1 Special Effect :; Swim Speed Multiplier 4%; Increases Max Breathing by 105",
+  "abyss_gear": [
+   "Frostward I",
+   "Haste I"
+  ],
+  "conjunto": "Sunken Azuretide Plate Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Tesslit Leather Boots",
+  "slot": "Botas",
+  "defesa": 3,
+  "ataque": 14,
+  "efeitos": "Crit. Hit Chance : 1 Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "The Masked Liberator's Leather Boots",
+  "slot": "Botas",
+  "defesa": 18,
+  "ataque": 30,
+  "efeitos": "Crit. Hit Chance : 2 Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Unyielding Warrior's Plate Boots",
+  "slot": "Botas",
+  "defesa": 4,
+  "ataque": 10,
+  "efeitos": null,
+  "abyss_gear": [],
+  "conjunto": "Unyielding Warrior Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Valortread Plate Boots",
+  "slot": "Botas",
+  "defesa": 21,
+  "ataque": 34,
+  "efeitos": null,
+  "abyss_gear": [
+   "Surge I",
+   "Aegis I"
+  ],
+  "conjunto": "Valortread Plate Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Vaporwalker",
+  "slot": "Botas",
+  "defesa": 20,
+  "ataque": 32,
+  "efeitos": "Skipping Stones",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Wanderer of Faith Leather Boots",
+  "slot": "Botas",
+  "defesa": 18,
+  "ataque": 29,
+  "efeitos": "Move Speed : 1 Crit. Hit Chance : 3 Lightning Res : Lv. 1",
+  "abyss_gear": [
+   "Shockward I",
+   "Haste I"
+  ],
+  "conjunto": "Wanderer of Faith Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Wolf Tracker Leather Boots",
+  "slot": "Botas",
+  "defesa": 16,
+  "ataque": 28,
+  "efeitos": "Move Speed : 2",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Woodbrock Leather Boots",
+  "slot": "Botas",
+  "defesa": 2,
+  "ataque": 11,
+  "efeitos": "Crit. Hit Chance : 2",
+  "abyss_gear": [],
+  "conjunto": null,
+  "conjunto_origem": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Ynitium Leather Boots",
+  "slot": "Botas",
+  "defesa": 18,
+  "ataque": 29,
+  "efeitos": "Crit. Hit Chance : 3 Lightning Res : Lv. 1",
+  "abyss_gear": [],
+  "conjunto": "Ynitium Armor Set",
+  "conjunto_origem": "inferido pelo nome",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Valortread Plate Cloak",
+  "slot": "Capa",
+  "defesa": 12,
+  "ataque": 0,
+  "efeitos": "Fire Resistance : Lv.3",
+  "abyss_gear": [],
+  "conjunto": "Valortread Plate Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Elegant Carmine Leather Cloak",
+  "slot": "Capa",
+  "defesa": 12,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv.3",
+  "abyss_gear": [],
+  "conjunto": "Elegant Carmine Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Autumn Banquet Cloth Cloak",
+  "slot": "Capa",
+  "defesa": 12,
+  "ataque": 0,
+  "efeitos": "Ice Resistance : Lv.3",
+  "abyss_gear": [],
+  "conjunto": "Autumn Banquet Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Wanderer of Faith Leather Cloak",
+  "slot": "Capa",
+  "defesa": 12,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv.3",
+  "abyss_gear": [],
+  "conjunto": "Wanderer of Faith Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Official Knight's Cloth Cloak",
+  "slot": "Capa",
+  "defesa": 18,
+  "ataque": 0,
+  "efeitos": "Ice Resistance : Lv.3",
+  "abyss_gear": [],
+  "conjunto": "Official Knight's Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Ashen Wolf's Leather Cloak",
+  "slot": "Capa",
+  "defesa": 12,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv.3",
+  "abyss_gear": [],
+  "conjunto": "Ashen Wolf's Leather Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Ashad Plate Cloak",
+  "slot": "Capa",
+  "defesa": 12,
+  "ataque": 0,
+  "efeitos": "Fire Resistance : Lv.3",
+  "abyss_gear": [],
+  "conjunto": "Ashad Plate Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Demenissian Council Cloak",
+  "slot": "Capa",
+  "defesa": 15,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv.3",
+  "abyss_gear": [],
+  "conjunto": "Demenissian Council Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Plate Cloak of Void",
+  "slot": "Capa",
+  "defesa": 10,
+  "ataque": 0,
+  "efeitos": "Move Speed : Lv.1 Fire Resistance : Lv.5",
+  "abyss_gear": [],
+  "conjunto": "Void Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Fisherman's Cloth Cloak",
+  "slot": "Capa",
+  "defesa": 18,
+  "ataque": 0,
+  "efeitos": "Move Speed : Lv.1 Ice Resistance : Lv.3",
+  "abyss_gear": [],
+  "conjunto": "Fisherman's Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Leather Cloak of the Fallen Kingdom",
+  "slot": "Capa",
+  "defesa": 1,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv.3",
+  "abyss_gear": [],
+  "conjunto": "Fallen Kingdom Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Scholastone Cloak",
+  "slot": "Capa",
+  "defesa": 5,
+  "ataque": 0,
+  "efeitos": "Ice Resistance : Lv.3",
+  "abyss_gear": [],
+  "conjunto": "Scholastone Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "St. Halssius Priest's Cloak",
+  "slot": "Capa",
+  "defesa": 3,
+  "ataque": 0,
+  "efeitos": "Ice Resistance : Lv.3",
+  "abyss_gear": [],
+  "conjunto": "St. Halssius Priest Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Frostcursed Plate Cloak",
+  "slot": "Capa",
+  "defesa": 3,
+  "ataque": 0,
+  "efeitos": "Ice Resistance : Lv.3",
+  "abyss_gear": [],
+  "conjunto": "Frostcursed Armor Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Scorchflame Plate Cloak",
+  "slot": "Capa",
+  "defesa": 2,
+  "ataque": 0,
+  "efeitos": "Fire Resistance : Lv.3",
+  "abyss_gear": [],
+  "conjunto": "Scorchflame Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Dark Marksman's Plate Cloak",
+  "slot": "Capa",
+  "defesa": 3,
+  "ataque": 0,
+  "efeitos": "Fire Resistance : Lv.3",
+  "abyss_gear": [],
+  "conjunto": "Dark Marksman Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Plate Cloak of Cursed Soul",
+  "slot": "Capa",
+  "defesa": 2,
+  "ataque": 0,
+  "efeitos": "Fire Resistance : Lv.3",
+  "abyss_gear": [],
+  "conjunto": "Cursed Soul Armor Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Icewing Plate Cloak",
+  "slot": "Capa",
+  "defesa": 12,
+  "ataque": 0,
+  "efeitos": "Fire Resistance : Lv.3",
+  "abyss_gear": [],
+  "conjunto": "Icewing Plate Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Plate Cloak of the Shadows",
+  "slot": "Capa",
+  "defesa": 3,
+  "ataque": 0,
+  "efeitos": "Fire Resistance : Lv.7",
+  "abyss_gear": [],
+  "conjunto": "Shadows Armor Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Duskfang Leather Cloak",
+  "slot": "Capa",
+  "defesa": 1,
+  "ataque": 0,
+  "efeitos": "Lightning Res : Lv.3",
+  "abyss_gear": [],
+  "conjunto": "Duskfang Armor Set",
+  "conjunto_origem": "página do conjunto",
+  "fonte": "Game8",
+  "confianca": "media"
+ }
+]
