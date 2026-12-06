@@ -30,6 +30,9 @@ CREATE TABLE missoes_faccao(nome PRIMARY KEY,faccao,recompensa,fonte,confianca);
 CREATE TABLE missoes_pcgamesn(capitulo,nome,cruzamento_game8,fonte,confianca);
 CREATE TABLE pecas_armadura(nome PRIMARY KEY,slot,defesa INT,ataque INT,efeitos,conjunto,conjunto_origem,fonte,confianca);
 CREATE TABLE pecas_abyss_gear(peca,gear);
+CREATE TABLE receitas(nome PRIMARY KEY,estacao,efeito,ingredientes_truncados INT,fonte,confianca);
+CREATE TABLE receita_ingredientes(receita,item,qtd INT);
+CREATE TABLE manuais(nome PRIMARY KEY,tipo,como_obter,receita,fonte,confianca);
 CREATE TABLE fontes(id INT PRIMARY KEY,nome,url);
 """)
 for r in L("regioes"):
@@ -59,7 +62,11 @@ for m in L("missoes_pcgamesn"): db.execute("INSERT INTO missoes_pcgamesn VALUES(
 for a in L("pecas_armadura"):
     db.execute("INSERT INTO pecas_armadura VALUES(?,?,?,?,?,?,?,?,?)",(a["nome"],a["slot"],a["defesa"],a["ataque"],a["efeitos"],a["conjunto"],a["conjunto_origem"],a["fonte"],a["confianca"]))
     db.executemany("INSERT INTO pecas_abyss_gear VALUES(?,?)",[(a["nome"],g) for g in a["abyss_gear"]])
+for r in L("receitas"):
+    db.execute("INSERT INTO receitas VALUES(?,?,?,?,?,?)",(r["nome"],r["estacao"],r["efeito"],int(r["ingredientes_truncados"]),r["fonte"],r["confianca"]))
+    db.executemany("INSERT INTO receita_ingredientes VALUES(?,?,?)",[(r["nome"],i["item"],i["qtd"]) for i in r["ingredientes"]])
+for m in L("manuais")["manuais"]: db.execute("INSERT INTO manuais VALUES(?,?,?,?,?,?)",(m["nome"],m["tipo"],m["como_obter"],m["receita"],m["fonte"],m["confianca"]))
 for f in L("fontes"): db.execute("INSERT INTO fontes VALUES(?,?,?)",(f["id"],f["nome"],f["url"]))
 db.commit()
-for t in ["regioes","locais","personagens","faccoes","chefes","armas","habilidades","sistemas","capitulos","armas_abyss_gear","acessorios","abyss_gear","consumiveis","ferramentas","coletaveis","conjuntos_armadura","montarias","pecas_armadura","pecas_abyss_gear","missoes","subquests","missoes_faccao","missoes_pcgamesn","fontes"]:
+for t in ["regioes","locais","personagens","faccoes","chefes","armas","habilidades","sistemas","capitulos","armas_abyss_gear","acessorios","abyss_gear","consumiveis","ferramentas","coletaveis","conjuntos_armadura","montarias","receitas","receita_ingredientes","manuais","pecas_armadura","pecas_abyss_gear","missoes","subquests","missoes_faccao","missoes_pcgamesn","fontes"]:
     print(t, db.execute(f"SELECT count(*) FROM {t}").fetchone()[0])

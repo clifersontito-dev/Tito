@@ -1,0 +1,6018 @@
+[
+ {
+  "nome": "Abyssal Assimilation (+0)",
+  "ingredientes": [
+   {
+    "item": "Aegis I",
+    "qtd": 1
+   },
+   {
+    "item": "Fortitude I",
+    "qtd": 1
+   },
+   {
+    "item": "Vitality I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Abyssal Rays (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Haste I",
+    "qtd": 1
+   },
+   {
+    "item": "Surge I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Abyssbane I (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Composure I",
+    "qtd": 1
+   },
+   {
+    "item": "Haste I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Abyssbane II",
+  "ingredientes": [
+   {
+    "item": "Abyssbane I",
+    "qtd": 2
+   },
+   {
+    "item": "Mercury",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Abyssbane II (+0)",
+  "ingredientes": [
+   {
+    "item": "Abyssbane I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Abyssbane III (+0)",
+  "ingredientes": [
+   {
+    "item": "Abyssbane II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Aegis I (+0)",
+  "ingredientes": [
+   {
+    "item": "Abyss Cell",
+    "qtd": 1
+   },
+   {
+    "item": "Azurite",
+    "qtd": 1
+   },
+   {
+    "item": "Defense Reagent",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Aegis II (+0)",
+  "ingredientes": [
+   {
+    "item": "Aegis I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Aegis III (+0)",
+  "ingredientes": [
+   {
+    "item": "Aegis II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Alchemy Formula: Apollonia's Elixer",
+  "ingredientes": [],
+  "ingredientes_truncados": false,
+  "estacao": "cauldron",
+  "efeito": "Consumable elixir with a temporary combat buff",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Alchemy Formula: Astrid's Elixir",
+  "ingredientes": [
+   {
+    "item": "Empty Bottle",
+    "qtd": 1
+   },
+   {
+    "item": "Any Alchemy SP Main Tier2",
+    "qtd": 4
+   },
+   {
+    "item": "Any Alchemy Attack Sub Tier2",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cauldron",
+  "efeito": "A formula to craft Astrid's Elixir using a cauldron. Effect: Fixes Stamina",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Alchemy Formula: Freya's Lesser Elixer",
+  "ingredientes": [],
+  "ingredientes_truncados": false,
+  "estacao": "cauldron",
+  "efeito": "Consumable elixir with a temporary combat buff",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Alchemy Formula: Gold Bar",
+  "ingredientes": [
+   {
+    "item": "Brimstone",
+    "qtd": 3
+   },
+   {
+    "item": "Mercury",
+    "qtd": 3
+   },
+   {
+    "item": "Silver Ore",
+    "qtd": 10
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cauldron",
+  "efeito": "A document detailing the method for creating gold bars, the most precious metal in the world and the very source of wealth.",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Alchemy Formula: Palmar Pill",
+  "ingredientes": [
+   {
+    "item": "Water",
+    "qtd": 2
+   },
+   {
+    "item": "Any Medical",
+    "qtd": 15
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cauldron",
+  "efeito": "A formula for crafting Palmar Pill, a mystical pill that partially restores Health and puts one back on their feet. Put the materials into the cauldron to craft the pill through alchemy.",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Alchemy Formula: Platinum",
+  "ingredientes": [
+   {
+    "item": "Gold Bar",
+    "qtd": 1
+   },
+   {
+    "item": "Brimstone",
+    "qtd": 4
+   },
+   {
+    "item": "Mercury",
+    "qtd": 3
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cauldron",
+  "efeito": "A document detailing the method for creating platinum, a rare silvery ore that is highly conductive to magical energy, used in crafting advanced alchemical catalysts or endurance enhancers.",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Ancient Reckoning (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Fortification I",
+    "qtd": 1
+   },
+   {
+    "item": "Vitality I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Ancient Retribution (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Shockward I",
+    "qtd": 1
+   },
+   {
+    "item": "Composure I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Ancient Wrath (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Flameward I",
+    "qtd": 1
+   },
+   {
+    "item": "Composure I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Aptitude I (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Insight I",
+    "qtd": 1
+   },
+   {
+    "item": "Vigor I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Aptitude II",
+  "ingredientes": [
+   {
+    "item": "Aptitude I",
+    "qtd": 2
+   },
+   {
+    "item": "Brimstone",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Aptitude II (+0)",
+  "ingredientes": [
+   {
+    "item": "Aptitude I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Aptitude III (+0)",
+  "ingredientes": [
+   {
+    "item": "Aptitude II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Arrow",
+  "ingredientes": [
+   {
+    "item": "Timber",
+    "qtd": 5
+   },
+   {
+    "item": "Iron Ore",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "smithy",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Arrow Rain (+0)",
+  "ingredientes": [
+   {
+    "item": "Fortification I",
+    "qtd": 1
+   },
+   {
+    "item": "Swift I",
+    "qtd": 1
+   },
+   {
+    "item": "Composure I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Ascent I (+0)",
+  "ingredientes": [
+   {
+    "item": "Abyss Cell",
+    "qtd": 1
+   },
+   {
+    "item": "Diamond",
+    "qtd": 1
+   },
+   {
+    "item": "Defense Reagent",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Ascent II (+0)",
+  "ingredientes": [
+   {
+    "item": "Ascent I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Ascent III (+0)",
+  "ingredientes": [
+   {
+    "item": "Ascent II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Assorted Braised Fish",
+  "ingredientes": [
+   {
+    "item": "Fish Fillet",
+    "qtd": 4
+   },
+   {
+    "item": "Egg",
+    "qtd": 1
+   },
+   {
+    "item": "Cooking Oil",
+    "qtd": 4
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Assorted Meat and Fish Skewers",
+  "ingredientes": [
+   {
+    "item": "Fish Fillet",
+    "qtd": 4
+   },
+   {
+    "item": "Cooking Oil",
+    "qtd": 4
+   },
+   {
+    "item": "Any Vegetable",
+    "qtd": 4
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cauldron",
+  "efeito": "A well-balanced spread with fresh seafood, meat, and vegetable side dishes. It is a hearty yet refined meal, perfect for sharing with any companion.",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Ator's Orb (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Fortitude I",
+    "qtd": 1
+   },
+   {
+    "item": "Vitality I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Battered Fish",
+  "ingredientes": [
+   {
+    "item": "Fish Fillet",
+    "qtd": 2
+   },
+   {
+    "item": "Egg",
+    "qtd": 1
+   },
+   {
+    "item": "Cooking Oil",
+    "qtd": 3
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Battered Grains",
+  "ingredientes": [
+   {
+    "item": "Egg",
+    "qtd": 1
+   },
+   {
+    "item": "Any Grain Tier1",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Battered Meat",
+  "ingredientes": [
+   {
+    "item": "Egg",
+    "qtd": 1
+   },
+   {
+    "item": "Cooking Oil",
+    "qtd": 3
+   },
+   {
+    "item": "Any Meat",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Battered Meat and Fish",
+  "ingredientes": [
+   {
+    "item": "Fish Fillet",
+    "qtd": 2
+   },
+   {
+    "item": "Egg",
+    "qtd": 3
+   },
+   {
+    "item": "Cooking Oil",
+    "qtd": 3
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Battered Seafood",
+  "ingredientes": [
+   {
+    "item": "Egg",
+    "qtd": 2
+   },
+   {
+    "item": "Cooking Oil",
+    "qtd": 3
+   },
+   {
+    "item": "Any SeaFood All",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Battered Vegetables",
+  "ingredientes": [
+   {
+    "item": "Egg",
+    "qtd": 1
+   },
+   {
+    "item": "Any Vegetable",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Beastbane I (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Composure I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Beastbane II",
+  "ingredientes": [
+   {
+    "item": "Beastbane I",
+    "qtd": 2
+   },
+   {
+    "item": "Mercury",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Beastbane II (+0)",
+  "ingredientes": [
+   {
+    "item": "Beastbane I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Beastbane III (+0)",
+  "ingredientes": [
+   {
+    "item": "Beastbane II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Bird Soup",
+  "ingredientes": [
+   {
+    "item": "Wild Ginseng",
+    "qtd": 1
+   },
+   {
+    "item": "Salt",
+    "qtd": 1
+   },
+   {
+    "item": "Water",
+    "qtd": 3
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Blessing of Nature I (+0)",
+  "ingredientes": [
+   {
+    "item": "Vigor I",
+    "qtd": 1
+   },
+   {
+    "item": "Vitality I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Blessing of Nature II",
+  "ingredientes": [
+   {
+    "item": "Blessing of Nature I",
+    "qtd": 2
+   },
+   {
+    "item": "Brimstone",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Blessing of Nature II (+0)",
+  "ingredientes": [
+   {
+    "item": "Blessing of Nature I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Blessing of Nature III (+0)",
+  "ingredientes": [
+   {
+    "item": "Blessing of Nature II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Blessing of the Beast I (+0)",
+  "ingredientes": [
+   {
+    "item": "Vigor I",
+    "qtd": 1
+   },
+   {
+    "item": "Ascent I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Blessing of the Beast II",
+  "ingredientes": [
+   {
+    "item": "Blessing of the Beast I",
+    "qtd": 2
+   },
+   {
+    "item": "Brimstone",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Blessing of the Beast II (+0)",
+  "ingredientes": [
+   {
+    "item": "Blessing of the Beast I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Blessing of the Beast III (+0)",
+  "ingredientes": [
+   {
+    "item": "Blessing of the Beast II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Blessing of the Earth I (+0)",
+  "ingredientes": [
+   {
+    "item": "Vigor I",
+    "qtd": 1
+   },
+   {
+    "item": "Fortification I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Blessing of the Earth II",
+  "ingredientes": [
+   {
+    "item": "Blessing of the Earth I",
+    "qtd": 2
+   },
+   {
+    "item": "Rubber",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Blessing of the Earth II (+0)",
+  "ingredientes": [
+   {
+    "item": "Blessing of the Earth I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Blessing of the Earth III (+0)",
+  "ingredientes": [
+   {
+    "item": "Blessing of the Earth II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Blessing of the Forest I (+0)",
+  "ingredientes": [
+   {
+    "item": "Vigor I",
+    "qtd": 1
+   },
+   {
+    "item": "Surge I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Blessing of the Forest II",
+  "ingredientes": [
+   {
+    "item": "Blessing of the Forest I",
+    "qtd": 2
+   },
+   {
+    "item": "Brimstone",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Blessing of the Forest II (+0)",
+  "ingredientes": [
+   {
+    "item": "Blessing of the Forest I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Blessing of the Forest III (+0)",
+  "ingredientes": [
+   {
+    "item": "Blessing of the Forest II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Bloodbane I (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Vitality I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Bloodbane II",
+  "ingredientes": [
+   {
+    "item": "Bloodbane I",
+    "qtd": 2
+   },
+   {
+    "item": "Mercury",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Bloodbane II (+0)",
+  "ingredientes": [
+   {
+    "item": "Bloodbane I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Bloodbane III (+0)",
+  "ingredientes": [
+   {
+    "item": "Bloodbane II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Braised Fish",
+  "ingredientes": [
+   {
+    "item": "Fish Fillet",
+    "qtd": 2
+   },
+   {
+    "item": "Any Fruit",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Braised Meat",
+  "ingredientes": [
+   {
+    "item": "Copper",
+    "qtd": 1
+   },
+   {
+    "item": "Any Meat",
+    "qtd": 1
+   },
+   {
+    "item": "Any Fruit",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Braised Ribs",
+  "ingredientes": [
+   {
+    "item": "Water",
+    "qtd": 3
+   },
+   {
+    "item": "Any Meat",
+    "qtd": 4
+   },
+   {
+    "item": "Any Vegetable",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Bright Red Dye",
+  "ingredientes": [
+   {
+    "item": "Rhinoceros Beetle",
+    "qtd": 3
+   },
+   {
+    "item": "Longhorn Beetle",
+    "qtd": 3
+   },
+   {
+    "item": "Any Medical Pink Tier1",
+    "qtd": 10
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cauldron",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Bullet",
+  "ingredientes": [
+   {
+    "item": "Iron Ore",
+    "qtd": 2
+   },
+   {
+    "item": "Gunpowder",
+    "qtd": 4
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "smithy",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Chewy Rice Cakes",
+  "ingredientes": [
+   {
+    "item": "Egg",
+    "qtd": 2
+   },
+   {
+    "item": "Cooking Oil",
+    "qtd": 3
+   },
+   {
+    "item": "Any Grain Tier1",
+    "qtd": 4
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Clear Soup",
+  "ingredientes": [
+   {
+    "item": "Water",
+    "qtd": 1
+   },
+   {
+    "item": "Any Meat",
+    "qtd": 1
+   },
+   {
+    "item": "Any Grain Tier1",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Colossal Might (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Ascent I",
+    "qtd": 1
+   },
+   {
+    "item": "Fortification I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Companionship I (+0)",
+  "ingredientes": [
+   {
+    "item": "Vitality I",
+    "qtd": 1
+   },
+   {
+    "item": "Composure I",
+    "qtd": 1
+   },
+   {
+    "item": "Haste I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Companionship II",
+  "ingredientes": [
+   {
+    "item": "Companionship I",
+    "qtd": 2
+   },
+   {
+    "item": "Brimstone",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Companionship II (+0)",
+  "ingredientes": [
+   {
+    "item": "Companionship I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Companionship III (+0)",
+  "ingredientes": [
+   {
+    "item": "Companionship II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Composure I (+0)",
+  "ingredientes": [
+   {
+    "item": "Abyss Cell",
+    "qtd": 1
+   },
+   {
+    "item": "Epidote",
+    "qtd": 1
+   },
+   {
+    "item": "Palmar Leaf",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Composure II (+0)",
+  "ingredientes": [
+   {
+    "item": "Composure I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Composure III (+0)",
+  "ingredientes": [
+   {
+    "item": "Composure II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Coral Mushroom Tea",
+  "ingredientes": [
+   {
+    "item": "Coral Mushroom",
+    "qtd": 2
+   },
+   {
+    "item": "Water",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cauldron",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Crescent Moon Slash (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Insight I",
+    "qtd": 1
+   },
+   {
+    "item": "Haste I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Crow Storm (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Fortification I",
+    "qtd": 1
+   },
+   {
+    "item": "Swift I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Crow's Pursuit I (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Haste I",
+    "qtd": 1
+   },
+   {
+    "item": "Ascent I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Dark Crescent (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Haste I",
+    "qtd": 1
+   },
+   {
+    "item": "Aegis I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Dark Red Dye",
+  "ingredientes": [
+   {
+    "item": "Rhinoceros Beetle",
+    "qtd": 3
+   },
+   {
+    "item": "Longhorn Beetle",
+    "qtd": 1
+   },
+   {
+    "item": "Stag Beetle",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cauldron",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Destruction I (+0)",
+  "ingredientes": [
+   {
+    "item": "Abyss Cell",
+    "qtd": 1
+   },
+   {
+    "item": "Garnet",
+    "qtd": 1
+   },
+   {
+    "item": "Attack Reagent",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Destruction II (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Destruction III (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Disarm I (+0)",
+  "ingredientes": [
+   {
+    "item": "Insight I",
+    "qtd": 1
+   },
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Haste I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Disarm II",
+  "ingredientes": [
+   {
+    "item": "Disarm I",
+    "qtd": 2
+   },
+   {
+    "item": "Mercury",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Disarm II (+0)",
+  "ingredientes": [
+   {
+    "item": "Disarm I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Disarm III (+0)",
+  "ingredientes": [
+   {
+    "item": "Disarm II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Earthrending Strike (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Fortification I",
+    "qtd": 1
+   },
+   {
+    "item": "Composure I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Efficiency II",
+  "ingredientes": [
+   {
+    "item": "Efficiency I",
+    "qtd": 2
+   },
+   {
+    "item": "Rubber",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Efficiency II (+0)",
+  "ingredientes": [
+   {
+    "item": "Efficiency I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Efficiency III (+0)",
+  "ingredientes": [
+   {
+    "item": "Efficiency II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Efficiency l (+0)",
+  "ingredientes": [
+   {
+    "item": "Vigor I",
+    "qtd": 1
+   },
+   {
+    "item": "Insight I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Energy Drain I (+0)",
+  "ingredientes": [
+   {
+    "item": "Vitality I",
+    "qtd": 1
+   },
+   {
+    "item": "Composure I",
+    "qtd": 1
+   },
+   {
+    "item": "Swift I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Energy Drain II",
+  "ingredientes": [
+   {
+    "item": "Energy Drain I",
+    "qtd": 2
+   },
+   {
+    "item": "Brimstone",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Energy Drain II (+0)",
+  "ingredientes": [
+   {
+    "item": "Energy Drain I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Energy Drain III (+0)",
+  "ingredientes": [
+   {
+    "item": "Energy Drain II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Equestrian I (+0)",
+  "ingredientes": [
+   {
+    "item": "Vigor I",
+    "qtd": 1
+   },
+   {
+    "item": "Composure I",
+    "qtd": 1
+   },
+   {
+    "item": "Haste I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Equestrian II",
+  "ingredientes": [
+   {
+    "item": "Equestrian I",
+    "qtd": 2
+   },
+   {
+    "item": "Rubber",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Equestrian II (+0)",
+  "ingredientes": [
+   {
+    "item": "Equestrian I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Equestrian III (+0)",
+  "ingredientes": [
+   {
+    "item": "Equestrian II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Fine Fishing Rod Blueprint",
+  "ingredientes": [],
+  "ingredientes_truncados": false,
+  "estacao": "anvil",
+  "efeito": "A book containing knowledge on crafting a fine fishing rod.",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Fish Porridge",
+  "ingredientes": [
+   {
+    "item": "Fish Fillet",
+    "qtd": 2
+   },
+   {
+    "item": "Salt",
+    "qtd": 1
+   },
+   {
+    "item": "Water",
+    "qtd": 3
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Fish Skewers",
+  "ingredientes": [
+   {
+    "item": "Fish Fillet",
+    "qtd": 2
+   },
+   {
+    "item": "Any Vegetable",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "bonfire",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Fishball Soup",
+  "ingredientes": [
+   {
+    "item": "Fish Fillet",
+    "qtd": 2
+   },
+   {
+    "item": "Salt",
+    "qtd": 1
+   },
+   {
+    "item": "Water",
+    "qtd": 3
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Flames of Judgment (+0)",
+  "ingredientes": [
+   {
+    "item": "Flameward I",
+    "qtd": 1
+   },
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Vitality I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Flameward I (+0)",
+  "ingredientes": [
+   {
+    "item": "Abyss Cell",
+    "qtd": 1
+   },
+   {
+    "item": "Diamond",
+    "qtd": 1
+   },
+   {
+    "item": "Alchemy Material",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Flameward II (+0)",
+  "ingredientes": [
+   {
+    "item": "Flameward I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Flameward III (+0)",
+  "ingredientes": [
+   {
+    "item": "Flameward II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Fortification I (+0)",
+  "ingredientes": [
+   {
+    "item": "Abyss Cell",
+    "qtd": 1
+   },
+   {
+    "item": "Azurite",
+    "qtd": 1
+   },
+   {
+    "item": "Defense Reagent",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Fortification II (+0)",
+  "ingredientes": [
+   {
+    "item": "Fortification I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Fortification III (+0)",
+  "ingredientes": [
+   {
+    "item": "Fortification II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Fortitude I (+0)",
+  "ingredientes": [
+   {
+    "item": "Abyss Cell",
+    "qtd": 1
+   },
+   {
+    "item": "Azurite",
+    "qtd": 1
+   },
+   {
+    "item": "Defense Reagent",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Fortitude II (+0)",
+  "ingredientes": [
+   {
+    "item": "Fortitude I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Fortitude III (+0)",
+  "ingredientes": [
+   {
+    "item": "Fortitude II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Fortune I (+0)",
+  "ingredientes": [
+   {
+    "item": "Insight I",
+    "qtd": 1
+   },
+   {
+    "item": "Fortitude I",
+    "qtd": 1
+   },
+   {
+    "item": "Vigor I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Fortune II",
+  "ingredientes": [
+   {
+    "item": "Fortune I",
+    "qtd": 2
+   },
+   {
+    "item": "Rubber",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Fortune II (+0)",
+  "ingredientes": [
+   {
+    "item": "Fortune I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Fortune III (+0)",
+  "ingredientes": [
+   {
+    "item": "Fortune II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Frost Hail (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Frostward I",
+    "qtd": 1
+   },
+   {
+    "item": "Swift I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Frost Spike (+0)",
+  "ingredientes": [
+   {
+    "item": "Frostward I",
+    "qtd": 1
+   },
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Fortitude I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Frostward I (+0)",
+  "ingredientes": [
+   {
+    "item": "Abyss Cell",
+    "qtd": 1
+   },
+   {
+    "item": "Diamond",
+    "qtd": 1
+   },
+   {
+    "item": "Alchemy Material",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Frostward II (+0)",
+  "ingredientes": [
+   {
+    "item": "Frostward I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Frostward III (+0)",
+  "ingredientes": [
+   {
+    "item": "Frostward II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Fruit Juice",
+  "ingredientes": [
+   {
+    "item": "Water",
+    "qtd": 2
+   },
+   {
+    "item": "Any Fruit",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cauldron",
+  "efeito": "Finely crushed fruit mixed with water to draw out its full aroma and sweetness. This gentle drink provides a soothing comfort.",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Fruit Punch",
+  "ingredientes": [
+   {
+    "item": "Water",
+    "qtd": 1
+   },
+   {
+    "item": "Any Fruit",
+    "qtd": 1
+   },
+   {
+    "item": "Any Grain Tier1",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cauldron",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Fullmoon Slash (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Insight I",
+    "qtd": 1
+   },
+   {
+    "item": "Haste I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Gourmet I (+0)",
+  "ingredientes": [
+   {
+    "item": "Vitality I",
+    "qtd": 1
+   },
+   {
+    "item": "Vigor I",
+    "qtd": 1
+   },
+   {
+    "item": "Composure I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Gourmet II",
+  "ingredientes": [
+   {
+    "item": "Gourmet I",
+    "qtd": 2
+   },
+   {
+    "item": "Rubber",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Gourmet II (+0)",
+  "ingredientes": [
+   {
+    "item": "Gourmet I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Gourmet III (+0)",
+  "ingredientes": [
+   {
+    "item": "Gourmet II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Greysoul Howling (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Swift I",
+    "qtd": 1
+   },
+   {
+    "item": "Haste I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Grilled Bird Meat",
+  "ingredientes": [
+   {
+    "item": "Copper",
+    "qtd": 1
+   },
+   {
+    "item": "Any BirdMeat Tier2",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "bonfire",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Grilled Fish",
+  "ingredientes": [
+   {
+    "item": "Any Fish Tier2",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "bonfire",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Grilled Fruit",
+  "ingredientes": [
+   {
+    "item": "Copper",
+    "qtd": 1
+   },
+   {
+    "item": "Any Fruit",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "bonfire",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Grilled Meat",
+  "ingredientes": [
+   {
+    "item": "Copper",
+    "qtd": 1
+   },
+   {
+    "item": "Any Meat Only",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "bonfire",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Grilled Meat and Fish",
+  "ingredientes": [
+   {
+    "item": "Any Meat",
+    "qtd": 1
+   },
+   {
+    "item": "Any Fish Tier1",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Grilled Pincers",
+  "ingredientes": [
+   {
+    "item": "Copper",
+    "qtd": 1
+   },
+   {
+    "item": "Any SeaFood ShellFish Tier2",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "bonfire",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Grilled Seafood",
+  "ingredientes": [
+   {
+    "item": "Copper",
+    "qtd": 1
+   },
+   {
+    "item": "Any SeaFood Mollusks Tier3",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "bonfire",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Grilled Vegetables",
+  "ingredientes": [
+   {
+    "item": "Copper",
+    "qtd": 1
+   },
+   {
+    "item": "Any Vegetable",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "bonfire",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Groundsurge (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Fortification I",
+    "qtd": 1
+   },
+   {
+    "item": "Aegis I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Haiden's Lesser Elixir",
+  "ingredientes": [
+   {
+    "item": "Empty Bottle",
+    "qtd": 1
+   },
+   {
+    "item": "Any Alchemy MP Main Tier1",
+    "qtd": 2
+   },
+   {
+    "item": "Any Alchemy Attack Sub Tier1",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cauldron",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Half Moon Slash (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Insight I",
+    "qtd": 1
+   },
+   {
+    "item": "Haste I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Haste Core",
+  "ingredientes": [
+   {
+    "item": "Defense Reagent",
+    "qtd": 1
+   },
+   {
+    "item": "Abyss Cell",
+    "qtd": 1
+   },
+   {
+    "item": "Diamond",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Haste I (+0)",
+  "ingredientes": [
+   {
+    "item": "Abyss Cell",
+    "qtd": 1
+   },
+   {
+    "item": "Diamond",
+    "qtd": 1
+   },
+   {
+    "item": "Defense Reagent",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Haste II (+0)",
+  "ingredientes": [
+   {
+    "item": "Haste I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Haste III (+0)",
+  "ingredientes": [
+   {
+    "item": "Haste II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Heart of Stone (+0)",
+  "ingredientes": [
+   {
+    "item": "Fortification I",
+    "qtd": 1
+   },
+   {
+    "item": "Aegis I",
+    "qtd": 1
+   },
+   {
+    "item": "Vitality I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Heart of the Serpent (+0)",
+  "ingredientes": [
+   {
+    "item": "Vitality I",
+    "qtd": 1
+   },
+   {
+    "item": "Fortitude I",
+    "qtd": 1
+   },
+   {
+    "item": "Composure I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Herby Special Meal",
+  "ingredientes": [
+   {
+    "item": "Meat and Fish Skewers",
+    "qtd": 3
+   },
+   {
+    "item": "Boiled Meat",
+    "qtd": 2
+   },
+   {
+    "item": "Coffee Cherry",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Hexebane I (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Fortitude I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Hexebane II",
+  "ingredientes": [
+   {
+    "item": "Hexebane I",
+    "qtd": 2
+   },
+   {
+    "item": "Mercury",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Hexebane II (+0)",
+  "ingredientes": [
+   {
+    "item": "Hexebane I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Hexebane III (+0)",
+  "ingredientes": [
+   {
+    "item": "Hexebane II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Honey Tea",
+  "ingredientes": [
+   {
+    "item": "Water",
+    "qtd": 2
+   },
+   {
+    "item": "Any Honey",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cauldron",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Hound's Claws (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Vigor I",
+    "qtd": 1
+   },
+   {
+    "item": "Fortitude I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Howling of Chaos (+0)",
+  "ingredientes": [
+   {
+    "item": "Shockward I",
+    "qtd": 1
+   },
+   {
+    "item": "Composure I",
+    "qtd": 1
+   },
+   {
+    "item": "Haste I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Infinite Arrows I (+0)",
+  "ingredientes": [
+   {
+    "item": "Swift I",
+    "qtd": 1
+   },
+   {
+    "item": "Composure I",
+    "qtd": 1
+   },
+   {
+    "item": "Vigor I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Infinite Arrows II",
+  "ingredientes": [
+   {
+    "item": "Infinite Arrows I",
+    "qtd": 2
+   },
+   {
+    "item": "Rubber",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Infinite Arrows II (+0)",
+  "ingredientes": [
+   {
+    "item": "Infinite Arrows I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Infinite Arrows III (+0)",
+  "ingredientes": [
+   {
+    "item": "Infinite Arrows II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Insight I (+0)",
+  "ingredientes": [
+   {
+    "item": "Abyss Cell",
+    "qtd": 1
+   },
+   {
+    "item": "Garnet",
+    "qtd": 1
+   },
+   {
+    "item": "Attack Reagent",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Insight II (+0)",
+  "ingredientes": [
+   {
+    "item": "Insight I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Insight III (+0)",
+  "ingredientes": [
+   {
+    "item": "Insight II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Judgment of the Soul (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Fortification I",
+    "qtd": 1
+   },
+   {
+    "item": "Vitality I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Karmic Pulse (+0)",
+  "ingredientes": [
+   {
+    "item": "Haste I",
+    "qtd": 1
+   },
+   {
+    "item": "Swift I",
+    "qtd": 1
+   },
+   {
+    "item": "Vitality I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Kinetic Burst (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Vigor I",
+    "qtd": 1
+   },
+   {
+    "item": "Swift I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Kuku Pot",
+  "ingredientes": [
+   {
+    "item": "Iron Ore",
+    "qtd": 5
+   },
+   {
+    "item": "Timber",
+    "qtd": 5
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "grimnir",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Large Grilled Fish",
+  "ingredientes": [
+   {
+    "item": "Any Fish Tier3",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "bonfire",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Lavish Meal",
+  "ingredientes": [
+   {
+    "item": "Grilled Meat Steak",
+    "qtd": 2
+   },
+   {
+    "item": "Mixed Skewers",
+    "qtd": 1
+   },
+   {
+    "item": "Grain Soup",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Leather Armors of the World, Vol. I",
+  "ingredientes": [],
+  "ingredientes_truncados": false,
+  "estacao": "anvil",
+  "efeito": "The first volume of a book in which a blacksmith specializing in defensive leather gear has recorded their crafting skills.",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Leather Armors of the World, Vol. II",
+  "ingredientes": [],
+  "ingredientes_truncados": false,
+  "estacao": "anvil",
+  "efeito": "The second volume of a book in which a blacksmith specializing in defensive leather gear has recorded their crafting skills.",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Ledgermain I (+0)",
+  "ingredientes": [
+   {
+    "item": "Insight I",
+    "qtd": 1
+   },
+   {
+    "item": "Fortitude I",
+    "qtd": 1
+   },
+   {
+    "item": "Vitality I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Ledgermain II",
+  "ingredientes": [
+   {
+    "item": "Ledgermain I",
+    "qtd": 2
+   },
+   {
+    "item": "Rubber",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Ledgermain II (+0)",
+  "ingredientes": [
+   {
+    "item": "Ledgermain I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Ledgermain III (+0)",
+  "ingredientes": [
+   {
+    "item": "Ledgermain II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Life Transference (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Vitality I",
+    "qtd": 1
+   },
+   {
+    "item": "Swift I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Lightning God's Affliction (+0)",
+  "ingredientes": [
+   {
+    "item": "Shockward I",
+    "qtd": 1
+   },
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Swift I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Longhorn Soup",
+  "ingredientes": [
+   {
+    "item": "Long Horn",
+    "qtd": 1
+   },
+   {
+    "item": "Salt",
+    "qtd": 1
+   },
+   {
+    "item": "Water",
+    "qtd": 4
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Malicebane I (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Insight I",
+    "qtd": 1
+   },
+   {
+    "item": "Surge I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Malicebane II",
+  "ingredientes": [
+   {
+    "item": "Malicebane I",
+    "qtd": 2
+   },
+   {
+    "item": "Mercury",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Malicebane II (+0)",
+  "ingredientes": [
+   {
+    "item": "Malicebane I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Malicebane III (+0)",
+  "ingredientes": [
+   {
+    "item": "Malicebane II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Marinated Meat",
+  "ingredientes": [
+   {
+    "item": "Egg",
+    "qtd": 2
+   },
+   {
+    "item": "Cooking Oil",
+    "qtd": 3
+   },
+   {
+    "item": "Any Meat",
+    "qtd": 3
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Meat and Fish Porridge",
+  "ingredientes": [
+   {
+    "item": "Fish Fillet",
+    "qtd": 2
+   },
+   {
+    "item": "Water",
+    "qtd": 3
+   },
+   {
+    "item": "Any Meat",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Meat and Vegetable Porridge",
+  "ingredientes": [
+   {
+    "item": "Water",
+    "qtd": 3
+   },
+   {
+    "item": "Any Meat",
+    "qtd": 2
+   },
+   {
+    "item": "Any Vegetable",
+    "qtd": 3
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Meat Skewers",
+  "ingredientes": [
+   {
+    "item": "Copper",
+    "qtd": 1
+   },
+   {
+    "item": "Any Meat",
+    "qtd": 1
+   },
+   {
+    "item": "Any Vegetable",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Meat Soup",
+  "ingredientes": [
+   {
+    "item": "Salt",
+    "qtd": 1
+   },
+   {
+    "item": "Water",
+    "qtd": 3
+   },
+   {
+    "item": "Any Meat",
+    "qtd": 4
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Mild Herbal Tea",
+  "ingredientes": [
+   {
+    "item": "Water",
+    "qtd": 2
+   },
+   {
+    "item": "Any Medical",
+    "qtd": 2
+   },
+   {
+    "item": "Any Honey",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cauldron",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Momentum (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Swift I",
+    "qtd": 1
+   },
+   {
+    "item": "Insight I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Oakwood Mushroom Tea",
+  "ingredientes": [
+   {
+    "item": "Oakwood Mushroom",
+    "qtd": 2
+   },
+   {
+    "item": "Water",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cauldron",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "One-Handed Weapons of the World, Vol. I",
+  "ingredientes": [],
+  "ingredientes_truncados": false,
+  "estacao": "anvil",
+  "efeito": "A book of one-handed weapon blueprints around the world, known to have been written by a legendary blacksmith house. This volume is the first in the series, detailing the basic method for forging a sword.",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Orbs of Lightning (+0)",
+  "ingredientes": [
+   {
+    "item": "Shockward I",
+    "qtd": 1
+   },
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Insight I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Order from Above (+0)",
+  "ingredientes": [
+   {
+    "item": "Shockward I",
+    "qtd": 1
+   },
+   {
+    "item": "Insight I",
+    "qtd": 1
+   },
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Palmar Pill",
+  "ingredientes": [
+   {
+    "item": "Water",
+    "qtd": 2
+   },
+   {
+    "item": "Any Medical",
+    "qtd": 15
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cauldron",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Pan-Fried Marinated Meat",
+  "ingredientes": [
+   {
+    "item": "Cooking Oil",
+    "qtd": 3
+   },
+   {
+    "item": "Any Meat",
+    "qtd": 3
+   },
+   {
+    "item": "Any Fruit",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Pan-Fried Rice Cakes",
+  "ingredientes": [
+   {
+    "item": "Egg",
+    "qtd": 2
+   },
+   {
+    "item": "Cooking Oil",
+    "qtd": 4
+   },
+   {
+    "item": "Any Grain Tier1",
+    "qtd": 3
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Parting Gift (+0)",
+  "ingredientes": [
+   {
+    "item": "Flameward I",
+    "qtd": 1
+   },
+   {
+    "item": "Insight I",
+    "qtd": 1
+   },
+   {
+    "item": "Haste I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Pickled Vegetables",
+  "ingredientes": [
+   {
+    "item": "Salt",
+    "qtd": 1
+   },
+   {
+    "item": "Any Vegetable",
+    "qtd": 1
+   },
+   {
+    "item": "Any Fruit",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Piercing Bloom (+0)",
+  "ingredientes": [
+   {
+    "item": "Fortification I",
+    "qtd": 1
+   },
+   {
+    "item": "Aegis I",
+    "qtd": 1
+   },
+   {
+    "item": "Fortitude I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Pillar of Wind (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Fortification I",
+    "qtd": 1
+   },
+   {
+    "item": "Frostward I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Plate Armors of the World, Vol. I",
+  "ingredientes": [],
+  "ingredientes_truncados": false,
+  "estacao": "anvil",
+  "efeito": "The first volume of a book in which a blacksmith specializing in defensive plate gear has recorded their crafting skills.",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Plate Armors of the World, Vol. III",
+  "ingredientes": [],
+  "ingredientes_truncados": false,
+  "estacao": "anvil",
+  "efeito": "The third volume of a book in which a blacksmith specializing in defensive plate gear has recorded their crafting skills.",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Primalbane I (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Aegis I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Primalbane II",
+  "ingredientes": [
+   {
+    "item": "Primalbane I",
+    "qtd": 2
+   },
+   {
+    "item": "Mercury",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Primalbane II (+0)",
+  "ingredientes": [
+   {
+    "item": "Primalbane I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Primalbane III (+0)",
+  "ingredientes": [
+   {
+    "item": "Primalbane II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Putrid Touch (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Vitality I",
+    "qtd": 1
+   },
+   {
+    "item": "Composure I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Queen's Fangs (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Insight I",
+    "qtd": 1
+   },
+   {
+    "item": "Vitality I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Ranged Weapons of the World - Bows, Vol. I",
+  "ingredientes": [],
+  "ingredientes_truncados": false,
+  "estacao": "anvil",
+  "efeito": "The first volume of a book in which a blacksmith specializing in bows has recorded their crafting skills.",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Ranged Weapons of the World - Guns, Vol. II",
+  "ingredientes": [],
+  "ingredientes_truncados": false,
+  "estacao": "anvil",
+  "efeito": "The second volume of a book in which a blacksmith specializing in guns has recorded their crafting skills.",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Antler Tea",
+  "ingredientes": [
+   {
+    "item": "Long Horn",
+    "qtd": 1
+   },
+   {
+    "item": "Water",
+    "qtd": 2
+   },
+   {
+    "item": "Any Honey",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cauldron",
+  "efeito": "A recipe to make delicious antler tea. [Effect] Restores Stamina",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Battered Grains",
+  "ingredientes": [
+   {
+    "item": "Egg",
+    "qtd": 1
+   },
+   {
+    "item": "Any Grain Tier1",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "anvil",
+  "efeito": "A recipe to make delicious battered grains. [Effect] Restores Health",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Battered Harvest Roll",
+  "ingredientes": [
+   {
+    "item": "Harvest Roll",
+    "qtd": 2
+   },
+   {
+    "item": "Egg",
+    "qtd": 2
+   },
+   {
+    "item": "Cooking Oil",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cauldron",
+  "efeito": "A recipe to make delicious battered harvest roll. [Effect] Restores Health/Spirit",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Braised Fish",
+  "ingredientes": [
+   {
+    "item": "Fish Fillet",
+    "qtd": 2
+   },
+   {
+    "item": "Any Fruit",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "anvil",
+  "efeito": "A recipe to make delicious braised fish. [Effect] Restores Health/Spirit",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Braised Meat and Fish",
+  "ingredientes": [
+   {
+    "item": "Fish Fillet",
+    "qtd": 2
+   },
+   {
+    "item": "Cooking Oil",
+    "qtd": 3
+   },
+   {
+    "item": "Any Meat",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cauldron",
+  "efeito": "A recipe to make delicious braised meat and fish. [Effect] Restores Health/Spirit",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Braised Ribs",
+  "ingredientes": [
+   {
+    "item": "Water",
+    "qtd": 3
+   },
+   {
+    "item": "Any Meat",
+    "qtd": 4
+   },
+   {
+    "item": "Any Vegetable",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "anvil",
+  "efeito": "A recipe to make delicious braised ribs. [Effect] Restores Health/Spirit",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Bright Red Dye",
+  "ingredientes": [
+   {
+    "item": "Rhinoceros Beetle",
+    "qtd": 3
+   },
+   {
+    "item": "Longhorn Beetle",
+    "qtd": 3
+   },
+   {
+    "item": "Any Medical Pink Tier1",
+    "qtd": 10
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "dye station",
+  "efeito": "Unlocks a new color for gear or equipment dyeing",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Chewy Rice Cakes",
+  "ingredientes": [
+   {
+    "item": "Egg",
+    "qtd": 2
+   },
+   {
+    "item": "Cooking Oil",
+    "qtd": 3
+   },
+   {
+    "item": "Any Grain Tier1",
+    "qtd": 4
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "bonfire",
+  "efeito": "A recipe to make delicious chewy rice cakes. [Effect] Restores Health/Spirit",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Clear Soup",
+  "ingredientes": [
+   {
+    "item": "Water",
+    "qtd": 1
+   },
+   {
+    "item": "Any Meat",
+    "qtd": 1
+   },
+   {
+    "item": "Any Grain Tier1",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "bonfire",
+  "efeito": "A recipe to make delicious clear soup. [Effect] Restores Health",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Fish Dumpling Soup",
+  "ingredientes": [],
+  "ingredientes_truncados": false,
+  "estacao": "cauldron",
+  "efeito": "Consumable elixir with a temporary combat buff",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Fish Porridge",
+  "ingredientes": [
+   {
+    "item": "Fish Fillet",
+    "qtd": 2
+   },
+   {
+    "item": "Salt",
+    "qtd": 1
+   },
+   {
+    "item": "Water",
+    "qtd": 3
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "bonfire",
+  "efeito": "A recipe to make delicious fish porridge. [Effect] Restores Health",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Fish Skewers",
+  "ingredientes": [
+   {
+    "item": "Fish Fillet",
+    "qtd": 2
+   },
+   {
+    "item": "Any Vegetable",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "bonfire",
+  "efeito": "A recipe to make delicious fish skewers. [Effect] Restores Health/Spirit",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Fruit Tea",
+  "ingredientes": [
+   {
+    "item": "Water",
+    "qtd": 2
+   },
+   {
+    "item": "Any Fruit",
+    "qtd": 1
+   },
+   {
+    "item": "Any Medical",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cauldron",
+  "efeito": "A recipe to make delicious fruit tea. [Effect] Restores Stamina",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Grain Soup",
+  "ingredientes": [
+   {
+    "item": "Egg",
+    "qtd": 1
+   },
+   {
+    "item": "Water",
+    "qtd": 3
+   },
+   {
+    "item": "Any Grain Tier1",
+    "qtd": 4
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cauldron",
+  "efeito": "A recipe to make delicious grain soup. [Effect] Restores Health/Spirit",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Grand Meal",
+  "ingredientes": [
+   {
+    "item": "Assorted Meat and Fish Skewers",
+    "qtd": 2
+   },
+   {
+    "item": "Fish Skewers",
+    "qtd": 3
+   },
+   {
+    "item": "Pickled Vegetables",
+    "qtd": 3
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cauldron",
+  "efeito": "A recipe to make a delicious grand meal. [Effect] Restores Health beyond the limits ※ When made with rare ingredients, the dishes gain special effects.",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Grilled Bird Meat",
+  "ingredientes": [
+   {
+    "item": "Copper",
+    "qtd": 1
+   },
+   {
+    "item": "Any BirdMeat Tier2",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "anvil",
+  "efeito": "Crafted equipment or upgrade component",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Grilled Fish",
+  "ingredientes": [
+   {
+    "item": "Any Fish Tier2",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "anvil",
+  "efeito": "Crafted equipment or upgrade component",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Grilled Fruit",
+  "ingredientes": [
+   {
+    "item": "Copper",
+    "qtd": 1
+   },
+   {
+    "item": "Any Fruit",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "anvil",
+  "efeito": "Crafted equipment or upgrade component",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Grilled Meat",
+  "ingredientes": [
+   {
+    "item": "Copper",
+    "qtd": 1
+   },
+   {
+    "item": "Any Meat Only",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "anvil",
+  "efeito": "Crafted equipment or upgrade component",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Grilled Meat Steak",
+  "ingredientes": [
+   {
+    "item": "Fish Fillet",
+    "qtd": 2
+   },
+   {
+    "item": "Cooking Oil",
+    "qtd": 4
+   },
+   {
+    "item": "Any Meat Tier3",
+    "qtd": 3
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "bonfire",
+  "efeito": "A recipe to make delicious grilled meat steak. [Effect] Restores Health/Spirit",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Grilled Pincers",
+  "ingredientes": [
+   {
+    "item": "Copper",
+    "qtd": 1
+   },
+   {
+    "item": "Any SeaFood ShellFish Tier2",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "anvil",
+  "efeito": "Crafted equipment or upgrade component",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Grilled Seafood",
+  "ingredientes": [
+   {
+    "item": "Copper",
+    "qtd": 1
+   },
+   {
+    "item": "Any SeaFood Mollusks Tier3",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "bonfire",
+  "efeito": "Restores health and grants a food buff",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Grilled Vegetables",
+  "ingredientes": [
+   {
+    "item": "Copper",
+    "qtd": 1
+   },
+   {
+    "item": "Any Vegetable",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "anvil",
+  "efeito": "Crafted equipment or upgrade component",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Haiden's Lesser Elixir",
+  "ingredientes": [
+   {
+    "item": "Empty Bottle",
+    "qtd": 1
+   },
+   {
+    "item": "Any Alchemy MP Main Tier1",
+    "qtd": 2
+   },
+   {
+    "item": "Any Alchemy Attack Sub Tier1",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cauldron",
+  "efeito": "Consumable elixir with a temporary combat buff",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Harvest Soup",
+  "ingredientes": [
+   {
+    "item": "Egg",
+    "qtd": 3
+   },
+   {
+    "item": "Water",
+    "qtd": 4
+   },
+   {
+    "item": "Any Meat Tier3",
+    "qtd": 3
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cauldron",
+  "efeito": "A recipe to make delicious harvest soup. [Effect] Restores Health/Spirit",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Large Grilled Fish",
+  "ingredientes": [
+   {
+    "item": "Any Fish Tier3",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "anvil",
+  "efeito": "Crafted equipment or upgrade component",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Lavish Meal",
+  "ingredientes": [
+   {
+    "item": "Grilled Meat Steak",
+    "qtd": 2
+   },
+   {
+    "item": "Mixed Skewers",
+    "qtd": 1
+   },
+   {
+    "item": "Grain Soup",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "bonfire",
+  "efeito": "A recipe to make a delicious lavish meal. [Effect] Restores and fixes Stamina ※ When made with rare ingredients, the dish gains special effects.",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Meal",
+  "ingredientes": [
+   {
+    "item": "Meat and Vegetable Porridge",
+    "qtd": 3
+   },
+   {
+    "item": "Marinated Meat",
+    "qtd": 3
+   },
+   {
+    "item": "Meat Stew",
+    "qtd": 3
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cauldron",
+  "efeito": "A recipe to make a delicious meal. [Effect] Restores and fixes Stamina ※ When made with rare ingredients, the dish gains special effects.",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Meat and Fish Skewers",
+  "ingredientes": [
+   {
+    "item": "Fish Fillet",
+    "qtd": 2
+   },
+   {
+    "item": "Cooking Oil",
+    "qtd": 3
+   },
+   {
+    "item": "Any Meat",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cauldron",
+  "efeito": "A recipe to make delicious meat and fish skewers. [Effect] Restores Health/Spirit",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Meat Skewers",
+  "ingredientes": [
+   {
+    "item": "Copper",
+    "qtd": 1
+   },
+   {
+    "item": "Any Meat",
+    "qtd": 1
+   },
+   {
+    "item": "Any Vegetable",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "bonfire",
+  "efeito": "A recipe to make delicious meat skewers. [Effect] Restores Health/Spirit",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Meat Stew",
+  "ingredientes": [
+   {
+    "item": "Salt",
+    "qtd": 2
+   },
+   {
+    "item": "Water",
+    "qtd": 3
+   },
+   {
+    "item": "Any Meat Tier3",
+    "qtd": 3
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cauldron",
+  "efeito": "A recipe to make delicious meat stew. [Effect] Restores Health",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Mixed Skewers",
+  "ingredientes": [
+   {
+    "item": "Fish Fillet",
+    "qtd": 2
+   },
+   {
+    "item": "Cooking Oil",
+    "qtd": 4
+   },
+   {
+    "item": "Any Grain Tier1",
+    "qtd": 3
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cauldron",
+  "efeito": "A recipe to make delicious mixed skewers. [Effect] Restores Health/Spirit",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Modest Pan Fried Vegetables",
+  "ingredientes": [],
+  "ingredientes_truncados": false,
+  "estacao": "cauldron",
+  "efeito": "Consumable elixir with a temporary combat buff",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Pan-Fried Marinated Meat",
+  "ingredientes": [
+   {
+    "item": "Cooking Oil",
+    "qtd": 3
+   },
+   {
+    "item": "Any Meat",
+    "qtd": 3
+   },
+   {
+    "item": "Any Fruit",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "anvil",
+  "efeito": "A recipe to make delicious pan-fried marinated meat. [Effect] Restores Health/Spirit",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Pan-Fried Rice Cakes",
+  "ingredientes": [
+   {
+    "item": "Egg",
+    "qtd": 2
+   },
+   {
+    "item": "Cooking Oil",
+    "qtd": 4
+   },
+   {
+    "item": "Any Grain Tier1",
+    "qtd": 3
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "bonfire",
+  "efeito": "A recipe to make delicious pan-fried rice cakes. [Effect] Restores Health",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Pickled Fruit",
+  "ingredientes": [
+   {
+    "item": "Sugar",
+    "qtd": 1
+   },
+   {
+    "item": "Any Fruit",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cauldron",
+  "efeito": "A recipe to make delicious pickled fruit. [Effect] Restores Spirit",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Pickled Vegetables",
+  "ingredientes": [
+   {
+    "item": "Salt",
+    "qtd": 1
+   },
+   {
+    "item": "Any Vegetable",
+    "qtd": 1
+   },
+   {
+    "item": "Any Fruit",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "anvil",
+  "efeito": "A recipe to make delicious pickled vegetables. [Effect] Restores Spirit",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Salt-Roasted Fish",
+  "ingredientes": [
+   {
+    "item": "Salt",
+    "qtd": 3
+   },
+   {
+    "item": "Any Fish Tier1",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "bonfire",
+  "efeito": "A recipe to make delicious salt-roasted fish. [Effect] Restores Health",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Small Grilled Fish",
+  "ingredientes": [
+   {
+    "item": "Any Fish Tier1",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "anvil",
+  "efeito": "Crafted equipment or upgrade component",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Smoked Eggs",
+  "ingredientes": [
+   {
+    "item": "Egg",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "anvil",
+  "efeito": "Crafted equipment or upgrade component",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Toasted Grains",
+  "ingredientes": [
+   {
+    "item": "Copper",
+    "qtd": 1
+   },
+   {
+    "item": "Any Grain Tier1",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "anvil",
+  "efeito": "Crafted equipment or upgrade component",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Recipe: Wine",
+  "ingredientes": [
+   {
+    "item": "Sugar",
+    "qtd": 1
+   },
+   {
+    "item": "Water",
+    "qtd": 2
+   },
+   {
+    "item": "Any Fruit",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "bonfire",
+  "efeito": "A recipe to make delicious wine. [Effect] Restores Stamina",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Refined Palmar Pill",
+  "ingredientes": [
+   {
+    "item": "Palmar Leaf",
+    "qtd": 1
+   },
+   {
+    "item": "Palmar Beetle",
+    "qtd": 1
+   },
+   {
+    "item": "Water",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cauldron",
+  "efeito": "A mysterious pill that fully restores {StaticInfo:Knowledge:Knowledge_Hp#Health} and puts one back on their feet.",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Relentless (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Swift I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Rend I (+0)",
+  "ingredientes": [
+   {
+    "item": "Insight I",
+    "qtd": 1
+   },
+   {
+    "item": "Swift I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Rend II",
+  "ingredientes": [
+   {
+    "item": "Rend I",
+    "qtd": 2
+   },
+   {
+    "item": "Mercury",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Rend II (+0)",
+  "ingredientes": [
+   {
+    "item": "Rend I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Rend III (+0)",
+  "ingredientes": [
+   {
+    "item": "Rend II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Rising Torrent (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Vigor I",
+    "qtd": 1
+   },
+   {
+    "item": "Swift I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Salt-Roasted Bird Meat",
+  "ingredientes": [
+   {
+    "item": "Salt",
+    "qtd": 1
+   },
+   {
+    "item": "Any BirdMeat Tier2",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Salt-Roasted Fish",
+  "ingredientes": [
+   {
+    "item": "Salt",
+    "qtd": 3
+   },
+   {
+    "item": "Any Fish Tier1",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "bonfire",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Scarecrow Cloak",
+  "ingredientes": [
+   {
+    "item": "Hay",
+    "qtd": 5
+   },
+   {
+    "item": "Cloth Piece",
+    "qtd": 10
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "smithy",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Seafood Soup",
+  "ingredientes": [
+   {
+    "item": "Salt",
+    "qtd": 1
+   },
+   {
+    "item": "Water",
+    "qtd": 3
+   },
+   {
+    "item": "Any SeaFood All",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cauldron",
+  "efeito": "A soup made by quickly boiling seafood and vegetables together. The briny flavors of the sea and the sweetness of the vegetables blend into a harmonious taste.",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Service I (+0)",
+  "ingredientes": [
+   {
+    "item": "Vitality I",
+    "qtd": 1
+   },
+   {
+    "item": "Fortitude I",
+    "qtd": 1
+   },
+   {
+    "item": "Composure I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Service II",
+  "ingredientes": [
+   {
+    "item": "Service I",
+    "qtd": 2
+   },
+   {
+    "item": "Brimstone",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Service II (+0)",
+  "ingredientes": [
+   {
+    "item": "Service I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Service III (+0)",
+  "ingredientes": [
+   {
+    "item": "Service II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Shadow Claw (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Swift I",
+    "qtd": 1
+   },
+   {
+    "item": "Haste I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Shatter I (+0)",
+  "ingredientes": [
+   {
+    "item": "Insight I",
+    "qtd": 1
+   },
+   {
+    "item": "Fortification I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Shatter II",
+  "ingredientes": [
+   {
+    "item": "Shatter I",
+    "qtd": 2
+   },
+   {
+    "item": "Mercury",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Shatter II (+0)",
+  "ingredientes": [
+   {
+    "item": "Shatter I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Shatter III (+0)",
+  "ingredientes": [
+   {
+    "item": "Shatter II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Shattering Frost (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Frostward I",
+    "qtd": 1
+   },
+   {
+    "item": "Haste I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Shields of the World, Vol. I",
+  "ingredientes": [],
+  "ingredientes_truncados": false,
+  "estacao": "anvil",
+  "efeito": "The first volume of a book in which a blacksmith specializing in shields has recorded their crafting skills.",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Shields of the World, Vol. II",
+  "ingredientes": [],
+  "ingredientes_truncados": false,
+  "estacao": "anvil",
+  "efeito": "The second volume of a book in which a blacksmith specializing in shields has recorded their crafting skills.",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Ship Teleportation Device",
+  "ingredientes": [
+   {
+    "item": "Shiny Ore",
+    "qtd": 15
+   },
+   {
+    "item": "Azurite",
+    "qtd": 5
+   },
+   {
+    "item": "Iron Ore",
+    "qtd": 10
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "furniture workbench",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Shockward I (+0)",
+  "ingredientes": [
+   {
+    "item": "Abyss Cell",
+    "qtd": 1
+   },
+   {
+    "item": "Diamond",
+    "qtd": 1
+   },
+   {
+    "item": "Alchemy Material",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Shockward II (+0)",
+  "ingredientes": [
+   {
+    "item": "Shockward I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Shockward III (+0)",
+  "ingredientes": [
+   {
+    "item": "Shockward II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Shred I (+0)",
+  "ingredientes": [
+   {
+    "item": "Insight I",
+    "qtd": 1
+   },
+   {
+    "item": "Haste I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Shred II",
+  "ingredientes": [
+   {
+    "item": "Shred I",
+    "qtd": 2
+   },
+   {
+    "item": "Mercury",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Shred II (+0)",
+  "ingredientes": [
+   {
+    "item": "Shred I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Shred III (+0)",
+  "ingredientes": [
+   {
+    "item": "Shred I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Slashing Reeds (+0)",
+  "ingredientes": [
+   {
+    "item": "Swift I",
+    "qtd": 1
+   },
+   {
+    "item": "Ascent I",
+    "qtd": 1
+   },
+   {
+    "item": "Fortitude I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Small Cannonball",
+  "ingredientes": [
+   {
+    "item": "Iron Ore",
+    "qtd": 10
+   },
+   {
+    "item": "Gunpowder",
+    "qtd": 10
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "smithy",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Small Grilled Fish",
+  "ingredientes": [
+   {
+    "item": "Any Fish Tier1",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "bonfire",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Smoked Eggs",
+  "ingredientes": [
+   {
+    "item": "Egg",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "bonfire",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Solidarity I (+0)",
+  "ingredientes": [
+   {
+    "item": "Vigor I",
+    "qtd": 1
+   },
+   {
+    "item": "Fortitude I",
+    "qtd": 1
+   },
+   {
+    "item": "Vitality I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Solidarity II",
+  "ingredientes": [
+   {
+    "item": "Solidarity I",
+    "qtd": 2
+   },
+   {
+    "item": "Brimstone",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Solidarity II (+0)",
+  "ingredientes": [
+   {
+    "item": "Solidarity I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Solidarity III (+0)",
+  "ingredientes": [
+   {
+    "item": "Solidarity II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Special Meal",
+  "ingredientes": [
+   {
+    "item": "Meat and Fish Skewers",
+    "qtd": 3
+   },
+   {
+    "item": "Boiled Meat",
+    "qtd": 2
+   },
+   {
+    "item": "Any Fruit",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Spirit Transference (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Composure I",
+    "qtd": 1
+   },
+   {
+    "item": "Swift I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Spirit's Judgment (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Insight I",
+    "qtd": 1
+   },
+   {
+    "item": "Vitality I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Stamina Transference (+0)",
+  "ingredientes": [
+   {
+    "item": "Vigor I",
+    "qtd": 1
+   },
+   {
+    "item": "Haste I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Steamed Fish",
+  "ingredientes": [
+   {
+    "item": "Water",
+    "qtd": 3
+   },
+   {
+    "item": "Any Fish Tier2",
+    "qtd": 2
+   },
+   {
+    "item": "Any Fruit",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Steelbane I (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Fortification I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Steelbane II",
+  "ingredientes": [
+   {
+    "item": "Steelbane I",
+    "qtd": 2
+   },
+   {
+    "item": "Mercury",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Steelbane II (+0)",
+  "ingredientes": [
+   {
+    "item": "Steelbane I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Steelbane III (+0)",
+  "ingredientes": [
+   {
+    "item": "Steelbane II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Storm Fang (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Insight I",
+    "qtd": 1
+   },
+   {
+    "item": "Shockward I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Surge I (+0)",
+  "ingredientes": [
+   {
+    "item": "Abyss Cell",
+    "qtd": 1
+   },
+   {
+    "item": "Diamond",
+    "qtd": 1
+   },
+   {
+    "item": "Alchemy Material",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Surge II (+0)",
+  "ingredientes": [
+   {
+    "item": "Surge I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Surge III (+0)",
+  "ingredientes": [
+   {
+    "item": "Surge II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Swift I (+0)",
+  "ingredientes": [
+   {
+    "item": "Abyss Cell",
+    "qtd": 1
+   },
+   {
+    "item": "Diamond",
+    "qtd": 1
+   },
+   {
+    "item": "Attack Reagent",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Swift II (+0)",
+  "ingredientes": [
+   {
+    "item": "Swift I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Swift III (+0)",
+  "ingredientes": [
+   {
+    "item": "Swift II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Tart Special Meal",
+  "ingredientes": [
+   {
+    "item": "Meat and Fish Skewers",
+    "qtd": 3
+   },
+   {
+    "item": "Boiled Meat",
+    "qtd": 2
+   },
+   {
+    "item": "Skyroot",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Tempest of Destruction (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Vigor I",
+    "qtd": 1
+   },
+   {
+    "item": "Ascent I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "The Showstopper (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Fortification I",
+    "qtd": 1
+   },
+   {
+    "item": "Fortitude I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Toasted Grains",
+  "ingredientes": [
+   {
+    "item": "Copper",
+    "qtd": 1
+   },
+   {
+    "item": "Any Grain Tier1",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "bonfire",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Two-Handed Weapons of the World, Vol. I",
+  "ingredientes": [],
+  "ingredientes_truncados": false,
+  "estacao": "anvil",
+  "efeito": "The first volume of a book in which a blacksmith specializing in two-handed weapons has recorded their crafting skills.",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Two-Handed Weapons of the World, Vol. II",
+  "ingredientes": [],
+  "ingredientes_truncados": false,
+  "estacao": "anvil",
+  "efeito": "The second volume of a book in which a blacksmith specializing in two-handed weapons has recorded their crafting skills.",
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Vegetable and Seafood Porridge",
+  "ingredientes": [
+   {
+    "item": "Water",
+    "qtd": 3
+   },
+   {
+    "item": "Any SeaFood All",
+    "qtd": 1
+   },
+   {
+    "item": "Any Vegetable",
+    "qtd": 3
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Vegetable Juice",
+  "ingredientes": [
+   {
+    "item": "Water",
+    "qtd": 2
+   },
+   {
+    "item": "Any Vegetable",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cauldron",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Vegetable Porridge",
+  "ingredientes": [
+   {
+    "item": "Water",
+    "qtd": 1
+   },
+   {
+    "item": "Any Vegetable",
+    "qtd": 1
+   },
+   {
+    "item": "Any Grain Tier1",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Vegetable Rice Cake",
+  "ingredientes": [
+   {
+    "item": "Egg",
+    "qtd": 1
+   },
+   {
+    "item": "Salt",
+    "qtd": 2
+   },
+   {
+    "item": "Any Vegetable",
+    "qtd": 4
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "cooking tool",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Vigor I (+0)",
+  "ingredientes": [
+   {
+    "item": "Abyss Cell",
+    "qtd": 1
+   },
+   {
+    "item": "Epidote",
+    "qtd": 1
+   },
+   {
+    "item": "Skyroot",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Vigor II (+0)",
+  "ingredientes": [
+   {
+    "item": "Vigor I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Vigor III (+0)",
+  "ingredientes": [
+   {
+    "item": "Vigor II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Vitality I (+0)",
+  "ingredientes": [
+   {
+    "item": "Abyss Cell",
+    "qtd": 1
+   },
+   {
+    "item": "Epidote",
+    "qtd": 1
+   },
+   {
+    "item": "Bear's Gallbladder",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Vitality II (+0)",
+  "ingredientes": [
+   {
+    "item": "Vitality I",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Vitality III (+0)",
+  "ingredientes": [
+   {
+    "item": "Vitality II",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Volcanic Eruption (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Flameward I",
+    "qtd": 1
+   },
+   {
+    "item": "Fortitude I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Warden of Darkness (+0)",
+  "ingredientes": [
+   {
+    "item": "Aegis I",
+    "qtd": 1
+   },
+   {
+    "item": "Fortitude I",
+    "qtd": 1
+   },
+   {
+    "item": "Composure I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Wind Slash (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Haste I",
+    "qtd": 1
+   },
+   {
+    "item": "Swift I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Wine",
+  "ingredientes": [
+   {
+    "item": "Sugar",
+    "qtd": 1
+   },
+   {
+    "item": "Water",
+    "qtd": 2
+   },
+   {
+    "item": "Any Fruit",
+    "qtd": 2
+   }
+  ],
+  "ingredientes_truncados": false,
+  "estacao": "cauldron",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Wound of Darkness (+0)",
+  "ingredientes": [
+   {
+    "item": "Destruction I",
+    "qtd": 1
+   },
+   {
+    "item": "Aegis I",
+    "qtd": 1
+   },
+   {
+    "item": "Haste I",
+    "qtd": 1
+   }
+  ],
+  "ingredientes_truncados": true,
+  "estacao": "Witch",
+  "efeito": null,
+  "fonte": "crimsondesert.app",
+  "confianca": "baixa"
+ }
+]

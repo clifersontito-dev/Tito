@@ -1,0 +1,560 @@
+{
+ "onde_comprar": {
+  "Recipes": "Butcher's Shop, Inn, Grocer's Shop",
+  "Crafting Manuals": "Tailor's Shop, Smithy, Equipment Shop"
+ },
+ "manuais": [
+  {
+   "nome": "Accessories of the World, Vol. I",
+   "tipo": "Crafting Book",
+   "como_obter": "Bought at the Equipment Shop in Skoghorn.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": null
+  },
+  {
+   "nome": "Accessories of the World, Vol. II",
+   "tipo": "Crafting Book",
+   "como_obter": "Bought at the Witch's Lair in Pailune",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": null
+  },
+  {
+   "nome": "Accessories of the World, Vol. III",
+   "tipo": "Crafting Book",
+   "como_obter": "Found at the top of a tower in Tariv.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": null
+  },
+  {
+   "nome": "Accessories of the World, Vol. IV",
+   "tipo": "Crafting Book",
+   "como_obter": "Complete the Circulating Energy Research for the Urdavah Research Institute in Crimson Desert.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": null
+  },
+  {
+   "nome": "Aeserion Gear Blueprint",
+   "tipo": "Crafting Book",
+   "como_obter": "Inside a Treasure Chest in Serpent Shrine",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": null
+  },
+  {
+   "nome": "Alchemy Formula: Gold Bar",
+   "tipo": "Alchemy Formula",
+   "como_obter": "Obtained inside the Witch's Hideout in Pailune or inside the Spire of Insight.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Alchemy Formula: Gold Bar"
+  },
+  {
+   "nome": "Alchemy Formula: Palmar Pill",
+   "tipo": "Alchemy Formula",
+   "como_obter": "Obtained Inside the Shadow's Whisper Cave.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Alchemy Formula: Palmar Pill"
+  },
+  {
+   "nome": "Cloth Armor of the World, Vol. I",
+   "tipo": "Crafting Book",
+   "como_obter": "Bought at the Tailor's Shop in Hernand",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": null
+  },
+  {
+   "nome": "Cloth Armor of the World, Vol. II",
+   "tipo": "Crafting Book",
+   "como_obter": "Bought at Demeniss's Tailor Shop.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": null
+  },
+  {
+   "nome": "Cloth Armor of the World, Vol. III",
+   "tipo": "Crafting Book",
+   "como_obter": "Bought at the Dyehouse in Caledora in the Crimson Desert region.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": null
+  },
+  {
+   "nome": "Cloth Armor of the World, Vol. IV",
+   "tipo": "Crafting Book",
+   "como_obter": "Purchase at the Back Alley Shop at the Odeck Floodgate in Pailune",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": null
+  },
+  {
+   "nome": "Fine Fishing Rod Blueprint",
+   "tipo": "Blueprint",
+   "como_obter": "Bought at at Calphade's Back Alley Shop.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Fine Fishing Rod Blueprint"
+  },
+  {
+   "nome": "Leather Armors of the World, Vol. I",
+   "tipo": "Crafting Book",
+   "como_obter": "On a Shelf in Tinkerton, Deleysia",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Leather Armors of the World, Vol. I"
+  },
+  {
+   "nome": "Leather Armors of the World, Vol. II",
+   "tipo": "Crafting Book",
+   "como_obter": "Inside the Totesmith Tannery",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Leather Armors of the World, Vol. II"
+  },
+  {
+   "nome": "Leather Armors of the World, Vol. III",
+   "tipo": "Crafting Book",
+   "como_obter": "Found on a shelf inside Ridgehunter Tannery.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": null
+  },
+  {
+   "nome": "Leather Armors of the World, Vol. IV",
+   "tipo": "Crafting Book",
+   "como_obter": "Purchased from the Tannery at Forentin Lodge, south of Hernand.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": null
+  },
+  {
+   "nome": "One-Handed Weapons of the World, Vol. I",
+   "tipo": "Crafting Book",
+   "como_obter": "Purchased from Rhett in the Hernand Equipment Shop.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "One-Handed Weapons of the World, Vol. I"
+  },
+  {
+   "nome": "One-Handed Weapons of the World, Vol. II",
+   "tipo": "Crafting Book",
+   "como_obter": "Stolen inside the Bell Tower in Demeniss",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": null
+  },
+  {
+   "nome": "One-Handed Weapons of the World, Vol. III",
+   "tipo": "Crafting Book",
+   "como_obter": "Stolen inside the library in Varnia.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": null
+  },
+  {
+   "nome": "One-Handed Weapons of the World, Vol. IV",
+   "tipo": "Crafting Book",
+   "como_obter": "Complete the Alloy Weapon Conductivity Research from the Dewhave Research Institute in Delesyia",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": null
+  },
+  {
+   "nome": "Plate Armors of the World, Vol. I",
+   "tipo": "Crafting Book",
+   "como_obter": "Stolen in Calphade Gate.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Plate Armors of the World, Vol. I"
+  },
+  {
+   "nome": "Plate Armors of the World, Vol. II",
+   "tipo": "Crafting Book",
+   "como_obter": "Found on top of a crate in Steinnfell Fortress.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": null
+  },
+  {
+   "nome": "Plate Armors of the World, Vol. III",
+   "tipo": "Crafting Book",
+   "como_obter": "Inside the Gorthak Ironworks in Gorthak territory.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Plate Armors of the World, Vol. III"
+  },
+  {
+   "nome": "Plate Armors of the World, Vol. IV",
+   "tipo": "Crafting Book",
+   "como_obter": "Unlock the Delesyian Research Institute and complete the Future Protective Material Research",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": null
+  },
+  {
+   "nome": "Ranged Weapons of the World - Bows, Vol. I",
+   "tipo": "Crafting Book",
+   "como_obter": "Stolen in Meshley Trapsmith.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Ranged Weapons of the World - Bows, Vol. I"
+  },
+  {
+   "nome": "Ranged Weapons of the World - Bows, Vol. II",
+   "tipo": "Crafting Book",
+   "como_obter": "Found on a shelf on the first floor of the Spire of Insight.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": null
+  },
+  {
+   "nome": "Ranged Weapons of the World - Bows, Vol. III",
+   "tipo": "Crafting Book",
+   "como_obter": "Found at the storage room of the Pailune Secret Vault.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": null
+  },
+  {
+   "nome": "Ranged Weapons of the World - Bows, Vol. IV",
+   "tipo": "Crafting Book",
+   "como_obter": "Purchased from the Back Alley Shop in the outlaw town of Muiquun, located in the Crimson Desert region.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": null
+  },
+  {
+   "nome": "Ranged Weapons of the World - Guns, Vol. I",
+   "tipo": "Crafting Book",
+   "como_obter": "On a Barrel in Valvegard Garrison",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": null
+  },
+  {
+   "nome": "Ranged Weapons of the World - Guns, Vol. II",
+   "tipo": "Crafting Book",
+   "como_obter": "Stolen in the Scholastone Institute.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Ranged Weapons of the World - Guns, Vol. II"
+  },
+  {
+   "nome": "Ranged Weapons of the World - Guns, Vol. III",
+   "tipo": "Crafting Book",
+   "como_obter": "Stolen in the Scholastone Institute.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": null
+  },
+  {
+   "nome": "Ranged Weapons of the World - Guns, Vol. IV",
+   "tipo": "Crafting Book",
+   "como_obter": "Purchased from the Back Alley Shop in the city of Tommaso, located in the Crimson Desert region.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": null
+  },
+  {
+   "nome": "Recipe: Battered Grains",
+   "tipo": "Food Recipe",
+   "como_obter": "Unlocked by default.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Recipe: Battered Grains"
+  },
+  {
+   "nome": "Recipe: Braised Fish",
+   "tipo": "Food Recipe",
+   "como_obter": "Purchased in the Hernand Tavern.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Recipe: Braised Fish"
+  },
+  {
+   "nome": "Recipe: Braised Ribs",
+   "tipo": "Food Recipe",
+   "como_obter": "Looted in Hernand Castle. ・Bought at the Calphade Inn.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Recipe: Braised Ribs"
+  },
+  {
+   "nome": "Recipe: Bright Red Dye",
+   "tipo": "Dye Recipe",
+   "como_obter": "Unlocked by default.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Recipe: Bright Red Dye"
+  },
+  {
+   "nome": "Recipe: Chewy Rice Cakes",
+   "tipo": "Food Recipe",
+   "como_obter": "Inside the Building Near the Grocer in Hernand",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Recipe: Chewy Rice Cakes"
+  },
+  {
+   "nome": "Recipe: Clear Soup",
+   "tipo": "Food Recipe",
+   "como_obter": "Obtained during the Reward for Their Sweat Main Quest.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Recipe: Clear Soup"
+  },
+  {
+   "nome": "Recipe: Fish Porridge",
+   "tipo": "Food Recipe",
+   "como_obter": "Obtained by accepting Renee's Request.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Recipe: Fish Porridge"
+  },
+  {
+   "nome": "Recipe: Fish Skewers",
+   "tipo": "Food Recipe",
+   "como_obter": "Unlocked by default.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Recipe: Fish Skewers"
+  },
+  {
+   "nome": "Recipe: Grand Meal",
+   "tipo": "Food Recipe",
+   "como_obter": "Inside a treasure chest in Snowwind Cave.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Recipe: Grand Meal"
+  },
+  {
+   "nome": "Recipe: Grilled Bird Meat",
+   "tipo": "Food Recipe",
+   "como_obter": "Unlocked by default.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Recipe: Grilled Bird Meat"
+  },
+  {
+   "nome": "Recipe: Grilled Fish",
+   "tipo": "Food Recipe",
+   "como_obter": "Unlocked by default.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Recipe: Grilled Fish"
+  },
+  {
+   "nome": "Recipe: Grilled Fruit",
+   "tipo": "Food Recipe",
+   "como_obter": "Unlocked by default.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Recipe: Grilled Fruit"
+  },
+  {
+   "nome": "Recipe: Grilled Meat",
+   "tipo": "Food Recipe",
+   "como_obter": "Unlocked by default.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Recipe: Grilled Meat"
+  },
+  {
+   "nome": "Recipe: Grilled Meat Steak",
+   "tipo": "Food Recipe",
+   "como_obter": "Placed in a table inside a hut in Tomasso.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Recipe: Grilled Meat Steak"
+  },
+  {
+   "nome": "Recipe: Grilled Pincers",
+   "tipo": "Food Recipe",
+   "como_obter": "Unlocked by default.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Recipe: Grilled Pincers"
+  },
+  {
+   "nome": "Recipe: Grilled Seafood",
+   "tipo": "Food Recipe",
+   "como_obter": "Unlocked by default.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Recipe: Grilled Seafood"
+  },
+  {
+   "nome": "Recipe: Grilled Vegetables",
+   "tipo": "Food Recipe",
+   "como_obter": "Unlocked by default.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Recipe: Grilled Vegetables"
+  },
+  {
+   "nome": "Recipe: Haiden's Lesser Elixir",
+   "tipo": "Elixir Recipe",
+   "como_obter": "Looted in Hernand.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Recipe: Haiden's Lesser Elixir"
+  },
+  {
+   "nome": "Recipe: Large Grilled Fish",
+   "tipo": "Food Recipe",
+   "como_obter": "Unlocked by default.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Recipe: Large Grilled Fish"
+  },
+  {
+   "nome": "Recipe: Lavish Meal",
+   "tipo": "Food Recipe",
+   "como_obter": "Stolen in Hernand Castle.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Recipe: Lavish Meal"
+  },
+  {
+   "nome": "Recipe: Meat Skewers",
+   "tipo": "Food Recipe",
+   "como_obter": "Bought at the Calphade Inn.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Recipe: Meat Skewers"
+  },
+  {
+   "nome": "Recipe: Pan-Fried Marinated Meat",
+   "tipo": "Food Recipe",
+   "como_obter": "Bought at the Calphade Inn.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Recipe: Pan-Fried Marinated Meat"
+  },
+  {
+   "nome": "Recipe: Pan-Fried Rice Cakes",
+   "tipo": "Food Recipe",
+   "como_obter": "Purchased in the Hernand Tavern.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Recipe: Pan-Fried Rice Cakes"
+  },
+  {
+   "nome": "Recipe: Pickled Vegetables",
+   "tipo": "Food Recipe",
+   "como_obter": "Purchased in the Hernand Tavern.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Recipe: Pickled Vegetables"
+  },
+  {
+   "nome": "Recipe: Salt-Roasted Fish",
+   "tipo": "Food Recipe",
+   "como_obter": "By the Shelves of the Fishing Shop in Rodbel Fishing Dock",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Recipe: Salt-Roasted Fish"
+  },
+  {
+   "nome": "Recipe: Small Grilled Fish",
+   "tipo": "Food Recipe",
+   "como_obter": "Unlocked by default.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Recipe: Small Grilled Fish"
+  },
+  {
+   "nome": "Recipe: Smoked Eggs",
+   "tipo": "Food Recipe",
+   "como_obter": "Unlocked by default.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Recipe: Smoked Eggs"
+  },
+  {
+   "nome": "Recipe: Toasted Grains",
+   "tipo": "Food Recipe",
+   "como_obter": "Unlocked by default.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Recipe: Toasted Grains"
+  },
+  {
+   "nome": "Recipe: Wine",
+   "tipo": "Food Recipe",
+   "como_obter": "Looted in the Open World.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Recipe: Wine"
+  },
+  {
+   "nome": "Shields of the World, Vol. I",
+   "tipo": "Crafting Book",
+   "como_obter": "Bought at Calphade's Equipment Shop.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Shields of the World, Vol. I"
+  },
+  {
+   "nome": "Shields of the World, Vol. II",
+   "tipo": "Crafting Book",
+   "como_obter": "Bought at Calphade's Equipment Shop.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Shields of the World, Vol. II"
+  },
+  {
+   "nome": "Shields of the World, Vol. III",
+   "tipo": "Crafting Book",
+   "como_obter": "Stolen from a shelf inside Stefan Lanford's office in Calphade Castle.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": null
+  },
+  {
+   "nome": "Shields of the World, Vol. IV",
+   "tipo": "Crafting Book",
+   "como_obter": "Purchased from the Back Alley Shop in the outlaw town of Muiquun, located in the Crimson Desert region.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": null
+  },
+  {
+   "nome": "Two-Handed Weapons of the World, Vol. I",
+   "tipo": "Crafting Book",
+   "como_obter": "Stolen Inside Glenbright Manor.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Two-Handed Weapons of the World, Vol. I"
+  },
+  {
+   "nome": "Two-Handed Weapons of the World, Vol. II",
+   "tipo": "Crafting Book",
+   "como_obter": "Stolen inside the Lioncrest Manor in Hernand.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": "Two-Handed Weapons of the World, Vol. II"
+  },
+  {
+   "nome": "Two-Handed Weapons of the World, Vol. III",
+   "tipo": "Crafting Book",
+   "como_obter": "Found on a shelf on the second floor of the Spire of Insight.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": null
+  },
+  {
+   "nome": "Two-Handed Weapons of the World, Vol. IV",
+   "tipo": "Crafting Book",
+   "como_obter": "Bought at the Equipment Shop in Bloodsteel Camp.",
+   "fonte": "Game8",
+   "confianca": "media",
+   "receita": null
+  }
+ ]
+}
