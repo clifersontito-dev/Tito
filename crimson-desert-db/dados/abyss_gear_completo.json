@@ -1,0 +1,6469 @@
+[
+ {
+  "nome": "Abyssal Assimilation",
+  "familia": "Abyssal Assimilation",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Abyssal Assimilation (+0)",
+    "ingredientes": [
+     {
+      "item": "Aegis I",
+      "qtd": 1
+     },
+     {
+      "item": "Fortitude I",
+      "qtd": 1
+     },
+     {
+      "item": "Vitality I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Abyssal Rays",
+  "familia": "Abyssal Rays",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Abyssal Rays (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Haste I",
+      "qtd": 1
+     },
+     {
+      "item": "Surge I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 1,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Abyssbane I",
+  "familia": "Abyssbane",
+  "nivel": 1,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Abyssbane I (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Composure I",
+      "qtd": 1
+     },
+     {
+      "item": "Haste I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 2,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Abyssbane II",
+  "familia": "Abyssbane",
+  "nivel": 2,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Abyssbane II",
+    "ingredientes": [
+     {
+      "item": "Abyssbane I",
+      "qtd": 2
+     },
+     {
+      "item": "Mercury",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   },
+   {
+    "receita": "Abyssbane II (+0)",
+    "ingredientes": [
+     {
+      "item": "Abyssbane I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Abyssbane III",
+  "familia": "Abyssbane",
+  "nivel": 3,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Abyssbane III (+0)",
+    "ingredientes": [
+     {
+      "item": "Abyssbane II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Aegis I",
+  "familia": "Aegis",
+  "nivel": 1,
+  "categoria": "Defensivo",
+  "categoria_origem": "Pywel.app",
+  "efeito": "Damage Reduction 1.0",
+  "encaixa_em": [
+   "Armor",
+   "Shields"
+  ],
+  "receitas": [
+   {
+    "receita": "Aegis I (+0)",
+    "ingredientes": [
+     {
+      "item": "Abyss Cell",
+      "qtd": 1
+     },
+     {
+      "item": "Azurite",
+      "qtd": 1
+     },
+     {
+      "item": "Defense Reagent",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 8,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Aegis II",
+  "familia": "Aegis",
+  "nivel": 2,
+  "categoria": "Defensivo",
+  "categoria_origem": "herdada da família (outros níveis)",
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Aegis II (+0)",
+    "ingredientes": [
+     {
+      "item": "Aegis I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Aegis III",
+  "familia": "Aegis",
+  "nivel": 3,
+  "categoria": "Defensivo",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Damage Reduction 3.0",
+  "encaixa_em": [
+   "Armor",
+   "Shields"
+  ],
+  "receitas": [
+   {
+    "receita": "Aegis III (+0)",
+    "ingredientes": [
+     {
+      "item": "Aegis II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Ancient Reckoning",
+  "familia": "Ancient Reckoning",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Ancient Reckoning (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Fortification I",
+      "qtd": 1
+     },
+     {
+      "item": "Vitality I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Ancient Retribution",
+  "familia": "Ancient Retribution",
+  "nivel": null,
+  "categoria": "Habilidade",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Commands an ancient sentry weapon to shoot down at enemies from above.",
+  "encaixa_em": [
+   "Melee Weapons"
+  ],
+  "receitas": [
+   {
+    "receita": "Ancient Retribution (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Shockward I",
+      "qtd": 1
+     },
+     {
+      "item": "Composure I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Ancient Wrath",
+  "familia": "Ancient Wrath",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Ancient Wrath (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Flameward I",
+      "qtd": 1
+     },
+     {
+      "item": "Composure I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Aptitude I",
+  "familia": "Aptitude",
+  "nivel": 1,
+  "categoria": "Utilidade",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "+10.0% Skill EXP Gain",
+  "encaixa_em": [
+   "Armor"
+  ],
+  "receitas": [
+   {
+    "receita": "Aptitude I (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Insight I",
+      "qtd": 1
+     },
+     {
+      "item": "Vigor I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 3,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Aptitude II",
+  "familia": "Aptitude",
+  "nivel": 2,
+  "categoria": "Utilidade",
+  "categoria_origem": "herdada da família (outros níveis)",
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Aptitude II",
+    "ingredientes": [
+     {
+      "item": "Aptitude I",
+      "qtd": 2
+     },
+     {
+      "item": "Brimstone",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   },
+   {
+    "receita": "Aptitude II (+0)",
+    "ingredientes": [
+     {
+      "item": "Aptitude I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Aptitude III",
+  "familia": "Aptitude",
+  "nivel": 3,
+  "categoria": "Utilidade",
+  "categoria_origem": "herdada da família (outros níveis)",
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Aptitude III (+0)",
+    "ingredientes": [
+     {
+      "item": "Aptitude II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Arrow Rain",
+  "familia": "Arrow Rain",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Arrow Rain (+0)",
+    "ingredientes": [
+     {
+      "item": "Fortification I",
+      "qtd": 1
+     },
+     {
+      "item": "Swift I",
+      "qtd": 1
+     },
+     {
+      "item": "Composure I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Ascended Incarnate",
+  "familia": "Ascended Incarnate",
+  "nivel": null,
+  "categoria": "Habilidade",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "An apparition of T'rukan appears to deliver a devastating blow, dealing bonus damage.",
+  "encaixa_em": [
+   "Footwear"
+  ],
+  "receitas": [],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Ascent I",
+  "familia": "Ascent",
+  "nivel": 1,
+  "categoria": "Utilidade",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Climb Speed Multiplier 2.0%",
+  "encaixa_em": [
+   "Armor"
+  ],
+  "receitas": [
+   {
+    "receita": "Ascent I (+0)",
+    "ingredientes": [
+     {
+      "item": "Abyss Cell",
+      "qtd": 1
+     },
+     {
+      "item": "Diamond",
+      "qtd": 1
+     },
+     {
+      "item": "Defense Reagent",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 8,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Ascent II",
+  "familia": "Ascent",
+  "nivel": 2,
+  "categoria": "Utilidade",
+  "categoria_origem": "herdada da família (outros níveis)",
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Ascent II (+0)",
+    "ingredientes": [
+     {
+      "item": "Ascent I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Ascent III",
+  "familia": "Ascent",
+  "nivel": 3,
+  "categoria": "Utilidade",
+  "categoria_origem": "herdada da família (outros níveis)",
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Ascent III (+0)",
+    "ingredientes": [
+     {
+      "item": "Ascent II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Ashen Blitz",
+  "familia": "Ashen Blitz",
+  "nivel": null,
+  "categoria": "Habilidade",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Unleashes a burst of raw power in an instant, dealing a devastating blow to enemies.",
+  "encaixa_em": [
+   "Gloves"
+  ],
+  "receitas": [],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Ator's Orb",
+  "familia": "Ator's Orb",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Ator's Orb (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Fortitude I",
+      "qtd": 1
+     },
+     {
+      "item": "Vitality I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 1,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Beastbane I",
+  "familia": "Beastbane",
+  "nivel": 1,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Beastbane I (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Composure I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 1,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Beastbane II",
+  "familia": "Beastbane",
+  "nivel": 2,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Beastbane II",
+    "ingredientes": [
+     {
+      "item": "Beastbane I",
+      "qtd": 2
+     },
+     {
+      "item": "Mercury",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   },
+   {
+    "receita": "Beastbane II (+0)",
+    "ingredientes": [
+     {
+      "item": "Beastbane I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Beastbane III",
+  "familia": "Beastbane",
+  "nivel": 3,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Beastbane III (+0)",
+    "ingredientes": [
+     {
+      "item": "Beastbane II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Blessing of Nature I",
+  "familia": "Blessing of Nature",
+  "nivel": 1,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Blessing of Nature I (+0)",
+    "ingredientes": [
+     {
+      "item": "Vigor I",
+      "qtd": 1
+     },
+     {
+      "item": "Vitality I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 1,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Blessing of Nature II",
+  "familia": "Blessing of Nature",
+  "nivel": 2,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Blessing of Nature II",
+    "ingredientes": [
+     {
+      "item": "Blessing of Nature I",
+      "qtd": 2
+     },
+     {
+      "item": "Brimstone",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   },
+   {
+    "receita": "Blessing of Nature II (+0)",
+    "ingredientes": [
+     {
+      "item": "Blessing of Nature I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Blessing of Nature III",
+  "familia": "Blessing of Nature",
+  "nivel": 3,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Blessing of Nature III (+0)",
+    "ingredientes": [
+     {
+      "item": "Blessing of Nature II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Blessing of the Beast I",
+  "familia": "Blessing of the Beast",
+  "nivel": 1,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Blessing of the Beast I (+0)",
+    "ingredientes": [
+     {
+      "item": "Vigor I",
+      "qtd": 1
+     },
+     {
+      "item": "Ascent I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Blessing of the Beast II",
+  "familia": "Blessing of the Beast",
+  "nivel": 2,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Blessing of the Beast II",
+    "ingredientes": [
+     {
+      "item": "Blessing of the Beast I",
+      "qtd": 2
+     },
+     {
+      "item": "Brimstone",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   },
+   {
+    "receita": "Blessing of the Beast II (+0)",
+    "ingredientes": [
+     {
+      "item": "Blessing of the Beast I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Blessing of the Beast III",
+  "familia": "Blessing of the Beast",
+  "nivel": 3,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Blessing of the Beast III (+0)",
+    "ingredientes": [
+     {
+      "item": "Blessing of the Beast II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Blessing of the Earth I",
+  "familia": "Blessing of the Earth",
+  "nivel": 1,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Blessing of the Earth I (+0)",
+    "ingredientes": [
+     {
+      "item": "Vigor I",
+      "qtd": 1
+     },
+     {
+      "item": "Fortification I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 1,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Blessing of the Earth II",
+  "familia": "Blessing of the Earth",
+  "nivel": 2,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Blessing of the Earth II",
+    "ingredientes": [
+     {
+      "item": "Blessing of the Earth I",
+      "qtd": 2
+     },
+     {
+      "item": "Rubber",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   },
+   {
+    "receita": "Blessing of the Earth II (+0)",
+    "ingredientes": [
+     {
+      "item": "Blessing of the Earth I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Blessing of the Earth III",
+  "familia": "Blessing of the Earth",
+  "nivel": 3,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Blessing of the Earth III (+0)",
+    "ingredientes": [
+     {
+      "item": "Blessing of the Earth II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Blessing of the Forest I",
+  "familia": "Blessing of the Forest",
+  "nivel": 1,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Blessing of the Forest I (+0)",
+    "ingredientes": [
+     {
+      "item": "Vigor I",
+      "qtd": 1
+     },
+     {
+      "item": "Surge I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Blessing of the Forest II",
+  "familia": "Blessing of the Forest",
+  "nivel": 2,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Blessing of the Forest II",
+    "ingredientes": [
+     {
+      "item": "Blessing of the Forest I",
+      "qtd": 2
+     },
+     {
+      "item": "Brimstone",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   },
+   {
+    "receita": "Blessing of the Forest II (+0)",
+    "ingredientes": [
+     {
+      "item": "Blessing of the Forest I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Blessing of the Forest III",
+  "familia": "Blessing of the Forest",
+  "nivel": 3,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Blessing of the Forest III (+0)",
+    "ingredientes": [
+     {
+      "item": "Blessing of the Forest II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Bloodbane I",
+  "familia": "Bloodbane",
+  "nivel": 1,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Bloodbane I (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Vitality I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 1,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Bloodbane II",
+  "familia": "Bloodbane",
+  "nivel": 2,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Bloodbane II",
+    "ingredientes": [
+     {
+      "item": "Bloodbane I",
+      "qtd": 2
+     },
+     {
+      "item": "Mercury",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   },
+   {
+    "receita": "Bloodbane II (+0)",
+    "ingredientes": [
+     {
+      "item": "Bloodbane I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Bloodbane III",
+  "familia": "Bloodbane",
+  "nivel": 3,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Bloodbane III (+0)",
+    "ingredientes": [
+     {
+      "item": "Bloodbane II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Breath of Life I",
+  "familia": "Breath of Life",
+  "nivel": 1,
+  "categoria": "Defensivo",
+  "categoria_origem": "Pywel.app",
+  "efeito": "Health +1/sec",
+  "encaixa_em": [
+   "Armor"
+  ],
+  "receitas": [],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Celestial Transference",
+  "familia": "Celestial Transference",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [],
+  "usado_em_armas": 1,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Colossal Might",
+  "familia": "Colossal Might",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Colossal Might (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Ascent I",
+      "qtd": 1
+     },
+     {
+      "item": "Fortification I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Companionship I",
+  "familia": "Companionship",
+  "nivel": 1,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Companionship I (+0)",
+    "ingredientes": [
+     {
+      "item": "Vitality I",
+      "qtd": 1
+     },
+     {
+      "item": "Composure I",
+      "qtd": 1
+     },
+     {
+      "item": "Haste I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Companionship II",
+  "familia": "Companionship",
+  "nivel": 2,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Companionship II",
+    "ingredientes": [
+     {
+      "item": "Companionship I",
+      "qtd": 2
+     },
+     {
+      "item": "Brimstone",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   },
+   {
+    "receita": "Companionship II (+0)",
+    "ingredientes": [
+     {
+      "item": "Companionship I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Companionship III",
+  "familia": "Companionship",
+  "nivel": 3,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Companionship III (+0)",
+    "ingredientes": [
+     {
+      "item": "Companionship II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Composure I",
+  "familia": "Composure",
+  "nivel": 1,
+  "categoria": "Utilidade",
+  "categoria_origem": "herdada da família (outros níveis)",
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Composure I (+0)",
+    "ingredientes": [
+     {
+      "item": "Abyss Cell",
+      "qtd": 1
+     },
+     {
+      "item": "Epidote",
+      "qtd": 1
+     },
+     {
+      "item": "Palmar Leaf",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 5,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Composure II",
+  "familia": "Composure",
+  "nivel": 2,
+  "categoria": "Utilidade",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Spirit +0.2 every 1 sec",
+  "encaixa_em": [
+   "Armor"
+  ],
+  "receitas": [
+   {
+    "receita": "Composure II (+0)",
+    "ingredientes": [
+     {
+      "item": "Composure I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Composure III",
+  "familia": "Composure",
+  "nivel": 3,
+  "categoria": "Utilidade",
+  "categoria_origem": "herdada da família (outros níveis)",
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Composure III (+0)",
+    "ingredientes": [
+     {
+      "item": "Composure II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Crescent Moon Slash",
+  "familia": "Crescent Moon Slash",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Crescent Moon Slash (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Insight I",
+      "qtd": 1
+     },
+     {
+      "item": "Haste I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 1,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Crow Storm",
+  "familia": "Crow Storm",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Crow Storm (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Fortification I",
+      "qtd": 1
+     },
+     {
+      "item": "Swift I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 1,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Crow's Pursuit",
+  "familia": "Crow's Pursuit",
+  "nivel": null,
+  "categoria": "Habilidade",
+  "categoria_origem": "Pywel.app",
+  "efeito": "Summons a murder of crows to viciously attack nearby enemies.",
+  "encaixa_em": [
+   "Melee Weapons"
+  ],
+  "receitas": [],
+  "usado_em_armas": 1,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Crow's Pursuit I",
+  "familia": "Crow's Pursuit",
+  "nivel": 1,
+  "categoria": "Habilidade",
+  "categoria_origem": "herdada da família (outros níveis)",
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Crow's Pursuit I (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Haste I",
+      "qtd": 1
+     },
+     {
+      "item": "Ascent I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Dark Crescent",
+  "familia": "Dark Crescent",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Dark Crescent (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Haste I",
+      "qtd": 1
+     },
+     {
+      "item": "Aegis I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 1,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Destruction I",
+  "familia": "Destruction",
+  "nivel": 1,
+  "categoria": "Ofensivo",
+  "categoria_origem": "Pywel.app",
+  "efeito": "Attack +1",
+  "encaixa_em": [
+   "Weapons",
+   "Gloves",
+   "Footwear"
+  ],
+  "receitas": [
+   {
+    "receita": "Destruction I (+0)",
+    "ingredientes": [
+     {
+      "item": "Abyss Cell",
+      "qtd": 1
+     },
+     {
+      "item": "Garnet",
+      "qtd": 1
+     },
+     {
+      "item": "Attack Reagent",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 39,
+  "usado_em_pecas": 4,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Destruction II",
+  "familia": "Destruction",
+  "nivel": 2,
+  "categoria": "Ofensivo",
+  "categoria_origem": "Pywel.app",
+  "efeito": "Attack +2",
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Destruction II (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 3,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Destruction III",
+  "familia": "Destruction",
+  "nivel": 3,
+  "categoria": "Ofensivo",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Attack +3",
+  "encaixa_em": [
+   "Weapons",
+   "Gloves",
+   "Footwear"
+  ],
+  "receitas": [
+   {
+    "receita": "Destruction III (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Disarm I",
+  "familia": "Disarm",
+  "nivel": 1,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Disarm I (+0)",
+    "ingredientes": [
+     {
+      "item": "Insight I",
+      "qtd": 1
+     },
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Haste I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Disarm II",
+  "familia": "Disarm",
+  "nivel": 2,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Disarm II",
+    "ingredientes": [
+     {
+      "item": "Disarm I",
+      "qtd": 2
+     },
+     {
+      "item": "Mercury",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   },
+   {
+    "receita": "Disarm II (+0)",
+    "ingredientes": [
+     {
+      "item": "Disarm I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Disarm III",
+  "familia": "Disarm",
+  "nivel": 3,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Disarm III (+0)",
+    "ingredientes": [
+     {
+      "item": "Disarm II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Earthen Wedge",
+  "familia": "Earthen Wedge",
+  "nivel": null,
+  "categoria": "Habilidade",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Summons a massive stone pillar that damages any enemies it strikes.",
+  "encaixa_em": [
+   "Footwear"
+  ],
+  "receitas": [],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Earthrending Strike",
+  "familia": "Earthrending Strike",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Earthrending Strike (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Fortification I",
+      "qtd": 1
+     },
+     {
+      "item": "Composure I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Eclipsed Thorn",
+  "familia": "Eclipsed Thorn",
+  "nivel": null,
+  "categoria": "Habilidade",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Summons five radiant spears to strike down nearby enemies.",
+  "encaixa_em": [
+   "Melee Weapons"
+  ],
+  "receitas": [],
+  "usado_em_armas": 1,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Efficiency II",
+  "familia": "Efficiency",
+  "nivel": 2,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Efficiency II",
+    "ingredientes": [
+     {
+      "item": "Efficiency I",
+      "qtd": 2
+     },
+     {
+      "item": "Rubber",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   },
+   {
+    "receita": "Efficiency II (+0)",
+    "ingredientes": [
+     {
+      "item": "Efficiency I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Efficiency III",
+  "familia": "Efficiency",
+  "nivel": 3,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Efficiency III (+0)",
+    "ingredientes": [
+     {
+      "item": "Efficiency II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Efficiency l",
+  "familia": "Efficiency l",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Efficiency l (+0)",
+    "ingredientes": [
+     {
+      "item": "Vigor I",
+      "qtd": 1
+     },
+     {
+      "item": "Insight I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Energy Drain I",
+  "familia": "Energy Drain",
+  "nivel": 1,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Energy Drain I (+0)",
+    "ingredientes": [
+     {
+      "item": "Vitality I",
+      "qtd": 1
+     },
+     {
+      "item": "Composure I",
+      "qtd": 1
+     },
+     {
+      "item": "Swift I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 3,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Energy Drain II",
+  "familia": "Energy Drain",
+  "nivel": 2,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Energy Drain II",
+    "ingredientes": [
+     {
+      "item": "Energy Drain I",
+      "qtd": 2
+     },
+     {
+      "item": "Brimstone",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   },
+   {
+    "receita": "Energy Drain II (+0)",
+    "ingredientes": [
+     {
+      "item": "Energy Drain I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Energy Drain III",
+  "familia": "Energy Drain",
+  "nivel": 3,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Energy Drain III (+0)",
+    "ingredientes": [
+     {
+      "item": "Energy Drain II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Equestrian I",
+  "familia": "Equestrian",
+  "nivel": 1,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Equestrian I (+0)",
+    "ingredientes": [
+     {
+      "item": "Vigor I",
+      "qtd": 1
+     },
+     {
+      "item": "Composure I",
+      "qtd": 1
+     },
+     {
+      "item": "Haste I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Equestrian II",
+  "familia": "Equestrian",
+  "nivel": 2,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Equestrian II",
+    "ingredientes": [
+     {
+      "item": "Equestrian I",
+      "qtd": 2
+     },
+     {
+      "item": "Rubber",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   },
+   {
+    "receita": "Equestrian II (+0)",
+    "ingredientes": [
+     {
+      "item": "Equestrian I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Equestrian III",
+  "familia": "Equestrian",
+  "nivel": 3,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Equestrian III (+0)",
+    "ingredientes": [
+     {
+      "item": "Equestrian II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Flames of Judgment",
+  "familia": "Flames of Judgment",
+  "nivel": null,
+  "categoria": "Habilidade",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Sends out sparks of flame to deal additional fire damage.",
+  "encaixa_em": [
+   "Armor"
+  ],
+  "receitas": [
+   {
+    "receita": "Flames of Judgment (+0)",
+    "ingredientes": [
+     {
+      "item": "Flameward I",
+      "qtd": 1
+     },
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Vitality I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Flameward I",
+  "familia": "Flameward",
+  "nivel": 1,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Flameward I (+0)",
+    "ingredientes": [
+     {
+      "item": "Abyss Cell",
+      "qtd": 1
+     },
+     {
+      "item": "Diamond",
+      "qtd": 1
+     },
+     {
+      "item": "Alchemy Material",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 5,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Flameward II",
+  "familia": "Flameward",
+  "nivel": 2,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Flameward II (+0)",
+    "ingredientes": [
+     {
+      "item": "Flameward I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Flameward III",
+  "familia": "Flameward",
+  "nivel": 3,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Flameward III (+0)",
+    "ingredientes": [
+     {
+      "item": "Flameward II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Focus Fire",
+  "familia": "Focus Fire",
+  "nivel": null,
+  "categoria": "Ofensivo",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "A rain of flames pours down from the sky, dealing damage to enemies.",
+  "encaixa_em": [
+   "Ranged Weapons"
+  ],
+  "receitas": [],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Fortification I",
+  "familia": "Fortification",
+  "nivel": 1,
+  "categoria": "Defensivo",
+  "categoria_origem": "Pywel.app",
+  "efeito": "Defense 3",
+  "encaixa_em": [
+   "Armor",
+   "Shields"
+  ],
+  "receitas": [
+   {
+    "receita": "Fortification I (+0)",
+    "ingredientes": [
+     {
+      "item": "Abyss Cell",
+      "qtd": 1
+     },
+     {
+      "item": "Azurite",
+      "qtd": 1
+     },
+     {
+      "item": "Defense Reagent",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 22,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Fortification II",
+  "familia": "Fortification",
+  "nivel": 2,
+  "categoria": "Defensivo",
+  "categoria_origem": "herdada da família (outros níveis)",
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Fortification II (+0)",
+    "ingredientes": [
+     {
+      "item": "Fortification I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 2,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Fortification III",
+  "familia": "Fortification",
+  "nivel": 3,
+  "categoria": "Defensivo",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Defense 9",
+  "encaixa_em": [
+   "Armor",
+   "Shields"
+  ],
+  "receitas": [
+   {
+    "receita": "Fortification III (+0)",
+    "ingredientes": [
+     {
+      "item": "Fortification II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Fortitude I",
+  "familia": "Fortitude",
+  "nivel": 1,
+  "categoria": "Defensivo",
+  "categoria_origem": "Pywel.app",
+  "efeito": "Guard Stamina Cost -3.0%",
+  "encaixa_em": [
+   "Shields",
+   "Gloves",
+   "Footwear"
+  ],
+  "receitas": [
+   {
+    "receita": "Fortitude I (+0)",
+    "ingredientes": [
+     {
+      "item": "Abyss Cell",
+      "qtd": 1
+     },
+     {
+      "item": "Azurite",
+      "qtd": 1
+     },
+     {
+      "item": "Defense Reagent",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Fortitude II",
+  "familia": "Fortitude",
+  "nivel": 2,
+  "categoria": "Defensivo",
+  "categoria_origem": "herdada da família (outros níveis)",
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Fortitude II (+0)",
+    "ingredientes": [
+     {
+      "item": "Fortitude I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Fortitude III",
+  "familia": "Fortitude",
+  "nivel": 3,
+  "categoria": "Defensivo",
+  "categoria_origem": "herdada da família (outros níveis)",
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Fortitude III (+0)",
+    "ingredientes": [
+     {
+      "item": "Fortitude II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Fortune I",
+  "familia": "Fortune",
+  "nivel": 1,
+  "categoria": "Utilidade",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "+10.0% Silver Gain",
+  "encaixa_em": [
+   "Armor"
+  ],
+  "receitas": [
+   {
+    "receita": "Fortune I (+0)",
+    "ingredientes": [
+     {
+      "item": "Insight I",
+      "qtd": 1
+     },
+     {
+      "item": "Fortitude I",
+      "qtd": 1
+     },
+     {
+      "item": "Vigor I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 2,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Fortune II",
+  "familia": "Fortune",
+  "nivel": 2,
+  "categoria": "Utilidade",
+  "categoria_origem": "herdada da família (outros níveis)",
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Fortune II",
+    "ingredientes": [
+     {
+      "item": "Fortune I",
+      "qtd": 2
+     },
+     {
+      "item": "Rubber",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   },
+   {
+    "receita": "Fortune II (+0)",
+    "ingredientes": [
+     {
+      "item": "Fortune I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Fortune III",
+  "familia": "Fortune",
+  "nivel": 3,
+  "categoria": "Utilidade",
+  "categoria_origem": "herdada da família (outros níveis)",
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Fortune III (+0)",
+    "ingredientes": [
+     {
+      "item": "Fortune II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Frost Hail",
+  "familia": "Frost Hail",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Frost Hail (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Frostward I",
+      "qtd": 1
+     },
+     {
+      "item": "Swift I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Frost Spike",
+  "familia": "Frost Spike",
+  "nivel": null,
+  "categoria": "Habilidade",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Summons a wave of Frozen Spikes in a frontal cone to deal additional damage.",
+  "encaixa_em": [
+   "Melee Weapons"
+  ],
+  "receitas": [
+   {
+    "receita": "Frost Spike (+0)",
+    "ingredientes": [
+     {
+      "item": "Frostward I",
+      "qtd": 1
+     },
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Fortitude I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Frostward I",
+  "familia": "Frostward",
+  "nivel": 1,
+  "categoria": "Resistência",
+  "categoria_origem": "Pywel.app",
+  "efeito": "Ice Resistance Lv 1",
+  "encaixa_em": [
+   "Armor"
+  ],
+  "receitas": [
+   {
+    "receita": "Frostward I (+0)",
+    "ingredientes": [
+     {
+      "item": "Abyss Cell",
+      "qtd": 1
+     },
+     {
+      "item": "Diamond",
+      "qtd": 1
+     },
+     {
+      "item": "Alchemy Material",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 6,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Frostward II",
+  "familia": "Frostward",
+  "nivel": 2,
+  "categoria": "Resistência",
+  "categoria_origem": "herdada da família (outros níveis)",
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Frostward II (+0)",
+    "ingredientes": [
+     {
+      "item": "Frostward I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Frostward III",
+  "familia": "Frostward",
+  "nivel": 3,
+  "categoria": "Resistência",
+  "categoria_origem": "herdada da família (outros níveis)",
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Frostward III (+0)",
+    "ingredientes": [
+     {
+      "item": "Frostward II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Fullmoon Slash",
+  "familia": "Fullmoon Slash",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Fullmoon Slash (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Insight I",
+      "qtd": 1
+     },
+     {
+      "item": "Haste I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 1,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Gourmet I",
+  "familia": "Gourmet",
+  "nivel": 1,
+  "categoria": "Utilidade",
+  "categoria_origem": "herdada da família (outros níveis)",
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Gourmet I (+0)",
+    "ingredientes": [
+     {
+      "item": "Vitality I",
+      "qtd": 1
+     },
+     {
+      "item": "Vigor I",
+      "qtd": 1
+     },
+     {
+      "item": "Composure I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 3,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Gourmet II",
+  "familia": "Gourmet",
+  "nivel": 2,
+  "categoria": "Utilidade",
+  "categoria_origem": "herdada da família (outros níveis)",
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Gourmet II",
+    "ingredientes": [
+     {
+      "item": "Gourmet I",
+      "qtd": 2
+     },
+     {
+      "item": "Rubber",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   },
+   {
+    "receita": "Gourmet II (+0)",
+    "ingredientes": [
+     {
+      "item": "Gourmet I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Gourmet III",
+  "familia": "Gourmet",
+  "nivel": 3,
+  "categoria": "Utilidade",
+  "categoria_origem": "Pywel.app",
+  "efeito": "Food Effect Lv +3",
+  "encaixa_em": [
+   "Armor"
+  ],
+  "receitas": [
+   {
+    "receita": "Gourmet III (+0)",
+    "ingredientes": [
+     {
+      "item": "Gourmet II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Greater Primalbane",
+  "familia": "Greater Primalbane",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [],
+  "usado_em_armas": 1,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Greysoul Howling",
+  "familia": "Greysoul Howling",
+  "nivel": null,
+  "categoria": "Habilidade",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Calls forth the phantom of Goyen, unleashing a sweeping strike of shadow energy.",
+  "encaixa_em": [
+   "Melee Weapons"
+  ],
+  "receitas": [
+   {
+    "receita": "Greysoul Howling (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Swift I",
+      "qtd": 1
+     },
+     {
+      "item": "Haste I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 1,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Groundsurge",
+  "familia": "Groundsurge",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Groundsurge (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Fortification I",
+      "qtd": 1
+     },
+     {
+      "item": "Aegis I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 1,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Guardian's Gaze",
+  "familia": "Guardian's Gaze",
+  "nivel": null,
+  "categoria": "Defensivo",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Fire a guardian ray at enemies to deal damage.",
+  "encaixa_em": [
+   "Gloves"
+  ],
+  "receitas": [],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Half Moon Slash",
+  "familia": "Half Moon Slash",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Half Moon Slash (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Insight I",
+      "qtd": 1
+     },
+     {
+      "item": "Haste I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 1,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Haste Core",
+  "familia": "Haste Core",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Haste Core",
+    "ingredientes": [
+     {
+      "item": "Defense Reagent",
+      "qtd": 1
+     },
+     {
+      "item": "Abyss Cell",
+      "qtd": 1
+     },
+     {
+      "item": "Diamond",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Haste I",
+  "familia": "Haste",
+  "nivel": 1,
+  "categoria": "Utilidade",
+  "categoria_origem": "Pywel.app",
+  "efeito": "Movement Speed Lv 1",
+  "encaixa_em": [
+   "Armor"
+  ],
+  "receitas": [
+   {
+    "receita": "Haste I (+0)",
+    "ingredientes": [
+     {
+      "item": "Abyss Cell",
+      "qtd": 1
+     },
+     {
+      "item": "Diamond",
+      "qtd": 1
+     },
+     {
+      "item": "Defense Reagent",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 12,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Haste II",
+  "familia": "Haste",
+  "nivel": 2,
+  "categoria": "Utilidade",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Movement Speed Lv 2",
+  "encaixa_em": [
+   "Armor"
+  ],
+  "receitas": [
+   {
+    "receita": "Haste II (+0)",
+    "ingredientes": [
+     {
+      "item": "Haste I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Haste III",
+  "familia": "Haste",
+  "nivel": 3,
+  "categoria": "Utilidade",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Movement Speed Lv 3",
+  "encaixa_em": [
+   "Armor"
+  ],
+  "receitas": [
+   {
+    "receita": "Haste III (+0)",
+    "ingredientes": [
+     {
+      "item": "Haste II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Heart of Stone",
+  "familia": "Heart of Stone",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Heart of Stone (+0)",
+    "ingredientes": [
+     {
+      "item": "Fortification I",
+      "qtd": 1
+     },
+     {
+      "item": "Aegis I",
+      "qtd": 1
+     },
+     {
+      "item": "Vitality I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Heart of the Serpent",
+  "familia": "Heart of the Serpent",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Heart of the Serpent (+0)",
+    "ingredientes": [
+     {
+      "item": "Vitality I",
+      "qtd": 1
+     },
+     {
+      "item": "Fortitude I",
+      "qtd": 1
+     },
+     {
+      "item": "Composure I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Hexebane I",
+  "familia": "Hexebane",
+  "nivel": 1,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Hexebane I (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Fortitude I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 1,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Hexebane II",
+  "familia": "Hexebane",
+  "nivel": 2,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Hexebane II",
+    "ingredientes": [
+     {
+      "item": "Hexebane I",
+      "qtd": 2
+     },
+     {
+      "item": "Mercury",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   },
+   {
+    "receita": "Hexebane II (+0)",
+    "ingredientes": [
+     {
+      "item": "Hexebane I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Hexebane III",
+  "familia": "Hexebane",
+  "nivel": 3,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Hexebane III (+0)",
+    "ingredientes": [
+     {
+      "item": "Hexebane II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Hound's Claws",
+  "familia": "Hound's Claws",
+  "nivel": null,
+  "categoria": "Habilidade",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Sweeps the surrounding area with bloodstained claws, dealing additional damage.",
+  "encaixa_em": [
+   "Melee Weapons"
+  ],
+  "receitas": [
+   {
+    "receita": "Hound's Claws (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Vigor I",
+      "qtd": 1
+     },
+     {
+      "item": "Fortitude I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 1,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Howling of Chaos",
+  "familia": "Howling of Chaos",
+  "nivel": null,
+  "categoria": "Habilidade",
+  "categoria_origem": "Pywel.app",
+  "efeito": "Emits a sonic shockwave that applies Confusion to nearby enemies.",
+  "encaixa_em": [
+   "Melee Weapons",
+   "Shields"
+  ],
+  "receitas": [
+   {
+    "receita": "Howling of Chaos (+0)",
+    "ingredientes": [
+     {
+      "item": "Shockward I",
+      "qtd": 1
+     },
+     {
+      "item": "Composure I",
+      "qtd": 1
+     },
+     {
+      "item": "Haste I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Infinite Arrows I",
+  "familia": "Infinite Arrows",
+  "nivel": 1,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Infinite Arrows I (+0)",
+    "ingredientes": [
+     {
+      "item": "Swift I",
+      "qtd": 1
+     },
+     {
+      "item": "Composure I",
+      "qtd": 1
+     },
+     {
+      "item": "Vigor I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Infinite Arrows II",
+  "familia": "Infinite Arrows",
+  "nivel": 2,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Infinite Arrows II",
+    "ingredientes": [
+     {
+      "item": "Infinite Arrows I",
+      "qtd": 2
+     },
+     {
+      "item": "Rubber",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   },
+   {
+    "receita": "Infinite Arrows II (+0)",
+    "ingredientes": [
+     {
+      "item": "Infinite Arrows I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Infinite Arrows III",
+  "familia": "Infinite Arrows",
+  "nivel": 3,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": "+60% chance to not consume arrows",
+  "encaixa_em": [
+   "Bow"
+  ],
+  "receitas": [
+   {
+    "receita": "Infinite Arrows III (+0)",
+    "ingredientes": [
+     {
+      "item": "Infinite Arrows II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Insight I",
+  "familia": "Insight",
+  "nivel": 1,
+  "categoria": "Ofensivo",
+  "categoria_origem": "Pywel.app",
+  "efeito": "Critical Rate Lv 1",
+  "encaixa_em": [
+   "Weapons",
+   "Gloves",
+   "Footwear"
+  ],
+  "receitas": [
+   {
+    "receita": "Insight I (+0)",
+    "ingredientes": [
+     {
+      "item": "Abyss Cell",
+      "qtd": 1
+     },
+     {
+      "item": "Garnet",
+      "qtd": 1
+     },
+     {
+      "item": "Attack Reagent",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 28,
+  "usado_em_pecas": 1,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Insight II",
+  "familia": "Insight",
+  "nivel": 2,
+  "categoria": "Ofensivo",
+  "categoria_origem": "herdada da família (outros níveis)",
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Insight II (+0)",
+    "ingredientes": [
+     {
+      "item": "Insight I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 2,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Insight III",
+  "familia": "Insight",
+  "nivel": 3,
+  "categoria": "Ofensivo",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Critical Rate Lv 3",
+  "encaixa_em": [
+   "Weapons",
+   "Gloves",
+   "Footwear"
+  ],
+  "receitas": [
+   {
+    "receita": "Insight III (+0)",
+    "ingredientes": [
+     {
+      "item": "Insight II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Judgment of the Soul",
+  "familia": "Judgment of the Soul",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Judgment of the Soul (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Fortification I",
+      "qtd": 1
+     },
+     {
+      "item": "Vitality I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Judicator of Ruin",
+  "familia": "Judicator of Ruin",
+  "nivel": null,
+  "categoria": "Habilidade",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Summons a colossal greatsword of ruin and slams it down upon enemies.",
+  "encaixa_em": [
+   "Melee Weapons"
+  ],
+  "receitas": [],
+  "usado_em_armas": 1,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Karmic Pulse",
+  "familia": "Karmic Pulse",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Karmic Pulse (+0)",
+    "ingredientes": [
+     {
+      "item": "Haste I",
+      "qtd": 1
+     },
+     {
+      "item": "Swift I",
+      "qtd": 1
+     },
+     {
+      "item": "Vitality I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Kinetic Burst",
+  "familia": "Kinetic Burst",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Kinetic Burst (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Vigor I",
+      "qtd": 1
+     },
+     {
+      "item": "Swift I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 1,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Ledgermain I",
+  "familia": "Ledgermain",
+  "nivel": 1,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Ledgermain I (+0)",
+    "ingredientes": [
+     {
+      "item": "Insight I",
+      "qtd": 1
+     },
+     {
+      "item": "Fortitude I",
+      "qtd": 1
+     },
+     {
+      "item": "Vitality I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Ledgermain II",
+  "familia": "Ledgermain",
+  "nivel": 2,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Ledgermain II",
+    "ingredientes": [
+     {
+      "item": "Ledgermain I",
+      "qtd": 2
+     },
+     {
+      "item": "Rubber",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   },
+   {
+    "receita": "Ledgermain II (+0)",
+    "ingredientes": [
+     {
+      "item": "Ledgermain I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Ledgermain III",
+  "familia": "Ledgermain",
+  "nivel": 3,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Ledgermain III (+0)",
+    "ingredientes": [
+     {
+      "item": "Ledgermain II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Life Transference",
+  "familia": "Life Transference",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Life Transference (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Vitality I",
+      "qtd": 1
+     },
+     {
+      "item": "Swift I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 3,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Lightning God's Affliction",
+  "familia": "Lightning God's Affliction",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Lightning God's Affliction (+0)",
+    "ingredientes": [
+     {
+      "item": "Shockward I",
+      "qtd": 1
+     },
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Swift I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Magnetic Burst",
+  "familia": "Magnetic Burst",
+  "nivel": null,
+  "categoria": "Habilidade",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Generates a magnetic field that detonates after a set duration.",
+  "encaixa_em": [
+   "Armor"
+  ],
+  "receitas": [],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Malicebane I",
+  "familia": "Malicebane",
+  "nivel": 1,
+  "categoria": "Ofensivo",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "+4.0% damage to mighty foes",
+  "encaixa_em": [
+   "Weapons",
+   "Gloves",
+   "Footwear"
+  ],
+  "receitas": [
+   {
+    "receita": "Malicebane I (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Insight I",
+      "qtd": 1
+     },
+     {
+      "item": "Surge I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 2,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Malicebane II",
+  "familia": "Malicebane",
+  "nivel": 2,
+  "categoria": "Ofensivo",
+  "categoria_origem": "herdada da família (outros níveis)",
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Malicebane II",
+    "ingredientes": [
+     {
+      "item": "Malicebane I",
+      "qtd": 2
+     },
+     {
+      "item": "Mercury",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   },
+   {
+    "receita": "Malicebane II (+0)",
+    "ingredientes": [
+     {
+      "item": "Malicebane I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Malicebane III",
+  "familia": "Malicebane",
+  "nivel": 3,
+  "categoria": "Ofensivo",
+  "categoria_origem": "herdada da família (outros níveis)",
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Malicebane III (+0)",
+    "ingredientes": [
+     {
+      "item": "Malicebane II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Mirage Cascade",
+  "familia": "Mirage Cascade",
+  "nivel": null,
+  "categoria": "Ofensivo",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "A mirage tracing a star-shaped path strikes enemies with a relentless flurry of attacks.",
+  "encaixa_em": [
+   "Melee Weapons"
+  ],
+  "receitas": [],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Momentum",
+  "familia": "Momentum",
+  "nivel": null,
+  "categoria": "Ofensivo",
+  "categoria_origem": "Pywel.app",
+  "efeito": "+35% Turning Slash Damage",
+  "encaixa_em": [
+   "Armor"
+  ],
+  "receitas": [
+   {
+    "receita": "Momentum (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Swift I",
+      "qtd": 1
+     },
+     {
+      "item": "Insight I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 1,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Orbs of Lightning",
+  "familia": "Orbs of Lightning",
+  "nivel": null,
+  "categoria": "Ofensivo",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Summons orbs that smite nearby enemies with bolts of lightning when using an attack imbued with lightning.",
+  "encaixa_em": [
+   "Armor"
+  ],
+  "receitas": [
+   {
+    "receita": "Orbs of Lightning (+0)",
+    "ingredientes": [
+     {
+      "item": "Shockward I",
+      "qtd": 1
+     },
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Insight I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Order from Above",
+  "familia": "Order from Above",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Order from Above (+0)",
+    "ingredientes": [
+     {
+      "item": "Shockward I",
+      "qtd": 1
+     },
+     {
+      "item": "Insight I",
+      "qtd": 1
+     },
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Parting Gift",
+  "familia": "Parting Gift",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Parting Gift (+0)",
+    "ingredientes": [
+     {
+      "item": "Flameward I",
+      "qtd": 1
+     },
+     {
+      "item": "Insight I",
+      "qtd": 1
+     },
+     {
+      "item": "Haste I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Piercing Bloom",
+  "familia": "Piercing Bloom",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Piercing Bloom (+0)",
+    "ingredientes": [
+     {
+      "item": "Fortification I",
+      "qtd": 1
+     },
+     {
+      "item": "Aegis I",
+      "qtd": 1
+     },
+     {
+      "item": "Fortitude I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Pillar of Wind",
+  "familia": "Pillar of Wind",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Pillar of Wind (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Fortification I",
+      "qtd": 1
+     },
+     {
+      "item": "Frostward I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Power Overload",
+  "familia": "Power Overload",
+  "nivel": null,
+  "categoria": "Habilidade",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Generates an ever-exapnding electric field that damages enemies caught within it.",
+  "encaixa_em": [
+   "Melee Weapons"
+  ],
+  "receitas": [],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Primalbane I",
+  "familia": "Primalbane",
+  "nivel": 1,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Primalbane I (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Aegis I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 1,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Primalbane II",
+  "familia": "Primalbane",
+  "nivel": 2,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Primalbane II",
+    "ingredientes": [
+     {
+      "item": "Primalbane I",
+      "qtd": 2
+     },
+     {
+      "item": "Mercury",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   },
+   {
+    "receita": "Primalbane II (+0)",
+    "ingredientes": [
+     {
+      "item": "Primalbane I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Primalbane III",
+  "familia": "Primalbane",
+  "nivel": 3,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Primalbane III (+0)",
+    "ingredientes": [
+     {
+      "item": "Primalbane II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Primebane I",
+  "familia": "Primebane",
+  "nivel": 1,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [],
+  "usado_em_armas": 1,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Putrid Touch",
+  "familia": "Putrid Touch",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Putrid Touch (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Vitality I",
+      "qtd": 1
+     },
+     {
+      "item": "Composure I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Queen's Fangs",
+  "familia": "Queen's Fangs",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Queen's Fangs (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Insight I",
+      "qtd": 1
+     },
+     {
+      "item": "Vitality I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Radiant Flash",
+  "familia": "Radiant Flash",
+  "nivel": null,
+  "categoria": "Habilidade",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Emits an intense flash of light that damages enemies.",
+  "encaixa_em": [
+   "Melee Weapons",
+   "Shields"
+  ],
+  "receitas": [],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Rampaging Insight",
+  "familia": "Rampaging Insight",
+  "nivel": null,
+  "categoria": "Ofensivo",
+  "categoria_origem": "Pywel.app",
+  "efeito": "Critical Hit Chance +10",
+  "encaixa_em": [],
+  "receitas": [],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Relentless",
+  "familia": "Relentless",
+  "nivel": null,
+  "categoria": "Ofensivo",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Damage increases with consecutive attacks",
+  "encaixa_em": [
+   "Melee Weapons",
+   "Gloves",
+   "Footwear"
+  ],
+  "receitas": [
+   {
+    "receita": "Relentless (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Swift I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 1,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Rend I",
+  "familia": "Rend",
+  "nivel": 1,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Rend I (+0)",
+    "ingredientes": [
+     {
+      "item": "Insight I",
+      "qtd": 1
+     },
+     {
+      "item": "Swift I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Rend II",
+  "familia": "Rend",
+  "nivel": 2,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Rend II",
+    "ingredientes": [
+     {
+      "item": "Rend I",
+      "qtd": 2
+     },
+     {
+      "item": "Mercury",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   },
+   {
+    "receita": "Rend II (+0)",
+    "ingredientes": [
+     {
+      "item": "Rend I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Rend III",
+  "familia": "Rend",
+  "nivel": 3,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Rend III (+0)",
+    "ingredientes": [
+     {
+      "item": "Rend II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Revelation's End",
+  "familia": "Revelation's End",
+  "nivel": null,
+  "categoria": "Habilidade",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Summons a massive hammer imbued with wicked power and slams it down on an enemy.",
+  "encaixa_em": [
+   "Gloves"
+  ],
+  "receitas": [],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Rising Torrent",
+  "familia": "Rising Torrent",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Rising Torrent (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Vigor I",
+      "qtd": 1
+     },
+     {
+      "item": "Swift I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Rushing Wind",
+  "familia": "Rushing Wind",
+  "nivel": null,
+  "categoria": "Habilidade",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Fires an orb of wind that tracks down enemies and deals damage.",
+  "encaixa_em": [
+   "Ranged Weapons"
+  ],
+  "receitas": [],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Service I",
+  "familia": "Service",
+  "nivel": 1,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Service I (+0)",
+    "ingredientes": [
+     {
+      "item": "Vitality I",
+      "qtd": 1
+     },
+     {
+      "item": "Fortitude I",
+      "qtd": 1
+     },
+     {
+      "item": "Composure I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 3,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Service II",
+  "familia": "Service",
+  "nivel": 2,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Service II",
+    "ingredientes": [
+     {
+      "item": "Service I",
+      "qtd": 2
+     },
+     {
+      "item": "Brimstone",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   },
+   {
+    "receita": "Service II (+0)",
+    "ingredientes": [
+     {
+      "item": "Service I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Service III",
+  "familia": "Service",
+  "nivel": 3,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Service III (+0)",
+    "ingredientes": [
+     {
+      "item": "Service II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Shadow Claw",
+  "familia": "Shadow Claw",
+  "nivel": null,
+  "categoria": "Habilidade",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Unleashes three swipes forward, dealing additional damage.",
+  "encaixa_em": [
+   "Melee Weapons"
+  ],
+  "receitas": [
+   {
+    "receita": "Shadow Claw (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Swift I",
+      "qtd": 1
+     },
+     {
+      "item": "Haste I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Shatter I",
+  "familia": "Shatter",
+  "nivel": 1,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Shatter I (+0)",
+    "ingredientes": [
+     {
+      "item": "Insight I",
+      "qtd": 1
+     },
+     {
+      "item": "Fortification I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Shatter II",
+  "familia": "Shatter",
+  "nivel": 2,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Shatter II",
+    "ingredientes": [
+     {
+      "item": "Shatter I",
+      "qtd": 2
+     },
+     {
+      "item": "Mercury",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   },
+   {
+    "receita": "Shatter II (+0)",
+    "ingredientes": [
+     {
+      "item": "Shatter I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Shatter III",
+  "familia": "Shatter",
+  "nivel": 3,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Shatter III (+0)",
+    "ingredientes": [
+     {
+      "item": "Shatter II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Shattering Frost",
+  "familia": "Shattering Frost",
+  "nivel": null,
+  "categoria": "Ofensivo",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Triggers a delayed burst of ice at the target, dealing damage to nearby enemies.",
+  "encaixa_em": [
+   "Armor"
+  ],
+  "receitas": [
+   {
+    "receita": "Shattering Frost (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Frostward I",
+      "qtd": 1
+     },
+     {
+      "item": "Haste I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 1,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Shockward I",
+  "familia": "Shockward",
+  "nivel": 1,
+  "categoria": "Resistência",
+  "categoria_origem": "Pywel.app",
+  "efeito": "Lightning Resistance Lv 1",
+  "encaixa_em": [
+   "Armor"
+  ],
+  "receitas": [
+   {
+    "receita": "Shockward I (+0)",
+    "ingredientes": [
+     {
+      "item": "Abyss Cell",
+      "qtd": 1
+     },
+     {
+      "item": "Diamond",
+      "qtd": 1
+     },
+     {
+      "item": "Alchemy Material",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 4,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Shockward II",
+  "familia": "Shockward",
+  "nivel": 2,
+  "categoria": "Resistência",
+  "categoria_origem": "herdada da família (outros níveis)",
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Shockward II (+0)",
+    "ingredientes": [
+     {
+      "item": "Shockward I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Shockward III",
+  "familia": "Shockward",
+  "nivel": 3,
+  "categoria": "Resistência",
+  "categoria_origem": "herdada da família (outros níveis)",
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Shockward III (+0)",
+    "ingredientes": [
+     {
+      "item": "Shockward II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Shred I",
+  "familia": "Shred",
+  "nivel": 1,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Shred I (+0)",
+    "ingredientes": [
+     {
+      "item": "Insight I",
+      "qtd": 1
+     },
+     {
+      "item": "Haste I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Shred II",
+  "familia": "Shred",
+  "nivel": 2,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Shred II",
+    "ingredientes": [
+     {
+      "item": "Shred I",
+      "qtd": 2
+     },
+     {
+      "item": "Mercury",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   },
+   {
+    "receita": "Shred II (+0)",
+    "ingredientes": [
+     {
+      "item": "Shred I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Shred III",
+  "familia": "Shred",
+  "nivel": 3,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Shred III (+0)",
+    "ingredientes": [
+     {
+      "item": "Shred I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Slashing Reeds",
+  "familia": "Slashing Reeds",
+  "nivel": null,
+  "categoria": "Habilidade",
+  "categoria_origem": "Pywel.app",
+  "efeito": "Scatters a deadly flurry of reeds, dealing damage to enemies hit.",
+  "encaixa_em": [
+   "Armor"
+  ],
+  "receitas": [
+   {
+    "receita": "Slashing Reeds (+0)",
+    "ingredientes": [
+     {
+      "item": "Swift I",
+      "qtd": 1
+     },
+     {
+      "item": "Ascent I",
+      "qtd": 1
+     },
+     {
+      "item": "Fortitude I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Solar Transference",
+  "familia": "Solar Transference",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [],
+  "usado_em_armas": 2,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Solidarity I",
+  "familia": "Solidarity",
+  "nivel": 1,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Solidarity I (+0)",
+    "ingredientes": [
+     {
+      "item": "Vigor I",
+      "qtd": 1
+     },
+     {
+      "item": "Fortitude I",
+      "qtd": 1
+     },
+     {
+      "item": "Vitality I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Solidarity II",
+  "familia": "Solidarity",
+  "nivel": 2,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Solidarity II",
+    "ingredientes": [
+     {
+      "item": "Solidarity I",
+      "qtd": 2
+     },
+     {
+      "item": "Brimstone",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   },
+   {
+    "receita": "Solidarity II (+0)",
+    "ingredientes": [
+     {
+      "item": "Solidarity I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Solidarity III",
+  "familia": "Solidarity",
+  "nivel": 3,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Solidarity III (+0)",
+    "ingredientes": [
+     {
+      "item": "Solidarity II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Spirit Transference",
+  "familia": "Spirit Transference",
+  "nivel": null,
+  "categoria": "Utilidade",
+  "categoria_origem": "Pywel.app",
+  "efeito": "Spirit Siphon Lv 1",
+  "encaixa_em": [
+   "Weapons"
+  ],
+  "receitas": [
+   {
+    "receita": "Spirit Transference (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Composure I",
+      "qtd": 1
+     },
+     {
+      "item": "Swift I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 3,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Spirit's Judgment",
+  "familia": "Spirit's Judgment",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Spirit's Judgment (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Insight I",
+      "qtd": 1
+     },
+     {
+      "item": "Vitality I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 1,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Stamina Transference",
+  "familia": "Stamina Transference",
+  "nivel": null,
+  "categoria": "Utilidade",
+  "categoria_origem": "Pywel.app",
+  "efeito": "Stamina Siphon Lv1",
+  "encaixa_em": [
+   "Weapons"
+  ],
+  "receitas": [
+   {
+    "receita": "Stamina Transference (+0)",
+    "ingredientes": [
+     {
+      "item": "Vigor I",
+      "qtd": 1
+     },
+     {
+      "item": "Haste I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 2,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Steelbane I",
+  "familia": "Steelbane",
+  "nivel": 1,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Steelbane I (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Fortification I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 2,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Steelbane II",
+  "familia": "Steelbane",
+  "nivel": 2,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Steelbane II",
+    "ingredientes": [
+     {
+      "item": "Steelbane I",
+      "qtd": 2
+     },
+     {
+      "item": "Mercury",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   },
+   {
+    "receita": "Steelbane II (+0)",
+    "ingredientes": [
+     {
+      "item": "Steelbane I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Steelbane III",
+  "familia": "Steelbane",
+  "nivel": 3,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Steelbane III (+0)",
+    "ingredientes": [
+     {
+      "item": "Steelbane II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Storm Fang",
+  "familia": "Storm Fang",
+  "nivel": null,
+  "categoria": "Ofensivo",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Sends out lightning bolts that chain through and shock multiple enemies when using an attack imbued with lightning.",
+  "encaixa_em": [
+   "Armor"
+  ],
+  "receitas": [
+   {
+    "receita": "Storm Fang (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Insight I",
+      "qtd": 1
+     },
+     {
+      "item": "Shockward I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Storm's Echo",
+  "familia": "Storm's Echo",
+  "nivel": null,
+  "categoria": "Habilidade",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Summons a piercing gale that blows enemies away.",
+  "encaixa_em": [
+   "Footwear"
+  ],
+  "receitas": [],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Surge I",
+  "familia": "Surge",
+  "nivel": 1,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Surge I (+0)",
+    "ingredientes": [
+     {
+      "item": "Abyss Cell",
+      "qtd": 1
+     },
+     {
+      "item": "Diamond",
+      "qtd": 1
+     },
+     {
+      "item": "Alchemy Material",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 8,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Surge II",
+  "familia": "Surge",
+  "nivel": 2,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Surge II (+0)",
+    "ingredientes": [
+     {
+      "item": "Surge I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Surge III",
+  "familia": "Surge",
+  "nivel": 3,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Surge III (+0)",
+    "ingredientes": [
+     {
+      "item": "Surge II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Swift I",
+  "familia": "Swift",
+  "nivel": 1,
+  "categoria": "Ofensivo",
+  "categoria_origem": "Pywel.app",
+  "efeito": "Attack Speed Lv 1",
+  "encaixa_em": [
+   "Weapons",
+   "Gloves",
+   "Footwear"
+  ],
+  "receitas": [
+   {
+    "receita": "Swift I (+0)",
+    "ingredientes": [
+     {
+      "item": "Abyss Cell",
+      "qtd": 1
+     },
+     {
+      "item": "Diamond",
+      "qtd": 1
+     },
+     {
+      "item": "Attack Reagent",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 28,
+  "usado_em_pecas": 1,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Swift II",
+  "familia": "Swift",
+  "nivel": 2,
+  "categoria": "Ofensivo",
+  "categoria_origem": "herdada da família (outros níveis)",
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Swift II (+0)",
+    "ingredientes": [
+     {
+      "item": "Swift I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 3,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Swift III",
+  "familia": "Swift",
+  "nivel": 3,
+  "categoria": "Ofensivo",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Attack Speed Lv 3",
+  "encaixa_em": [
+   "Weapons",
+   "Gloves",
+   "Footwear"
+  ],
+  "receitas": [
+   {
+    "receita": "Swift III (+0)",
+    "ingredientes": [
+     {
+      "item": "Swift II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 1,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Tempest of Destruction",
+  "familia": "Tempest of Destruction",
+  "nivel": null,
+  "categoria": "Ofensivo",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Shatters the earth to unleash a rain of debris, dealing damage to enemies hit.",
+  "encaixa_em": [
+   "Gloves"
+  ],
+  "receitas": [
+   {
+    "receita": "Tempest of Destruction (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Vigor I",
+      "qtd": 1
+     },
+     {
+      "item": "Ascent I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 1,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "The Showstopper",
+  "familia": "The Showstopper",
+  "nivel": null,
+  "categoria": "Habilidade",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Knocks the enemy back with immense force, dealing damage.",
+  "encaixa_em": [
+   "Gloves"
+  ],
+  "receitas": [
+   {
+    "receita": "The Showstopper (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Fortification I",
+      "qtd": 1
+     },
+     {
+      "item": "Fortitude I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Trial by Fire",
+  "familia": "Trial by Fire",
+  "nivel": null,
+  "categoria": "Ofensivo",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Fires homing projectiles that deal damage to any enemy they hit.",
+  "encaixa_em": [
+   "Gloves"
+  ],
+  "receitas": [],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Unfurled Feathers",
+  "familia": "Unfurled Feathers",
+  "nivel": null,
+  "categoria": "Ofensivo",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Fires splitting feathers that chain damage to nearby enemies.",
+  "encaixa_em": [
+   "Ranged Weapons"
+  ],
+  "receitas": [],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Venomous Fangs",
+  "familia": "Venomous Fangs",
+  "nivel": null,
+  "categoria": "Ofensivo",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Releases a poisonous mist that tracks enemies, dealing poison damage to those it hits.",
+  "encaixa_em": [
+   "Gloves"
+  ],
+  "receitas": [],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Vigor I",
+  "familia": "Vigor",
+  "nivel": 1,
+  "categoria": "Utilidade",
+  "categoria_origem": "Pywel.app",
+  "efeito": "Stamina Regen +2%",
+  "encaixa_em": [
+   "Armor"
+  ],
+  "receitas": [
+   {
+    "receita": "Vigor I (+0)",
+    "ingredientes": [
+     {
+      "item": "Abyss Cell",
+      "qtd": 1
+     },
+     {
+      "item": "Epidote",
+      "qtd": 1
+     },
+     {
+      "item": "Skyroot",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 13,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Vigor II",
+  "familia": "Vigor",
+  "nivel": 2,
+  "categoria": "Utilidade",
+  "categoria_origem": "herdada da família (outros níveis)",
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Vigor II (+0)",
+    "ingredientes": [
+     {
+      "item": "Vigor I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Vigor III",
+  "familia": "Vigor",
+  "nivel": 3,
+  "categoria": "Utilidade",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Stamina Regen +6%",
+  "encaixa_em": [
+   "Armor"
+  ],
+  "receitas": [
+   {
+    "receita": "Vigor III (+0)",
+    "ingredientes": [
+     {
+      "item": "Vigor II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Vitality I",
+  "familia": "Vitality",
+  "nivel": 1,
+  "categoria": "Defensivo",
+  "categoria_origem": "Pywel.app",
+  "efeito": "Health +0.2 every 1 sec",
+  "encaixa_em": [
+   "Armor"
+  ],
+  "receitas": [
+   {
+    "receita": "Vitality I (+0)",
+    "ingredientes": [
+     {
+      "item": "Abyss Cell",
+      "qtd": 1
+     },
+     {
+      "item": "Epidote",
+      "qtd": 1
+     },
+     {
+      "item": "Bear's Gallbladder",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 8,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Vitality II",
+  "familia": "Vitality",
+  "nivel": 2,
+  "categoria": "Defensivo",
+  "categoria_origem": "herdada da família (outros níveis)",
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Vitality II (+0)",
+    "ingredientes": [
+     {
+      "item": "Vitality I",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Vitality III",
+  "familia": "Vitality",
+  "nivel": 3,
+  "categoria": "Defensivo",
+  "categoria_origem": "herdada da família (outros níveis)",
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Vitality III (+0)",
+    "ingredientes": [
+     {
+      "item": "Vitality II",
+      "qtd": 2
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Volcanic Eruption",
+  "familia": "Volcanic Eruption",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Volcanic Eruption (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Flameward I",
+      "qtd": 1
+     },
+     {
+      "item": "Fortitude I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 1,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Warden of Darkness",
+  "familia": "Warden of Darkness",
+  "nivel": null,
+  "categoria": null,
+  "categoria_origem": null,
+  "efeito": null,
+  "encaixa_em": [],
+  "receitas": [
+   {
+    "receita": "Warden of Darkness (+0)",
+    "ingredientes": [
+     {
+      "item": "Aegis I",
+      "qtd": 1
+     },
+     {
+      "item": "Fortitude I",
+      "qtd": 1
+     },
+     {
+      "item": "Composure I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 1,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "baixa"
+ },
+ {
+  "nome": "Wind Slash",
+  "familia": "Wind Slash",
+  "nivel": null,
+  "categoria": "Habilidade",
+  "categoria_origem": "Pywel.app",
+  "efeito": "Unleashes forward a blade of wind that cuts through enemies.",
+  "encaixa_em": [
+   "Melee Weapons"
+  ],
+  "receitas": [
+   {
+    "receita": "Wind Slash (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Haste I",
+      "qtd": 1
+     },
+     {
+      "item": "Swift I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": false
+   }
+  ],
+  "usado_em_armas": 2,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Wound of Darkness",
+  "familia": "Wound of Darkness",
+  "nivel": null,
+  "categoria": "Habilidade",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Unleashes forward three blades of dark energy that push enemies back and deal damage.",
+  "encaixa_em": [
+   "Melee Weapons"
+  ],
+  "receitas": [
+   {
+    "receita": "Wound of Darkness (+0)",
+    "ingredientes": [
+     {
+      "item": "Destruction I",
+      "qtd": 1
+     },
+     {
+      "item": "Aegis I",
+      "qtd": 1
+     },
+     {
+      "item": "Haste I",
+      "qtd": 1
+     }
+    ],
+    "ingredientes_truncados": true
+   }
+  ],
+  "usado_em_armas": 1,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)",
+   "crimsondesert.app (receita)",
+   "Game8 (equipamentos)"
+  ],
+  "confianca": "media"
+ },
+ {
+  "nome": "Writhebolt",
+  "familia": "Writhebolt",
+  "nivel": null,
+  "categoria": "Ofensivo",
+  "categoria_origem": "inferida do efeito",
+  "efeito": "Swings a blade that deals lightning damage to all enemies within range.",
+  "encaixa_em": [
+   "Melee Weapons"
+  ],
+  "receitas": [],
+  "usado_em_armas": 0,
+  "usado_em_pecas": 0,
+  "fontes": [
+   "Game8 (catálogo)"
+  ],
+  "confianca": "media"
+ }
+]

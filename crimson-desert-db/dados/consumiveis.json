@@ -1,0 +1,601 @@
+[
+ {
+  "nome": "Wine",
+  "categoria": "Comida",
+  "efeitos": [
+   "Stamina +64.0",
+   "Ice Resistance Lv 1 (3 mins)"
+  ],
+  "preco_venda": "12 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hearty Battered Grains",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +280.0"
+  ],
+  "preco_venda": "34 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Satisfying Battered Grains",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +200.0"
+  ],
+  "preco_venda": "23 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Filling Battered Grains",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +140.0"
+  ],
+  "preco_venda": "17 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Battered Grains",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +100.0"
+  ],
+  "preco_venda": "11 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hearty Clear Soup",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +420.0",
+   "Ice Resistance Lv 2 (5 mins)"
+  ],
+  "preco_venda": "32 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Satisfying Clear Soup",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +380.0",
+   "Ice Resistance Lv 2 (5 mins)"
+  ],
+  "preco_venda": "21 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Filling Clear Soup",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +300.0",
+   "Ice Resistance Lv 2 (30 sec)"
+  ],
+  "preco_venda": "16 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Clear Soup",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +240.0",
+   "Ice Resistance Lv 2 (30 sec)"
+  ],
+  "preco_venda": "11 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hearty Fish Porridge",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +540.0",
+   "Ice Resistance Lv 5 (10 mins)"
+  ],
+  "preco_venda": "55 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Satisfying Fish Porridge",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +420.0",
+   "Ice Resistance Lv 5 (10 mins)"
+  ],
+  "preco_venda": "36 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Filling Fish Porridge",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +320.0",
+   "Ice Resistance Lv 5 (10 mins)"
+  ],
+  "preco_venda": "27 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Fish Porridge",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +240.0",
+   "Ice Resistance Lv 5 (10 mins)"
+  ],
+  "preco_venda": "18 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hearty Grilled Bird Meat",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +200.0"
+  ],
+  "preco_venda": "10 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Satisfying Grilled Bird Meat",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +140.0"
+  ],
+  "preco_venda": "7 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Filling Grilled Bird Meat",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +100.0"
+  ],
+  "preco_venda": "5 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Grilled Bird Meat",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +60.0"
+  ],
+  "preco_venda": "3 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hearty Grilled Fish",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +240.0"
+  ],
+  "preco_venda": "38 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Satisfying Grilled Fish",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +180.0"
+  ],
+  "preco_venda": "25 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Filling Grilled Fish",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +140.0"
+  ],
+  "preco_venda": "19 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Grilled Fish",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +100.0"
+  ],
+  "preco_venda": "13 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hearty Grilled Fruit",
+  "categoria": "Comida",
+  "efeitos": [
+   "Spirit +16.0"
+  ],
+  "preco_venda": "14 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Satisfying Grilled Fruit",
+  "categoria": "Comida",
+  "efeitos": [
+   "Spirit +12.0"
+  ],
+  "preco_venda": "9 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Filling Grilled Fruit",
+  "categoria": "Comida",
+  "efeitos": [
+   "Spirit +8.0"
+  ],
+  "preco_venda": "7 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Grilled Fruit",
+  "categoria": "Comida",
+  "efeitos": [
+   "Spirit +4.0"
+  ],
+  "preco_venda": "5 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hearty Grilled Meat",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +220.0"
+  ],
+  "preco_venda": "14 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Satisfying Grilled Meat",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +160.0"
+  ],
+  "preco_venda": "9 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Filling Grilled Meat",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +120.0"
+  ],
+  "preco_venda": "7 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Grilled Meat",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +80.0"
+  ],
+  "preco_venda": "5 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hearty Grilled Pincers",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +200.0"
+  ],
+  "preco_venda": "10 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Satisfying Grilled Pincers",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +140.0"
+  ],
+  "preco_venda": "7 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Filling Grilled Pincers",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +100.0"
+  ],
+  "preco_venda": "5 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Grilled Pincers",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +60.0"
+  ],
+  "preco_venda": "3 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hearty Grilled Seafood",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +240.0"
+  ],
+  "preco_venda": "36 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Satisfying Grilled Seafood",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +180.0"
+  ],
+  "preco_venda": "24 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Filling Grilled Seafood",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +140.0"
+  ],
+  "preco_venda": "18 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Grilled Seafood",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +100.0"
+  ],
+  "preco_venda": "12 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hearty Grilled Vegetables",
+  "categoria": "Comida",
+  "efeitos": [
+   "Spirit +16.0"
+  ],
+  "preco_venda": "13 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Satisfying Grilled Vegetables",
+  "categoria": "Comida",
+  "efeitos": [
+   "Spirit +12.0"
+  ],
+  "preco_venda": "8 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Filling Grilled Vegetables",
+  "categoria": "Comida",
+  "efeitos": [
+   "Spirit +8.0"
+  ],
+  "preco_venda": "6 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Grilled Vegetables",
+  "categoria": "Comida",
+  "efeitos": [
+   "Spirit +4.0"
+  ],
+  "preco_venda": "4 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hearty Large Grilled Fish",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +280.0"
+  ],
+  "preco_venda": "51 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Satisfying Large Grilled Fish",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +220.0"
+  ],
+  "preco_venda": "34 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Filling Large Grilled Fish",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +180.0"
+  ],
+  "preco_venda": "26 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Large Grilled Fish",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +140.0"
+  ],
+  "preco_venda": "17 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hearty Small Grilled Fish",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +200.0"
+  ],
+  "preco_venda": "10 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Satisfying Small Grilled Fish",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +140.0"
+  ],
+  "preco_venda": "7 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Filling Small Grilled Fish",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +100.0"
+  ],
+  "preco_venda": "5 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Small Grilled Fish",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +60.0"
+  ],
+  "preco_venda": "3 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hearty Smoked Eggs",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +200.0"
+  ],
+  "preco_venda": "10 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Satisfying Smoked Eggs",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +140.0"
+  ],
+  "preco_venda": "7 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Filling Smoked Eggs",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +100.0"
+  ],
+  "preco_venda": "5 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Smoked Eggs",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +60.0"
+  ],
+  "preco_venda": "3 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hearty Toasted Grains",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +180.0"
+  ],
+  "preco_venda": "9 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Satisfying Toasted Grains",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +140.0"
+  ],
+  "preco_venda": "6 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Filling Toasted Grains",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +100.0"
+  ],
+  "preco_venda": "5 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Toasted Grains",
+  "categoria": "Comida",
+  "efeitos": [
+   "Health +60.0"
+  ],
+  "preco_venda": "3 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Palmar Pill",
+  "categoria": "Elixir",
+  "efeitos": [
+   "Instantly Revives your Character and Restores 30% of HP"
+  ],
+  "preco_venda": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Haiden's Lesser Elixir",
+  "categoria": "Elixir",
+  "efeitos": [
+   "Ignore Spirit Consumption (4 sec)"
+  ],
+  "preco_venda": "38 Copper",
+  "fonte": "Game8",
+  "confianca": "media"
+ }
+]

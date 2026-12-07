@@ -1,0 +1,778 @@
+[
+ {
+  "nome": "Heart of the Saint",
+  "tipo": "Waterside Caves",
+  "regiao": "Hernand",
+  "descricao": "A cave hidden behind the Three Saints' Falls. Although blocked by a solid, silvery rock, a faint, cool wind seeping from the edges of the boulder suggests a vast hidden space lies beyond.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Snowwind Cave",
+  "tipo": "Waterside Caves",
+  "regiao": "Pailune",
+  "descricao": "A cave hidden behind the waterfall near Vannstein Lake. A frigid wind carries heavy snow through the cave, filling the air as if winter itself were breathing deep within the stone.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Blade Cave",
+  "tipo": "Waterside Caves",
+  "regiao": "Hernand",
+  "descricao": "A cave hidden behind the waterfall of Fort Warspike. While the interior is shallow, the gentle sound of the water and the cool air make it a pleasant enough spot to catch your breath.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Shadowheart Grotto",
+  "tipo": "Waterside Caves",
+  "regiao": "Hernand",
+  "descricao": "A cave hidden behind the waterfall in Duskwood. In its shallow depths, the sound of water gently echoes, as if the shadow's heart is beating amidst the stillness.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Echoing Tunnel",
+  "tipo": "Waterside Caves",
+  "regiao": "Hernand",
+  "descricao": "A cave hidden behind the Precipice of Echoes. Upon entering, the sound of dripping water and footsteps strike the walls and ceiling, rebounding from every direction. As the echoes layer upon one another, a strange energy lingers, making it feel as though the entire cave reacts to even the slightest movement.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Whispering Grotto",
+  "tipo": "Waterside Caves",
+  "regiao": "Hernand",
+  "descricao": "A cave hidden behind the waterfall across from Senia.The sound of the wind whistling through narrow crevices mingles with the steady rush of the water, creating a strange sense of serenity. This tranquil atmosphere, reminiscent of a soft whisper, makes one wish to linger here forever rather than leave.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Cloudmist Cave",
+  "tipo": "Waterside Caves",
+  "regiao": "Hernand",
+  "descricao": "A hidden cave behind the waterfall in Duskwood. Tiny drips fall from the ceiling, dampening the walls. The cool sound of the waterfall softly fills the space, creating a pleasant sense of life even within the darkness.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Dawn Cave",
+  "tipo": "Waterside Caves",
+  "regiao": "Hernand",
+  "descricao": "A cave hidden behind a waterfall on the Mountain of Frozen Souls. At daybreak, the morning sun pierces through the heavy torrents, shattering into brilliant glints against the gentle spray. This interplay of water and light carries the essence of dawnrise to the deepest reaches of the cave.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Echoing Waves Cave",
+  "tipo": "Waterside Caves",
+  "regiao": "Hernand",
+  "descricao": "A cave hidden behind the waterfall of the Thornbriar Mountains. The wind seeps through narrow crevices, wandering the empty space with a low, whistling hum. This strange resonance, mingling with the sound of the water, dulls one's perception and lures the mind into a peculiar, dreamlike trance.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Guardian’s Cave",
+  "tipo": "Waterside Caves",
+  "regiao": "Delesyia",
+  "descricao": "A cave hidden behind the Benus River Waterfall. A massive rock stands guard at the entrance, as if determined to shield the interior from prying eyes.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Twilight Grotto",
+  "tipo": "Waterside Caves",
+  "regiao": "Hernand",
+  "descricao": "A cave hidden behind the waterfall at the Hills of No Return. As the sun dips low and the mist catches the evening glow, the falls are bathed in a tranquil twilight. The entrance, softly tinted in shades of orange, reflects the quiet, serene atmosphere of the late afternoon.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Nightstorm Cave",
+  "tipo": "Waterside Caves",
+  "regiao": "Hernand",
+  "descricao": "A cave hidden behind the waterfall of Haunted Hill. At night, the roar of the water and the wind combine to create a storm-like resonance. These violent sounds spreading through the darkness reach deep into the cave, echoing like the very heartbeat of the earth.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Death’s Grip Cave",
+  "tipo": "Waterside Caves",
+  "regiao": "Hernand",
+  "descricao": "A cave hidden behind the waterfall of Everfrost Basin. Legend has it that someone's final breath lingered here long ago. The cold, drifting mist of the water whispers low and steady, as if honoring that eternal rest.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Starlight Storm Cave",
+  "tipo": "Waterside Caves",
+  "regiao": "Hernand",
+  "descricao": "A cave hidden behind the waterfall of Everfrost. The falling droplets reflect light, creating a scene reminiscent of a cascading starry sky. Within the quiet darkness, these flickering glimmers fill the cave with a sense of calm mystery.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Ancient’s Heart Cave",
+  "tipo": "Waterside Caves",
+  "regiao": "Hernand",
+  "descricao": "A cave hidden behind Mystic Falls. Its entrance is obstructed by a massive rock that stands in silent vigil, glowing with a cold, silvery light as if protecting the very heartbeat of the cave.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Mistshard Cave",
+  "tipo": "Waterside Caves",
+  "regiao": "Demeniss",
+  "descricao": "A cave hidden behind the waterfall in the Smoking Lands. A massive rock blocks the cave entrance. Through the hazy air, occasional glints of gold spark curiosity about what lies beyond.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Frozen Soul Cave",
+  "tipo": "Waterside Caves",
+  "regiao": "Hernand",
+  "descricao": "A hidden cave tucked away behind the waterfall of Everfrost. With almost no light reaching the interior, the air remains cold and deathly still.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Frostclaw Cave",
+  "tipo": "Waterside Caves",
+  "regiao": "Hernand",
+  "descricao": "A small cave hidden behind the waterfall of Everfrost. Tucked away between claw-like cliffs, it is known as a place only the strong can reach.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Three Saints’ Falls Cave",
+  "tipo": "Waterside Caves",
+  "regiao": "Hernand",
+  "descricao": "A cave accessible only by falling through the hole near the Three Saints' Falls. The entrance and passageways are extremely narrow, making exploration a difficult task. The interior is thick with moisture, providing a perfect environment for various wild mushrooms to thrive.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Lunar Spirit Grotto",
+  "tipo": "Waterside Caves",
+  "regiao": "Demeniss",
+  "descricao": "A cave hidden behind the waterfall of the Denn River. Long-standing rumors claim spirits dwell here, though no one has ever actually seen them. However, the crisp air and peculiar silence felt when moonlight seeps in create a mystical illusion, as if some unseen presence is lingering.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Well of Tragedy Grotto",
+  "tipo": "Waterside Caves",
+  "regiao": "Demeniss",
+  "descricao": "A cave hidden behind the waterfall of the Denn River. Legend has it that this place once bore witness to someone's final moments. Perhaps that is why the constant sound of rushing water feels so mournful, like a whispered elegy for a departed soul.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Windwail Cave",
+  "tipo": "Waterside Caves",
+  "regiao": "Demeniss",
+  "descricao": "Can be found north along the river of the Thornbriar Mountain South Abyss Cresset.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Warrior’s Soul Cave",
+  "tipo": "Waterside Caves",
+  "regiao": "Crimson",
+  "descricao": "Desert A cave hidden behind the waterfall of the Denn River. Long ago, it served as a sanctuary where warriors would catch their breath between battles. Now, only the sound of dripping water remains in the silence, as if their lingering breaths have seeped into the rocks and the ripples.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Firefly Haven Cave",
+  "tipo": "Waterside Caves",
+  "regiao": "Hernand",
+  "descricao": "A cave hidden behind the Nas River Waterfall. It is said that the cave was once illuminated as bright as day by the nightly dance of fireflies. Though the fireflies have long since vanished, the name alone remains as a lonely testament to the beauty of its past.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Starlight Cave",
+  "tipo": "Waterside Caves",
+  "regiao": "Demeniss",
+  "descricao": "A cave hidden behind the waterfall of the Denn River. Water droplets falling from the ceiling strike the pools on the floor, scattering shimmering light in every direction. These glimmers dance across the walls like stars, creating a mystical landscape that feels as though one is walking through the night sky.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Lost Song Cave",
+  "tipo": "Waterside Caves",
+  "regiao": "Demeniss",
+  "descricao": "A cave hidden behind the waterfall in the Bay of Abundance. It is said that the pure harmony of water and wind once resonated here. Today, silence alone fills the space, and the forgotten melody lingers only in the wave-like patterns etched into the walls. It is a place where even time itself seems to have halted.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Crystal Crown Cavern",
+  "tipo": "Waterside Caves",
+  "regiao": "Demeniss",
+  "descricao": "A cave hidden behind the waterfall at the Nas River Estuary. The constant spray of falling droplets coats the walls and ceiling, causing them to hold the light. This moisture catches the sun's rays, shimmering like crystals and adorning the entire cave in a crown of brilliant light.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Windrift Cave",
+  "tipo": "Waterside Caves",
+  "regiao": "Demeniss",
+  "descricao": "Windrift Cave, hidden behind a waterfall, opens through a narrow entrance into a long corridor where a clear breeze flows. The gentle wind blows along the path drawn like silver lining on stone walls. Here, the wind becomes more than a simple flow of air, into the living breath of the cave.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Crescent Cave",
+  "tipo": "Waterside Caves",
+  "regiao": "Demeniss",
+  "descricao": "A cave hidden behind the waterfall of Crescent Lake. Taking its name from the nearby waters, this place once served as a sanctuary of rest and opportunity for hunters. Beyond the roar of the falls lies a calm yet heavy tension, as if the cave itself is holding its breath in anticipation.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Cascade Grotto",
+  "tipo": "Waterside Caves",
+  "regiao": "Demeniss",
+  "descricao": "A cave hidden behind the Denn River waterfall. As you venture deeper, the ceiling rises to reveal a vast chamber. The soft murmur of water filters through the foliage clinging to the walls, breathing a lingering sense of life into the tranquil cave.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Shadowwolf Cave",
+  "tipo": "Waterside Caves",
+  "regiao": "Demeniss",
+  "descricao": "A cave hidden behind the waterfall of the Lower Nas River. The entrance is firmly blocked by a massive rock. However, the faint silver shimmer on the surface of the stone suggests that rare ores may be hidden within.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Kingshield Falls Cave",
+  "tipo": "Waterside Caves",
+  "regiao": "Demeniss",
+  "descricao": "A cave hidden behind the waterfall of the Kingshield Mountains. From a distance, it appears as nothing more than a small crevice hidden among the rocks at the base of the falls. However, the interior conceals vast riches, offering a sweet reward to any explorer lucky enough to discover it.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Sun’s Gate Cave",
+  "tipo": "Waterside Caves",
+  "regiao": "Crimson",
+  "descricao": "Desert A cave hidden behind the waterfall of Varnia Gorge. Under the desert's intense sunlight, the entrance of the cave shines in a dazzling radiance. This brilliant spectacle resembles a path leading through the Sun's Gate.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Venomblade Grotto",
+  "tipo": "Waterside Caves",
+  "regiao": "Crimson",
+  "descricao": "Desert A cave hidden behind the Red River Waterfall. The crashing waves catch the light, flashing like sharp silver shards. A chilling aura seeps through the brilliance, creating a palpable tension as if an invisible poison is slowly consuming the air.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Sacred Beast's Cave",
+  "tipo": "Waterside Caves",
+  "regiao": "Crimson",
+  "descricao": "Desert A cave hidden behind the Red River Waterfall. The deep resonance of the crashing torrent echoes like the cries of a legendary sacred beast. These grand vibrations ripple along the inner walls, creating an air of intimidation that warns all who dare to enter.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Gale of Judgment Cave",
+  "tipo": "Waterside Caves",
+  "regiao": "Crimson",
+  "descricao": "Desert A cave hidden behind the waterfall of the Denn River. Fierce gusts of wind whistling through narrow fissures echo like the voice of judgment itself. The sound of the wind, heavy as it flows along the undulating walls, weighs down the heart of any invader.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Silentwater Grotto",
+  "tipo": "Waterside Caves",
+  "regiao": "Delesyia",
+  "descricao": "A cave hidden behind the Denn River Waterfall. Like an offering presented to the site, a pool of water sits before the entrance. The water never overflows, silently guarding the still darkness deep within the cave.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Cave of Silence",
+  "tipo": "Waterside Caves",
+  "regiao": "Delesyia",
+  "descricao": "A cave hidden behind the waterfall in Timberdale. Unlike the roaring waters outside, a deep stillness settles over the interior. Cold air and silence embrace the walls, filling the chamber with a serenity so complete it feels as if even sound itself is holding its breath.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Serpent Scale Cave",
+  "tipo": "Waterside Caves",
+  "regiao": "Delesyia",
+  "descricao": "A cave hidden behind the waterfall of the Benus River. Legend has it that a colossal serpent once passed through here, leaving scale marks etched into the walls. Though the serpent vanished long ago, the patterns carved into the rock remain as silent evidence of the tale.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Claggy Chasm",
+  "tipo": "Waterside Caves",
+  "regiao": "Pailune",
+  "descricao": "A cave hidden behind a waterfall in Wayward Woods. Deep within, abandoned riches await for a new owner.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Frostpierce Cave",
+  "tipo": "Waterside Caves",
+  "regiao": "Pailune",
+  "descricao": "A cave hidden behind the waterfall of the Five-Finger Mountain. Passing through the heavy torrent reveals a chilling frost that sends shivers down the spine.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Mirror Chasm",
+  "tipo": "Waterside Caves",
+  "regiao": "Delesyia",
+  "descricao": "A cave hidden behind the waterfall of the Denn River. Legend says that in ages past, practitioners gathered here to calm their minds and steady their breathing before the clear, tranquil waters. It earned its other name, \"Mind Mirror Cave,\" from the practice of looking into one's own reflection to peer into the soul as if through a mirror.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Bowsprit Cape Hollow",
+  "tipo": "Coastal Caves",
+  "regiao": "Demeniss",
+  "descricao": "A cave accessible through a sinkhole located within Bowsprit Cape. Upon entering the cave, where nameless wildflowers bloom, a small altar imbued with a mystical power stands alone. It evokes a sense of otherworldly beauty—tranquil yet strangely alien, as if one has stepped into another realm.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Bay of Abundance Cave",
+  "tipo": "Coastal Caves",
+  "regiao": "Demeniss",
+  "descricao": "A cave accessible from the peaks near the Bay of Abundance. After a long climb down toward the seemingly bottomless floor, a mystical underground space bordering the sea finally reveals itself. These crystal-clear waters are secretly connected to the deepest reaches of the Bay of Abundance.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Grey Forest Sea Cave",
+  "tipo": "Coastal Caves",
+  "regiao": "Delesyia",
+  "descricao": "A cave accessible only through narrow crevices. After squeezing through a cramped gap hidden in the shadow of a rock, the path opens to reveal a hoard of hidden treasure. Piles of gold and silver, long since abandoned by their owners, radiate a brilliant glow even in the depths of the dark.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Stormtalon Cave of Time",
+  "tipo": "Mountain Caves",
+  "regiao": "Hernand",
+  "descricao": "A hidden cave tucked away within Stormtalon Ridge. It is known as the \"Cave of Time\" due to the strange sensation that time flows differently within its depths. Beyond this distorted atmosphere, at the very heart of the cavern, rare ores can be found embedded in the darkness.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Border’s End",
+  "tipo": "Mountain Caves",
+  "regiao": "Demeniss",
+  "descricao": "A canyon located near the border of the Demenissian and Hernandian Territories. It is notorious for its steep and rugged terrain, where a single misstep can prove fatal. Yet, on the meadows just above the cliffs, cattle can often be seen grazing peacefully, seemingly indifferent to the precarious drop behind them.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Anvil Hill Cave",
+  "tipo": "Mountain Caves",
+  "regiao": "Hernand",
+  "descricao": "A massive pit located on Anvil Hill. At first glance, it appears to be nothing more than an ordinary crater formed by jagged rock.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Stormtalon Ridge Cave",
+  "tipo": "Mountain Caves",
+  "regiao": "Hernand",
+  "descricao": "A cave located at the foot of the Stormtalon Ridge. Following the lights at the entrance leads to a living space bearing clear traces of recent habitation. Beyond that, several paths branch off deep underground, suggesting these are the shafts of an abandoned mine.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Arehaza Cave",
+  "tipo": "Mountain Caves",
+  "regiao": "Crimson",
+  "descricao": "Desert A cave nestled among the rocks near the Red River. Though the entrance is narrow and the interior cramped, it once served as a secret sanctuary where explorers could catch their breath away from the local wildlife. If you are lucky, you might still find objects left behind by those who sought refuge here.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Silver Wolf Mountain Lakeside Cavern",
+  "tipo": "Mountain Caves",
+  "regiao": "Pailune",
+  "descricao": "A cave hidden near Vannstein Lake. A short walk past the entrance reveals a massive hole. The depth of the dark pit below is impossible to gauge, so one must take extreme care not to misstep.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Everfrost Cave",
+  "tipo": "Frozen Caves",
+  "regiao": "Hernand",
+  "descricao": "A small cave found within the Everfrost. Only those strong enough to endure the driving snow and bitter cold are permitted entry. At the end of this frozen, white expanse, nothing but cold remains await the arrival of a worthy soul.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Cave of Truth",
+  "tipo": "Frozen Caves",
+  "regiao": "Pailune",
+  "descricao": "A cave located within the Black Wall. Inside stands a massive stone pillar connecting the floor and the ceiling. According to legend, a disciple once achieved enlightenment beneath this pillar and ascended to the heavens. Thus, it earned the name 'Cave of Truth.\"",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Bloodsucker’s Hollow",
+  "tipo": "Frozen Caves",
+  "regiao": "Hernand",
+  "descricao": "A cave located at the foot of the Argent Peaks. Grim rumors suggest a blood-sucking monster dwells within and drains any trespasser of all their blood. Deer carcasses are strewn about the entrance as if to serve as a warning; these remains grow more frequent as one ventures deeper, until the innermost sanctum reveals a mountain of death.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Cave of Desire",
+  "tipo": "Frozen Caves",
+  "regiao": "Pailune",
+  "descricao": "A cave hidden beneath the great tree of the Black Wall. Those drawn inside by the faint glinting will find treasure chests scattered throughout. It appears the goblins are using this place to hoard their treasures.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Sandpeak Gold Mine",
+  "tipo": "Desert Caves",
+  "regiao": "Crimson",
+  "descricao": "Desert A gold mine located in Sandpeak. Gold glimmers from within the shadows of the rock.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Crimson Mountains Gold Mine",
+  "tipo": "Desert Caves",
+  "regiao": "Crimson",
+  "descricao": "Desert A gold mine nestled within the valley of the Crimson Mountains. The red rocks and shimmering gold shine in vivid contrast.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Cliffside Gold Mine",
+  "tipo": "Desert Caves",
+  "regiao": "Crimson",
+  "descricao": "Desert A gold mine nestled within the valleys of the Crimson Mountains. Following the traces of gold embedded at the valley entrance will lead you to the discovery of the main vein.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Desert Lake Gold Mine",
+  "tipo": "Desert Caves",
+  "regiao": "Crimson",
+  "descricao": "Desert A gold mine situated on the desert lakeshore. Sunlight reflecting off the water makes the gold gleam with even greater brilliance.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Anvil Hill Stoneback Crab Cave",
+  "tipo": "Mines",
+  "regiao": "Hernand",
+  "descricao": "A cave that pierces the heart of Anvil Hill. Descending to the floor of this vertical shaft reveals a mystical space bearing the unmistakable traces of ages past.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Shieldstone Mountain Silver Mine",
+  "tipo": "Mines",
+  "regiao": "Demeniss",
+  "descricao": "The silver mines of Grey Rock Quarry. This site has long been renowned for its rich silver deposits. If you examine the rugged rock faces closely, you can find shimmering silver ores embedded within every crevice.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Mount Benus Salt Mine",
+  "tipo": "Mines",
+  "regiao": "Delesyia",
+  "descricao": "A mine established to extract salt from the depths of Mount Benus. It is filled with the pained groans of laborers toiling with shovels and pickaxes. Recently, perhaps due to the grueling nature of the work, there has been a rising number of reports about hearing strange voices echoing in the darkness.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Anvil Hill Cave (Painted Caverns)",
+  "tipo": "Painted Caverns",
+  "regiao": "Hernand",
+  "descricao": "A cave on the cliffs of Anvil Hill. Inside, accessible only by breaking rocks, lie an ancient gold mining site beside a mural of a human figure. The painting and the ore vein suggest this was once a place of ritual as well as mining.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Duskwood Cave",
+  "tipo": "Painted Caverns",
+  "regiao": "Hernand",
+  "descricao": "A hidden cave located beneath the hill of the Kilnden Workshop. The entrance, sealed with a iron jail and concealed by thick ivy, suggests it was a place of great importance in the distant past. Beyond the narrow passage lies a chamber where the walls are covered in mysterious paintings of unknown meaning.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Drywind Valley Cave",
+  "tipo": "Painted Caverns",
+  "regiao": "Delesyia",
+  "descricao": "A cave located halfway up Drywind Valley. Deep inside lies a large pond surrounded by paintings of cattle and people. The depictions of a massive ox with its bones bared and people defending their livestock from predators suggest these murals were created to honor the cattle that served as their vital life companions.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Morvane Cave",
+  "tipo": "Painted Caverns",
+  "regiao": "Delesyia",
+  "descricao": "A cave in Beardtree Hills at the Delesyia Estuary. From the murals at its entrance onward, the entire cave is filled with ancient mystery. If you uncover its hidden places, you may obtain rare relics.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Eastern Hills Cave",
+  "tipo": "Painted Caverns",
+  "regiao": "Delesyia",
+  "descricao": "A short cave located in the Eastern Hills. This cave is notable for the unique paintings adorning its walls. Rendered in red, these depictions illustrate the shamanic life and rituals of the Ancients. Some even speculate that these images portray the practice of human sacrifice.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Hernand Highlands Cavern",
+  "tipo": "Forest Caves",
+  "regiao": "Hernand",
+  "descricao": "A natural cave nestled beneath the cliffs of Hernand Highlands. Because the cliffs are so deep and steep few suspect a cave exists below. Travelers should be especially wary, as bandits are always lying in wait to ambush those who come to look around the area.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Specter’s Hideout",
+  "tipo": "Forest Caves",
+  "regiao": "Hernand",
+  "descricao": "A large cave south of Hernand that shows traces of past human habitation. Its vast interior is frequently occupied and used by bandits. All around are signs of animals taken from villagers, confined and butchered, with marks of the grisly work left scattered throughout.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Second-Finger Cave",
+  "tipo": "Forest Caves",
+  "regiao": "Pailune",
+  "descricao": "The second cave of Five-Finger Mountain. Veins of shimmering gold are hidden within its deep shadows, drawing many to search for them. However, as if concealed from prying eyes, finding its entrance is close to impossible.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Silver Wolf Cave",
+  "tipo": "Forest Caves",
+  "regiao": "Pailune",
+  "descricao": "A natural cave located within Silver Wolf Mountain. Along the cliffs at the foot of the mountain lies a spot that hints at the presence of a gold mine. Upon finding and entering the cave, swarms of bats take flight from every direction. Venturing deeper, a captivating golden glint envelops the entire cavern.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "King’s Rest Cavern",
+  "tipo": "Forest Caves",
+  "regiao": "Hernand",
+  "descricao": "A cave located on the cliffside overlooking the bridge. Situated high upon the rock face, King's Rest Cave is said to be the final resting place of an ancient king. Legend has it that the king, an avid hunter, sought refuge here during a heavy blizzard. Trapped by the snow, he and his party perished within the cave one by one.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Arboria Spider Cave",
+  "tipo": "Forest Caves",
+  "regiao": "Hernand",
+  "descricao": "A hidden cave located near the Arboria Forest. The interior is shrouded in darkness and choked with thick spider webs, making it nearly impossible to move forward. Even the bravest souls would not dare enter such a place.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Deepfog Basin Mistwind Cave",
+  "tipo": "Forest Caves",
+  "regiao": "Hernand",
+  "descricao": "A natural cavern located in the Deepfog Basin. It was once a massive mine where various minerals were extracted. Today, it is no longer an active mine, instead serving military purposes or acting as a hideout for the people of Calphade during emergencies.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Anvil Longing Cave",
+  "tipo": "Forest Caves",
+  "regiao": "Hernand",
+  "descricao": "A small cave houses a mystical grave. Unidentified stones are scattered both inside and outside the pit. Within the cave lies a small grave, said to have been built to appease the spirits of those who died with deep-seated grudges. Others claim the \"gust\" in this place's name is tied to the wailing cries of the dead.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Black Claw Cave",
+  "tipo": "Forest Caves",
+  "regiao": "Hernand",
+  "descricao": "A cave located near the Nectarwood Apiary in Kharonso. An Iron Gate blocks the entrance, though whether it was built to keep people out or to lock someone inside remains unclear. Within the cave lie ruins similar to those found throughout Kharonso.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Thornbriar Mountains Caverns",
+  "tipo": "Forest Caves",
+  "regiao": "Hernand",
+  "descricao": "A natural cave located on Thornbriar Mountains. Climbing down into the narrow, deep hole reveals a path leading to a circular chamber. Due to its secluded location, it appears suitable for use as a stronghold or storage.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Nas River Cave",
+  "tipo": "Forest Caves",
+  "regiao": "Hernand",
+  "descricao": "A mysterious cave near the Nas River. Though said to be a hidden cave, its reputation as a source of copper ore has made it well-known to many. It is primarily frequented by those seeking copper or used as a secret hideout by local children.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Cave of Oblivion",
+  "tipo": "Forest Caves",
+  "regiao": "Hernand",
+  "descricao": "A cave near the serene lake of Calphade. A small cave lies hidden behind a concealed boulder. Rumors suggest that if those burdened by memories they wish to forget pray fervently, the cave will swallow those thoughts, allowing them to lose their memory entirely.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Sage’s Peak",
+  "tipo": "Forest Caves",
+  "regiao": "Hernand",
+  "descricao": "A cave near the jagged summit of Sage's Peak. The mystical ore covering the walls and ceiling within the cave shimmers with a brilliant glow whenever light touches it. To those who recognize its worth, this mystical ore will hold a special meaning.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Wolf’s Molar Cave",
+  "tipo": "Forest Caves",
+  "regiao": "Hernand",
+  "descricao": "A cave located at the base of the Sage's Peak. While walking through the tall trees along the Upper Nas River, one can find a hidden cave tucked away behind thick ivy. Upon entering, the luminous ores within shimmer like brilliant jewels.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Mistveil Forest Cave",
+  "tipo": "Forest Caves",
+  "regiao": "Demeniss",
+  "descricao": "Mistveil Forest Cave, located near the Fort Ironclad Cliff. If you look closely at the cliffs overlooking Lake Ironwood, you will spot a place shimmering with a golden hue. Stepping inside, you are greeted by the sight of glittering gold veins running through the cave walls.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Horseshoe Lake Burrow",
+  "tipo": "Forest Caves",
+  "regiao": "Demeniss",
+  "descricao": "A man-made tunnel hidden beneath a tree on the island at the center of Horseshoe Lake. Descending the ladder reveals piles of gold and silver treasure just a short distance inside. Rumor has it that a wealthy citizen of Demeniss, fearing the loss of his fortune to constant wars, built this vault and camouflaged the entrance to keep others out.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Morning Mist Cave",
+  "tipo": "Forest Caves",
+  "regiao": "Demeniss",
+  "descricao": "A natural cave located within the Morning Mist Peaks. It is also known as the Cave of Enlightenment, named after the local monks who were said to have achieved enlightenment while meditating there.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Delesyia Ancient Waterway",
+  "tipo": "Forest Caves",
+  "regiao": "Delesyia",
+  "descricao": "An ancient waterway located in Delesyia. It was constructed by the Delesyians of old to ensure a steady supply of water. While following the path may lead to an exit on the other side, the full extent of the network remains unknown, and there is no telling where it begins or ends.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Frostwind Cave",
+  "tipo": "Forest Caves",
+  "regiao": "Pailune",
+  "descricao": "A cave hidden within Silver Wolf Mountain, located near the Pailune East Gate. Rumor has it that an ice-cold wind flows year-round from this cave atop the lower hills of Silver Wolf Mountain, forcing any passersby to stop in their tracks.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Upper Den River Cave",
+  "tipo": "Forest Caves",
+  "regiao": "Pailune",
+  "descricao": "A cave located along the Upper Denn River. Easy to overlook due to its hidden entrance, the stones towering along its walls and ceiling capture natural light. You may discover rare ore deep within.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Weeping Silver Cave",
+  "tipo": "Forest Caves",
+  "regiao": "Pailune",
+  "descricao": "A cave hidden between the cliffs beside Vannstein Lake. It is said that echoes resembling a silver wolf's howl resonate through the caves surrounding the lake on Silver Wolf Mountain. Legend has it that the area is rich with silver deposits.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Silver Wolf Mountain Northern Cave",
+  "tipo": "Forest Caves",
+  "regiao": "Pailune",
+  "descricao": "A deep subterranean cavern located in the northern reaches of Silver Wolf Mountain. The cavern is so deep that its bottom remains hidden from view, leading most to avoid the area entirely. However, the interior opens into a surprisingly vast space, long used by those seeking a place to hide themselves or store objects they wish to keep secret.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Beardtree Cave",
+  "tipo": "Forest Caves",
+  "regiao": "Delesyia",
+  "descricao": "A cave in the Beardtree Marsh, west of the ranch in Cornfield. Inside the cave stands a tree in the middle of a field of flowers, making for a surreal, almost dreamlike scenery. Fireflies dance around the tree, almost like a dazzling stream of starlight drifting across the night sky.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Stoneback Crab Wetlands Cave",
+  "tipo": "Forest Caves",
+  "regiao": "Delesyia",
+  "descricao": "A cave hidden deep within the Beardtree Marsh, beneath the dolmen. Its entrance is concealed by a mound of bones, easily missed by the unwary. One misstep, and you'll tumble into the shadowy depths, where a grim fate awaits and returning to the surface is all but impossible.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Giant’s Whisper Cave",
+  "tipo": "Forest Caves",
+  "regiao": "Delesyia",
+  "descricao": "A forest cave located near the Krall Foundry. Situated on Regent's Rise, it is relatively easy to spot. The cave runs quite deep, and legend says that when the wind blows, the sound echoes through the tunnels like the heavy breathing of a giant.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Snaketail Cave",
+  "tipo": "Forest Caves",
+  "regiao": "Delesyia",
+  "descricao": "A cave hidden beneath the head of the Snaketail Wall. Its depths shrouded in darkness, many who peer inside find themselves slipping and tumbling straight into its maw. Beautiful green ore is concealed within, giving the impression of a serpent guarding its precious hoard.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Three Brothers’ Cliff Wyvern Nest",
+  "tipo": "Forest Caves",
+  "regiao": "Delesyia",
+  "descricao": "A wyvern nest situated atop the southwestern cliffs of Delesyia. While wyverns are no mere myth, they are spoken of by many as elusive animals. This site was once said to be home to countless wyverns, yet it appears to have been abandoned or attacked long ago, leaving the eggs unhatched.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Wayward Woods Cave",
+  "tipo": "Forest Caves",
+  "regiao": "Pailune",
+  "descricao": "A cave as bewildering as the Wayward Woods. Its narrow walls and thick darkness can make anyone lose their way. It might look like a safe haven for those fleeing the Swamp of Despair, but venture too deep and you may never return.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Rock Cave Hermitage",
+  "tipo": "Forest Caves",
+  "regiao": "Pailune",
+  "descricao": "A small hermitage hidden along the cliffs of the Black Wall. Blanketed in snow, a single misstep could send you plummeting from the precipice. A massive pensive statue sits within the hermitage, and it appears someone visits the site regularly.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ },
+ {
+  "nome": "Deeproot Cave",
+  "tipo": "Forest Caves",
+  "regiao": "Pailune",
+  "descricao": "A cave hidden within a massive tree knothole in the Wayward Woods. Stepping inside out of curiosity will send you tumbling straight down to the cave floor. Though not a single ray of light reaches these depths, the walls are lined with glittering stones, creating a truly mystical atmosphere.",
+  "fonte": "Game8 archives/587207",
+  "confianca": "alta"
+ }
+]

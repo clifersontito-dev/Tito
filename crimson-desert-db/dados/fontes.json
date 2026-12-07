@@ -1,0 +1,227 @@
+[
+ {
+  "id": 1,
+  "nome": "Pearl Abyss (oficial)",
+  "url": "https://www.pearlabyss.com/en-US/Board/Detail?_boardNo=14504"
+ },
+ {
+  "id": 2,
+  "nome": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Crimson_Desert"
+ },
+ {
+  "id": 3,
+  "nome": "Fextralife Wiki",
+  "url": "https://crimsondesertgame.wiki.fextralife.com/Crimson_Desert_Wiki"
+ },
+ {
+  "id": 4,
+  "nome": "Game8 - Bosses",
+  "url": "https://game8.co/games/Crimson-Desert/archives/583946"
+ },
+ {
+  "id": 5,
+  "nome": "GameRant - Bosses",
+  "url": "https://gamerant.com/crimson-desert-all-boss-fights-locations-quests/"
+ },
+ {
+  "id": 6,
+  "nome": "Beebom - Weapons",
+  "url": "https://beebom.com/crimson-desert-weapons/"
+ },
+ {
+  "id": 7,
+  "nome": "Beebom - Skills",
+  "url": "https://beebom.com/crimson-desert-skills/"
+ },
+ {
+  "id": 8,
+  "nome": "Steam Guide - Skills",
+  "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3693402643"
+ },
+ {
+  "id": 9,
+  "nome": "Kotaku - Vendas",
+  "url": "https://kotaku.com/crimson-desert-exec-explains-the-gulf-between-the-mid-review-scores-and-the-7-million-sales-2000743258"
+ },
+ {
+  "id": 10,
+  "nome": "MMORPG.com - Roadmap",
+  "url": "https://www.mmorpg.com/news/crimson-desert-sells-6-million-copies-pearl-abyss-shares-june-september-roadmap-and-confirms-dlc-plans-2000138277"
+ },
+ {
+  "id": 11,
+  "nome": "Game8 - Story",
+  "url": "https://game8.co/games/Crimson-Desert/archives/587716"
+ },
+ {
+  "id": 12,
+  "nome": "pywel.app (database/mapa)",
+  "url": "https://www.pywel.app/en/database/bosses/"
+ },
+ {
+  "id": 13,
+  "nome": "thegameswiki - Locations",
+  "url": "https://thegameswiki.com/crimson-desert/wiki/locations"
+ },
+ {
+  "id": 14,
+  "nome": "Game8 - Main Quests",
+  "url": "https://game8.co/games/Crimson-Desert/archives/582136"
+ },
+ {
+  "id": 15,
+  "nome": "Game8 - Mounts",
+  "url": "https://game8.co/games/Crimson-Desert/archives/587091"
+ },
+ {
+  "id": 16,
+  "nome": "Game8 - Armor",
+  "url": "https://game8.co/games/Crimson-Desert/archives/587193"
+ },
+ {
+  "id": 17,
+  "nome": "Fextralife - Kliff Skills",
+  "url": "https://crimsondesertgame.wiki.fextralife.com/Kliff_Skills"
+ },
+ {
+  "id": 18,
+  "nome": "VULKK - Walkthrough",
+  "url": "https://vulkk.com/2026/04/19/crimson-desert-main-story-walkthrough/"
+ },
+ {
+  "id": 19,
+  "nome": "Beebom - Bosses",
+  "url": "https://beebom.com/crimson-desert-bosses/"
+ },
+ {
+  "id": 20,
+  "nome": "mapmaster.io - Armor",
+  "url": "https://mapmaster.io/games/crimson-desert/guides/Armor"
+ },
+ {
+  "id": 21,
+  "nome": "Game8 - Faction Quests",
+  "url": "https://game8.co/games/Crimson-Desert/archives/582199"
+ },
+ {
+  "id": 22,
+  "nome": "PCGamesN - Quest list",
+  "url": "https://www.pcgamesn.com/crimson-desert/quest-list"
+ },
+ {
+  "id": 23,
+  "nome": "Game8 - Weapons (hub e listas por tipo)",
+  "url": "https://game8.co/games/Crimson-Desert/archives/582200"
+ },
+ {
+  "id": 24,
+  "nome": "Game8 - Unique Weapons",
+  "url": "https://game8.co/games/Crimson-Desert/archives/587692"
+ },
+ {
+  "id": 25,
+  "nome": "Game8 - Armor sets",
+  "url": "https://game8.co/games/Crimson-Desert/archives/582201"
+ },
+ {
+  "id": 26,
+  "nome": "Game8 - Accessories",
+  "url": "https://game8.co/games/Crimson-Desert/archives/586638"
+ },
+ {
+  "id": 27,
+  "nome": "Game8 - Abyss Gear",
+  "url": "https://game8.co/games/Crimson-Desert/archives/587256"
+ },
+ {
+  "id": 28,
+  "nome": "Game8 - Food",
+  "url": "https://game8.co/games/Crimson-Desert/archives/586892"
+ },
+ {
+  "id": 29,
+  "nome": "Game8 - Gatherables",
+  "url": "https://game8.co/games/Crimson-Desert/archives/587151"
+ },
+ {
+  "id": 30,
+  "nome": "Game8 - Headgear",
+  "url": "https://game8.co/games/Crimson-Desert/archives/586781"
+ },
+ {
+  "id": 31,
+  "nome": "Game8 - Chest Armor",
+  "url": "https://game8.co/games/Crimson-Desert/archives/586878"
+ },
+ {
+  "id": 32,
+  "nome": "Game8 - Gloves",
+  "url": "https://game8.co/games/Crimson-Desert/archives/586880"
+ },
+ {
+  "id": 33,
+  "nome": "Game8 - Footwear",
+  "url": "https://game8.co/games/Crimson-Desert/archives/586881"
+ },
+ {
+  "id": 34,
+  "nome": "Game8 - Valortread Plate Set (exemplo de página de conjunto)",
+  "url": "https://game8.co/games/Crimson-Desert/archives/594554"
+ },
+ {
+  "id": 35,
+  "nome": "Game8 - Crafting Manuals",
+  "url": "https://game8.co/games/Crimson-Desert/archives/587737"
+ },
+ {
+  "id": 36,
+  "nome": "crimsondesert.app - Crafting Guide (330 receitas)",
+  "url": "https://crimsondesert.app/en/wiki/crafting-guide"
+ },
+ {
+  "id": 37,
+  "nome": "Game8 - Pets",
+  "url": "https://game8.co/games/Crimson-Desert/archives/588278"
+ },
+ {
+  "id": 38,
+  "nome": "Game8 - Constellations",
+  "url": "https://game8.co/games/Crimson-Desert/archives/593982"
+ },
+ {
+  "id": 39,
+  "nome": "Game8 - Skills (Kliff, Damiane, Oongka)",
+  "url": "https://game8.co/games/Crimson-Desert/archives/585471"
+ },
+ {
+  "id": 40,
+  "nome": "Skycoach - All Bosses",
+  "url": "https://skycoach.gg/blog/crimson-desert/articles/all-bosses-guide"
+ },
+ {
+  "id": 41,
+  "nome": "Gfinityesports - Stonewalker Antiquum",
+  "url": "https://www.gfinityesports.com/article/how-to-beat-stonewalker-antiquum-in-crimson-desert"
+ },
+ {
+  "id": 42,
+  "nome": "Gfinityesports - Kutum",
+  "url": "https://www.gfinityesports.com/article/how-to-beat-kutum-in-crimson-desert"
+ },
+ {
+  "id": 43,
+  "nome": "Nerdschalk - Queen Bismuth",
+  "url": "https://nerdschalk.com/crimson-desert-queen-bismuth-location-combat-tips-and-rewards-explained/"
+ },
+ {
+  "id": 44,
+  "nome": "allthings.how - Balthazar the Wyvernflame",
+  "url": "https://allthings.how/crimson-desert-how-to-defeat-balthazar-the-wyvernflame/"
+ },
+ {
+  "id": 45,
+  "nome": "Pywel.app - Abyss Gears (categorias e desbloqueio)",
+  "url": "https://www.pywel.app/en/database/abyss-gears/"
+ }
+]

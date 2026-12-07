@@ -1,0 +1,41 @@
+{
+ "moeda": "Abyss Artifacts (pontos de habilidade). Faded Abyss Artifact reseta a árvore.",
+ "ramos": [
+  {
+   "cor": "Azul",
+   "atributo": "Stamina",
+   "descricao": "Combate físico: desarmado, chutes, agarrões, arco, técnicas armadas (Forward Slash, Turning Slash, Stab, Sword Flurry, Shield Bash, Blinding Flash). ~37 skills (Fextralife).",
+   "confianca": "media",
+   "skills_game8": {
+    "Kliff": 48,
+    "Damiane": 45,
+    "Oongka": 41
+   }
+  },
+  {
+   "cor": "Verde",
+   "atributo": "Spirit",
+   "descricao": "~29 skills (Fextralife). Tamanho do ramo: 12 ou 14 níveis conforme fonte.",
+   "confianca": "media",
+   "skills_game8": {
+    "Kliff": 30,
+    "Damiane": 15,
+    "Oongka": 18
+   }
+  },
+  {
+   "cor": "Vermelho",
+   "atributo": "Health",
+   "descricao": "Vida até nível 18, skills elementais Axiom Force (Flame Strike, Frost Mantle, Lightning Surge, Storm Veil) e travessia (planar, rolamento aéreo).",
+   "confianca": "media",
+   "skills_game8": {
+    "Kliff": 19,
+    "Damiane": 13,
+    "Oongka": 13
+   }
+  }
+ ],
+ "convergencia": "Falling Palm (os três ramos convergem no centro)",
+ "mecanica": "Sistema 'Watch & Learn': vários chefes ensinam habilidades.",
+ "nota_lista": "Lista completa por personagem em habilidades_completas.json (Game8, 282 skills: Kliff 120, Damiane 90, Oongka 72). A lista manual anterior foi substituída."
+}

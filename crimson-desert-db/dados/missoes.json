@@ -1,0 +1,456 @@
+[
+ {
+  "ordem": 1,
+  "capitulo": "Prólogo",
+  "nome": "Ambush",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 2,
+  "capitulo": "Prólogo",
+  "nome": "Unknown Space",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 3,
+  "capitulo": "1",
+  "nome": "Trials of Kindness",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 4,
+  "capitulo": "1",
+  "nome": "Traces",
+  "subquests": [
+   "Polar Opposites",
+   "Abyss Without Balance"
+  ],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 5,
+  "capitulo": "2",
+  "nome": "Unexpected Gift",
+  "subquests": [
+   "Reunion"
+  ],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 6,
+  "capitulo": "2",
+  "nome": "Hernand in Chaos",
+  "subquests": [
+   "Trial After Trial",
+   "The Man Trapped in the Mire",
+   "Secrets Hidden in the Dark"
+  ],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 7,
+  "capitulo": "2",
+  "nome": "The End of Greed",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 8,
+  "capitulo": "3",
+  "nome": "Homestead",
+  "subquests": [
+   "Familiar Curses"
+  ],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 9,
+  "capitulo": "3",
+  "nome": "The Face Behind the Mask",
+  "subquests": [
+   "Seed of Unease"
+  ],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 10,
+  "capitulo": "3",
+  "nome": "Pioneering",
+  "subquests": [
+   "Bustling Hill"
+  ],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 11,
+  "capitulo": "4",
+  "nome": "Mysterious Pot",
+  "subquests": [
+   "Kiln Repair at the Kilnden Workshop"
+  ],
+  "nota": "Separação nome/subquest confirmada pela lista do PCGamesN (ambos aparecem como nomes distintos).",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 12,
+  "capitulo": "4",
+  "nome": "Daily Life",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 13,
+  "capitulo": "4",
+  "nome": "Forbidden Knowledge",
+  "subquests": [
+   "The Words of Alustin"
+  ],
+  "nota": "Separação nome/subquest confirmada pela lista do PCGamesN (ambos aparecem como nomes distintos).",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 14,
+  "capitulo": "5",
+  "nome": "Uninvited Guest",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 15,
+  "capitulo": "5",
+  "nome": "Black and White",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 16,
+  "capitulo": "6",
+  "nome": "Blazing Beacon",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 17,
+  "capitulo": "6",
+  "nome": "Below the Banners",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 18,
+  "capitulo": "6",
+  "nome": "Turning Tides",
+  "subquests": [
+   "In Ashes",
+   "Hidden Fangs"
+  ],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 19,
+  "capitulo": "6",
+  "nome": "The Unyielding Shields",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 20,
+  "capitulo": "7",
+  "nome": "Ashes of Treachery",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 21,
+  "capitulo": "7",
+  "nome": "Trust Lost",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 22,
+  "capitulo": "7",
+  "nome": "Bared Fang",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 23,
+  "capitulo": "7",
+  "nome": "Rekindled Hope",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 24,
+  "capitulo": "7",
+  "nome": "Podium of Resolve",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 25,
+  "capitulo": "7",
+  "nome": "Shadows Over Pailune",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 26,
+  "capitulo": "7",
+  "nome": "Driving Out the Shadows",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 27,
+  "capitulo": "7",
+  "nome": "Lurking Wolves",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 28,
+  "capitulo": "7",
+  "nome": "Reclamation",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 29,
+  "capitulo": "7",
+  "nome": "Lonely Jackals",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 30,
+  "capitulo": "7",
+  "nome": "Resolution",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 31,
+  "capitulo": "8",
+  "nome": "Ashen Steps",
+  "subquests": [
+   "Ritual Preparations"
+  ],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 32,
+  "capitulo": "8",
+  "nome": "Demeniss Bound",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 33,
+  "capitulo": "8",
+  "nome": "Traitor",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 34,
+  "capitulo": "9",
+  "nome": "The Calling",
+  "subquests": [
+   "An Unknown Voice",
+   "Cloister of Enlightenment"
+  ],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 35,
+  "capitulo": "9",
+  "nome": "Shattered Ties",
+  "subquests": [
+   "Mark of the Scar",
+   "Shackles of Fate"
+  ],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 36,
+  "capitulo": "9",
+  "nome": "Thinning Blade",
+  "subquests": [
+   "Crossing Point",
+   "Unwavering Steps"
+  ],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 37,
+  "capitulo": "9",
+  "nome": "Six Statues and the Beast",
+  "subquests": [
+   "Morning Fog",
+   "Jijeong Temple in Chaos",
+   "Path to Enlightenment"
+  ],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 38,
+  "capitulo": "9",
+  "nome": "Veiled Witch",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 39,
+  "capitulo": "9",
+  "nome": "Enlightenment",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 40,
+  "capitulo": "10",
+  "nome": "Secret Weapon",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 41,
+  "capitulo": "10",
+  "nome": "Greater Firepower",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 42,
+  "capitulo": "11",
+  "nome": "Brave New World",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 43,
+  "capitulo": "11",
+  "nome": "Foreboding Shadow",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 44,
+  "capitulo": "12",
+  "nome": "The Final Battle",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 45,
+  "capitulo": "12",
+  "nome": "The Void",
+  "subquests": [
+   "A Shadow in the Void",
+   "Blinding Darkness"
+  ],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "ordem": 46,
+  "capitulo": "12",
+  "nome": "Journey's End",
+  "subquests": [],
+  "nota": "",
+  "fonte": "Game8",
+  "confianca": "media"
+ }
+]

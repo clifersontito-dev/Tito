@@ -1,0 +1,12 @@
+[
+ {"nome":"Kliff Macduff","papel":"Protagonista jogável","faccao":"Greymanes","descricao":"Mercenário Greymane. Sobrevive à emboscada, desperta no Abismo, ganha novos poderes e volta a Pywel para reconstruir o clã.","confianca":"alta"},
+ {"nome":"Damiane","papel":"Personagem jogável (desbloqueada na história)","faccao":"?","descricao":"Espadachim. Uma fonte a descreve como membro deslocado da família Spencer.","confianca":"media"},
+ {"nome":"Oongka","papel":"Personagem jogável / Greymane","faccao":"Greymanes","descricao":"Orc que usa machado; desbloqueado conforme a história avança.","confianca":"media"},
+ {"nome":"Yann","papel":"Aliado","faccao":"Greymanes","descricao":"Companheiro de Kliff nos Greymanes.","confianca":"media"},
+ {"nome":"Naira","papel":"Aliada","faccao":"Greymanes","descricao":"Companheira de Kliff nos Greymanes.","confianca":"media"},
+ {"nome":"Myurdin","papel":"Antagonista / chefe","faccao":"Black Bears","descricao":"Líder dos Black Bears; aparentemente mata Kliff no início. Forma final é considerada das lutas mais difíceis.","confianca":"alta"},
+ {"nome":"Golden Star","papel":"Chefe de campanha","faccao":"?","descricao":"Chefe de campanha; também há diorama de Kliff e Golden Star na Collector's Edition.","confianca":"media"},
+ {"nome":"One-Armed Ludvig","papel":"Chefe de campanha","faccao":"?","descricao":"Chefe que trava progresso de capítulo.","confianca":"baixa"},
+ {"nome":"Witch Elowen","papel":"NPC","faccao":"?","descricao":"Local-chave em Hernand segundo um guia.","confianca":"baixa"},
+ {"nome":"Umbra","papel":"Força central do lore (spoiler)","faccao":"Abismo","descricao":"Manifestação do Abismo; um guia diz que a história é a 108ª tentativa de detê-lo.","confianca":"baixa"}
+]

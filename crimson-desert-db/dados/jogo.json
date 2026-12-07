@@ -1,0 +1,12 @@
+{
+  "nome": "Crimson Desert",
+  "desenvolvedora": "Pearl Abyss",
+  "genero": "Ação-aventura de mundo aberto",
+  "lancamento": "2026-03-19",
+  "plataformas": ["PlayStation 5", "Xbox Series X|S", "PC (Steam)", "PC (Epic Games Store)", "Mac", "ROG Xbox Ally"],
+  "vendas": {"copias": 6000000, "nota": "Pearl Abyss reportou 6 milhões; um número anterior de 7 milhões foi corrigido pela Kotaku."},
+  "metacritic": {"pc": 77, "ps5": 77, "nota": "Uma fonte cita 78 no PS5; não confirmado."},
+  "dlc": [{"nome": "Charting the Unknown", "data": "2026-10-29", "preco_usd": 24.99, "nota": "Primeira expansão paga; adiciona oceano ao mapa (fonte secundária)."}],
+  "multiplayer": "Em pesquisa, sem planos concretos (fonte secundária).",
+  "confianca": "media"
+}

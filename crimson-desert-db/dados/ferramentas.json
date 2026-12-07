@@ -1,0 +1,122 @@
+[
+ {
+  "nome": "Arrow",
+  "uso": "Used as ammo for Bows",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Bernor's Pickaxe",
+  "uso": "For Breaking Hard Ground or Rock",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Broom",
+  "uso": "Cleaning Tool for Sweeping Floors",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Bullet",
+  "uso": "Used as ammo for Guns",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Fishing Rod",
+  "uso": "For Catching Fish",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hoe",
+  "uso": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Lantern",
+  "uso": "Used as A Light Source",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Large Farming Scythe",
+  "uso": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Logging Axe",
+  "uso": "Used to Chop Trees for Wood",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Magic Scythe",
+  "uso": "Used to Gather Plants",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Mallet",
+  "uso": "Used to Drive or Pound Nails",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Olvald’s Logging Axe",
+  "uso": "Used to Chop Trees for Wood",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Pickaxe",
+  "uso": "For Breaking Hard Ground or Rock",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Pitchfork",
+  "uso": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Poison Arrow",
+  "uso": "Used as ammo for Bows",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Rake",
+  "uso": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Shovel",
+  "uso": "Uncovers Buried Items",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Small Bag",
+  "uso": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Sotdae of Bond",
+  "uso": "Used to Feed Birds",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Wooden Rake",
+  "uso": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ }
+]

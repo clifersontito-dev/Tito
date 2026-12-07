@@ -1,0 +1,1087 @@
+[
+ {
+  "nome": "Abyss Cell",
+  "tipo": "Crafting Materials",
+  "como_obter": "Dropped by Wandershrubs or Oreback Crabs.",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Aeserion's Scale",
+  "tipo": "Crafting Materials",
+  "como_obter": "Obtained from Aeserion, the Great Serpent",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Beetle",
+  "tipo": "Crafting Materials",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Cheese",
+  "tipo": "Crafting Materials",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Cloth Piece",
+  "tipo": "Crafting Materials",
+  "como_obter": "Bought from Provisioner's Shops; Chance to Drop from Hostile Factions",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Cogwheel",
+  "tipo": "Crafting Materials",
+  "como_obter": "Defeat machine enemies.",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Cooking Oil",
+  "tipo": "Crafting Materials",
+  "como_obter": "Bought from a Grocer",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Egg",
+  "tipo": "Crafting Materials",
+  "como_obter": "Bought from a Grocer",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Fang",
+  "tipo": "Crafting Materials",
+  "como_obter": "Skin carnivorous animals and most predators.",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Fine Timber",
+  "tipo": "Crafting Materials",
+  "como_obter": "Obtained by Logging Trees",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Flawless Timber",
+  "tipo": "Crafting Materials",
+  "como_obter": "Purchased from Timberton Provisioner's Shop; Obtained by Logging Trees",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Fleece",
+  "tipo": "Crafting Materials",
+  "como_obter": "Bought from Provisioner's Shops; Dropped by Black Bear Enemies",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Giant Hydrothermal Salamander Hide",
+  "tipo": "Crafting Materials",
+  "como_obter": "Obtained from looting Giant Hydrothermal Salamanders in the Great Hydrothermal Vents.",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Giant Jellyfish Skin",
+  "tipo": "Crafting Materials",
+  "como_obter": "Obtained from looting Giant Jellyfish in the Great Coral Reef and Great Rocky Reef areas.",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Golden Apple",
+  "tipo": "Crafting Materials",
+  "como_obter": "Collected from Golden Apple Hedgehogs.",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Golden Coral",
+  "tipo": "Crafting Materials",
+  "como_obter": "Obtained from golden-colored plants on the seabed at the Great Coral Reef",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Gunpowder",
+  "tipo": "Crafting Materials",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Ivory",
+  "tipo": "Crafting Materials",
+  "como_obter": "Obtained by skinning Rhinoceros and Elephants.",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Large Bone",
+  "tipo": "Crafting Materials",
+  "como_obter": "Obtained from Skinning Cows, Boars, and Bears",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Longhorn Beetle",
+  "tipo": "Crafting Materials",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Milk",
+  "tipo": "Crafting Materials",
+  "como_obter": "Bought from a Grocer",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Red Seaweed",
+  "tipo": "Crafting Materials",
+  "como_obter": "Obtained along the shoreline of the Bay of Abundance.",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Rhinoceros Beetle",
+  "tipo": "Crafting Materials",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Rubber",
+  "tipo": "Crafting Materials",
+  "como_obter": "Harvested from Rubber Trees.",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Salt",
+  "tipo": "Crafting Materials",
+  "como_obter": "Bought from a Grocer",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Sea Fan Coral",
+  "tipo": "Crafting Materials",
+  "como_obter": "Obtained from deep reef areas and underwater patches of coral.",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Short Hair Hide",
+  "tipo": "Crafting Materials",
+  "como_obter": "Purchased at the Tannery; Obtained from Skinning Cows, Deer, or Sheep",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Short Horn",
+  "tipo": "Crafting Materials",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Small Battery",
+  "tipo": "Crafting Materials",
+  "como_obter": "Defeat machine enemies.",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Small Bone",
+  "tipo": "Crafting Materials",
+  "como_obter": "Obtained from Skinning Wolves, Deer, or Goats",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Spider Web",
+  "tipo": "Crafting Materials",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Stag Beetle",
+  "tipo": "Crafting Materials",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Sturdy Hide",
+  "tipo": "Crafting Materials",
+  "como_obter": "Purchased at the Tannery",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Sugar",
+  "tipo": "Crafting Materials",
+  "como_obter": "Bought from a Grocer",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Thick Hide",
+  "tipo": "Crafting Materials",
+  "como_obter": "Purchased at the Tannery",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Thin Hide",
+  "tipo": "Crafting Materials",
+  "como_obter": "Purchased at the Tannery; Obtained from Skinning Small Animals",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Timber",
+  "tipo": "Crafting Materials",
+  "como_obter": "Obtained by Logging Trees",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Water",
+  "tipo": "Crafting Materials",
+  "como_obter": "Bought from a Grocer",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Anglerfish",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Barred Knifejaw",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Bass",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Blackhead Seabream",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Blue Crab",
+  "tipo": "Creatures",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Broadnose Sevengill Shark",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Carp",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Catfish",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Crayfish",
+  "tipo": "Creatures",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Crimson Opaleye",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Crucian Carp",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Electric Eel",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Freshwater Clam",
+  "tipo": "Creatures",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Freshwater Crab",
+  "tipo": "Creatures",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Freshwater Eel",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Giant Pond Loach",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Giant Red Seabream",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Lenok",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Leopard Perch",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Mackerel",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Northern Pike",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Opaleye",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Paddlefish",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Perch",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Pond Loach",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Red Seabream",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Red Tonguesole",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Ricefish",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Sailfish",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Salmon",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Saw-Edged Perch",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Small Blackbrow Bleak",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Small Gudgeon",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Small Minnow",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Small Rasbora",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Small Spirlin",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Sockeye Salmon",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Striped Marlin",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Sturgeon",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Tench",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Threeline Grunt",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Trout",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Yellow Bass",
+  "tipo": "Creatures",
+  "como_obter": "Obtained from Fishing",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Acorn",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Apple",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "Bought from a Grocer",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Asparagus",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Beet",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Blackberry",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Blueberry",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Cabbage",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Cacao",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Carrot",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "Bought from a Grocer",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Coffee Cherry",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Cucumber",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Desert Melon",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Elderberry",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Fennel",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Fig",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Flax",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Garlic",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Grape",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Onion",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Orange",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Parsley",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Peach",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Pear",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Pineapple",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Pomegranate",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Potato",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Pumpkin",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Raspberry",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Shineberry",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Strawberry",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Sweet Potato",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "Bought from a Grocer",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Turnip",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Wild Garlic",
+  "tipo": "Fruits and Vegetables",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Barley",
+  "tipo": "Meats and Grains",
+  "como_obter": "Bought from a Grocer",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Beans",
+  "tipo": "Meats and Grains",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Bird Meat",
+  "tipo": "Meats and Grains",
+  "como_obter": "Bought from a Butchery",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Buckwheat",
+  "tipo": "Meats and Grains",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Corn",
+  "tipo": "Meats and Grains",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Fine Meat",
+  "tipo": "Meats and Grains",
+  "como_obter": "Bought from a Butchery",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Fish Fillet",
+  "tipo": "Meats and Grains",
+  "como_obter": "Obtained by Cleaning Fish",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Lean Bird Meat",
+  "tipo": "Meats and Grains",
+  "como_obter": "Bought from a Butchery",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Lean Meat",
+  "tipo": "Meats and Grains",
+  "como_obter": "Bought from a Butchery",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Lentils",
+  "tipo": "Meats and Grains",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Marbled Meat",
+  "tipo": "Meats and Grains",
+  "como_obter": "Bought from a Butchery",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Oats",
+  "tipo": "Meats and Grains",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Peas",
+  "tipo": "Meats and Grains",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Tender Meat",
+  "tipo": "Meats and Grains",
+  "como_obter": "Bought from a Butchery; Obtained from Skinning Cows",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Tough Meat",
+  "tipo": "Meats and Grains",
+  "como_obter": "Bought from a Butchery",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Wheat",
+  "tipo": "Meats and Grains",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Ambergris",
+  "tipo": "Ores",
+  "como_obter": "Obtained from Mining Ambergris Nodes North of Rocky Reef (DLC)",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Azurite",
+  "tipo": "Ores",
+  "como_obter": "Obtained from Mining Azurite Nodes",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Bismuth Ore",
+  "tipo": "Ores",
+  "como_obter": "Obtained by Mining Bismuth Ore Nodes",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Bloodstone",
+  "tipo": "Ores",
+  "como_obter": "Obtained from Mining Bloodstone Nodes",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Brimstone",
+  "tipo": "Ores",
+  "como_obter": "Harvested from Brimstone boulders by concentrating fumes.",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Copper Ore",
+  "tipo": "Ores",
+  "como_obter": "Obtained from Mining Copper Nodes",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Diamond",
+  "tipo": "Ores",
+  "como_obter": "Obtained from Mining Diamond Nodes",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Epidote",
+  "tipo": "Ores",
+  "como_obter": "Obtained from Mining Epidote Nodes",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Garnet",
+  "tipo": "Ores",
+  "como_obter": "Obtained from Mining Garnet Nodes",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Gold Ore",
+  "tipo": "Ores",
+  "como_obter": "Obtained from Mining Gold Ore Nodes",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hydrothermal Mineral Deposit",
+  "tipo": "Ores",
+  "como_obter": "Obtained from Mining Nodes on Hydrothermal Vents in the South Sea of Pywel (DLC)",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Iron Ore",
+  "tipo": "Ores",
+  "como_obter": "Obtained from Mining Iron Nodes",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Malachite",
+  "tipo": "Ores",
+  "como_obter": "Obtained from Mining Malachite Nodes in the Great Ocean's Scar Cave",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Mercury",
+  "tipo": "Ores",
+  "como_obter": "Harvested from freezing pools of mercury.",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Obsidian",
+  "tipo": "Ores",
+  "como_obter": "Obtained from Mining Obsidian Nodes in Bergel and Estra Island (DLC)",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Scolecite Ore",
+  "tipo": "Ores",
+  "como_obter": "Obtained by Mining Scolecite Ore Nodes",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Silver Ore",
+  "tipo": "Ores",
+  "como_obter": "Obtained from Mining Silver Ore Nodes",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Stone",
+  "tipo": "Ores",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Blue Lavender",
+  "tipo": "Mushrooms and Herbs",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Coral Mushroom",
+  "tipo": "Mushrooms and Herbs",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Lavender",
+  "tipo": "Mushrooms and Herbs",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Marigold",
+  "tipo": "Mushrooms and Herbs",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Oakwood Mushroom",
+  "tipo": "Mushrooms and Herbs",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Shrubby Sophora",
+  "tipo": "Mushrooms and Herbs",
+  "como_obter": "TBD",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Wild Ginseng",
+  "tipo": "Mushrooms and Herbs",
+  "como_obter": "Obtained near Longhorn in Pailune.",
+  "fonte": "Game8",
+  "confianca": "media"
+ }
+]

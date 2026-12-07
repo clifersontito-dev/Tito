@@ -1,0 +1,162 @@
+[
+ {
+  "nome": "Baby Wyvern",
+  "tipo": "Wyvern",
+  "local": "Hatch the Wyvern Egg found at Wyvern's Cradle in Delesyia.",
+  "comida_favorita": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Hyacinth Macaw",
+  "tipo": "Bird",
+  "local": "Found around the Giant's Yard Outpost Camp in Crimson Desert.",
+  "comida_favorita": "Desert Melon",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Iron Eagle",
+  "tipo": "Bird",
+  "local": "Found perched on top of the Hawkstone Ruins, south of the City of Delesyia.",
+  "comida_favorita": "Mercury",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Abyss Heuklang",
+  "tipo": "Cat",
+  "local": "Found resting on a block near the stairs at the entrance of the Axiom Archive in Path of Providence, located in the southwestern part of the Abyss.",
+  "comida_favorita": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Phoenix",
+  "tipo": "Bird",
+  "local": "Found south of Trader's Expanse, or east of the Merchant's Resting Place POI in Crimson Desert.",
+  "comida_favorita": null,
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Desert Cat",
+  "tipo": "Cat",
+  "local": "Found in the southwest part of City of Varnia.",
+  "comida_favorita": "Egg",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Loafy Cat",
+  "tipo": "Cat",
+  "local": "Found in all regions except the Crimson Desert.",
+  "comida_favorita": "Sockeye Salmon",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Slim Cat",
+  "tipo": "Cat",
+  "local": "Found in the southern regions of Pywel.",
+  "comida_favorita": "Pond Loach",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Long-Haired Cat",
+  "tipo": "Cat",
+  "local": "Found in all regions except the Crimson Desert.",
+  "comida_favorita": "Dried Fish",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Short-Haired Cat",
+  "tipo": "Cat",
+  "local": "Found in the southern regions of Pywel.",
+  "comida_favorita": "Egg",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Cat",
+  "tipo": "Cat",
+  "local": "All Regions Except the Crimson Desert You can find one in Hernand Town where you start the game.",
+  "comida_favorita": "Squid",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Floppy-Eared Bulldog",
+  "tipo": "Dog",
+  "local": "Found in the southern regions of Pywel.",
+  "comida_favorita": "Cheese",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Pointy-Eared Bulldog",
+  "tipo": "Dog",
+  "local": "Found in Demeniss.",
+  "comida_favorita": "Egg",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Jindo",
+  "tipo": "Dog",
+  "local": "Found in All Regions You can find one in Hernand Town where you start the game.",
+  "comida_favorita": "Sweet Potato",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Greyhound",
+  "tipo": "Dog",
+  "local": "All Regions Except the Crimson Desert You can find one potentially at the Hernand Constabulary.",
+  "comida_favorita": "Milk",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Beagle",
+  "tipo": "Dog",
+  "local": "All Regions Except the Crimson Desert You can find one potentially at the Hernand Constabulary.",
+  "comida_favorita": "Sweet Potato",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Boarhound Puppy",
+  "tipo": "Dog",
+  "local": "Found in all regions.",
+  "comida_favorita": "Tender Meat",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Boarhound",
+  "tipo": "Dog",
+  "local": "Found in all regions.",
+  "comida_favorita": "Lean Bird Meat",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Shepherd",
+  "tipo": "Dog",
+  "local": "Southern Regions of Pywel You can find some Shepherds at Hernand North Gate in the soldier encampment.",
+  "comida_favorita": "Bird Meat",
+  "fonte": "Game8",
+  "confianca": "media"
+ },
+ {
+  "nome": "Husky",
+  "tipo": "Dog",
+  "local": "Roaming Around Pailune There's one at Beighen in the region of Pailune as well as in Kharonso south of Scholastone in Hernand.",
+  "comida_favorita": "Bird Meat",
+  "fonte": "Game8",
+  "confianca": "media"
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "habilidade": "Stamina e Health (primeiros Abyss Artifacts)",
+  "game8": true,
+  "pc_gamer": true,
+  "nota": "PC Gamer recomenda gastar os primeiros artifacts em Stamina e Health; o Game8 põe Stamina, Health e Spirit em 1º (Spirit só no meio do jogo).",
+  "fonte": "Game8 archives/587067; pcgamer.com/games/action/crimson-desert-best-skills",
+  "confianca": "media"
+ },
+ {
+  "habilidade": "Dodge (Keen Senses Lv 2)",
+  "game8": true,
+  "pc_gamer": true,
+  "nota": "Concordam.",
+  "fonte": "Game8 archives/587067; pcgamer.com/games/action/crimson-desert-best-skills",
+  "confianca": "media"
+ },
+ {
+  "habilidade": "Counter (Keen Senses Lv 3)",
+  "game8": false,
+  "pc_gamer": true,
+  "nota": "Só o PC Gamer lista Counter (Keen Senses Lv 3); o Game8 pede Keen Senses Lv 3 como requisito do Nature's Echo.",
+  "fonte": "Game8 archives/587067; pcgamer.com/games/action/crimson-desert-best-skills",
+  "confianca": "media"
+ },
+ {
+  "habilidade": "Nature's Echo",
+  "game8": true,
+  "pc_gamer": true,
+  "nota": "Concordam.",
+  "fonte": "Game8 archives/587067; pcgamer.com/games/action/crimson-desert-best-skills",
+  "confianca": "media"
+ },
+ {
+  "habilidade": "Forward Slash (com Proficiency)",
+  "game8": true,
+  "pc_gamer": true,
+  "nota": "Game8: Forward Slash Lv 3; PC Gamer: Proficiency (Forward Slash Lv 2). Mesma linha, nível diferente.",
+  "fonte": "Game8 archives/587067; pcgamer.com/games/action/crimson-desert-best-skills",
+  "confianca": "media"
+ },
+ {
+  "habilidade": "Turning Slash (com Proficiency)",
+  "game8": true,
+  "pc_gamer": true,
+  "nota": "Game8: Turning Slash Lv 2; PC Gamer: Proficiency (Turning Slash Lv 2). Concordam.",
+  "fonte": "Game8 archives/587067; pcgamer.com/games/action/crimson-desert-best-skills",
+  "confianca": "media"
+ },
+ {
+  "habilidade": "Evasive Slash (Armed Combat Lv 2)",
+  "game8": false,
+  "pc_gamer": true,
+  "nota": "Só o PC Gamer.",
+  "fonte": "Game8 archives/587067; pcgamer.com/games/action/crimson-desert-best-skills",
+  "confianca": "media"
+ },
+ {
+  "habilidade": "Stab (Swift Stab grátis ao vencer Reed Devil)",
+  "game8": false,
+  "pc_gamer": true,
+  "nota": "Só o PC Gamer.",
+  "fonte": "Game8 archives/587067; pcgamer.com/games/action/crimson-desert-best-skills",
+  "confianca": "media"
+ },
+ {
+  "habilidade": "Spinning Slash (com Proficiency)",
+  "game8": false,
+  "pc_gamer": true,
+  "nota": "Só o PC Gamer.",
+  "fonte": "Game8 archives/587067; pcgamer.com/games/action/crimson-desert-best-skills",
+  "confianca": "media"
+ },
+ {
+  "habilidade": "Force Palm (Proficiency e Expertise)",
+  "game8": false,
+  "pc_gamer": true,
+  "nota": "Só o PC Gamer.",
+  "fonte": "Game8 archives/587067; pcgamer.com/games/action/crimson-desert-best-skills",
+  "confianca": "media"
+ },
+ {
+  "habilidade": "Nature's Retribution",
+  "game8": true,
+  "pc_gamer": false,
+  "nota": "Só o Game8.",
+  "fonte": "Game8 archives/587067; pcgamer.com/games/action/crimson-desert-best-skills",
+  "confianca": "media"
+ },
+ {
+  "habilidade": "Aerial Maneuver",
+  "game8": true,
+  "pc_gamer": false,
+  "nota": "Só o Game8.",
+  "fonte": "Game8 archives/587067; pcgamer.com/games/action/crimson-desert-best-skills",
+  "confianca": "media"
+ },
+ {
+  "habilidade": "Lariat",
+  "game8": true,
+  "pc_gamer": false,
+  "nota": "Só o Game8.",
+  "fonte": "Game8 archives/587067; pcgamer.com/games/action/crimson-desert-best-skills",
+  "confianca": "media"
+ },
+ {
+  "habilidade": "Blinding Flash Finisher",
+  "game8": true,
+  "pc_gamer": false,
+  "nota": "Só o Game8.",
+  "fonte": "Game8 archives/587067; pcgamer.com/games/action/crimson-desert-best-skills",
+  "confianca": "media"
+ },
+ {
+  "habilidade": "Focused Shot",
+  "game8": true,
+  "pc_gamer": false,
+  "nota": "Só o Game8.",
+  "fonte": "Game8 archives/587067; pcgamer.com/games/action/crimson-desert-best-skills",
+  "confianca": "media"
+ }
+]
