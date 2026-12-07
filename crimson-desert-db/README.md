@@ -20,6 +20,9 @@ Tabelas novas, todas do Game8 (texto das páginas de guia): `artefatos_selados` 
 Todas as builds do Game8 (hub *Best Builds*): **12 builds** — 6 do Kliff (Sword and Shield, Dual-Wield, Longsword, Spear, Unarmed, Infinite Arrows), 5 da Damiane (Fire Gunslinger, Rapier and Shield, Dual-Wield, Greatsword, Spear) e 1 do Oongka (Whirlwind Dual-Wield). Tabelas: `builds`, `builds_equipamento` (102 peças com stats), `builds_abyss_gear` (101 encaixes com efeito e quantidade), `builds_habilidades` (217 habilidades nas árvores Stamina/Spirit/Health, na ordem da fonte) e `builds_texto` (explicações por seção). Também `habilidades_iniciais`: as 10 melhores habilidades para pegar cedo (Game8, baseado em impressões do início do jogo).
 Limites: a Damiane Spear só existe no hub (sem página própria, só arma e resumo); o Game8 diz que as builds ainda estão sendo atualizadas e baseia-se no início do jogo; a coluna `indentacao` de `builds_habilidades` é a indentação da fonte, não uma profundidade confiável. Há inconsistências na própria fonte (ex.: o resumo da Kliff Sword and Shield cita 'Sunset Reed Cloth Gloves' e a tabela traz 'Blackwing Leather Gloves'; o texto fala 'Sword of the Wolf' onde a tabela diz 'Sword of the Lord'); ficam em `builds.nota`. Só o Game8 foi usado: não cruzei com outras fontes de builds.
 
+## Banco pronto
+`crimson_desert.sqlite` (47 tabelas) está commitado para consulta direta (ex.: `sqlite3 crimson_desert.sqlite "select * from builds"`). É gerado por `python3 build_db.py` a partir de `dados/*.json`, que continuam sendo a fonte da verdade; regenere o banco depois de editar os JSONs. Atenção: `auditoria.py` apaga o `.sqlite` ao terminar, então rode `build_db.py` de novo depois dela.
+
 ## Estrutura
 - `dados/*.json` — fonte da verdade, editável à mão
 - `build_db.py` — gera `crimson_desert.sqlite` (`python3 build_db.py`)
