@@ -1,0 +1,267 @@
+[
+ {
+  "fonte_nome": "allthings.how",
+  "url": "https://allthings.how/crimson-deserts-best-kliff-dual-wield-build-weapons-armor-and-abyss-gears/",
+  "personagem": "Kliff",
+  "nome": "Kliff Dual-Wield (endgame, Turning/Forward Slash)",
+  "estilo": "Dual-Wield",
+  "itens": [
+   "Timberham Axe",
+   "Groundsurge",
+   "Greysoul Howling",
+   "Abyssal Rays",
+   "Crow's Pursuit",
+   "Shadow Claw",
+   "Insight III",
+   "Momentum",
+   "Composure III",
+   "Vigor III",
+   "Swift III",
+   "Plate Armor of the Shadows",
+   "Leather Helm of the Fallen Kingdom",
+   "Tariv Cloth Gloves",
+   "Witch's Earring",
+   "Engraved Gold Earring",
+   "Mark of Darkness",
+   "Tarnished Ring"
+  ],
+  "itens_fora_do_banco": [],
+  "habilidades": [
+   "Forward Slash até Sure Hit",
+   "Blinding Flash Finisher",
+   "Spinning Slash",
+   "Keen Senses (Parry, Dodge, Counter)",
+   "Nature's Echo",
+   "Echoing Forward Slash",
+   "Axiom Force",
+   "Aerial Maneuver",
+   "Stamina >= 5 pontos",
+   "Health >= 4 pontos"
+  ],
+  "equivalente_game8": "Kliff Dual-Wield",
+  "nota": "Usa 2x Timberham Axe (crit Lv 3, 6 slots de Abyss Gear) onde o Game8 usa Melted Ambition + Legionary's Gladius. Mesmos Abyss Gears centrais do Game8 (Crow's Pursuit, Shadow Claw, Insight III) e mesmas habilidades-chave. Alvo: Stamina regen +32%, Spirit +0,9%/s, Attack Speed Lv 14, Movement Speed Lv 11. Cita \"Tarvis Cloth Boots\", grafia que não existe no banco (o banco tem só \"Tariv Cloth Gloves\").",
+  "confianca": "media"
+ },
+ {
+  "fonte_nome": "gurugamer.com",
+  "url": "https://gurugamer.com/pc-console/top-5-powerful-endgame-builds-for-crimson-desert-26662",
+  "personagem": "Kliff",
+  "nome": "Boss Slayer",
+  "estilo": "Heavy attack / projéteis",
+  "itens": [
+   "Ator's Orb",
+   "Crow's Pursuit",
+   "Shadow Claw",
+   "Ignir Sword",
+   "Rhinard Cannon"
+  ],
+  "itens_fora_do_banco": [
+   "Ignir Sword"
+  ],
+  "habilidades": [],
+  "equivalente_game8": null,
+  "nota": "Chamada de \"meta king\" pela fonte. Cita Ignir Sword, que não existe no banco. Usa o termo \"Abyss Cores\", que não é o do jogo (Abyss Gear).",
+  "confianca": "baixa"
+ },
+ {
+  "fonte_nome": "gurugamer.com",
+  "url": "https://gurugamer.com/pc-console/top-5-powerful-endgame-builds-for-crimson-desert-26662",
+  "personagem": "Kliff",
+  "nome": "Elemental Blade",
+  "estilo": "Espada + canhão",
+  "itens": [
+   "Ignir Sword",
+   "Rhinard Cannon"
+  ],
+  "itens_fora_do_banco": [
+   "Ignir Sword"
+  ],
+  "habilidades": [
+   "Swirling Slash",
+   "Piercing Strike"
+  ],
+  "equivalente_game8": null,
+  "nota": "Mesma build que a dropreference chama de Elemental Blade. Depende da Ignir Sword (não confirmada).",
+  "confianca": "baixa"
+ },
+ {
+  "fonte_nome": "gurugamer.com",
+  "url": "https://gurugamer.com/pc-console/top-5-powerful-endgame-builds-for-crimson-desert-26662",
+  "personagem": "Kliff",
+  "nome": "Abyssal Lich Spear",
+  "estilo": "Spear",
+  "itens": [
+   "Rhett T4 Spear"
+  ],
+  "itens_fora_do_banco": [
+   "Rhett T4 Spear"
+  ],
+  "habilidades": [],
+  "equivalente_game8": "Kliff Spear",
+  "nota": "\"Rhett T4 Spear\" não existe no banco (o banco tem \"Rhett's Longsword\"). Sem equivalente no Game8 (que usa Rhinard Cannon).",
+  "confianca": "baixa"
+ },
+ {
+  "fonte_nome": "gurugamer.com",
+  "url": "https://gurugamer.com/pc-console/top-5-powerful-endgame-builds-for-crimson-desert-26662",
+  "personagem": "Damiane",
+  "nome": "Steel Rose",
+  "estilo": "Rapier + pistola",
+  "itens": [
+   "White Wind Rapier",
+   "Grace Rapier",
+   "Spencer Pistol",
+   "Demenissian Golden Shield"
+  ],
+  "itens_fora_do_banco": [
+   "Demenissian Golden Shield"
+  ],
+  "habilidades": [
+   "Piercing Light",
+   "Sword Burst",
+   "Concentrated Shot"
+  ],
+  "equivalente_game8": "Damiane Rapier and Shield",
+  "nota": "Armas batem com o banco e com as builds do Game8 (Rapier and Shield / Dual-Wield). O escudo aparece como \"Demenissian Golden Shield\" na fonte; o banco tem \"Demenissian Gold-Decorated Shield\" e o Game8 escreve \"Gold-Plated\".",
+  "confianca": "media"
+ },
+ {
+  "fonte_nome": "gurugamer.com",
+  "url": "https://gurugamer.com/pc-console/top-5-powerful-endgame-builds-for-crimson-desert-26662",
+  "personagem": "Oongka",
+  "nome": "Mountain Breaker / Siege Titan",
+  "estilo": "Martelo ou machado grande",
+  "itens": [
+   "Bonepit Greathammer",
+   "Ceremonial Warhammer"
+  ],
+  "itens_fora_do_banco": [],
+  "habilidades": [
+   "Seismic Fury"
+  ],
+  "equivalente_game8": "Oongka Whirlwind Dual-Wield",
+  "nota": "Cita \"Bonepit Greathammer\", que não existe (o banco tem \"Bonepit Greataxe\"). O Game8 tem só a build Whirlwind Dual-Wield para o Oongka.",
+  "confianca": "baixa"
+ },
+ {
+  "fonte_nome": "dropreference.com",
+  "url": "https://dropreference.com/en/blog/guide/crimson-desert-best-builds-mid-endgame-kliff-damiane-oongka-2026",
+  "personagem": "Kliff",
+  "nome": "Elemental Blade",
+  "estilo": "Espada + canhão",
+  "itens": [
+   "Ignir Sword",
+   "Rhinard Cannon"
+  ],
+  "itens_fora_do_banco": [
+   "Ignir Sword"
+  ],
+  "habilidades": [
+   "Armed Combat",
+   "Whirling Slash",
+   "Thunderous Slash",
+   "Force Palm",
+   "Aerial Maneuver"
+  ],
+  "equivalente_game8": null,
+  "nota": "Diz que a Ignir Sword (ATK 45, 5 slots) vem de Ludvig no Cap. 7; não confirmei e ela não existe no banco. Texto traduzido automaticamente, trechos sem sentido. Partes do site são patrocinadas.",
+  "confianca": "baixa"
+ },
+ {
+  "fonte_nome": "dropreference.com",
+  "url": "https://dropreference.com/en/blog/guide/crimson-desert-best-builds-mid-endgame-kliff-damiane-oongka-2026",
+  "personagem": "Kliff",
+  "nome": "Abyssal Lich Spear",
+  "estilo": "Spear",
+  "itens": [
+   "Rhett T4 Spear"
+  ],
+  "itens_fora_do_banco": [
+   "Rhett T4 Spear"
+  ],
+  "habilidades": [
+   "Counter Posture",
+   "Tactical Thrust",
+   "Forward Strike"
+  ],
+  "equivalente_game8": "Kliff Spear",
+  "nota": "Mesma lança e mesmos problemas da gurugamer. Fala de \"Sealed Mastery Lance Artifacts (Sharpened Lance I a V)\"; no banco a série é \"Sharpened Spear I–V\" (5 Sealed Abyss Artifacts), o que confirma a existência dos 5 artefatos.",
+  "confianca": "baixa"
+ },
+ {
+  "fonte_nome": "dropreference.com",
+  "url": "https://dropreference.com/en/blog/guide/crimson-desert-best-builds-mid-endgame-kliff-damiane-oongka-2026",
+  "personagem": "Kliff",
+  "nome": "Double Blade Aggressive",
+  "estilo": "Dual-Wield (2 espadas de 1 mão)",
+  "itens": [
+   "Prince's Sword"
+  ],
+  "itens_fora_do_banco": [
+   "Prince's Sword"
+  ],
+  "habilidades": [
+   "Armed Combat",
+   "Lariat",
+   "Keen Senses Lv 3"
+  ],
+  "equivalente_game8": "Kliff Dual-Wield",
+  "nota": "\"Prince's Sword\" não existe no banco. Conceito igual ao Kliff Dual-Wield do Game8.",
+  "confianca": "baixa"
+ },
+ {
+  "fonte_nome": "dropreference.com",
+  "url": "https://dropreference.com/en/blog/guide/crimson-desert-best-builds-mid-endgame-kliff-damiane-oongka-2026",
+  "personagem": "Damiane",
+  "nome": "Steel Rose",
+  "estilo": "Rapier + pistola",
+  "itens": [
+   "Grace Rapier",
+   "White Wind Rapier",
+   "Spencer Pistol",
+   "Demenissian Golden Shield"
+  ],
+  "itens_fora_do_banco": [
+   "Demenissian Golden Shield"
+  ],
+  "habilidades": [
+   "Sword Burst",
+   "Piercing Light",
+   "Evasive Shot",
+   "Focused Shot"
+  ],
+  "equivalente_game8": "Damiane Rapier and Shield",
+  "nota": "Stats citados batem com o Game8: Spencer Pistol ATK 13, Grace Rapier ATK 11/Destruction I, escudo DEF 6 com Movement Speed Lv 2 e Fortification I. Confirma o equipamento das builds de Damiane do Game8. (Escudo: a fonte escreve \"Golden Shield\"; o banco tem \"Gold-Decorated Shield\" e o Game8 \"Gold-Plated Shield\"; provavelmente o mesmo item.)",
+  "confianca": "media"
+ },
+ {
+  "fonte_nome": "dropreference.com",
+  "url": "https://dropreference.com/en/blog/guide/crimson-desert-best-builds-mid-endgame-kliff-damiane-oongka-2026",
+  "personagem": "Oongka",
+  "nome": "Mountain Breaker",
+  "estilo": "Martelo + canhão",
+  "itens": [
+   "Ceremonial Warhammer"
+  ],
+  "itens_fora_do_banco": [],
+  "habilidades": [
+   "Seismic Fury"
+  ],
+  "equivalente_game8": "Oongka Whirlwind Dual-Wield",
+  "nota": "Cita \"Heavy Hammer\" e \"Canon Arm\", nomes genéricos sem item identificável.",
+  "confianca": "baixa"
+ },
+ {
+  "fonte_nome": "dropreference.com",
+  "url": "https://dropreference.com/en/blog/guide/crimson-desert-best-builds-mid-endgame-kliff-damiane-oongka-2026",
+  "personagem": "Oongka",
+  "nome": "Siege Titan",
+  "estilo": "Machado grande",
+  "itens": [],
+  "itens_fora_do_banco": [],
+  "habilidades": [],
+  "equivalente_game8": "Oongka Whirlwind Dual-Wield",
+  "nota": "Variante com Great Axe do Mountain Breaker. O Game8 também usa machado (Patterned Stone Greataxe) para o Oongka.",
+  "confianca": "baixa"
+ }
+]

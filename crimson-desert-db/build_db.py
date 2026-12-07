@@ -28,6 +28,9 @@ CREATE TABLE builds_abyss_gear(build,equipamento,gear,efeito,qtd INT);
 CREATE TABLE builds_habilidades(build,arvore,ordem INT,habilidade,indentacao INT);
 CREATE TABLE builds_texto(build,secao,ordem INT,texto);
 CREATE TABLE habilidades_iniciais(rank INT PRIMARY KEY,habilidade,descricao,nota,fonte,confianca);
+CREATE TABLE builds_outras_fontes(fonte_nome,url,personagem,nome,estilo,itens,itens_fora_do_banco,habilidades,equivalente_game8,nota,confianca);
+CREATE TABLE builds_conferencia(build,tipo,item,resultado,build_atk,build_def,db_atk,db_def,nota,fonte,confianca);
+CREATE TABLE habilidades_iniciais_cruzamento(habilidade PRIMARY KEY,game8 INT,pc_gamer INT,nota,fonte,confianca);
 CREATE TABLE itens_escondidos(item PRIMARY KEY,categoria,localizacao,como_obter,nota,fonte,confianca);
 CREATE TABLE consumiveis(nome PRIMARY KEY,categoria,efeitos,preco_venda,fonte,confianca);
 CREATE TABLE ferramentas(nome PRIMARY KEY,uso,fonte,confianca);
@@ -114,7 +117,10 @@ for b in L("builds"):
     for sec,ls in b["texto"].items():
         db.executemany("INSERT INTO builds_texto VALUES(?,?,?,?)",[(b["nome"],sec,i,x) for i,x in enumerate(ls,1)])
 for a in L("habilidades_iniciais"): db.execute("INSERT INTO habilidades_iniciais VALUES(?,?,?,?,?,?)",(a["rank"],a["habilidade"],a["descricao"],a["nota"],a["fonte"],a["confianca"]))
+for b in L("builds_outras_fontes"): db.execute("INSERT INTO builds_outras_fontes VALUES(?,?,?,?,?,?,?,?,?,?,?)",(b["fonte_nome"],b["url"],b["personagem"],b["nome"],b["estilo"],"; ".join(b["itens"]),"; ".join(b["itens_fora_do_banco"]),"; ".join(b["habilidades"]),b["equivalente_game8"],b["nota"],b["confianca"]))
+for c in L("builds_conferencia"): db.execute("INSERT INTO builds_conferencia VALUES(?,?,?,?,?,?,?,?,?,?,?)",(c["build"],c["tipo"],c["item"],c["resultado"],c["build_atk"],c["build_def"],c["db_atk"],c["db_def"],c["nota"],c["fonte"],c["confianca"]))
+for c in L("habilidades_iniciais_cruzamento"): db.execute("INSERT INTO habilidades_iniciais_cruzamento VALUES(?,?,?,?,?,?)",(c["habilidade"],int(c["game8"]),int(c["pc_gamer"]),c["nota"],c["fonte"],c["confianca"]))
 for f in L("fontes"): db.execute("INSERT INTO fontes VALUES(?,?,?)",(f["id"],f["nome"],f["url"]))
 db.commit()
-for t in ["regioes","locais","personagens","faccoes","chefes","armas","habilidades","sistemas","capitulos","armas_abyss_gear","acessorios","abyss_gear","abyss_gear_receitas","consumiveis","ferramentas","coletaveis","conjuntos_armadura","montarias","pets","constelacoes","receitas","receita_ingredientes","manuais","pecas_armadura","pecas_abyss_gear","missoes","subquests","chefes_detalhe","chefes_estrategia","chefes_golpes","chefes_fraquezas","chefes_dicas","missoes_faccao","missoes_pcgamesn","artefatos_selados","cavernas","strongboxes","baus","tesouros_enterrados","itens_escondidos","builds","builds_equipamento","builds_abyss_gear","builds_habilidades","builds_texto","habilidades_iniciais","fontes"]:
+for t in ["regioes","locais","personagens","faccoes","chefes","armas","habilidades","sistemas","capitulos","armas_abyss_gear","acessorios","abyss_gear","abyss_gear_receitas","consumiveis","ferramentas","coletaveis","conjuntos_armadura","montarias","pets","constelacoes","receitas","receita_ingredientes","manuais","pecas_armadura","pecas_abyss_gear","missoes","subquests","chefes_detalhe","chefes_estrategia","chefes_golpes","chefes_fraquezas","chefes_dicas","missoes_faccao","missoes_pcgamesn","artefatos_selados","cavernas","strongboxes","baus","tesouros_enterrados","itens_escondidos","builds","builds_equipamento","builds_abyss_gear","builds_habilidades","builds_texto","habilidades_iniciais","builds_outras_fontes","builds_conferencia","habilidades_iniciais_cruzamento","fontes"]:
     print(t, db.execute(f"SELECT count(*) FROM {t}").fetchone()[0])
