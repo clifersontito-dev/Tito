@@ -59,3 +59,10 @@ Jogo, regiões, personagens, facções, chefes (91, todos do Game8; 57 com guia 
 
 ## Conflitos entre fontes
 Nexus do Abismo (11 vs 12 em Hernand; soma 46 vs total 47), local da Queen Bismuth Oreback Crab, ataque da Absolute Justice Greatsword (20/17/45; Game8 resolve: 45), nº de montarias, nº de chefes (75/76/87/91), origem de wyvern/dragão/ATAG, defesa da capa Ashad Plate (1 vs 12), onde obter a vara de pesca.
+
+## Tradução para português (v0.21)
+O site (`site/index.html`) agora mostra os textos em português do Brasil: descrições, estratégias de chefes, locais, soluções de puzzles, explicações das builds, receitas, efeitos e atributos (ATQ, Vel. de ataque, Res. a Fogo…).
+
+- A tradução fica em `dados/traducao_pt.json` (1.520 textos, inglês → português) e é aplicada na hora de gerar o site (`python3 build_site.py`); os atributos curtos (ex.: "ATK : 30; ATK Spd : 2") são convertidos por regras no próprio `build_site.py`.
+- **Ficam em inglês, de propósito:** nomes de itens, armas, chefes, habilidades, lugares e Abyss Gear, como aparecem no jogo (assim você acha o item na tela do jogo). Termos como stagger, Force Palm e Focus também ficam como no jogo.
+- O banco `crimson_desert.sqlite` e os JSON em `dados/` continuam em inglês (fonte original); só o site é traduzido.

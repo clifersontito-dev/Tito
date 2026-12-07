@@ -99,6 +99,40 @@ for t in TAB:
 for t in ("abyss_gear_receitas","armas_abyss_gear","pecas_abyss_gear","chefes_detalhe","chefes_estrategia","chefes_golpes","chefes_fraquezas","chefes_dicas","receita_ingredientes","subquests","locais","builds_equipamento","builds_abyss_gear","builds_habilidades","builds_texto"):
     cols = [c[1] for c in db.execute(f"pragma table_info({t})")]
     tabelas[t] = {"cols": cols, "rows": [list(r) for r in db.execute(f"select * from {t}")]}
+
+# ---- Tradução pt-BR (nomes próprios continuam em inglês, como no jogo) ----
+import re
+TR = json.loads((D / "dados" / "traducao_pt.json").read_text(encoding="utf-8"))
+REGRAS = [  # códigos de atributos e efeitos curtos (aplicados só nas colunas de REGRA_COLS)
+ (r"ATK\s*Spd|ATK SPD|Atk Speed|Attack Speed", "Vel. de ataque"), (r"\bATK\b|\bAtk\b", "ATQ"), (r"\bCRIT\b", "Crít."),
+ (r"Crit\. Hit Chance|Critical Rate|Crit Rate", "Taxa de Crítico"),
+ (r"Lightning Res(?:istance)?|Light RES", "Res. a Raio"), (r"Fire Res(?:istance)?|Fire RES", "Res. a Fogo"), (r"Ice Res(?:istance)?|Ice RES", "Res. ao Gelo"),
+ (r"Movement Spd|Movement Speed|Move Spd|Move SPD", "Vel. de movimento"), (r"Guard Rate", "Taxa de guarda"),
+ (r"Daze Immunity", "Imunidade a Atordoamento"), (r"Confusion Immunity", "Imunidade a Confusão"), (r"Brimstone Immunity", "Imunidade a Brimstone"),
+ (r"Tinnitus Immunity", "Imunidade a Zumbido"), (r"Bee Swarm Immunity", "Imunidade a Enxame de Abelhas"),
+ (r"Special Effect", "Efeito especial"), (r"Detect Ore", "Detecta minério"), (r"Detect Treasure", "Detecta tesouro"),
+ (r"Increases? [Mm]ax(?:imum)? [Bb]reathing by", "Aumenta a respiração máx. em"), (r"Increases? [Mm]ax(?:imum)? [Bb]reathing", "Aumenta a respiração máx."),
+ (r"Swim Speed Multiplier", "Multiplicador de vel. de nado"), (r"chance to disarm enemies on hit", "de chance de desarmar inimigos ao acertar"),
+ (r"chance to gather additional items", "de chance de coletar itens adicionais"), (r"chance to not consume arrows", "de chance de não consumir flechas"),
+ (r"\+2 Trust Gain", "+2 de ganho de Confiança"), (r"every second", "por segundo"), (r"\bHealth\b", "Vida"), (r"\bDEF\b", "DEF"),
+ (r"\(([0-9]+) sec\)", r"(\1 s)"), (r"\(([0-9]+) mins?\)", r"(\1 min)"), (r"(\d)\.(\d)", r"\1,\2"),
+]
+REGRAS_REQ = [(r"^both ", "ambas: "), (r" and ", " e ")]
+REGRA_COLS = {("builds_equipamento","stats"),("pecas_armadura","efeitos"),("acessorios","extra"),("consumiveis","efeitos"),("builds_abyss_gear","efeito")}
+def traduz(t, cols, rows):
+    idx = [(i, (t, c) in REGRA_COLS) for i, c in enumerate(cols)]
+    for r in rows:
+        for i, regra in idx:
+            v = r[i]
+            if not isinstance(v, str): continue
+            if v in TR: r[i] = TR[v]
+            elif (t, cols[i]) == ("habilidades", "requisito"):
+                for pat, rep in REGRAS_REQ: v = re.sub(pat, rep, v)
+                r[i] = v
+            elif regra:
+                for pat, rep in REGRAS: v = re.sub(pat, rep, v)
+                r[i] = v
+for t, v in tabelas.items(): traduz(t, v["cols"], v["rows"])
 meta = {
  "tabelas": {t: {"nome": v[0], "desc": v[1], "filtro": v[2]} for t, v in TAB.items()},
  "titulo": {t: v[3] for t, v in TAB.items()},
