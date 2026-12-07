@@ -27,6 +27,9 @@ Três cruzamentos, nas tabelas `builds_conferencia`, `builds_outras_fontes` e `h
 3. **Habilidades iniciais** (`habilidades_iniciais_cruzamento`, 15 linhas): o Game8 e o PC Gamer concordam em Stamina/Health primeiro, Dodge, Nature's Echo, Forward Slash e Turning Slash; o resto é de uma fonte só.
 Bloqueadas para bots e **não usadas** (não contornei): Alcasthq, Bossdown, Mithrie, Wccftech, VULKK e TheGamesWiki. TheGamesWiki tem guias de build do Kliff e do Oongka, então o cruzamento do Oongka (que só tem 1 build no Game8) ficou fraco. O method.gg só tem visão geral pré-lançamento, sem builds.
 
+## Site para navegar (v0.20)
+`site/index.html` é um site de arquivo único (os dados vão dentro dele): abra com duplo clique no navegador, sem instalar nada. Tem menu por categoria, busca geral, filtro e ordenação em cada lista, e clique em qualquer linha para ver os detalhes (com links entre itens, por exemplo da build para a arma). Gerado por `python3 build_site.py` (depois do `build_db.py`) a partir de `site/template.html`; regenere depois de mudar os dados.
+
 ## Banco pronto
 `crimson_desert.sqlite` (47 tabelas) está commitado para consulta direta (ex.: `sqlite3 crimson_desert.sqlite "select * from builds"`). É gerado por `python3 build_db.py` a partir de `dados/*.json`, que continuam sendo a fonte da verdade; regenere o banco depois de editar os JSONs. Atenção: `auditoria.py` apaga o `.sqlite` ao terminar, então rode `build_db.py` de novo depois dela.
 
