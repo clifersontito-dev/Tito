@@ -4,7 +4,7 @@ Se você é o Claude num chat novo, **leia este arquivo inteiro antes de qualque
 
 Ative sempre as skills **canal-dark** e **video-dark**. Converse com o Tito em português.
 
-**Padrão visual obrigatório:** leia `PADRAO-VISUAL.md` (baseado na versão final da Sonia Exelby) e use `casos/sonia-exelby/proj` como base de todo vídeo novo.
+**Padrão visual obrigatório:** leia `PADRAO-VISUAL.md`. Regra principal: toda cena é foto ou vídeo real (pode ser ilustrativo) que representa a fala; nada de cartela parada feita no código. Use `casos/sonia-exelby/proj` só como base técnica (legenda, capítulos, áudio).
 
 ---
 

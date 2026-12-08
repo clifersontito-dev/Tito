@@ -1,4 +1,9 @@
-# Padrão visual do canal (referência: Sonia Exelby, versão final)
+# Padrão visual do canal
+
+> **REGRA DO TITO (dez/2026), VALE ACIMA DE TUDO NESTE ARQUIVO:** nada de tela feita no código parada (cartela de texto, bilhete, lista, contador) como imagem principal. **Toda cena tem que ser foto ou vídeo real que já existe** e que represente o que o narrador está falando naquele momento. Pode ser ilustrativo (não precisa ser do caso): "ela chega ao trabalho" → vídeo de estacionamento de manhã; "ele foi preso no aeroporto" → vídeo de aeroporto ou de segurança de embarque. Prefira **vídeo** a foto e foto a qualquer coisa gerada. Texto entra só **por cima** do vídeo/foto, pequeno (data, local, nome). Mapa só quando for indispensável, 1 ou 2 por vídeo. O vídeo da Mamta (quase tudo cartela) foi reprovado por isso.
+> As licenças continuam: domínio público, CC0, CC BY (ou outra que o Tito aprovar). Nada de IA.
+
+## Referência antiga: Sonia Exelby (a parte de cartelas NÃO vale mais)
 
 Tirado do vídeo final da Sonia Exelby (10:36, 142 cenas). **Todo vídeo novo segue isto.** O código de referência está em `casos/sonia-exelby/proj/src/` (`Scenes.tsx`, `LongVideo.tsx`, `fx.tsx`, `fonts.ts`): copie esse projeto como base.
 
