@@ -17,7 +17,7 @@ Ative sempre as skills **canal-dark** e **video-dark**. Converse com o Tito em p
    - gráficos desenhados no código (mapas, diagramas, cartelas) são permitidos.
 2. **Conteúdo em inglês, para público americano.**
 3. **Vídeo longo:** de 10 a 15 min, formato 16:9 (1920x1080, 30 fps), roteiro em **9 blocos** com cartela de capítulo entre eles.
-4. **A voz é a do narrador do Tito.** Ele gera os áudios e manda como `narracao-<caso>-01.mp3` … `09.mp3`. Posso ajustar volume, pausas e normalização, mas a voz tem que ser a dele. Antes disso, dá para usar voz provisória (edge-tts `en-US-ChristopherNeural`).
+4. **A voz é a do narrador do Tito.** Ele gera os áudios e manda como `narracao-<caso>-01.mp3` … `09.mp3`. **Regra (dez/2026): NÃO gerar voz provisória. Quando o roteiro estiver pronto, PARE e peça ao Tito os 9 áudios definitivos; só depois faça tempos, legenda, cenas e render.**
 5. **Regra do "piii":** palavras que desmonetizam (killed, murder, stab, death, die, drowned, molested, abused etc.):
    - no áudio, fica só a 1ª sílaba e o resto é coberto por um bip de 1 kHz;
    - na legenda aparece igual, ex.: `MUR-PIII`;
