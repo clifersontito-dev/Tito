@@ -5,11 +5,11 @@
 
 ## Referência antiga: Sonia Exelby (a parte de cartelas NÃO vale mais)
 
-Tirado do vídeo final da Sonia Exelby (10:36, 142 cenas). **Todo vídeo novo segue isto.** O código de referência está em `casos/sonia-exelby/proj/src/` (`Scenes.tsx`, `LongVideo.tsx`, `fx.tsx`, `fonts.ts`): copie esse projeto como base.
+Tirado do vídeo final da Sonia Exelby (10:36, 142 cenas). Vale para tipografia, cores, legenda e áudio; NÃO para a quantidade de cartelas. O código de referência está em `casos/sonia-exelby/proj/src/` (`Scenes.tsx`, `LongVideo.tsx`, `fx.tsx`, `fonts.ts`): copie esse projeto como base.
 
 ## Cara geral
 - Fundo **quase preto com vinheta quente** (`radial-gradient` #15120d → #040404), grão/`FilmLook` por cima.
-- **O vídeo é guiado por texto na tela.** A Sonia tem 103 de 142 cenas (~73%) só de cartela de texto. Foto e clipe entram só onde há material livre bom. Nunca preencher com imagem fraca ou de licença duvidosa.
+- ~~Vídeo guiado por texto na tela~~ (REPROVADO pelo Tito: agora toda cena é foto ou vídeo real, ver regra no topo).
 - Cada cena dura **~4,5 s** (uma frase do roteiro por cena, frases de 5 palavras ou mais).
 - Fotos e clipes em **preto e branco**, com uma etiqueta pequena no canto superior esquerdo em fonte de máquina de escrever (ex.: `HAMPSHIRE POLICE`, `GAINESVILLE REG`).
 
