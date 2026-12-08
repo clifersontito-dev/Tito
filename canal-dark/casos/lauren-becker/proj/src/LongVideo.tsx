@@ -8,7 +8,7 @@ import specs from "./specs.json";
 import timings from "./timings.json";
 
 type W = { w: string; start: number; end: number };
-const CHAPTERS = ["", "MAMTA", "WARNING SIGNS", "THE LAST SHIFT", "MISSING", "ONE CAMERA AT A TIME", "NO BODY", "HIS STORY", "THE VERDICT"];
+const CHAPTERS = ["", "LAUREN", "ONE DATE", "THE WARNING", "THREE YEARS", "FORTY-FIVE MINUTES", "THE RUN", "EXTRADITION", "WHAT COMES NEXT"];
 
 // Legenda: mostra só o trecho (até 7 palavras, sem cruzar frases) em que está a palavra falada
 type WL = W & { line: number; pos: number };

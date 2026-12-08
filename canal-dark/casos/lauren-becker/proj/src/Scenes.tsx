@@ -73,10 +73,10 @@ const PhotoBg: React.FC<{ src: string; d: number; zoom?: [number, number]; pan?:
 
 const ClipBg: React.FC<{ src: string; d: number; dim?: number }> = ({ src, d, dim = 0 }) => {
   const frame = useCurrentFrame();
-  const f = "sepia(0.25) contrast(1.15) brightness(0.8)";
+  const f = "grayscale(1) contrast(1.15) brightness(0.85)";
   return (
     <AbsoluteFill style={{ background: "black", overflow: "hidden" }}>
-      <Video src={staticFile(src)} muted loop style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", filter: f, scale: `${interpolate(frame, [0, d], [1.12, 1.25], clamp)}` }} />
+      <Video src={staticFile(src)} muted loop style={{ position: "absolute", left: 0, top: "50%", width: "100%", height: "auto", translate: "0px -50%", filter: f, scale: `${interpolate(frame, [0, d], [1.03, 1.1], clamp)}` }} />
       {dim ? <AbsoluteFill style={{ background: "black", opacity: dim }} /> : null}
     </AbsoluteFill>
   );
@@ -112,29 +112,22 @@ const PaperCard: React.FC<{ text: string; label?: string }> = ({ text, label }) 
 // Mapas reais (Natural Earth / US Census via world-atlas e us-atlas, domínio público)
 const LAND = feature(land110 as any, (land110 as any).objects.land) as any;
 const STATES = feature(states10 as any, (states10 as any).objects.states) as any;
-const VA = STATES.features.find((f: any) => f.properties.name === "Virginia");
+const VA = STATES.features.find((f: any) => f.properties.name === "Nebraska");
+const MN = STATES.features.find((f: any) => f.properties.name === "Minnesota");
 const PTS: Record<string, [number, number]> = {
-  nepal: [85.32, 27.7], mp: [-77.47, 38.78], dc: [-77.04, 38.9], aldie: [-77.64, 38.976], fairfax: [-77.31, 38.85], luray: [-78.46, 38.665],
+  paris: [2.35, 48.86], omaha: [-95.94, 41.26], msp: [-93.22, 44.88],
 };
-const NAMES: Record<string, string> = { nepal: "KATHMANDU", mp: "MANASSAS PARK", dc: "WASHINGTON", aldie: "ALDIE", fairfax: "FAIRFAX", luray: "LURAY" };
+const NAMES: Record<string, string> = { paris: "FRANCE", omaha: "OMAHA", msp: "MINNEAPOLIS" };
 const BayMap: React.FC<{ mode: string; d: number }> = ({ mode, d }) => {
   const frame = useCurrentFrame();
   const prog = interpolate(frame, [8, Math.min(d - 5, 75)], [0, 1], { ...clamp, easing: Easing.inOut(Easing.cubic) });
   let proj: any; let pins: string[] = []; let route: [string, string] | null = null; let hi: any = null; let dist = "";
   if (mode === "world") {
-    proj = geoNaturalEarth1().fitExtent([[80, 140], [1840, 980]], { type: "MultiPoint", coordinates: [[-110, 5], [110, 55]] } as any);
-    pins = ["mp", "nepal"]; route = ["nepal", "mp"]; dist = "7,500+ MILES";
-  } else if (mode === "us") {
-    proj = geoMercator().fitExtent([[300, 120], [1620, 960]], { type: "MultiPoint", coordinates: [[-92, 30], [-70, 44]] } as any);
-    pins = ["mp"]; hi = VA;
+    proj = geoNaturalEarth1().fitExtent([[80, 140], [1840, 980]], { type: "MultiPoint", coordinates: [[-125, 20], [30, 62]] } as any);
+    pins = ["omaha", "paris"]; route = ["paris", "omaha"]; dist = "4,000+ MILES";
   } else {
-    proj = geoMercator().fitExtent([[360, 160], [1560, 920]], { type: "MultiPoint", coordinates: [[-79.4, 38.2], [-76.4, 39.5]] } as any);
-    hi = VA;
-    if (mode === "dc") { pins = ["mp", "dc"]; }
-    else if (mode === "aldie") { pins = ["mp", "aldie"]; route = ["mp", "aldie"]; dist = "~20 MILES"; }
-    else if (mode === "fairfax") { pins = ["mp", "fairfax"]; route = ["mp", "fairfax"]; }
-    else if (mode === "luray") { pins = ["mp", "luray"]; route = ["mp", "luray"]; }
-    else { pins = ["mp", "fairfax", "aldie"]; }
+    proj = geoMercator().fitExtent([[360, 120], [1560, 960]], { type: "MultiPoint", coordinates: [[-100, 39.5], [-89, 47.5]] } as any);
+    hi = MN; pins = ["omaha", "msp"]; route = ["omaha", "msp"]; dist = "~380 MILES";
   }
 const path = geoPath(proj);
   const P = (k: string) => proj(PTS[k]) as [number, number];

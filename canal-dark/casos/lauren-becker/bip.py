@@ -2,7 +2,7 @@
 import json,subprocess,numpy as np,wave
 SR=44100
 # ajuste manual medido no envelope de energia: inicio_whisper -> (inicio_bip, fim_bip)
-OVR={}
+OVR={453.21:(453.34,453.70)}
 a=np.frombuffer(subprocess.check_output(["ffmpeg","-v","error","-i","narracao.wav","-ac","1","-ar",str(SR),"-f","s16le","-"]),np.int16).astype(np.float32)/32768
 words=[w for l in json.load(open('proj/src/timings.json'))['lines'] for w in l['words']]
 for i,w in enumerate(words):
