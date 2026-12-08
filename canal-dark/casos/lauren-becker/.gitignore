@@ -1,0 +1,9 @@
+proj/node_modules/
+proj/build/
+proj/out/
+proj/prev/
+proj/public/
+voz-prov/
+blocos/*.wav
+*.wav
+palavras*.json
