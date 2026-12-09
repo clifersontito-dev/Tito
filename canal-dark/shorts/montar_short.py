@@ -33,5 +33,12 @@ for k, s in enumerate(segs):
 lst = f'/tmp/lst_{cfg["id"]}.txt'
 open(lst, 'w').write(''.join(f"file '{p}'\n" for p in parts))
 subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', f'{out}/public/{cfg["id"]}.mp4'], check=True)
+# camada de imagem vertical pronta (fundo desfocado + recorte central acima da legenda gravada); o Remotion só põe título e legenda
+src = f'{out}/public/{cfg["id"]}.mp4'
+fc = ('[0:v]split[a][b];[a]scale=270:480:force_original_aspect_ratio=increase,crop=270:480,boxblur=6,'
+      'format=rgb24,colorchannelmixer=rr=.35:gg=.35:bb=.35,scale=1080:1920[bg];'
+      '[b]crop=900:880:510:0,scale=1080:1056[fg];[bg][fg]overlay=0:400,format=yuv420p[v]')
+subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', src, '-filter_complex', fc, '-map', '[v]', '-map', '0:a',
+    '-c:v', 'libx264', '-crf', '17', '-preset', 'fast', '-c:a', 'copy', f'{out}/public/{cfg["id"]}-base.mp4'], check=True)
 json.dump(dict(id=cfg['id'], titulo=cfg['titulo'], total=total, words=words, segs=segs), open(f'{out}/src/shorts/{cfg["id"]}.json', 'w'), ensure_ascii=False)
 print(cfg['id'], 'duração', total, 's,', len(words), 'palavras')
