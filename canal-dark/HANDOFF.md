@@ -31,6 +31,16 @@ Ative sempre as skills **canal-dark** e **video-dark**. Converse com o Tito em p
    - os capítulos (início do bloco − 3 s; o primeiro é 0:00);
    - os créditos.
 10. **Na declaração de "conteúdo alterado/sintético" do YouTube, a resposta é "Não".**
+11. **Abertura (regra de dez/2026, depois da análise de retenção):** a retenção média era de 2–13% e as pessoas saíam antes de 45 s.
+    - A **1ª frase** é o fato mais chocante e específico do caso: o clímax, a descoberta ou a fuga. É o gancho "história sem contexto"; depois volta e conta.
+    - Até **7 s** o vídeo confirma a promessa do título e da miniatura.
+    - Nada de data, lugar ou "this is the story of…" antes do gancho.
+    - As primeiras cenas usam imagem que pareça do caso (aérea da cidade, foto atual), não filme dos anos 50.
+12. **Filme antigo:** antes de usar um trecho, confira os quadros. **Não pode haver texto gravado** (título do filme, "CHIEF", "TAGGED!", "ALARM!", lousa escrita) **nem fotos de vítimas ao fundo**. No vídeo da Lauren isso passou e precisou de correção.
+13. **Shorts:** de 3 a 5 por vídeo longo, cortados da narração já gravada (sem voz nova), com `canal-dark/shorts/` (`montar_short.py` + `cfg/<id>.json`).
+    - Começam pela frase mais forte e têm título fixo no topo.
+    - A legenda tem 3 palavras por vez.
+    - No final aparece "FULL STORY ON THE CHANNEL".
 
 ---
 

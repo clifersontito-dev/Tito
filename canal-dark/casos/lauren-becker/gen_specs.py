@@ -122,7 +122,7 @@ S = [
  # 9 What comes next (19)
  C('multidao.mp4', 'FRIDAY NIGHT VIGIL'),
  C('velas.mp4'),
- C('velas2.mp4'),
+ C('multidao.mp4'),
  C('criancas-rua.mp4', 'ONE WEEK LATER'),
  C('sala.mp4'),
  C('policia-porta.mp4', 'NO PLEA ENTERED'),
