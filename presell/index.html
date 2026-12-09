@@ -34,6 +34,68 @@ footer{margin:44px 0 20px;text-align:center;font-size:.75rem;color:#77777c}
 .fixo{position:fixed;left:0;right:0;bottom:0;padding:10px 16px;background:rgba(11,11,11,.92);backdrop-filter:blur(6px);border-top:1px solid var(--linha)}
 .fixo .btn{max-width:528px;margin:0 auto;padding:14px}
 </style>
+<script>
+/* ================= RASTREAMENTO: COLE SEUS IDs AQUI =================
+   Deixe "" no que você não usa: aquele script nem carrega.
+   META_PIXEL_ID   Gerenciador de Eventos > Fontes de dados > ID do Pixel (só números)
+   GA4_ID          Google Analytics > Admin > Fluxos de dados > "G-XXXXXXX"
+   GTM_ID          Google Tag Manager > "GTM-XXXXXXX" (se usar GTM, deixe GA4_ID vazio e configure o GA4 dentro do GTM)
+   TIKTOK_PIXEL_ID TikTok Ads > Ferramentas > Eventos > ID do pixel
+   CAPI_URL        Opcional: endereço do seu servidor/webhook que repassa o Lead
+                   para a API de Conversões da Meta (o token NUNCA vai nesta página)
+   ==================================================================== */
+var TRACK = {
+  META_PIXEL_ID: "",
+  GA4_ID: "",
+  GTM_ID: "",
+  TIKTOK_PIXEL_ID: "",
+  CAPI_URL: ""
+};
+/* ==================================================================== */
+
+/* Guarda UTMs e IDs de clique (fbclid, gclid, ttclid) da primeira visita por 30 dias */
+(function(){
+  var KEYS = ["utm_source","utm_medium","utm_campaign","utm_content","utm_term","fbclid","gclid","ttclid"];
+  var q = new URLSearchParams(location.search), novo = {}, tem = false;
+  KEYS.forEach(function(k){ var v = q.get(k); if (v) { novo[k] = v.slice(0,200); tem = true; } });
+  var salvo = {};
+  try { salvo = JSON.parse(localStorage.getItem("cap_trk") || "{}"); } catch(e) {}
+  if (salvo.t && Date.now() - salvo.t > 30*864e5) salvo = {};
+  if (tem) { salvo = novo; salvo.t = Date.now(); salvo.landing = location.href.slice(0,500); }
+  try { localStorage.setItem("cap_trk", JSON.stringify(salvo)); } catch(e) {}
+  window.TRK_DATA = salvo;
+})();
+
+function trkLoad(src){ var s = document.createElement("script"); s.async = true; s.src = src; document.head.appendChild(s); }
+
+/* Meta Pixel */
+if (TRACK.META_PIXEL_ID) {
+  !function(f,n){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[]}(window);
+  trkLoad("https://connect.facebook.net/en_US/fbevents.js");
+  fbq("init", TRACK.META_PIXEL_ID);
+  fbq("track", "PageView");
+}
+/* Google Analytics 4 */
+if (TRACK.GA4_ID) {
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function(){ dataLayer.push(arguments); };
+  gtag("js", new Date());
+  gtag("config", TRACK.GA4_ID);
+  trkLoad("https://www.googletagmanager.com/gtag/js?id=" + TRACK.GA4_ID);
+}
+/* Google Tag Manager */
+if (TRACK.GTM_ID) {
+  window.dataLayer = window.dataLayer || [];
+  dataLayer.push({"gtm.start": Date.now(), event: "gtm.js"});
+  trkLoad("https://www.googletagmanager.com/gtm.js?id=" + TRACK.GTM_ID);
+}
+/* TikTok Pixel */
+if (TRACK.TIKTOK_PIXEL_ID) {
+  !function(w,t){w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie"];ttq.setAndDefer=function(o,m){o[m]=function(){o.push([m].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(id){var e=ttq._i[id]||[];for(var n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e};ttq.load=function(id){ttq._i=ttq._i||{};ttq._i[id]=[];ttq._t=ttq._t||{};ttq._t[id]=+new Date;ttq._o=ttq._o||{};trkLoad("https://analytics.tiktok.com/i18n/pixel/events.js?sdkid="+id+"&lib="+t)}}(window,"ttq");
+  ttq.load(TRACK.TIKTOK_PIXEL_ID);
+  ttq.page();
+}
+</script>
 </head>
 <body>
 <div class="top">🔥 Grupo grátis · vagas limitadas pelo WhatsApp</div>
@@ -42,7 +104,7 @@ footer{margin:44px 0 20px;text-align:center;font-size:.75rem;color:#77777c}
   <h1>Pare de pagar caro na Shopee. Receba os <em>achados com desconto real</em> no seu WhatsApp.</h1>
   <p class="sub">Eu garimpo a Shopee todo dia, descarto o que é "promoção fake" e mando só o que vale a pena — com o link direto.</p>
 
-  <a class="btn" href="https://chat.whatsapp.com/K9VC461eTcNHJCyXyrIMCP" data-wpp>
+  <a class="btn" href="https://chat.whatsapp.com/K9VC461eTcNHJCyXyrIMCP" data-wpp="topo">
     <svg viewBox="0 0 24 24"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6a11.9 11.9 0 0 0 5.7 1.5c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.200-3.4-8.500zM12 21.800a9.900 9.900 0 0 1-5-1.400l-.4-.2-3.700 1 1-3.600-.2-.4A9.900 9.900 0 1 1 12 21.800zm5.400-7.400c-.3-.1-1.800-.9-2-1-.3-.1-.5-.1-.7.1l-1 1.200c-.2.200-.4.200-.7.100a8 8 0 0 1-4-3.500c-.3-.5.300-.5.900-1.600.1-.2 0-.4 0-.5l-.9-2.200c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400-.3.300-1 1-1 2.500s1.100 2.900 1.200 3.100c.1.200 2.100 3.300 5.200 4.600 1.900.8 2.700.9 3.600.7.600-.1 1.800-.7 2-1.500.3-.7.300-1.300.2-1.500-.1-.1-.3-.2-.6-.3z"/></svg>
     ENTRAR NO GRUPO GRÁTIS
   </a>
@@ -69,22 +131,47 @@ footer{margin:44px 0 20px;text-align:center;font-size:.75rem;color:#77777c}
   </section>
 
   <section>
-    <a class="btn" href="https://chat.whatsapp.com/K9VC461eTcNHJCyXyrIMCP" data-wpp>QUERO RECEBER AS OFERTAS</a>
+    <a class="btn" href="https://chat.whatsapp.com/K9VC461eTcNHJCyXyrIMCP" data-wpp="final">QUERO RECEBER AS OFERTAS</a>
   </section>
 
   <footer>Caça ao Preço · Não somos a Shopee nem temos vínculo oficial com ela.</footer>
 </main>
 
-<div class="fixo"><a class="btn" href="https://chat.whatsapp.com/K9VC461eTcNHJCyXyrIMCP" data-wpp>ENTRAR NO GRUPO GRÁTIS</a></div>
+<div class="fixo"><a class="btn" href="https://chat.whatsapp.com/K9VC461eTcNHJCyXyrIMCP" data-wpp="fixo">ENTRAR NO GRUPO GRÁTIS</a></div>
 
 <script>
 /* ===== EDITE AQUI ===== */
 var GRUPO = "https://chat.whatsapp.com/K9VC461eTcNHJCyXyrIMCP";   // link de convite do grupo
 /* ====================== */
-document.querySelectorAll("[data-wpp]").forEach(function(a){
+function trkCookie(n){ var m = document.cookie.match("(^|; )" + n + "=([^;]*)"); return m ? decodeURIComponent(m[2]) : ""; }
+
+/* Clique em "entrar no grupo": dispara Lead em todos os pixels, depois abre o grupo */
+function trkLead(botao){
+  var d = window.TRK_DATA || {};
+  var id = "lead_" + Date.now() + "_" + Math.random().toString(36).slice(2,8);   // mesmo ID no Pixel e na CAPI evita contar 2x
+  var extra = {content_name: "grupo_whatsapp", content_category: botao};
+  try { if (window.fbq) fbq("track", "Lead", extra, {eventID: id}); } catch(e) {}
+  try { if (window.gtag) gtag("event", "generate_lead", {method: "whatsapp", button: botao, transport_type: "beacon"}); } catch(e) {}
+  try { if (window.dataLayer) dataLayer.push({event: "lead_whatsapp", button: botao, event_id: id}); } catch(e) {}
+  try { if (window.ttq) ttq.track("Contact", {content_name: "grupo_whatsapp"}, {event_id: id}); } catch(e) {}
+  if (TRACK.CAPI_URL) {
+    var corpo = JSON.stringify({
+      event_name: "Lead", event_id: id, event_time: Math.floor(Date.now()/1000),
+      event_source_url: location.href, fbp: trkCookie("_fbp"), fbc: trkCookie("_fbc"),
+      user_agent: navigator.userAgent, button: botao, utm: d
+    });
+    try { navigator.sendBeacon(TRACK.CAPI_URL, new Blob([corpo], {type: "text/plain"})); } catch(e) {}
+  }
+}
+
+var algumPixel = TRACK.META_PIXEL_ID || TRACK.GA4_ID || TRACK.GTM_ID || TRACK.TIKTOK_PIXEL_ID;
+document.querySelectorAll("[data-wpp]").forEach(function(a, i){
   a.href = GRUPO;
-  a.addEventListener("click", function(){
-    if (window.fbq) fbq("track", "Lead");   // dispara o Pixel da Meta, se instalado
+  a.addEventListener("click", function(ev){
+    trkLead(a.getAttribute("data-wpp") || ("botao_" + (i+1)));
+    if (!algumPixel) return;                 // sem pixel: abre na hora
+    ev.preventDefault();                     // com pixel: espera 300 ms pro evento sair antes de trocar de página
+    setTimeout(function(){ location.href = GRUPO; }, 300);
   });
 });
 </script>
