@@ -1,0 +1,617 @@
+[
+{
+"t": "clip",
+"src": "manha.mp4",
+"label": "NOV 24, 2026 · 7:00 AM"
+},
+{
+"t": "photo",
+"src": "south-omaha.jpg",
+"label": "SOUTH OMAHA, NEBRASKA",
+"zoom": [
+1.05,
+1.2
+]
+},
+{
+"t": "clip",
+"src": "criancas-rua.mp4"
+},
+{
+"t": "clip",
+"src": "cidade-manha.mp4"
+},
+{
+"t": "clip",
+"src": "estac.mp4",
+"label": "45 MINUTES"
+},
+{
+"t": "map",
+"mode": "world"
+},
+{
+"t": "clip",
+"src": "encontro.mp4",
+"label": "2023 · ONE DATE"
+},
+{
+"t": "clip",
+"src": "rua.mp4"
+},
+{
+"t": "clip",
+"src": "viatura-dia.mp4"
+},
+{
+"t": "clip",
+"src": "terminal.mp4",
+"label": "THAT EVENING"
+},
+{
+"t": "clip",
+"src": "sol.mp4",
+"label": "LAUREN BECKER · 22"
+},
+{
+"t": "clip",
+"src": "calcada.mp4"
+},
+{
+"t": "clip",
+"src": "rosto-escuro.mp4"
+},
+{
+"t": "photo",
+"src": "omaha-downtown.jpg",
+"label": "OMAHA, NEBRASKA",
+"zoom": [
+1.02,
+1.15
+]
+},
+{
+"t": "clip",
+"src": "menina-mesa.mp4"
+},
+{
+"t": "clip",
+"src": "tempestade.mp4",
+"label": "STORM CHASER"
+},
+{
+"t": "clip",
+"src": "aviao-voo.mp4"
+},
+{
+"t": "clip",
+"src": "telefone-m.mp4"
+},
+{
+"t": "clip",
+"src": "carro-rua.mp4"
+},
+{
+"t": "clip",
+"src": "criancas-porta.mp4",
+"label": "KIDS CAN COMMUNITY CENTER · AUG 2026"
+},
+{
+"t": "clip",
+"src": "sala.mp4",
+"label": "STEM TEACHER"
+},
+{
+"t": "clip",
+"src": "sala2.mp4"
+},
+{
+"t": "clip",
+"src": "onibus.mp4"
+},
+{
+"t": "clip",
+"src": "nuvens-tempo.mp4"
+},
+{
+"t": "clip",
+"src": "digitando.mp4",
+"label": "2023 · ONLINE"
+},
+{
+"t": "photo",
+"src": "paris-noite.jpg",
+"label": "FRANCE",
+"zoom": [
+1.0,
+1.12
+]
+},
+{
+"t": "clip",
+"src": "telefone-h.mp4"
+},
+{
+"t": "clip",
+"src": "pouso.mp4",
+"label": "SUMMER 2023"
+},
+{
+"t": "photo",
+"src": "omaha-mall.jpg",
+"label": "ABOUT TWO WEEKS IN OMAHA",
+"zoom": [
+1.02,
+1.15
+]
+},
+{
+"t": "clip",
+"src": "encontro2.mp4"
+},
+{
+"t": "clip",
+"src": "encontro3.mp4",
+"label": "ONE DATE"
+},
+{
+"t": "clip",
+"src": "telefone-m.mp4",
+"label": "SEPTEMBER 2023"
+},
+{
+"t": "clip",
+"src": "calcada.mp4"
+},
+{
+"t": "clip",
+"src": "transito.mp4"
+},
+{
+"t": "clip",
+"src": "rua.mp4"
+},
+{
+"t": "clip",
+"src": "decolagem.mp4",
+"label": "BACK TO FRANCE"
+},
+{
+"t": "clip",
+"src": "nuvens-aviao.mp4",
+"label": "4,000+ MILES"
+},
+{
+"t": "clip",
+"src": "telefone-h2.mp4"
+},
+{
+"t": "clip",
+"src": "discando.mp4"
+},
+{
+"t": "clip",
+"src": "teletipo.mp4",
+"label": "OCTOBER 2023"
+},
+{
+"t": "clip",
+"src": "digitando.mp4",
+"label": "ONLINE COMMENTS"
+},
+{
+"t": "clip",
+"src": "menina-mesa.mp4"
+},
+{
+"t": "clip",
+"src": "policia-porta.mp4",
+"label": "OCTOBER 2023 · POLICE REPORT"
+},
+{
+"t": "clip",
+"src": "boletim.mp4"
+},
+{
+"t": "clip",
+"src": "boletim2.mp4"
+},
+{
+"t": "clip",
+"src": "chefe.mp4"
+},
+{
+"t": "photo",
+"src": "eua-noite.jpg",
+"label": "2023",
+"zoom": [
+1.0,
+1.12
+]
+},
+{
+"t": "clip",
+"src": "documento.mp4",
+"label": "NO U.S. CRIMINAL RECORD"
+},
+{
+"t": "clip",
+"src": "escreve-pol.mp4"
+},
+{
+"t": "clip",
+"src": "dispatcher.mp4"
+},
+{
+"t": "clip",
+"src": "nuvens-tempo.mp4"
+},
+{
+"t": "clip",
+"src": "arvore-noite.mp4",
+"label": "NOVEMBER 17, 2026"
+},
+{
+"t": "clip",
+"src": "documento.mp4"
+},
+{
+"t": "photo",
+"src": "nascer-orbital.jpg",
+"label": "2023 – 2026",
+"zoom": [
+1.0,
+1.1
+]
+},
+{
+"t": "clip",
+"src": "policial.mp4"
+},
+{
+"t": "clip",
+"src": "criancas-porta.mp4"
+},
+{
+"t": "clip",
+"src": "neblina.mp4"
+},
+{
+"t": "clip",
+"src": "transito.mp4",
+"label": "3.4 MILLION STALKED IN ONE YEAR · BJS"
+},
+{
+"t": "clip",
+"src": "radio.mp4",
+"label": "LESS THAN 1 IN 3 REPORTED"
+},
+{
+"t": "clip",
+"src": "boletim.mp4"
+},
+{
+"t": "clip",
+"src": "aviao-voo2.mp4",
+"label": "NOV 22, 2026 · MINNEAPOLIS"
+},
+{
+"t": "clip",
+"src": "portao.mp4",
+"label": "VISA WAIVER PROGRAM"
+},
+{
+"t": "clip",
+"src": "homem-dirige.mp4",
+"label": "HYUNDAI SONATA"
+},
+{
+"t": "clip",
+"src": "estrada2.mp4"
+},
+{
+"t": "clip",
+"src": "luzes-noite.mp4",
+"label": "OMAHA · AIRBNB"
+},
+{
+"t": "clip",
+"src": "partidas.mp4",
+"label": "RETURN FLIGHT BOOKED"
+},
+{
+"t": "photo",
+"src": "south-omaha.jpg",
+"label": "48TH & Q STREET · SOUTH OMAHA",
+"zoom": [
+1.1,
+1.3
+]
+},
+{
+"t": "clip",
+"src": "estac.mp4"
+},
+{
+"t": "clip",
+"src": "homem-carro.mp4",
+"label": "45 MINUTES"
+},
+{
+"t": "clip",
+"src": "cidade-manha.mp4",
+"label": "TUESDAY MORNING"
+},
+{
+"t": "clip",
+"src": "vulto.mp4"
+},
+{
+"t": "clip",
+"src": "neblina.mp4"
+},
+{
+"t": "clip",
+"src": "menina-mesa.mp4"
+},
+{
+"t": "clip",
+"src": "lanternas.mp4"
+},
+{
+"t": "clip",
+"src": "carro-noite.mp4"
+},
+{
+"t": "clip",
+"src": "policial2.mp4"
+},
+{
+"t": "clip",
+"src": "documento.mp4",
+"label": "THE 2023 REPORT"
+},
+{
+"t": "clip",
+"src": "boletim2.mp4"
+},
+{
+"t": "clip",
+"src": "detetives.mp4",
+"label": "CRITICAL LEADS"
+},
+{
+"t": "clip",
+"src": "dispatcher.mp4"
+},
+{
+"t": "clip",
+"src": "parabrisa.mp4",
+"label": "LICENSE PLATE CAMERAS"
+},
+{
+"t": "map",
+"mode": "midwest"
+},
+{
+"t": "photo",
+"src": "kc-aero.jpg",
+"label": "KANSAS CITY",
+"zoom": [
+1.02,
+1.15
+]
+},
+{
+"t": "clip",
+"src": "homem-dirige2.mp4"
+},
+{
+"t": "photo",
+"src": "msp-aero.jpg",
+"label": "MINNEAPOLIS–SAINT PAUL INTL. AIRPORT",
+"zoom": [
+1.02,
+1.18
+]
+},
+{
+"t": "clip",
+"src": "embarque.mp4",
+"label": "AIRPORT SECURITY"
+},
+{
+"t": "clip",
+"src": "prisao.mp4",
+"label": "ARRESTED"
+},
+{
+"t": "clip",
+"src": "policial.mp4"
+},
+{
+"t": "clip",
+"src": "lanternas.mp4"
+},
+{
+"t": "clip",
+"src": "estrada.mp4",
+"label": "LESS THAN A DAY"
+},
+{
+"t": "clip",
+"src": "chefe.mp4",
+"label": "NEWS CONFERENCE"
+},
+{
+"t": "clip",
+"src": "escrevendo.mp4"
+},
+{
+"t": "photo",
+"src": "omaha-centro.jpg",
+"label": "FIRST-DEGREE MURDER · NEBRASKA",
+"zoom": [
+1.02,
+1.15
+]
+},
+{
+"t": "photo",
+"src": "minneapolis.jpg",
+"label": "MINNESOTA",
+"zoom": [
+1.02,
+1.15
+]
+},
+{
+"t": "clip",
+"src": "viatura-dia2.mp4",
+"label": "DEC 1 · FIRST COURT APPEARANCE"
+},
+{
+"t": "clip",
+"src": "documento.mp4"
+},
+{
+"t": "photo",
+"src": "capitol-ne.jpg",
+"label": "NEBRASKA STATE CAPITOL",
+"zoom": [
+1.02,
+1.15
+]
+},
+{
+"t": "clip",
+"src": "estrada2.mp4",
+"label": "~90 DAYS"
+},
+{
+"t": "clip",
+"src": "escreve-pol.mp4",
+"label": "\"JUSTICE DELAYED IS NOT JUSTICE\""
+},
+{
+"t": "clip",
+"src": "detetives.mp4"
+},
+{
+"t": "clip",
+"src": "teletipo.mp4",
+"label": "DEC 8 · FEDERAL CHARGE"
+},
+{
+"t": "clip",
+"src": "discando.mp4",
+"label": "INTERSTATE STALKING"
+},
+{
+"t": "clip",
+"src": "escrevendo.mp4",
+"label": "POSSIBLE LIFE SENTENCE"
+},
+{
+"t": "clip",
+"src": "paris1.mp4",
+"label": "FRANCE"
+},
+{
+"t": "clip",
+"src": "paris2.mp4"
+},
+{
+"t": "clip",
+"src": "paris3.mp4"
+},
+{
+"t": "clip",
+"src": "telefone-h2.mp4"
+},
+{
+"t": "clip",
+"src": "multidao.mp4",
+"label": "FRIDAY NIGHT VIGIL"
+},
+{
+"t": "clip",
+"src": "velas.mp4"
+},
+{
+"t": "clip",
+"src": "velas2.mp4"
+},
+{
+"t": "clip",
+"src": "criancas-rua.mp4",
+"label": "ONE WEEK LATER"
+},
+{
+"t": "clip",
+"src": "sala.mp4"
+},
+{
+"t": "clip",
+"src": "policia-porta.mp4",
+"label": "NO PLEA ENTERED"
+},
+{
+"t": "clip",
+"src": "viatura-dia.mp4",
+"label": "HELD WITHOUT BOND"
+},
+{
+"t": "clip",
+"src": "documento.mp4",
+"label": "NEXT HEARING · JANUARY 2027"
+},
+{
+"t": "clip",
+"src": "escrevendo.mp4",
+"label": "PRESUMED INNOCENT"
+},
+{
+"t": "clip",
+"src": "velas.mp4"
+},
+{
+"t": "clip",
+"src": "sol.mp4"
+},
+{
+"t": "clip",
+"src": "telefone-m.mp4"
+},
+{
+"t": "clip",
+"src": "boletim.mp4"
+},
+{
+"t": "clip",
+"src": "arvore-noite.mp4"
+},
+{
+"t": "clip",
+"src": "discando.mp4",
+"label": "YOU ARE NOT ALONE"
+},
+{
+"t": "clip",
+"src": "telefone-m.mp4",
+"label": "1-800-799-7233 · THEHOTLINE.ORG"
+},
+{
+"t": "clip",
+"src": "raio.mp4"
+},
+{
+"t": "clip",
+"src": "tempestade3.mp4"
+},
+{
+"t": "clip",
+"src": "raio2.mp4",
+"label": "LET US KNOW IN THE COMMENTS"
+}
+]

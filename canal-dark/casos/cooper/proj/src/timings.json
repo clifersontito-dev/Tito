@@ -1,0 +1,8225 @@
+{
+ "total": 581.24,
+ "lines": [
+  {
+   "text": "On the night before Thanksgiving, nineteen seventy-one, a man in a dark suit opened the rear door of a passenger jet... ten thousand feet above the forests of Washington State.",
+   "start": 0.44,
+   "dur": 11.46,
+   "words": [
+    {
+     "w": "On",
+     "start": 0.44,
+     "end": 0.76
+    },
+    {
+     "w": "the",
+     "start": 0.76,
+     "end": 0.88
+    },
+    {
+     "w": "night",
+     "start": 0.88,
+     "end": 1.08
+    },
+    {
+     "w": "before",
+     "start": 1.08,
+     "end": 1.46
+    },
+    {
+     "w": "Thanksgiving,",
+     "start": 1.46,
+     "end": 2.04
+    },
+    {
+     "w": "nineteen",
+     "start": 2.04,
+     "end": 3.2
+    },
+    {
+     "w": "seventy-one,",
+     "start": 3.2,
+     "end": 4.36
+    },
+    {
+     "w": "a",
+     "start": 4.36,
+     "end": 4.44
+    },
+    {
+     "w": "man",
+     "start": 4.44,
+     "end": 4.66
+    },
+    {
+     "w": "in",
+     "start": 4.66,
+     "end": 4.86
+    },
+    {
+     "w": "a",
+     "start": 4.86,
+     "end": 4.96
+    },
+    {
+     "w": "dark",
+     "start": 4.96,
+     "end": 5.2
+    },
+    {
+     "w": "suit",
+     "start": 5.2,
+     "end": 5.6
+    },
+    {
+     "w": "opened",
+     "start": 5.6,
+     "end": 6.12
+    },
+    {
+     "w": "the",
+     "start": 6.12,
+     "end": 6.34
+    },
+    {
+     "w": "rear",
+     "start": 6.34,
+     "end": 6.52
+    },
+    {
+     "w": "door",
+     "start": 6.52,
+     "end": 6.88
+    },
+    {
+     "w": "of",
+     "start": 6.88,
+     "end": 7.06
+    },
+    {
+     "w": "a",
+     "start": 7.06,
+     "end": 7.22
+    },
+    {
+     "w": "passenger",
+     "start": 7.22,
+     "end": 7.58
+    },
+    {
+     "w": "jet...",
+     "start": 7.58,
+     "end": 8.04
+    },
+    {
+     "w": "ten",
+     "start": 8.04,
+     "end": 8.75
+    },
+    {
+     "w": "thousand",
+     "start": 8.75,
+     "end": 9.46
+    },
+    {
+     "w": "feet",
+     "start": 9.46,
+     "end": 9.76
+    },
+    {
+     "w": "above",
+     "start": 9.76,
+     "end": 10.04
+    },
+    {
+     "w": "the",
+     "start": 10.04,
+     "end": 10.26
+    },
+    {
+     "w": "forests",
+     "start": 10.26,
+     "end": 10.64
+    },
+    {
+     "w": "of",
+     "start": 10.64,
+     "end": 10.9
+    },
+    {
+     "w": "Washington",
+     "start": 10.9,
+     "end": 11.32
+    },
+    {
+     "w": "State.",
+     "start": 11.32,
+     "end": 11.9
+    }
+   ]
+  },
+  {
+   "text": "Strapped to his body was a parachute.",
+   "start": 11.9,
+   "dur": 2.56,
+   "words": [
+    {
+     "w": "Strapped",
+     "start": 11.9,
+     "end": 12.96
+    },
+    {
+     "w": "to",
+     "start": 12.96,
+     "end": 13.18
+    },
+    {
+     "w": "his",
+     "start": 13.18,
+     "end": 13.32
+    },
+    {
+     "w": "body",
+     "start": 13.32,
+     "end": 13.66
+    },
+    {
+     "w": "was",
+     "start": 13.66,
+     "end": 13.84
+    },
+    {
+     "w": "a",
+     "start": 13.84,
+     "end": 13.98
+    },
+    {
+     "w": "parachute.",
+     "start": 13.98,
+     "end": 14.46
+    }
+   ]
+  },
+  {
+   "text": "Tied to his waist was a bag holding two hundred thousand dollars in cash.",
+   "start": 15.58,
+   "dur": 4.14,
+   "words": [
+    {
+     "w": "Tied",
+     "start": 15.58,
+     "end": 15.66
+    },
+    {
+     "w": "to",
+     "start": 15.66,
+     "end": 15.86
+    },
+    {
+     "w": "his",
+     "start": 15.86,
+     "end": 16.0
+    },
+    {
+     "w": "waist",
+     "start": 16.0,
+     "end": 16.34
+    },
+    {
+     "w": "was",
+     "start": 16.34,
+     "end": 16.54
+    },
+    {
+     "w": "a",
+     "start": 16.54,
+     "end": 16.74
+    },
+    {
+     "w": "bag",
+     "start": 16.74,
+     "end": 17.02
+    },
+    {
+     "w": "holding",
+     "start": 17.02,
+     "end": 17.4
+    },
+    {
+     "w": "two",
+     "start": 17.4,
+     "end": 17.75
+    },
+    {
+     "w": "hundred",
+     "start": 17.75,
+     "end": 18.1
+    },
+    {
+     "w": "thousand",
+     "start": 18.1,
+     "end": 18.45
+    },
+    {
+     "w": "dollars",
+     "start": 18.45,
+     "end": 18.8
+    },
+    {
+     "w": "in",
+     "start": 18.8,
+     "end": 19.3
+    },
+    {
+     "w": "cash.",
+     "start": 19.3,
+     "end": 19.72
+    }
+   ]
+  },
+  {
+   "text": "Outside, it was dark, cold, and raining.",
+   "start": 20.72,
+   "dur": 3.42,
+   "words": [
+    {
+     "w": "Outside,",
+     "start": 20.72,
+     "end": 21.2
+    },
+    {
+     "w": "it",
+     "start": 21.62,
+     "end": 21.8
+    },
+    {
+     "w": "was",
+     "start": 21.8,
+     "end": 21.94
+    },
+    {
+     "w": "dark,",
+     "start": 21.94,
+     "end": 22.34
+    },
+    {
+     "w": "cold,",
+     "start": 22.92,
+     "end": 23.34
+    },
+    {
+     "w": "and",
+     "start": 23.72,
+     "end": 23.88
+    },
+    {
+     "w": "raining.",
+     "start": 23.88,
+     "end": 24.14
+    }
+   ]
+  },
+  {
+   "text": "He stepped off the stairs into the night... and he was never seen again.",
+   "start": 24.78,
+   "dur": 4.08,
+   "words": [
+    {
+     "w": "He",
+     "start": 24.78,
+     "end": 24.94
+    },
+    {
+     "w": "stepped",
+     "start": 24.94,
+     "end": 25.26
+    },
+    {
+     "w": "off",
+     "start": 25.26,
+     "end": 25.52
+    },
+    {
+     "w": "the",
+     "start": 25.52,
+     "end": 25.72
+    },
+    {
+     "w": "stairs",
+     "start": 25.72,
+     "end": 26.1
+    },
+    {
+     "w": "into",
+     "start": 26.1,
+     "end": 26.38
+    },
+    {
+     "w": "the",
+     "start": 26.38,
+     "end": 26.58
+    },
+    {
+     "w": "night...",
+     "start": 26.58,
+     "end": 26.88
+    },
+    {
+     "w": "and",
+     "start": 27.24,
+     "end": 27.6
+    },
+    {
+     "w": "he",
+     "start": 27.6,
+     "end": 27.72
+    },
+    {
+     "w": "was",
+     "start": 27.72,
+     "end": 27.84
+    },
+    {
+     "w": "never",
+     "start": 27.84,
+     "end": 28.14
+    },
+    {
+     "w": "seen",
+     "start": 28.14,
+     "end": 28.46
+    },
+    {
+     "w": "again.",
+     "start": 28.46,
+     "end": 28.86
+    }
+   ]
+  },
+  {
+   "text": "Not by the FBI.",
+   "start": 29.64,
+   "dur": 1.2,
+   "words": [
+    {
+     "w": "Not",
+     "start": 29.64,
+     "end": 29.92
+    },
+    {
+     "w": "by",
+     "start": 29.92,
+     "end": 30.18
+    },
+    {
+     "w": "the",
+     "start": 30.18,
+     "end": 30.32
+    },
+    {
+     "w": "FBI.",
+     "start": 30.32,
+     "end": 30.84
+    }
+   ]
+  },
+  {
+   "text": "Not by the hundreds of agents and soldiers who searched for him. Not by anyone.",
+   "start": 31.7,
+   "dur": 4.7,
+   "words": [
+    {
+     "w": "Not",
+     "start": 31.7,
+     "end": 32.0
+    },
+    {
+     "w": "by",
+     "start": 32.0,
+     "end": 32.22
+    },
+    {
+     "w": "the",
+     "start": 32.22,
+     "end": 32.38
+    },
+    {
+     "w": "hundreds",
+     "start": 32.38,
+     "end": 32.66
+    },
+    {
+     "w": "of",
+     "start": 32.66,
+     "end": 33.02
+    },
+    {
+     "w": "agents",
+     "start": 33.02,
+     "end": 33.34
+    },
+    {
+     "w": "and",
+     "start": 33.34,
+     "end": 33.62
+    },
+    {
+     "w": "soldiers",
+     "start": 33.62,
+     "end": 33.94
+    },
+    {
+     "w": "who",
+     "start": 33.94,
+     "end": 34.28
+    },
+    {
+     "w": "searched",
+     "start": 34.28,
+     "end": 34.5
+    },
+    {
+     "w": "for",
+     "start": 34.5,
+     "end": 34.82
+    },
+    {
+     "w": "him.",
+     "start": 34.82,
+     "end": 35.08
+    },
+    {
+     "w": "Not",
+     "start": 35.48,
+     "end": 35.78
+    },
+    {
+     "w": "by",
+     "start": 35.78,
+     "end": 36.0
+    },
+    {
+     "w": "anyone.",
+     "start": 36.0,
+     "end": 36.4
+    }
+   ]
+  },
+  {
+   "text": "More than fifty years later, we still don't know his real name.",
+   "start": 37.42,
+   "dur": 4.0,
+   "words": [
+    {
+     "w": "More",
+     "start": 37.42,
+     "end": 37.54
+    },
+    {
+     "w": "than",
+     "start": 37.54,
+     "end": 37.74
+    },
+    {
+     "w": "fifty",
+     "start": 37.74,
+     "end": 38.14
+    },
+    {
+     "w": "years",
+     "start": 38.14,
+     "end": 38.46
+    },
+    {
+     "w": "later,",
+     "start": 38.46,
+     "end": 38.9
+    },
+    {
+     "w": "we",
+     "start": 39.48,
+     "end": 39.78
+    },
+    {
+     "w": "still",
+     "start": 39.78,
+     "end": 40.1
+    },
+    {
+     "w": "don't",
+     "start": 40.1,
+     "end": 40.4
+    },
+    {
+     "w": "know",
+     "start": 40.4,
+     "end": 40.66
+    },
+    {
+     "w": "his",
+     "start": 40.66,
+     "end": 40.86
+    },
+    {
+     "w": "real",
+     "start": 40.86,
+     "end": 41.1
+    },
+    {
+     "w": "name.",
+     "start": 41.1,
+     "end": 41.42
+    }
+   ]
+  },
+  {
+   "text": "All we have is the one he gave at the ticket counter.",
+   "start": 42.2,
+   "dur": 2.74,
+   "words": [
+    {
+     "w": "All",
+     "start": 42.2,
+     "end": 42.44
+    },
+    {
+     "w": "we",
+     "start": 42.44,
+     "end": 42.62
+    },
+    {
+     "w": "have",
+     "start": 42.62,
+     "end": 42.96
+    },
+    {
+     "w": "is",
+     "start": 42.96,
+     "end": 43.14
+    },
+    {
+     "w": "the",
+     "start": 43.14,
+     "end": 43.3
+    },
+    {
+     "w": "one",
+     "start": 43.3,
+     "end": 43.48
+    },
+    {
+     "w": "he",
+     "start": 43.48,
+     "end": 43.68
+    },
+    {
+     "w": "gave",
+     "start": 43.68,
+     "end": 43.92
+    },
+    {
+     "w": "at",
+     "start": 43.92,
+     "end": 44.12
+    },
+    {
+     "w": "the",
+     "start": 44.12,
+     "end": 44.28
+    },
+    {
+     "w": "ticket",
+     "start": 44.28,
+     "end": 44.5
+    },
+    {
+     "w": "counter.",
+     "start": 44.5,
+     "end": 44.94
+    }
+   ]
+  },
+  {
+   "text": "And a name that, it turns out, wasn't even the right one.",
+   "start": 45.42,
+   "dur": 3.98,
+   "words": [
+    {
+     "w": "And",
+     "start": 45.42,
+     "end": 45.7
+    },
+    {
+     "w": "a",
+     "start": 45.7,
+     "end": 45.84
+    },
+    {
+     "w": "name",
+     "start": 45.84,
+     "end": 46.1
+    },
+    {
+     "w": "that,",
+     "start": 46.1,
+     "end": 46.4
+    },
+    {
+     "w": "it",
+     "start": 46.68,
+     "end": 46.88
+    },
+    {
+     "w": "turns",
+     "start": 46.88,
+     "end": 47.16
+    },
+    {
+     "w": "out,",
+     "start": 47.16,
+     "end": 47.56
+    },
+    {
+     "w": "wasn't",
+     "start": 48.12,
+     "end": 48.46
+    },
+    {
+     "w": "even",
+     "start": 48.46,
+     "end": 48.66
+    },
+    {
+     "w": "the",
+     "start": 48.66,
+     "end": 48.88
+    },
+    {
+     "w": "right",
+     "start": 48.88,
+     "end": 49.08
+    },
+    {
+     "w": "one.",
+     "start": 49.08,
+     "end": 49.4
+    }
+   ]
+  },
+  {
+   "text": "November twenty-fourth, nineteen seventy-one.",
+   "start": 53.56,
+   "dur": 2.88,
+   "words": [
+    {
+     "w": "November",
+     "start": 53.56,
+     "end": 54.08
+    },
+    {
+     "w": "twenty-fourth,",
+     "start": 54.08,
+     "end": 54.867
+    },
+    {
+     "w": "nineteen",
+     "start": 54.867,
+     "end": 55.653
+    },
+    {
+     "w": "seventy-one.",
+     "start": 55.653,
+     "end": 56.44
+    }
+   ]
+  },
+  {
+   "text": "Portland International Airport, Oregon.",
+   "start": 56.44,
+   "dur": 1.86,
+   "words": [
+    {
+     "w": "Portland",
+     "start": 56.44,
+     "end": 56.6
+    },
+    {
+     "w": "International",
+     "start": 56.6,
+     "end": 57.2
+    },
+    {
+     "w": "Airport,",
+     "start": 57.2,
+     "end": 57.84
+    },
+    {
+     "w": "Oregon.",
+     "start": 57.98,
+     "end": 58.3
+    }
+   ]
+  },
+  {
+   "text": "A quiet man in his mid-forties walks up to the Northwest Orient counter.",
+   "start": 58.78,
+   "dur": 4.1,
+   "words": [
+    {
+     "w": "A",
+     "start": 58.78,
+     "end": 59.1
+    },
+    {
+     "w": "quiet",
+     "start": 59.1,
+     "end": 59.4
+    },
+    {
+     "w": "man",
+     "start": 59.4,
+     "end": 59.74
+    },
+    {
+     "w": "in",
+     "start": 59.74,
+     "end": 59.94
+    },
+    {
+     "w": "his",
+     "start": 59.94,
+     "end": 60.1
+    },
+    {
+     "w": "mid-forties",
+     "start": 60.1,
+     "end": 60.82
+    },
+    {
+     "w": "walks",
+     "start": 60.82,
+     "end": 61.02
+    },
+    {
+     "w": "up",
+     "start": 61.02,
+     "end": 61.28
+    },
+    {
+     "w": "to",
+     "start": 61.28,
+     "end": 61.44
+    },
+    {
+     "w": "the",
+     "start": 61.44,
+     "end": 61.58
+    },
+    {
+     "w": "Northwest",
+     "start": 61.58,
+     "end": 61.96
+    },
+    {
+     "w": "Orient",
+     "start": 61.96,
+     "end": 62.42
+    },
+    {
+     "w": "counter.",
+     "start": 62.42,
+     "end": 62.88
+    }
+   ]
+  },
+  {
+   "text": "He's wearing a dark business suit, a white shirt, a thin black tie, and a black raincoat.",
+   "start": 63.42,
+   "dur": 5.28,
+   "words": [
+    {
+     "w": "He's",
+     "start": 63.42,
+     "end": 63.68
+    },
+    {
+     "w": "wearing",
+     "start": 63.68,
+     "end": 63.88
+    },
+    {
+     "w": "a",
+     "start": 63.88,
+     "end": 64.1
+    },
+    {
+     "w": "dark",
+     "start": 64.1,
+     "end": 64.34
+    },
+    {
+     "w": "business",
+     "start": 64.34,
+     "end": 64.7
+    },
+    {
+     "w": "suit,",
+     "start": 64.7,
+     "end": 65.06
+    },
+    {
+     "w": "a",
+     "start": 65.36,
+     "end": 65.52
+    },
+    {
+     "w": "white",
+     "start": 65.52,
+     "end": 65.7
+    },
+    {
+     "w": "shirt,",
+     "start": 65.7,
+     "end": 66.04
+    },
+    {
+     "w": "a",
+     "start": 66.38,
+     "end": 66.54
+    },
+    {
+     "w": "thin",
+     "start": 66.54,
+     "end": 66.76
+    },
+    {
+     "w": "black",
+     "start": 66.76,
+     "end": 67.06
+    },
+    {
+     "w": "tie,",
+     "start": 67.06,
+     "end": 67.44
+    },
+    {
+     "w": "and",
+     "start": 67.6,
+     "end": 67.88
+    },
+    {
+     "w": "a",
+     "start": 67.88,
+     "end": 68.0
+    },
+    {
+     "w": "black",
+     "start": 68.0,
+     "end": 68.2
+    },
+    {
+     "w": "raincoat.",
+     "start": 68.2,
+     "end": 68.7
+    }
+   ]
+  },
+  {
+   "text": "He carries a black briefcase.",
+   "start": 69.06,
+   "dur": 1.48,
+   "words": [
+    {
+     "w": "He",
+     "start": 69.06,
+     "end": 69.22
+    },
+    {
+     "w": "carries",
+     "start": 69.22,
+     "end": 69.56
+    },
+    {
+     "w": "a",
+     "start": 69.56,
+     "end": 69.74
+    },
+    {
+     "w": "black",
+     "start": 69.74,
+     "end": 69.98
+    },
+    {
+     "w": "briefcase.",
+     "start": 69.98,
+     "end": 70.54
+    }
+   ]
+  },
+  {
+   "text": "He pays cash for a one-way ticket to Seattle. A thirty-minute flight.",
+   "start": 70.9,
+   "dur": 3.78,
+   "words": [
+    {
+     "w": "He",
+     "start": 70.9,
+     "end": 71.1
+    },
+    {
+     "w": "pays",
+     "start": 71.1,
+     "end": 71.38
+    },
+    {
+     "w": "cash",
+     "start": 71.38,
+     "end": 71.78
+    },
+    {
+     "w": "for",
+     "start": 71.78,
+     "end": 72.04
+    },
+    {
+     "w": "a",
+     "start": 72.04,
+     "end": 72.16
+    },
+    {
+     "w": "one-way",
+     "start": 72.16,
+     "end": 72.54
+    },
+    {
+     "w": "ticket",
+     "start": 72.54,
+     "end": 72.78
+    },
+    {
+     "w": "to",
+     "start": 72.78,
+     "end": 73.04
+    },
+    {
+     "w": "Seattle.",
+     "start": 73.04,
+     "end": 73.4
+    },
+    {
+     "w": "A",
+     "start": 73.74,
+     "end": 73.88
+    },
+    {
+     "w": "thirty-minute",
+     "start": 73.88,
+     "end": 74.32
+    },
+    {
+     "w": "flight.",
+     "start": 74.32,
+     "end": 74.68
+    }
+   ]
+  },
+  {
+   "text": "The name he gives is Dan Cooper.",
+   "start": 75.1,
+   "dur": 1.66,
+   "words": [
+    {
+     "w": "The",
+     "start": 75.1,
+     "end": 75.26
+    },
+    {
+     "w": "name",
+     "start": 75.26,
+     "end": 75.46
+    },
+    {
+     "w": "he",
+     "start": 75.46,
+     "end": 75.68
+    },
+    {
+     "w": "gives",
+     "start": 75.68,
+     "end": 75.96
+    },
+    {
+     "w": "is",
+     "start": 75.96,
+     "end": 76.18
+    },
+    {
+     "w": "Dan",
+     "start": 76.18,
+     "end": 76.44
+    },
+    {
+     "w": "Cooper.",
+     "start": 76.44,
+     "end": 76.76
+    }
+   ]
+  },
+  {
+   "text": "Nobody asks for identification.",
+   "start": 77.4,
+   "dur": 1.68,
+   "words": [
+    {
+     "w": "Nobody",
+     "start": 77.4,
+     "end": 77.72
+    },
+    {
+     "w": "asks",
+     "start": 77.72,
+     "end": 78.08
+    },
+    {
+     "w": "for",
+     "start": 78.08,
+     "end": 78.4
+    },
+    {
+     "w": "identification.",
+     "start": 78.4,
+     "end": 79.08
+    }
+   ]
+  },
+  {
+   "text": "In nineteen seventy-one, nobody had to.",
+   "start": 79.7,
+   "dur": 2.44,
+   "words": [
+    {
+     "w": "In",
+     "start": 79.7,
+     "end": 79.8
+    },
+    {
+     "w": "nineteen",
+     "start": 79.8,
+     "end": 80.61
+    },
+    {
+     "w": "seventy-one,",
+     "start": 80.61,
+     "end": 81.42
+    },
+    {
+     "w": "nobody",
+     "start": 81.42,
+     "end": 81.52
+    },
+    {
+     "w": "had",
+     "start": 81.52,
+     "end": 81.84
+    },
+    {
+     "w": "to.",
+     "start": 81.84,
+     "end": 82.14
+    }
+   ]
+  },
+  {
+   "text": "Flight three-oh-five is a Boeing seven twenty-seven, with thirty-six passengers on board and a crew of six.",
+   "start": 82.84,
+   "dur": 5.92,
+   "words": [
+    {
+     "w": "Flight",
+     "start": 82.84,
+     "end": 82.94
+    },
+    {
+     "w": "three-oh-five",
+     "start": 82.94,
+     "end": 83.5
+    },
+    {
+     "w": "is",
+     "start": 83.5,
+     "end": 84.16
+    },
+    {
+     "w": "a",
+     "start": 84.16,
+     "end": 84.3
+    },
+    {
+     "w": "Boeing",
+     "start": 84.3,
+     "end": 84.52
+    },
+    {
+     "w": "seven",
+     "start": 84.52,
+     "end": 85.2
+    },
+    {
+     "w": "twenty-seven,",
+     "start": 85.2,
+     "end": 85.88
+    },
+    {
+     "w": "with",
+     "start": 85.88,
+     "end": 86.0
+    },
+    {
+     "w": "thirty-six",
+     "start": 86.0,
+     "end": 86.48
+    },
+    {
+     "w": "passengers",
+     "start": 86.48,
+     "end": 87.04
+    },
+    {
+     "w": "on",
+     "start": 87.04,
+     "end": 87.3
+    },
+    {
+     "w": "board",
+     "start": 87.3,
+     "end": 87.58
+    },
+    {
+     "w": "and",
+     "start": 87.58,
+     "end": 88.0
+    },
+    {
+     "w": "a",
+     "start": 88.0,
+     "end": 88.12
+    },
+    {
+     "w": "crew",
+     "start": 88.12,
+     "end": 88.32
+    },
+    {
+     "w": "of",
+     "start": 88.32,
+     "end": 88.48
+    },
+    {
+     "w": "six.",
+     "start": 88.48,
+     "end": 88.76
+    }
+   ]
+  },
+  {
+   "text": "Cooper takes a seat near the back, seat eighteen E.",
+   "start": 89.42,
+   "dur": 3.4,
+   "words": [
+    {
+     "w": "Cooper",
+     "start": 89.42,
+     "end": 89.52
+    },
+    {
+     "w": "takes",
+     "start": 89.52,
+     "end": 89.8
+    },
+    {
+     "w": "a",
+     "start": 89.8,
+     "end": 90.0
+    },
+    {
+     "w": "seat",
+     "start": 90.0,
+     "end": 90.2
+    },
+    {
+     "w": "near",
+     "start": 90.2,
+     "end": 90.4
+    },
+    {
+     "w": "the",
+     "start": 90.4,
+     "end": 90.56
+    },
+    {
+     "w": "back,",
+     "start": 90.56,
+     "end": 90.84
+    },
+    {
+     "w": "seat",
+     "start": 91.3,
+     "end": 91.38
+    },
+    {
+     "w": "eighteen",
+     "start": 91.38,
+     "end": 92.1
+    },
+    {
+     "w": "E.",
+     "start": 92.1,
+     "end": 92.82
+    }
+   ]
+  },
+  {
+   "text": "He lights a cigarette.",
+   "start": 92.82,
+   "dur": 0.9,
+   "words": [
+    {
+     "w": "He",
+     "start": 92.82,
+     "end": 92.98
+    },
+    {
+     "w": "lights",
+     "start": 92.98,
+     "end": 93.2
+    },
+    {
+     "w": "a",
+     "start": 93.2,
+     "end": 93.4
+    },
+    {
+     "w": "cigarette.",
+     "start": 93.4,
+     "end": 93.72
+    }
+   ]
+  },
+  {
+   "text": "He orders a bourbon and Seven Up.",
+   "start": 94.1,
+   "dur": 1.78,
+   "words": [
+    {
+     "w": "He",
+     "start": 94.1,
+     "end": 94.28
+    },
+    {
+     "w": "orders",
+     "start": 94.28,
+     "end": 94.52
+    },
+    {
+     "w": "a",
+     "start": 94.52,
+     "end": 94.72
+    },
+    {
+     "w": "bourbon",
+     "start": 94.72,
+     "end": 94.94
+    },
+    {
+     "w": "and",
+     "start": 94.94,
+     "end": 95.36
+    },
+    {
+     "w": "Seven",
+     "start": 95.36,
+     "end": 95.66
+    },
+    {
+     "w": "Up.",
+     "start": 95.66,
+     "end": 95.88
+    }
+   ]
+  },
+  {
+   "text": "At two-fifty in the afternoon, the plane takes off.",
+   "start": 96.22,
+   "dur": 2.7,
+   "words": [
+    {
+     "w": "At",
+     "start": 96.22,
+     "end": 96.38
+    },
+    {
+     "w": "two-fifty",
+     "start": 96.38,
+     "end": 96.88
+    },
+    {
+     "w": "in",
+     "start": 96.88,
+     "end": 97.1
+    },
+    {
+     "w": "the",
+     "start": 97.1,
+     "end": 97.22
+    },
+    {
+     "w": "afternoon,",
+     "start": 97.22,
+     "end": 97.64
+    },
+    {
+     "w": "the",
+     "start": 97.94,
+     "end": 98.1
+    },
+    {
+     "w": "plane",
+     "start": 98.1,
+     "end": 98.32
+    },
+    {
+     "w": "takes",
+     "start": 98.32,
+     "end": 98.62
+    },
+    {
+     "w": "off.",
+     "start": 98.62,
+     "end": 98.92
+    }
+   ]
+  },
+  {
+   "text": "To everyone around him, Dan Cooper is just another businessman going home for the holiday.",
+   "start": 99.24,
+   "dur": 4.7,
+   "words": [
+    {
+     "w": "To",
+     "start": 99.24,
+     "end": 99.36
+    },
+    {
+     "w": "everyone",
+     "start": 99.36,
+     "end": 99.66
+    },
+    {
+     "w": "around",
+     "start": 99.66,
+     "end": 100.04
+    },
+    {
+     "w": "him,",
+     "start": 100.04,
+     "end": 100.36
+    },
+    {
+     "w": "Dan",
+     "start": 100.72,
+     "end": 100.92
+    },
+    {
+     "w": "Cooper",
+     "start": 100.92,
+     "end": 101.24
+    },
+    {
+     "w": "is",
+     "start": 101.24,
+     "end": 101.46
+    },
+    {
+     "w": "just",
+     "start": 101.46,
+     "end": 101.7
+    },
+    {
+     "w": "another",
+     "start": 101.7,
+     "end": 102.06
+    },
+    {
+     "w": "businessman",
+     "start": 102.06,
+     "end": 102.54
+    },
+    {
+     "w": "going",
+     "start": 102.54,
+     "end": 102.94
+    },
+    {
+     "w": "home",
+     "start": 102.94,
+     "end": 103.24
+    },
+    {
+     "w": "for",
+     "start": 103.24,
+     "end": 103.44
+    },
+    {
+     "w": "the",
+     "start": 103.44,
+     "end": 103.56
+    },
+    {
+     "w": "holiday.",
+     "start": 103.56,
+     "end": 103.94
+    }
+   ]
+  },
+  {
+   "text": "A few minutes later, he hands a flight attendant a small envelope.",
+   "start": 104.32,
+   "dur": 3.44,
+   "words": [
+    {
+     "w": "A",
+     "start": 104.32,
+     "end": 104.42
+    },
+    {
+     "w": "few",
+     "start": 104.42,
+     "end": 104.6
+    },
+    {
+     "w": "minutes",
+     "start": 104.6,
+     "end": 104.84
+    },
+    {
+     "w": "later,",
+     "start": 104.84,
+     "end": 105.26
+    },
+    {
+     "w": "he",
+     "start": 105.66,
+     "end": 105.68
+    },
+    {
+     "w": "hands",
+     "start": 105.68,
+     "end": 105.94
+    },
+    {
+     "w": "a",
+     "start": 105.94,
+     "end": 106.12
+    },
+    {
+     "w": "flight",
+     "start": 106.12,
+     "end": 106.32
+    },
+    {
+     "w": "attendant",
+     "start": 106.32,
+     "end": 106.72
+    },
+    {
+     "w": "a",
+     "start": 106.72,
+     "end": 106.96
+    },
+    {
+     "w": "small",
+     "start": 106.96,
+     "end": 107.24
+    },
+    {
+     "w": "envelope.",
+     "start": 107.24,
+     "end": 107.76
+    }
+   ]
+  },
+  {
+   "text": "The flight attendant's name was Florence Schaffner. She was twenty-three.",
+   "start": 111.34,
+   "dur": 4.66,
+   "words": [
+    {
+     "w": "The",
+     "start": 111.34,
+     "end": 111.52
+    },
+    {
+     "w": "flight",
+     "start": 111.52,
+     "end": 111.76
+    },
+    {
+     "w": "attendant's",
+     "start": 111.76,
+     "end": 112.36
+    },
+    {
+     "w": "name",
+     "start": 112.36,
+     "end": 112.52
+    },
+    {
+     "w": "was",
+     "start": 112.52,
+     "end": 112.78
+    },
+    {
+     "w": "Florence",
+     "start": 112.78,
+     "end": 113.24
+    },
+    {
+     "w": "Schaffner.",
+     "start": 113.24,
+     "end": 113.74
+    },
+    {
+     "w": "She",
+     "start": 114.4,
+     "end": 114.54
+    },
+    {
+     "w": "was",
+     "start": 114.54,
+     "end": 114.68
+    },
+    {
+     "w": "twenty-three.",
+     "start": 114.68,
+     "end": 116.0
+    }
+   ]
+  },
+  {
+   "text": "Men passed her notes all the time, usually their phone numbers.",
+   "start": 116.0,
+   "dur": 3.48,
+   "words": [
+    {
+     "w": "Men",
+     "start": 116.0,
+     "end": 116.12
+    },
+    {
+     "w": "passed",
+     "start": 116.12,
+     "end": 116.44
+    },
+    {
+     "w": "her",
+     "start": 116.44,
+     "end": 116.68
+    },
+    {
+     "w": "notes",
+     "start": 116.68,
+     "end": 116.88
+    },
+    {
+     "w": "all",
+     "start": 116.88,
+     "end": 117.1
+    },
+    {
+     "w": "the",
+     "start": 117.1,
+     "end": 117.24
+    },
+    {
+     "w": "time,",
+     "start": 117.24,
+     "end": 117.58
+    },
+    {
+     "w": "usually",
+     "start": 118.28,
+     "end": 118.54
+    },
+    {
+     "w": "their",
+     "start": 118.54,
+     "end": 118.86
+    },
+    {
+     "w": "phone",
+     "start": 118.86,
+     "end": 119.1
+    },
+    {
+     "w": "numbers.",
+     "start": 119.1,
+     "end": 119.48
+    }
+   ]
+  },
+  {
+   "text": "So she dropped the envelope, unopened, into her purse.",
+   "start": 120.12,
+   "dur": 3.24,
+   "words": [
+    {
+     "w": "So",
+     "start": 120.12,
+     "end": 120.32
+    },
+    {
+     "w": "she",
+     "start": 120.32,
+     "end": 120.48
+    },
+    {
+     "w": "dropped",
+     "start": 120.48,
+     "end": 120.68
+    },
+    {
+     "w": "the",
+     "start": 120.68,
+     "end": 120.88
+    },
+    {
+     "w": "envelope,",
+     "start": 120.88,
+     "end": 121.32
+    },
+    {
+     "w": "unopened,",
+     "start": 121.7,
+     "end": 122.18
+    },
+    {
+     "w": "into",
+     "start": 122.68,
+     "end": 122.84
+    },
+    {
+     "w": "her",
+     "start": 122.84,
+     "end": 123.08
+    },
+    {
+     "w": "purse.",
+     "start": 123.08,
+     "end": 123.36
+    }
+   ]
+  },
+  {
+   "text": "Cooper leaned toward her and said quietly: \"Miss, you'd better look at that note.",
+   "start": 124.16,
+   "dur": 4.9,
+   "words": [
+    {
+     "w": "Cooper",
+     "start": 124.16,
+     "end": 124.34
+    },
+    {
+     "w": "leaned",
+     "start": 124.34,
+     "end": 124.64
+    },
+    {
+     "w": "toward",
+     "start": 124.64,
+     "end": 124.98
+    },
+    {
+     "w": "her",
+     "start": 124.98,
+     "end": 125.22
+    },
+    {
+     "w": "and",
+     "start": 125.22,
+     "end": 125.38
+    },
+    {
+     "w": "said",
+     "start": 125.38,
+     "end": 125.6
+    },
+    {
+     "w": "quietly:",
+     "start": 125.6,
+     "end": 126.14
+    },
+    {
+     "w": "\"Miss,",
+     "start": 126.76,
+     "end": 127.02
+    },
+    {
+     "w": "you'd",
+     "start": 127.8,
+     "end": 128.06
+    },
+    {
+     "w": "better",
+     "start": 128.06,
+     "end": 128.22
+    },
+    {
+     "w": "look",
+     "start": 128.22,
+     "end": 128.44
+    },
+    {
+     "w": "at",
+     "start": 128.44,
+     "end": 128.58
+    },
+    {
+     "w": "that",
+     "start": 128.58,
+     "end": 128.72
+    },
+    {
+     "w": "note.",
+     "start": 128.72,
+     "end": 129.06
+    }
+   ]
+  },
+  {
+   "text": "I have a bomb.\" She opened it.",
+   "start": 129.5,
+   "dur": 2.24,
+   "words": [
+    {
+     "w": "I",
+     "start": 129.5,
+     "end": 129.62
+    },
+    {
+     "w": "have",
+     "start": 129.62,
+     "end": 129.78
+    },
+    {
+     "w": "a",
+     "start": 129.78,
+     "end": 129.94
+    },
+    {
+     "w": "bomb.\"",
+     "start": 129.94,
+     "end": 130.22
+    },
+    {
+     "w": "She",
+     "start": 131.06,
+     "end": 131.08
+    },
+    {
+     "w": "opened",
+     "start": 131.08,
+     "end": 131.36
+    },
+    {
+     "w": "it.",
+     "start": 131.36,
+     "end": 131.74
+    }
+   ]
+  },
+  {
+   "text": "The note said he had a bomb in his briefcase... and that he wanted her to sit next to him. She did.",
+   "start": 132.3,
+   "dur": 5.66,
+   "words": [
+    {
+     "w": "The",
+     "start": 132.3,
+     "end": 132.32
+    },
+    {
+     "w": "note",
+     "start": 132.32,
+     "end": 132.54
+    },
+    {
+     "w": "said",
+     "start": 132.54,
+     "end": 132.8
+    },
+    {
+     "w": "he",
+     "start": 132.8,
+     "end": 133.02
+    },
+    {
+     "w": "had",
+     "start": 133.02,
+     "end": 133.18
+    },
+    {
+     "w": "a",
+     "start": 133.18,
+     "end": 133.34
+    },
+    {
+     "w": "bomb",
+     "start": 133.34,
+     "end": 133.58
+    },
+    {
+     "w": "in",
+     "start": 133.58,
+     "end": 133.74
+    },
+    {
+     "w": "his",
+     "start": 133.74,
+     "end": 133.92
+    },
+    {
+     "w": "briefcase...",
+     "start": 133.92,
+     "end": 134.48
+    },
+    {
+     "w": "and",
+     "start": 134.48,
+     "end": 135.24
+    },
+    {
+     "w": "that",
+     "start": 135.24,
+     "end": 135.36
+    },
+    {
+     "w": "he",
+     "start": 135.36,
+     "end": 135.52
+    },
+    {
+     "w": "wanted",
+     "start": 135.52,
+     "end": 135.74
+    },
+    {
+     "w": "her",
+     "start": 135.74,
+     "end": 136.0
+    },
+    {
+     "w": "to",
+     "start": 136.0,
+     "end": 136.14
+    },
+    {
+     "w": "sit",
+     "start": 136.14,
+     "end": 136.28
+    },
+    {
+     "w": "next",
+     "start": 136.28,
+     "end": 136.54
+    },
+    {
+     "w": "to",
+     "start": 136.54,
+     "end": 136.78
+    },
+    {
+     "w": "him.",
+     "start": 136.78,
+     "end": 137.0
+    },
+    {
+     "w": "She",
+     "start": 137.6,
+     "end": 137.7
+    },
+    {
+     "w": "did.",
+     "start": 137.7,
+     "end": 137.96
+    }
+   ]
+  },
+  {
+   "text": "Cooper opened the briefcase just enough for her to see inside.",
+   "start": 138.82,
+   "dur": 2.84,
+   "words": [
+    {
+     "w": "Cooper",
+     "start": 138.82,
+     "end": 138.82
+    },
+    {
+     "w": "opened",
+     "start": 138.82,
+     "end": 139.14
+    },
+    {
+     "w": "the",
+     "start": 139.14,
+     "end": 139.28
+    },
+    {
+     "w": "briefcase",
+     "start": 139.28,
+     "end": 139.8
+    },
+    {
+     "w": "just",
+     "start": 139.8,
+     "end": 140.08
+    },
+    {
+     "w": "enough",
+     "start": 140.08,
+     "end": 140.44
+    },
+    {
+     "w": "for",
+     "start": 140.44,
+     "end": 140.68
+    },
+    {
+     "w": "her",
+     "start": 140.68,
+     "end": 140.82
+    },
+    {
+     "w": "to",
+     "start": 140.82,
+     "end": 140.96
+    },
+    {
+     "w": "see",
+     "start": 140.96,
+     "end": 141.16
+    },
+    {
+     "w": "inside.",
+     "start": 141.16,
+     "end": 141.66
+    }
+   ]
+  },
+  {
+   "text": "Two rows of red cylinders. Wires. A battery.",
+   "start": 142.42,
+   "dur": 3.38,
+   "words": [
+    {
+     "w": "Two",
+     "start": 142.42,
+     "end": 142.56
+    },
+    {
+     "w": "rows",
+     "start": 142.56,
+     "end": 142.82
+    },
+    {
+     "w": "of",
+     "start": 142.82,
+     "end": 143.04
+    },
+    {
+     "w": "red",
+     "start": 143.04,
+     "end": 143.24
+    },
+    {
+     "w": "cylinders.",
+     "start": 143.24,
+     "end": 143.82
+    },
+    {
+     "w": "Wires.",
+     "start": 144.46,
+     "end": 144.78
+    },
+    {
+     "w": "A",
+     "start": 145.38,
+     "end": 145.42
+    },
+    {
+     "w": "battery.",
+     "start": 145.42,
+     "end": 145.8
+    }
+   ]
+  },
+  {
+   "text": "Then he told her what he wanted.",
+   "start": 146.48,
+   "dur": 1.38,
+   "words": [
+    {
+     "w": "Then",
+     "start": 146.48,
+     "end": 146.58
+    },
+    {
+     "w": "he",
+     "start": 146.58,
+     "end": 146.74
+    },
+    {
+     "w": "told",
+     "start": 146.74,
+     "end": 146.96
+    },
+    {
+     "w": "her",
+     "start": 146.96,
+     "end": 147.18
+    },
+    {
+     "w": "what",
+     "start": 147.18,
+     "end": 147.32
+    },
+    {
+     "w": "he",
+     "start": 147.32,
+     "end": 147.46
+    },
+    {
+     "w": "wanted.",
+     "start": 147.46,
+     "end": 147.86
+    }
+   ]
+  },
+  {
+   "text": "Two hundred thousand dollars, in negotiable American currency.",
+   "start": 147.86,
+   "dur": 4.04,
+   "words": [
+    {
+     "w": "Two",
+     "start": 147.86,
+     "end": 148.26
+    },
+    {
+     "w": "hundred",
+     "start": 148.26,
+     "end": 148.66
+    },
+    {
+     "w": "thousand",
+     "start": 148.66,
+     "end": 149.06
+    },
+    {
+     "w": "dollars,",
+     "start": 149.06,
+     "end": 149.46
+    },
+    {
+     "w": "in",
+     "start": 149.46,
+     "end": 150.32
+    },
+    {
+     "w": "negotiable",
+     "start": 150.32,
+     "end": 150.86
+    },
+    {
+     "w": "American",
+     "start": 150.86,
+     "end": 151.3
+    },
+    {
+     "w": "currency.",
+     "start": 151.3,
+     "end": 151.9
+    }
+   ]
+  },
+  {
+   "text": "Four parachutes: two main, two reserve.",
+   "start": 152.56,
+   "dur": 2.76,
+   "words": [
+    {
+     "w": "Four",
+     "start": 152.56,
+     "end": 152.84
+    },
+    {
+     "w": "parachutes:",
+     "start": 152.84,
+     "end": 153.48
+    },
+    {
+     "w": "two",
+     "start": 153.48,
+     "end": 154.06
+    },
+    {
+     "w": "main,",
+     "start": 154.06,
+     "end": 154.34
+    },
+    {
+     "w": "two",
+     "start": 154.72,
+     "end": 154.96
+    },
+    {
+     "w": "reserve.",
+     "start": 154.96,
+     "end": 155.32
+    }
+   ]
+  },
+  {
+   "text": "And a fuel truck waiting on the ground in Seattle.",
+   "start": 155.76,
+   "dur": 2.2,
+   "words": [
+    {
+     "w": "And",
+     "start": 155.76,
+     "end": 155.88
+    },
+    {
+     "w": "a",
+     "start": 155.88,
+     "end": 156.0
+    },
+    {
+     "w": "fuel",
+     "start": 156.0,
+     "end": 156.24
+    },
+    {
+     "w": "truck",
+     "start": 156.24,
+     "end": 156.54
+    },
+    {
+     "w": "waiting",
+     "start": 156.54,
+     "end": 156.8
+    },
+    {
+     "w": "on",
+     "start": 156.8,
+     "end": 157.02
+    },
+    {
+     "w": "the",
+     "start": 157.02,
+     "end": 157.14
+    },
+    {
+     "w": "ground",
+     "start": 157.14,
+     "end": 157.38
+    },
+    {
+     "w": "in",
+     "start": 157.38,
+     "end": 157.62
+    },
+    {
+     "w": "Seattle.",
+     "start": 157.62,
+     "end": 157.96
+    }
+   ]
+  },
+  {
+   "text": "If he didn't get exactly what he asked for... he would blow up the plane.",
+   "start": 158.56,
+   "dur": 3.64,
+   "words": [
+    {
+     "w": "If",
+     "start": 158.56,
+     "end": 158.78
+    },
+    {
+     "w": "he",
+     "start": 158.78,
+     "end": 158.92
+    },
+    {
+     "w": "didn't",
+     "start": 158.92,
+     "end": 159.16
+    },
+    {
+     "w": "get",
+     "start": 159.16,
+     "end": 159.3
+    },
+    {
+     "w": "exactly",
+     "start": 159.3,
+     "end": 159.7
+    },
+    {
+     "w": "what",
+     "start": 159.7,
+     "end": 160.02
+    },
+    {
+     "w": "he",
+     "start": 160.02,
+     "end": 160.16
+    },
+    {
+     "w": "asked",
+     "start": 160.16,
+     "end": 160.42
+    },
+    {
+     "w": "for...",
+     "start": 160.42,
+     "end": 160.8
+    },
+    {
+     "w": "he",
+     "start": 161.12,
+     "end": 161.26
+    },
+    {
+     "w": "would",
+     "start": 161.26,
+     "end": 161.4
+    },
+    {
+     "w": "blow",
+     "start": 161.4,
+     "end": 161.62
+    },
+    {
+     "w": "up",
+     "start": 161.62,
+     "end": 161.76
+    },
+    {
+     "w": "the",
+     "start": 161.76,
+     "end": 161.92
+    },
+    {
+     "w": "plane.",
+     "start": 161.92,
+     "end": 162.2
+    }
+   ]
+  },
+  {
+   "text": "Florence walked to the cockpit and showed the note to the captain, William Scott.",
+   "start": 163.24,
+   "dur": 3.5,
+   "words": [
+    {
+     "w": "Florence",
+     "start": 163.24,
+     "end": 163.24
+    },
+    {
+     "w": "walked",
+     "start": 163.24,
+     "end": 163.52
+    },
+    {
+     "w": "to",
+     "start": 163.52,
+     "end": 163.74
+    },
+    {
+     "w": "the",
+     "start": 163.74,
+     "end": 163.84
+    },
+    {
+     "w": "cockpit",
+     "start": 163.84,
+     "end": 164.22
+    },
+    {
+     "w": "and",
+     "start": 164.22,
+     "end": 164.46
+    },
+    {
+     "w": "showed",
+     "start": 164.46,
+     "end": 164.66
+    },
+    {
+     "w": "the",
+     "start": 164.66,
+     "end": 164.84
+    },
+    {
+     "w": "note",
+     "start": 164.84,
+     "end": 165.02
+    },
+    {
+     "w": "to",
+     "start": 165.02,
+     "end": 165.18
+    },
+    {
+     "w": "the",
+     "start": 165.18,
+     "end": 165.32
+    },
+    {
+     "w": "captain,",
+     "start": 165.32,
+     "end": 165.66
+    },
+    {
+     "w": "William",
+     "start": 166.16,
+     "end": 166.38
+    },
+    {
+     "w": "Scott.",
+     "start": 166.38,
+     "end": 166.74
+    }
+   ]
+  },
+  {
+   "text": "Within minutes, the airline, the FBI, and the Seattle police were on the phone.",
+   "start": 167.44,
+   "dur": 5.42,
+   "words": [
+    {
+     "w": "Within",
+     "start": 167.44,
+     "end": 167.68
+    },
+    {
+     "w": "minutes,",
+     "start": 167.68,
+     "end": 168.2
+    },
+    {
+     "w": "the",
+     "start": 168.8,
+     "end": 169.0
+    },
+    {
+     "w": "airline,",
+     "start": 169.0,
+     "end": 169.46
+    },
+    {
+     "w": "the",
+     "start": 169.96,
+     "end": 170.02
+    },
+    {
+     "w": "FBI,",
+     "start": 170.02,
+     "end": 170.52
+    },
+    {
+     "w": "and",
+     "start": 170.74,
+     "end": 171.06
+    },
+    {
+     "w": "the",
+     "start": 171.06,
+     "end": 171.22
+    },
+    {
+     "w": "Seattle",
+     "start": 171.22,
+     "end": 171.52
+    },
+    {
+     "w": "police",
+     "start": 171.52,
+     "end": 171.94
+    },
+    {
+     "w": "were",
+     "start": 171.94,
+     "end": 172.26
+    },
+    {
+     "w": "on",
+     "start": 172.26,
+     "end": 172.42
+    },
+    {
+     "w": "the",
+     "start": 172.42,
+     "end": 172.56
+    },
+    {
+     "w": "phone.",
+     "start": 172.56,
+     "end": 172.86
+    }
+   ]
+  },
+  {
+   "text": "And the plane was told to circle.",
+   "start": 173.34,
+   "dur": 1.86,
+   "words": [
+    {
+     "w": "And",
+     "start": 173.34,
+     "end": 173.62
+    },
+    {
+     "w": "the",
+     "start": 173.62,
+     "end": 173.74
+    },
+    {
+     "w": "plane",
+     "start": 173.74,
+     "end": 174.04
+    },
+    {
+     "w": "was",
+     "start": 174.04,
+     "end": 174.28
+    },
+    {
+     "w": "told",
+     "start": 174.28,
+     "end": 174.58
+    },
+    {
+     "w": "to",
+     "start": 174.58,
+     "end": 174.88
+    },
+    {
+     "w": "circle.",
+     "start": 174.88,
+     "end": 175.2
+    }
+   ]
+  },
+  {
+   "text": "For about two hours, Flight three-oh-five flew in circles over Puget Sound.",
+   "start": 178.4,
+   "dur": 5.24,
+   "words": [
+    {
+     "w": "For",
+     "start": 178.4,
+     "end": 179.08
+    },
+    {
+     "w": "about",
+     "start": 179.08,
+     "end": 179.3
+    },
+    {
+     "w": "two",
+     "start": 179.3,
+     "end": 179.62
+    },
+    {
+     "w": "hours,",
+     "start": 179.62,
+     "end": 180.1
+    },
+    {
+     "w": "Flight",
+     "start": 180.68,
+     "end": 180.78
+    },
+    {
+     "w": "three-oh-five",
+     "start": 180.78,
+     "end": 181.4
+    },
+    {
+     "w": "flew",
+     "start": 181.4,
+     "end": 181.98
+    },
+    {
+     "w": "in",
+     "start": 181.98,
+     "end": 182.18
+    },
+    {
+     "w": "circles",
+     "start": 182.18,
+     "end": 182.56
+    },
+    {
+     "w": "over",
+     "start": 182.56,
+     "end": 182.94
+    },
+    {
+     "w": "Puget",
+     "start": 182.94,
+     "end": 183.32
+    },
+    {
+     "w": "Sound.",
+     "start": 183.32,
+     "end": 183.64
+    }
+   ]
+  },
+  {
+   "text": "Most of the passengers had no idea anything was wrong.",
+   "start": 184.36,
+   "dur": 2.86,
+   "words": [
+    {
+     "w": "Most",
+     "start": 184.36,
+     "end": 184.56
+    },
+    {
+     "w": "of",
+     "start": 184.56,
+     "end": 184.76
+    },
+    {
+     "w": "the",
+     "start": 184.76,
+     "end": 184.86
+    },
+    {
+     "w": "passengers",
+     "start": 184.86,
+     "end": 185.22
+    },
+    {
+     "w": "had",
+     "start": 185.22,
+     "end": 185.54
+    },
+    {
+     "w": "no",
+     "start": 185.54,
+     "end": 185.8
+    },
+    {
+     "w": "idea",
+     "start": 185.8,
+     "end": 186.18
+    },
+    {
+     "w": "anything",
+     "start": 186.18,
+     "end": 186.58
+    },
+    {
+     "w": "was",
+     "start": 186.58,
+     "end": 186.88
+    },
+    {
+     "w": "wrong.",
+     "start": 186.88,
+     "end": 187.22
+    }
+   ]
+  },
+  {
+   "text": "They were told there was a mechanical problem.",
+   "start": 187.94,
+   "dur": 2.04,
+   "words": [
+    {
+     "w": "They",
+     "start": 187.94,
+     "end": 188.16
+    },
+    {
+     "w": "were",
+     "start": 188.16,
+     "end": 188.3
+    },
+    {
+     "w": "told",
+     "start": 188.3,
+     "end": 188.56
+    },
+    {
+     "w": "there",
+     "start": 188.56,
+     "end": 188.78
+    },
+    {
+     "w": "was",
+     "start": 188.78,
+     "end": 188.9
+    },
+    {
+     "w": "a",
+     "start": 188.9,
+     "end": 189.02
+    },
+    {
+     "w": "mechanical",
+     "start": 189.02,
+     "end": 189.36
+    },
+    {
+     "w": "problem.",
+     "start": 189.36,
+     "end": 189.98
+    }
+   ]
+  },
+  {
+   "text": "Down on the ground, the FBI was racing to put the ransom together.",
+   "start": 190.54,
+   "dur": 4.06,
+   "words": [
+    {
+     "w": "Down",
+     "start": 190.54,
+     "end": 190.78
+    },
+    {
+     "w": "on",
+     "start": 190.78,
+     "end": 190.92
+    },
+    {
+     "w": "the",
+     "start": 190.92,
+     "end": 191.04
+    },
+    {
+     "w": "ground,",
+     "start": 191.04,
+     "end": 191.42
+    },
+    {
+     "w": "the",
+     "start": 192.1,
+     "end": 192.2
+    },
+    {
+     "w": "FBI",
+     "start": 192.2,
+     "end": 192.54
+    },
+    {
+     "w": "was",
+     "start": 192.54,
+     "end": 192.86
+    },
+    {
+     "w": "racing",
+     "start": 192.86,
+     "end": 193.26
+    },
+    {
+     "w": "to",
+     "start": 193.26,
+     "end": 193.5
+    },
+    {
+     "w": "put",
+     "start": 193.5,
+     "end": 193.66
+    },
+    {
+     "w": "the",
+     "start": 193.66,
+     "end": 193.78
+    },
+    {
+     "w": "ransom",
+     "start": 193.78,
+     "end": 194.12
+    },
+    {
+     "w": "together.",
+     "start": 194.12,
+     "end": 194.6
+    }
+   ]
+  },
+  {
+   "text": "Ten thousand twenty-dollar bills.",
+   "start": 194.6,
+   "dur": 2.38,
+   "words": [
+    {
+     "w": "Ten",
+     "start": 194.6,
+     "end": 195.2
+    },
+    {
+     "w": "thousand",
+     "start": 195.2,
+     "end": 195.8
+    },
+    {
+     "w": "twenty-dollar",
+     "start": 195.8,
+     "end": 196.4
+    },
+    {
+     "w": "bills.",
+     "start": 196.4,
+     "end": 196.98
+    }
+   ]
+  },
+  {
+   "text": "Before handing them over, agents photographed every single bill on microfilm.",
+   "start": 197.74,
+   "dur": 4.5,
+   "words": [
+    {
+     "w": "Before",
+     "start": 197.74,
+     "end": 198.04
+    },
+    {
+     "w": "handing",
+     "start": 198.04,
+     "end": 198.4
+    },
+    {
+     "w": "them",
+     "start": 198.4,
+     "end": 198.62
+    },
+    {
+     "w": "over,",
+     "start": 198.62,
+     "end": 198.98
+    },
+    {
+     "w": "agents",
+     "start": 199.42,
+     "end": 199.66
+    },
+    {
+     "w": "photographed",
+     "start": 199.66,
+     "end": 200.24
+    },
+    {
+     "w": "every",
+     "start": 200.24,
+     "end": 200.74
+    },
+    {
+     "w": "single",
+     "start": 200.74,
+     "end": 201.12
+    },
+    {
+     "w": "bill",
+     "start": 201.12,
+     "end": 201.4
+    },
+    {
+     "w": "on",
+     "start": 201.4,
+     "end": 201.64
+    },
+    {
+     "w": "microfilm.",
+     "start": 201.64,
+     "end": 202.24
+    }
+   ]
+  },
+  {
+   "text": "Four parachutes were found: two from a local skydiving school, two from a stunt pilot.",
+   "start": 203.08,
+   "dur": 5.84,
+   "words": [
+    {
+     "w": "Four",
+     "start": 203.08,
+     "end": 203.32
+    },
+    {
+     "w": "parachutes",
+     "start": 203.32,
+     "end": 203.9
+    },
+    {
+     "w": "were",
+     "start": 203.9,
+     "end": 204.1
+    },
+    {
+     "w": "found:",
+     "start": 204.1,
+     "end": 204.46
+    },
+    {
+     "w": "two",
+     "start": 205.2,
+     "end": 205.5
+    },
+    {
+     "w": "from",
+     "start": 205.5,
+     "end": 205.74
+    },
+    {
+     "w": "a",
+     "start": 205.74,
+     "end": 205.88
+    },
+    {
+     "w": "local",
+     "start": 205.88,
+     "end": 206.12
+    },
+    {
+     "w": "skydiving",
+     "start": 206.12,
+     "end": 206.76
+    },
+    {
+     "w": "school,",
+     "start": 206.76,
+     "end": 207.2
+    },
+    {
+     "w": "two",
+     "start": 207.72,
+     "end": 208.0
+    },
+    {
+     "w": "from",
+     "start": 208.0,
+     "end": 208.22
+    },
+    {
+     "w": "a",
+     "start": 208.22,
+     "end": 208.36
+    },
+    {
+     "w": "stunt",
+     "start": 208.36,
+     "end": 208.58
+    },
+    {
+     "w": "pilot.",
+     "start": 208.58,
+     "end": 208.92
+    }
+   ]
+  },
+  {
+   "text": "At around a quarter to six, the plane finally landed at Seattle-Tacoma airport.",
+   "start": 209.64,
+   "dur": 4.4,
+   "words": [
+    {
+     "w": "At",
+     "start": 209.64,
+     "end": 209.78
+    },
+    {
+     "w": "around",
+     "start": 209.78,
+     "end": 210.0
+    },
+    {
+     "w": "a",
+     "start": 210.0,
+     "end": 210.18
+    },
+    {
+     "w": "quarter",
+     "start": 210.18,
+     "end": 210.36
+    },
+    {
+     "w": "to",
+     "start": 210.36,
+     "end": 210.62
+    },
+    {
+     "w": "six,",
+     "start": 210.62,
+     "end": 210.9
+    },
+    {
+     "w": "the",
+     "start": 211.4,
+     "end": 211.48
+    },
+    {
+     "w": "plane",
+     "start": 211.48,
+     "end": 211.7
+    },
+    {
+     "w": "finally",
+     "start": 211.7,
+     "end": 212.24
+    },
+    {
+     "w": "landed",
+     "start": 212.24,
+     "end": 212.6
+    },
+    {
+     "w": "at",
+     "start": 212.6,
+     "end": 212.86
+    },
+    {
+     "w": "Seattle-Tacoma",
+     "start": 212.86,
+     "end": 213.54
+    },
+    {
+     "w": "airport.",
+     "start": 213.54,
+     "end": 214.04
+    }
+   ]
+  },
+  {
+   "text": "A flight attendant named Tina Mucklow walked down the stairs, picked up the bag of cash, and carried it to Cooper. Then the parachutes.",
+   "start": 214.68,
+   "dur": 7.96,
+   "words": [
+    {
+     "w": "A",
+     "start": 214.68,
+     "end": 214.84
+    },
+    {
+     "w": "flight",
+     "start": 214.84,
+     "end": 215.04
+    },
+    {
+     "w": "attendant",
+     "start": 215.04,
+     "end": 215.4
+    },
+    {
+     "w": "named",
+     "start": 215.4,
+     "end": 215.74
+    },
+    {
+     "w": "Tina",
+     "start": 215.74,
+     "end": 216.04
+    },
+    {
+     "w": "Mucklow",
+     "start": 216.04,
+     "end": 216.44
+    },
+    {
+     "w": "walked",
+     "start": 216.44,
+     "end": 216.72
+    },
+    {
+     "w": "down",
+     "start": 216.72,
+     "end": 216.96
+    },
+    {
+     "w": "the",
+     "start": 216.96,
+     "end": 217.12
+    },
+    {
+     "w": "stairs,",
+     "start": 217.12,
+     "end": 217.56
+    },
+    {
+     "w": "picked",
+     "start": 218.14,
+     "end": 218.32
+    },
+    {
+     "w": "up",
+     "start": 218.32,
+     "end": 218.5
+    },
+    {
+     "w": "the",
+     "start": 218.5,
+     "end": 218.66
+    },
+    {
+     "w": "bag",
+     "start": 218.66,
+     "end": 218.84
+    },
+    {
+     "w": "of",
+     "start": 218.84,
+     "end": 219.0
+    },
+    {
+     "w": "cash,",
+     "start": 219.0,
+     "end": 219.4
+    },
+    {
+     "w": "and",
+     "start": 219.74,
+     "end": 219.96
+    },
+    {
+     "w": "carried",
+     "start": 219.96,
+     "end": 220.24
+    },
+    {
+     "w": "it",
+     "start": 220.24,
+     "end": 220.42
+    },
+    {
+     "w": "to",
+     "start": 220.42,
+     "end": 220.62
+    },
+    {
+     "w": "Cooper.",
+     "start": 220.62,
+     "end": 220.86
+    },
+    {
+     "w": "Then",
+     "start": 221.62,
+     "end": 221.86
+    },
+    {
+     "w": "the",
+     "start": 221.86,
+     "end": 222.06
+    },
+    {
+     "w": "parachutes.",
+     "start": 222.06,
+     "end": 222.64
+    }
+   ]
+  },
+  {
+   "text": "Only then did Cooper let the passengers go.",
+   "start": 223.22,
+   "dur": 2.22,
+   "words": [
+    {
+     "w": "Only",
+     "start": 223.22,
+     "end": 223.48
+    },
+    {
+     "w": "then",
+     "start": 223.48,
+     "end": 223.78
+    },
+    {
+     "w": "did",
+     "start": 223.78,
+     "end": 223.96
+    },
+    {
+     "w": "Cooper",
+     "start": 223.96,
+     "end": 224.26
+    },
+    {
+     "w": "let",
+     "start": 224.26,
+     "end": 224.46
+    },
+    {
+     "w": "the",
+     "start": 224.46,
+     "end": 224.62
+    },
+    {
+     "w": "passengers",
+     "start": 224.62,
+     "end": 224.98
+    },
+    {
+     "w": "go.",
+     "start": 224.98,
+     "end": 225.44
+    }
+   ]
+  },
+  {
+   "text": "Thirty-five people walked off that plane without ever knowing they had been hostages.",
+   "start": 225.44,
+   "dur": 4.66,
+   "words": [
+    {
+     "w": "Thirty-five",
+     "start": 225.44,
+     "end": 226.84
+    },
+    {
+     "w": "people",
+     "start": 226.84,
+     "end": 227.2
+    },
+    {
+     "w": "walked",
+     "start": 227.2,
+     "end": 227.5
+    },
+    {
+     "w": "off",
+     "start": 227.5,
+     "end": 227.72
+    },
+    {
+     "w": "that",
+     "start": 227.72,
+     "end": 227.96
+    },
+    {
+     "w": "plane",
+     "start": 227.96,
+     "end": 228.3
+    },
+    {
+     "w": "without",
+     "start": 228.3,
+     "end": 228.6
+    },
+    {
+     "w": "ever",
+     "start": 228.6,
+     "end": 228.92
+    },
+    {
+     "w": "knowing",
+     "start": 228.92,
+     "end": 229.18
+    },
+    {
+     "w": "they",
+     "start": 229.18,
+     "end": 229.4
+    },
+    {
+     "w": "had",
+     "start": 229.4,
+     "end": 229.52
+    },
+    {
+     "w": "been",
+     "start": 229.52,
+     "end": 229.68
+    },
+    {
+     "w": "hostages.",
+     "start": 229.68,
+     "end": 230.1
+    }
+   ]
+  },
+  {
+   "text": "But four crew members had to stay: the captain, the first officer, the flight engineer... and Tina Mucklow.",
+   "start": 230.84,
+   "dur": 7.22,
+   "words": [
+    {
+     "w": "But",
+     "start": 230.84,
+     "end": 231.06
+    },
+    {
+     "w": "four",
+     "start": 231.06,
+     "end": 231.42
+    },
+    {
+     "w": "crew",
+     "start": 231.42,
+     "end": 231.76
+    },
+    {
+     "w": "members",
+     "start": 231.76,
+     "end": 232.1
+    },
+    {
+     "w": "had",
+     "start": 232.1,
+     "end": 232.36
+    },
+    {
+     "w": "to",
+     "start": 232.36,
+     "end": 232.5
+    },
+    {
+     "w": "stay:",
+     "start": 232.5,
+     "end": 232.86
+    },
+    {
+     "w": "the",
+     "start": 233.28,
+     "end": 233.64
+    },
+    {
+     "w": "captain,",
+     "start": 233.64,
+     "end": 233.96
+    },
+    {
+     "w": "the",
+     "start": 234.5,
+     "end": 234.56
+    },
+    {
+     "w": "first",
+     "start": 234.56,
+     "end": 234.82
+    },
+    {
+     "w": "officer,",
+     "start": 234.82,
+     "end": 235.28
+    },
+    {
+     "w": "the",
+     "start": 235.72,
+     "end": 235.8
+    },
+    {
+     "w": "flight",
+     "start": 235.8,
+     "end": 236.02
+    },
+    {
+     "w": "engineer...",
+     "start": 236.02,
+     "end": 236.54
+    },
+    {
+     "w": "and",
+     "start": 237.12,
+     "end": 237.36
+    },
+    {
+     "w": "Tina",
+     "start": 237.36,
+     "end": 237.62
+    },
+    {
+     "w": "Mucklow.",
+     "start": 237.62,
+     "end": 238.06
+    }
+   ]
+  },
+  {
+   "text": "Cooper had a plan.",
+   "start": 238.74,
+   "dur": 0.88,
+   "words": [
+    {
+     "w": "Cooper",
+     "start": 238.74,
+     "end": 238.98
+    },
+    {
+     "w": "had",
+     "start": 238.98,
+     "end": 239.18
+    },
+    {
+     "w": "a",
+     "start": 239.18,
+     "end": 239.3
+    },
+    {
+     "w": "plan.",
+     "start": 239.3,
+     "end": 239.62
+    }
+   ]
+  },
+  {
+   "text": "And he was about to explain it.",
+   "start": 240.26,
+   "dur": 1.82,
+   "words": [
+    {
+     "w": "And",
+     "start": 240.26,
+     "end": 240.44
+    },
+    {
+     "w": "he",
+     "start": 240.44,
+     "end": 240.58
+    },
+    {
+     "w": "was",
+     "start": 240.58,
+     "end": 240.7
+    },
+    {
+     "w": "about",
+     "start": 240.7,
+     "end": 241.02
+    },
+    {
+     "w": "to",
+     "start": 241.02,
+     "end": 241.24
+    },
+    {
+     "w": "explain",
+     "start": 241.24,
+     "end": 241.66
+    },
+    {
+     "w": "it.",
+     "start": 241.66,
+     "end": 242.08
+    }
+   ]
+  },
+  {
+   "text": "Cooper's instructions were strangely precise.",
+   "start": 245.38,
+   "dur": 2.48,
+   "words": [
+    {
+     "w": "Cooper's",
+     "start": 245.38,
+     "end": 245.96
+    },
+    {
+     "w": "instructions",
+     "start": 245.96,
+     "end": 246.42
+    },
+    {
+     "w": "were",
+     "start": 246.42,
+     "end": 246.84
+    },
+    {
+     "w": "strangely",
+     "start": 246.84,
+     "end": 247.32
+    },
+    {
+     "w": "precise.",
+     "start": 247.32,
+     "end": 247.86
+    }
+   ]
+  },
+  {
+   "text": "Fly toward Mexico City, with a fuel stop in Reno, Nevada.",
+   "start": 248.96,
+   "dur": 3.52,
+   "words": [
+    {
+     "w": "Fly",
+     "start": 248.96,
+     "end": 248.96
+    },
+    {
+     "w": "toward",
+     "start": 248.96,
+     "end": 249.3
+    },
+    {
+     "w": "Mexico",
+     "start": 249.3,
+     "end": 249.76
+    },
+    {
+     "w": "City,",
+     "start": 249.76,
+     "end": 250.22
+    },
+    {
+     "w": "with",
+     "start": 250.22,
+     "end": 250.76
+    },
+    {
+     "w": "a",
+     "start": 250.76,
+     "end": 250.92
+    },
+    {
+     "w": "fuel",
+     "start": 250.92,
+     "end": 251.16
+    },
+    {
+     "w": "stop",
+     "start": 251.16,
+     "end": 251.52
+    },
+    {
+     "w": "in",
+     "start": 251.52,
+     "end": 251.72
+    },
+    {
+     "w": "Reno,",
+     "start": 251.72,
+     "end": 252.08
+    },
+    {
+     "w": "Nevada.",
+     "start": 252.14,
+     "end": 252.48
+    }
+   ]
+  },
+  {
+   "text": "Stay below ten thousand feet.",
+   "start": 253.2,
+   "dur": 1.7,
+   "words": [
+    {
+     "w": "Stay",
+     "start": 253.2,
+     "end": 253.5
+    },
+    {
+     "w": "below",
+     "start": 253.5,
+     "end": 253.8
+    },
+    {
+     "w": "ten",
+     "start": 253.8,
+     "end": 254.21
+    },
+    {
+     "w": "thousand",
+     "start": 254.21,
+     "end": 254.62
+    },
+    {
+     "w": "feet.",
+     "start": 254.62,
+     "end": 254.9
+    }
+   ]
+  },
+  {
+   "text": "Fly as slowly as possible without stalling.",
+   "start": 255.56,
+   "dur": 2.44,
+   "words": [
+    {
+     "w": "Fly",
+     "start": 255.56,
+     "end": 255.9
+    },
+    {
+     "w": "as",
+     "start": 255.9,
+     "end": 256.14
+    },
+    {
+     "w": "slowly",
+     "start": 256.14,
+     "end": 256.5
+    },
+    {
+     "w": "as",
+     "start": 256.5,
+     "end": 256.76
+    },
+    {
+     "w": "possible",
+     "start": 256.76,
+     "end": 257.2
+    },
+    {
+     "w": "without",
+     "start": 257.2,
+     "end": 257.54
+    },
+    {
+     "w": "stalling.",
+     "start": 257.54,
+     "end": 258.0
+    }
+   ]
+  },
+  {
+   "text": "Keep the landing gear down.",
+   "start": 258.56,
+   "dur": 1.4,
+   "words": [
+    {
+     "w": "Keep",
+     "start": 258.56,
+     "end": 258.82
+    },
+    {
+     "w": "the",
+     "start": 258.82,
+     "end": 259.02
+    },
+    {
+     "w": "landing",
+     "start": 259.02,
+     "end": 259.28
+    },
+    {
+     "w": "gear",
+     "start": 259.28,
+     "end": 259.58
+    },
+    {
+     "w": "down.",
+     "start": 259.58,
+     "end": 259.96
+    }
+   ]
+  },
+  {
+   "text": "Set the wing flaps to fifteen degrees.",
+   "start": 260.72,
+   "dur": 1.94,
+   "words": [
+    {
+     "w": "Set",
+     "start": 260.72,
+     "end": 260.82
+    },
+    {
+     "w": "the",
+     "start": 260.82,
+     "end": 261.0
+    },
+    {
+     "w": "wing",
+     "start": 261.0,
+     "end": 261.2
+    },
+    {
+     "w": "flaps",
+     "start": 261.2,
+     "end": 261.58
+    },
+    {
+     "w": "to",
+     "start": 261.58,
+     "end": 261.78
+    },
+    {
+     "w": "fifteen",
+     "start": 261.78,
+     "end": 262.2
+    },
+    {
+     "w": "degrees.",
+     "start": 262.2,
+     "end": 262.66
+    }
+   ]
+  },
+  {
+   "text": "Leave the cabin unpressurized.",
+   "start": 263.4,
+   "dur": 1.64,
+   "words": [
+    {
+     "w": "Leave",
+     "start": 263.4,
+     "end": 263.64
+    },
+    {
+     "w": "the",
+     "start": 263.64,
+     "end": 263.82
+    },
+    {
+     "w": "cabin",
+     "start": 263.82,
+     "end": 264.14
+    },
+    {
+     "w": "unpressurized.",
+     "start": 264.14,
+     "end": 265.04
+    }
+   ]
+  },
+  {
+   "text": "And one more thing: the rear stairs of the plane had to be lowered... in flight.",
+   "start": 265.76,
+   "dur": 4.56,
+   "words": [
+    {
+     "w": "And",
+     "start": 265.76,
+     "end": 265.88
+    },
+    {
+     "w": "one",
+     "start": 265.88,
+     "end": 266.1
+    },
+    {
+     "w": "more",
+     "start": 266.1,
+     "end": 266.3
+    },
+    {
+     "w": "thing:",
+     "start": 266.3,
+     "end": 266.62
+    },
+    {
+     "w": "the",
+     "start": 267.2,
+     "end": 267.4
+    },
+    {
+     "w": "rear",
+     "start": 267.4,
+     "end": 267.62
+    },
+    {
+     "w": "stairs",
+     "start": 267.62,
+     "end": 267.98
+    },
+    {
+     "w": "of",
+     "start": 267.98,
+     "end": 268.18
+    },
+    {
+     "w": "the",
+     "start": 268.18,
+     "end": 268.3
+    },
+    {
+     "w": "plane",
+     "start": 268.3,
+     "end": 268.6
+    },
+    {
+     "w": "had",
+     "start": 268.6,
+     "end": 268.82
+    },
+    {
+     "w": "to",
+     "start": 268.82,
+     "end": 268.94
+    },
+    {
+     "w": "be",
+     "start": 268.94,
+     "end": 269.1
+    },
+    {
+     "w": "lowered...",
+     "start": 269.1,
+     "end": 269.36
+    },
+    {
+     "w": "in",
+     "start": 269.82,
+     "end": 270.0
+    },
+    {
+     "w": "flight.",
+     "start": 270.0,
+     "end": 270.32
+    }
+   ]
+  },
+  {
+   "text": "The seven twenty-seven was one of the only airliners with stairs that opened from the tail.",
+   "start": 270.98,
+   "dur": 4.54,
+   "words": [
+    {
+     "w": "The",
+     "start": 270.98,
+     "end": 271.14
+    },
+    {
+     "w": "seven",
+     "start": 271.14,
+     "end": 271.49
+    },
+    {
+     "w": "twenty-seven",
+     "start": 271.49,
+     "end": 271.84
+    },
+    {
+     "w": "was",
+     "start": 271.84,
+     "end": 272.3
+    },
+    {
+     "w": "one",
+     "start": 272.3,
+     "end": 272.5
+    },
+    {
+     "w": "of",
+     "start": 272.5,
+     "end": 272.62
+    },
+    {
+     "w": "the",
+     "start": 272.62,
+     "end": 272.72
+    },
+    {
+     "w": "only",
+     "start": 272.72,
+     "end": 273.1
+    },
+    {
+     "w": "airliners",
+     "start": 273.1,
+     "end": 273.54
+    },
+    {
+     "w": "with",
+     "start": 273.54,
+     "end": 273.86
+    },
+    {
+     "w": "stairs",
+     "start": 273.86,
+     "end": 274.24
+    },
+    {
+     "w": "that",
+     "start": 274.24,
+     "end": 274.52
+    },
+    {
+     "w": "opened",
+     "start": 274.52,
+     "end": 274.86
+    },
+    {
+     "w": "from",
+     "start": 274.86,
+     "end": 275.1
+    },
+    {
+     "w": "the",
+     "start": 275.1,
+     "end": 275.26
+    },
+    {
+     "w": "tail.",
+     "start": 275.26,
+     "end": 275.52
+    }
+   ]
+  },
+  {
+   "text": "Cooper seemed to know that.",
+   "start": 276.46,
+   "dur": 0.94,
+   "words": [
+    {
+     "w": "Cooper",
+     "start": 276.46,
+     "end": 276.46
+    },
+    {
+     "w": "seemed",
+     "start": 276.46,
+     "end": 276.76
+    },
+    {
+     "w": "to",
+     "start": 276.76,
+     "end": 276.96
+    },
+    {
+     "w": "know",
+     "start": 276.96,
+     "end": 277.14
+    },
+    {
+     "w": "that.",
+     "start": 277.14,
+     "end": 277.4
+    }
+   ]
+  },
+  {
+   "text": "He seemed to know a lot about this plane.",
+   "start": 277.98,
+   "dur": 1.92,
+   "words": [
+    {
+     "w": "He",
+     "start": 277.98,
+     "end": 278.16
+    },
+    {
+     "w": "seemed",
+     "start": 278.16,
+     "end": 278.42
+    },
+    {
+     "w": "to",
+     "start": 278.42,
+     "end": 278.6
+    },
+    {
+     "w": "know",
+     "start": 278.6,
+     "end": 278.74
+    },
+    {
+     "w": "a",
+     "start": 278.74,
+     "end": 278.86
+    },
+    {
+     "w": "lot",
+     "start": 278.86,
+     "end": 279.04
+    },
+    {
+     "w": "about",
+     "start": 279.04,
+     "end": 279.3
+    },
+    {
+     "w": "this",
+     "start": 279.3,
+     "end": 279.52
+    },
+    {
+     "w": "plane.",
+     "start": 279.52,
+     "end": 279.9
+    }
+   ]
+  },
+  {
+   "text": "At around seven-forty that night, the jet took off again into the dark.",
+   "start": 280.32,
+   "dur": 3.9,
+   "words": [
+    {
+     "w": "At",
+     "start": 280.32,
+     "end": 280.48
+    },
+    {
+     "w": "around",
+     "start": 280.48,
+     "end": 280.78
+    },
+    {
+     "w": "seven-forty",
+     "start": 280.78,
+     "end": 281.5
+    },
+    {
+     "w": "that",
+     "start": 281.5,
+     "end": 281.76
+    },
+    {
+     "w": "night,",
+     "start": 281.76,
+     "end": 282.08
+    },
+    {
+     "w": "the",
+     "start": 282.46,
+     "end": 282.6
+    },
+    {
+     "w": "jet",
+     "start": 282.6,
+     "end": 282.82
+    },
+    {
+     "w": "took",
+     "start": 282.82,
+     "end": 283.02
+    },
+    {
+     "w": "off",
+     "start": 283.02,
+     "end": 283.24
+    },
+    {
+     "w": "again",
+     "start": 283.24,
+     "end": 283.54
+    },
+    {
+     "w": "into",
+     "start": 283.54,
+     "end": 283.78
+    },
+    {
+     "w": "the",
+     "start": 283.78,
+     "end": 283.94
+    },
+    {
+     "w": "dark.",
+     "start": 283.94,
+     "end": 284.22
+    }
+   ]
+  },
+  {
+   "text": "Cooper sent Tina Mucklow to the cockpit and told her to close the curtain.",
+   "start": 284.22,
+   "dur": 3.9,
+   "words": [
+    {
+     "w": "Cooper",
+     "start": 284.22,
+     "end": 284.86
+    },
+    {
+     "w": "sent",
+     "start": 284.86,
+     "end": 285.28
+    },
+    {
+     "w": "Tina",
+     "start": 285.28,
+     "end": 285.6
+    },
+    {
+     "w": "Mucklow",
+     "start": 285.6,
+     "end": 285.94
+    },
+    {
+     "w": "to",
+     "start": 285.94,
+     "end": 286.12
+    },
+    {
+     "w": "the",
+     "start": 286.12,
+     "end": 286.26
+    },
+    {
+     "w": "cockpit",
+     "start": 286.26,
+     "end": 286.62
+    },
+    {
+     "w": "and",
+     "start": 286.62,
+     "end": 286.86
+    },
+    {
+     "w": "told",
+     "start": 286.86,
+     "end": 287.06
+    },
+    {
+     "w": "her",
+     "start": 287.06,
+     "end": 287.24
+    },
+    {
+     "w": "to",
+     "start": 287.24,
+     "end": 287.38
+    },
+    {
+     "w": "close",
+     "start": 287.38,
+     "end": 287.62
+    },
+    {
+     "w": "the",
+     "start": 287.62,
+     "end": 287.82
+    },
+    {
+     "w": "curtain.",
+     "start": 287.82,
+     "end": 288.12
+    }
+   ]
+  },
+  {
+   "text": "She was the last person to see him.",
+   "start": 288.76,
+   "dur": 1.82,
+   "words": [
+    {
+     "w": "She",
+     "start": 288.76,
+     "end": 288.94
+    },
+    {
+     "w": "was",
+     "start": 288.94,
+     "end": 289.08
+    },
+    {
+     "w": "the",
+     "start": 289.08,
+     "end": 289.28
+    },
+    {
+     "w": "last",
+     "start": 289.28,
+     "end": 289.52
+    },
+    {
+     "w": "person",
+     "start": 289.52,
+     "end": 289.8
+    },
+    {
+     "w": "to",
+     "start": 289.8,
+     "end": 290.1
+    },
+    {
+     "w": "see",
+     "start": 290.1,
+     "end": 290.3
+    },
+    {
+     "w": "him.",
+     "start": 290.3,
+     "end": 290.58
+    }
+   ]
+  },
+  {
+   "text": "A few minutes after eight, a light in the cockpit showed that the rear stairs had opened.",
+   "start": 291.04,
+   "dur": 4.3,
+   "words": [
+    {
+     "w": "A",
+     "start": 291.04,
+     "end": 291.16
+    },
+    {
+     "w": "few",
+     "start": 291.16,
+     "end": 291.38
+    },
+    {
+     "w": "minutes",
+     "start": 291.38,
+     "end": 291.62
+    },
+    {
+     "w": "after",
+     "start": 291.62,
+     "end": 291.96
+    },
+    {
+     "w": "eight,",
+     "start": 291.96,
+     "end": 292.26
+    },
+    {
+     "w": "a",
+     "start": 292.58,
+     "end": 292.66
+    },
+    {
+     "w": "light",
+     "start": 292.66,
+     "end": 292.84
+    },
+    {
+     "w": "in",
+     "start": 292.84,
+     "end": 293.0
+    },
+    {
+     "w": "the",
+     "start": 293.0,
+     "end": 293.12
+    },
+    {
+     "w": "cockpit",
+     "start": 293.12,
+     "end": 293.5
+    },
+    {
+     "w": "showed",
+     "start": 293.5,
+     "end": 293.84
+    },
+    {
+     "w": "that",
+     "start": 293.84,
+     "end": 294.04
+    },
+    {
+     "w": "the",
+     "start": 294.04,
+     "end": 294.18
+    },
+    {
+     "w": "rear",
+     "start": 294.18,
+     "end": 294.38
+    },
+    {
+     "w": "stairs",
+     "start": 294.38,
+     "end": 294.82
+    },
+    {
+     "w": "had",
+     "start": 294.82,
+     "end": 294.98
+    },
+    {
+     "w": "opened.",
+     "start": 294.98,
+     "end": 295.34
+    }
+   ]
+  },
+  {
+   "text": "Then, the crew felt a sudden bump... and the tail of the plane jerked upward.",
+   "start": 295.86,
+   "dur": 4.4,
+   "words": [
+    {
+     "w": "Then,",
+     "start": 295.86,
+     "end": 296.3
+    },
+    {
+     "w": "the",
+     "start": 296.62,
+     "end": 296.84
+    },
+    {
+     "w": "crew",
+     "start": 296.84,
+     "end": 297.04
+    },
+    {
+     "w": "felt",
+     "start": 297.04,
+     "end": 297.28
+    },
+    {
+     "w": "a",
+     "start": 297.28,
+     "end": 297.48
+    },
+    {
+     "w": "sudden",
+     "start": 297.48,
+     "end": 297.74
+    },
+    {
+     "w": "bump...",
+     "start": 297.74,
+     "end": 298.08
+    },
+    {
+     "w": "and",
+     "start": 298.36,
+     "end": 298.62
+    },
+    {
+     "w": "the",
+     "start": 298.62,
+     "end": 298.74
+    },
+    {
+     "w": "tail",
+     "start": 298.74,
+     "end": 298.98
+    },
+    {
+     "w": "of",
+     "start": 298.98,
+     "end": 299.12
+    },
+    {
+     "w": "the",
+     "start": 299.12,
+     "end": 299.26
+    },
+    {
+     "w": "plane",
+     "start": 299.26,
+     "end": 299.54
+    },
+    {
+     "w": "jerked",
+     "start": 299.54,
+     "end": 299.94
+    },
+    {
+     "w": "upward.",
+     "start": 299.94,
+     "end": 300.26
+    }
+   ]
+  },
+  {
+   "text": "The pilots called back over the intercom. Nobody answered.",
+   "start": 300.8,
+   "dur": 3.7,
+   "words": [
+    {
+     "w": "The",
+     "start": 300.8,
+     "end": 301.0
+    },
+    {
+     "w": "pilots",
+     "start": 301.0,
+     "end": 301.38
+    },
+    {
+     "w": "called",
+     "start": 301.38,
+     "end": 301.74
+    },
+    {
+     "w": "back",
+     "start": 301.74,
+     "end": 302.08
+    },
+    {
+     "w": "over",
+     "start": 302.08,
+     "end": 302.3
+    },
+    {
+     "w": "the",
+     "start": 302.3,
+     "end": 302.48
+    },
+    {
+     "w": "intercom.",
+     "start": 302.48,
+     "end": 302.94
+    },
+    {
+     "w": "Nobody",
+     "start": 303.66,
+     "end": 303.94
+    },
+    {
+     "w": "answered.",
+     "start": 303.94,
+     "end": 304.5
+    }
+   ]
+  },
+  {
+   "text": "Hours later, the jet landed in Reno.",
+   "start": 307.9,
+   "dur": 2.62,
+   "words": [
+    {
+     "w": "Hours",
+     "start": 307.9,
+     "end": 308.28
+    },
+    {
+     "w": "later,",
+     "start": 308.28,
+     "end": 308.74
+    },
+    {
+     "w": "the",
+     "start": 309.3,
+     "end": 309.5
+    },
+    {
+     "w": "jet",
+     "start": 309.5,
+     "end": 309.66
+    },
+    {
+     "w": "landed",
+     "start": 309.66,
+     "end": 310.06
+    },
+    {
+     "w": "in",
+     "start": 310.06,
+     "end": 310.24
+    },
+    {
+     "w": "Reno.",
+     "start": 310.24,
+     "end": 310.52
+    }
+   ]
+  },
+  {
+   "text": "FBI agents and police surrounded the plane. They went in.",
+   "start": 311.26,
+   "dur": 3.7,
+   "words": [
+    {
+     "w": "FBI",
+     "start": 311.26,
+     "end": 311.58
+    },
+    {
+     "w": "agents",
+     "start": 311.58,
+     "end": 312.02
+    },
+    {
+     "w": "and",
+     "start": 312.02,
+     "end": 312.28
+    },
+    {
+     "w": "police",
+     "start": 312.28,
+     "end": 312.58
+    },
+    {
+     "w": "surrounded",
+     "start": 312.58,
+     "end": 313.06
+    },
+    {
+     "w": "the",
+     "start": 313.06,
+     "end": 313.3
+    },
+    {
+     "w": "plane.",
+     "start": 313.3,
+     "end": 313.62
+    },
+    {
+     "w": "They",
+     "start": 314.22,
+     "end": 314.44
+    },
+    {
+     "w": "went",
+     "start": 314.44,
+     "end": 314.6
+    },
+    {
+     "w": "in.",
+     "start": 314.6,
+     "end": 314.96
+    }
+   ]
+  },
+  {
+   "text": "The cabin was empty.",
+   "start": 315.58,
+   "dur": 0.94,
+   "words": [
+    {
+     "w": "The",
+     "start": 315.58,
+     "end": 315.68
+    },
+    {
+     "w": "cabin",
+     "start": 315.68,
+     "end": 315.96
+    },
+    {
+     "w": "was",
+     "start": 315.96,
+     "end": 316.18
+    },
+    {
+     "w": "empty.",
+     "start": 316.18,
+     "end": 316.52
+    }
+   ]
+  },
+  {
+   "text": "Dan Cooper was gone.",
+   "start": 317.4,
+   "dur": 0.8,
+   "words": [
+    {
+     "w": "Dan",
+     "start": 317.4,
+     "end": 317.4
+    },
+    {
+     "w": "Cooper",
+     "start": 317.4,
+     "end": 317.68
+    },
+    {
+     "w": "was",
+     "start": 317.68,
+     "end": 317.92
+    },
+    {
+     "w": "gone.",
+     "start": 317.92,
+     "end": 318.2
+    }
+   ]
+  },
+  {
+   "text": "So was the money.",
+   "start": 318.96,
+   "dur": 0.7,
+   "words": [
+    {
+     "w": "So",
+     "start": 318.96,
+     "end": 319.12
+    },
+    {
+     "w": "was",
+     "start": 319.12,
+     "end": 319.28
+    },
+    {
+     "w": "the",
+     "start": 319.28,
+     "end": 319.44
+    },
+    {
+     "w": "money.",
+     "start": 319.44,
+     "end": 319.66
+    }
+   ]
+  },
+  {
+   "text": "Two of the four parachutes were gone too.",
+   "start": 320.32,
+   "dur": 1.96,
+   "words": [
+    {
+     "w": "Two",
+     "start": 320.32,
+     "end": 320.48
+    },
+    {
+     "w": "of",
+     "start": 320.48,
+     "end": 320.62
+    },
+    {
+     "w": "the",
+     "start": 320.62,
+     "end": 320.74
+    },
+    {
+     "w": "four",
+     "start": 320.74,
+     "end": 320.98
+    },
+    {
+     "w": "parachutes",
+     "start": 320.98,
+     "end": 321.5
+    },
+    {
+     "w": "were",
+     "start": 321.5,
+     "end": 321.72
+    },
+    {
+     "w": "gone",
+     "start": 321.72,
+     "end": 321.94
+    },
+    {
+     "w": "too.",
+     "start": 321.94,
+     "end": 322.28
+    }
+   ]
+  },
+  {
+   "text": "What he left behind were a black clip-on tie with a tie clip, two parachutes, and a few cigarette butts.",
+   "start": 322.96,
+   "dur": 6.82,
+   "words": [
+    {
+     "w": "What",
+     "start": 322.96,
+     "end": 323.08
+    },
+    {
+     "w": "he",
+     "start": 323.08,
+     "end": 323.22
+    },
+    {
+     "w": "left",
+     "start": 323.22,
+     "end": 323.42
+    },
+    {
+     "w": "behind",
+     "start": 323.42,
+     "end": 323.9
+    },
+    {
+     "w": "were",
+     "start": 323.9,
+     "end": 324.28
+    },
+    {
+     "w": "a",
+     "start": 324.28,
+     "end": 324.42
+    },
+    {
+     "w": "black",
+     "start": 324.42,
+     "end": 324.66
+    },
+    {
+     "w": "clip-on",
+     "start": 324.66,
+     "end": 325.24
+    },
+    {
+     "w": "tie",
+     "start": 325.24,
+     "end": 325.56
+    },
+    {
+     "w": "with",
+     "start": 326.02,
+     "end": 326.22
+    },
+    {
+     "w": "a",
+     "start": 326.22,
+     "end": 326.36
+    },
+    {
+     "w": "tie",
+     "start": 326.36,
+     "end": 326.58
+    },
+    {
+     "w": "clip,",
+     "start": 326.58,
+     "end": 326.84
+    },
+    {
+     "w": "two",
+     "start": 327.3,
+     "end": 327.42
+    },
+    {
+     "w": "parachutes,",
+     "start": 327.42,
+     "end": 328.04
+    },
+    {
+     "w": "and",
+     "start": 328.36,
+     "end": 328.58
+    },
+    {
+     "w": "a",
+     "start": 328.58,
+     "end": 328.7
+    },
+    {
+     "w": "few",
+     "start": 328.7,
+     "end": 328.88
+    },
+    {
+     "w": "cigarette",
+     "start": 328.88,
+     "end": 329.28
+    },
+    {
+     "w": "butts.",
+     "start": 329.28,
+     "end": 329.78
+    }
+   ]
+  },
+  {
+   "text": "The FBI concluded that Cooper had jumped somewhere over southwest Washington, into a rainy night, over thick forest.",
+   "start": 330.32,
+   "dur": 6.68,
+   "words": [
+    {
+     "w": "The",
+     "start": 330.32,
+     "end": 330.46
+    },
+    {
+     "w": "FBI",
+     "start": 330.46,
+     "end": 330.78
+    },
+    {
+     "w": "concluded",
+     "start": 330.78,
+     "end": 331.34
+    },
+    {
+     "w": "that",
+     "start": 331.34,
+     "end": 331.68
+    },
+    {
+     "w": "Cooper",
+     "start": 331.68,
+     "end": 331.94
+    },
+    {
+     "w": "had",
+     "start": 331.94,
+     "end": 332.18
+    },
+    {
+     "w": "jumped",
+     "start": 332.18,
+     "end": 332.44
+    },
+    {
+     "w": "somewhere",
+     "start": 332.44,
+     "end": 332.9
+    },
+    {
+     "w": "over",
+     "start": 332.9,
+     "end": 333.2
+    },
+    {
+     "w": "southwest",
+     "start": 333.2,
+     "end": 333.62
+    },
+    {
+     "w": "Washington,",
+     "start": 333.62,
+     "end": 334.34
+    },
+    {
+     "w": "into",
+     "start": 334.34,
+     "end": 334.86
+    },
+    {
+     "w": "a",
+     "start": 334.86,
+     "end": 335.06
+    },
+    {
+     "w": "rainy",
+     "start": 335.06,
+     "end": 335.28
+    },
+    {
+     "w": "night,",
+     "start": 335.28,
+     "end": 335.78
+    },
+    {
+     "w": "over",
+     "start": 335.78,
+     "end": 336.3
+    },
+    {
+     "w": "thick",
+     "start": 336.3,
+     "end": 336.6
+    },
+    {
+     "w": "forest.",
+     "start": 336.6,
+     "end": 337.0
+    }
+   ]
+  },
+  {
+   "text": "Soldiers and agents searched the woods for weeks. They found nothing. No body. No parachute. No money.",
+   "start": 338.08,
+   "dur": 7.04,
+   "words": [
+    {
+     "w": "Soldiers",
+     "start": 338.08,
+     "end": 338.08
+    },
+    {
+     "w": "and",
+     "start": 338.08,
+     "end": 338.4
+    },
+    {
+     "w": "agents",
+     "start": 338.4,
+     "end": 338.76
+    },
+    {
+     "w": "searched",
+     "start": 338.76,
+     "end": 339.12
+    },
+    {
+     "w": "the",
+     "start": 339.12,
+     "end": 339.36
+    },
+    {
+     "w": "woods",
+     "start": 339.36,
+     "end": 339.56
+    },
+    {
+     "w": "for",
+     "start": 339.56,
+     "end": 339.82
+    },
+    {
+     "w": "weeks.",
+     "start": 339.82,
+     "end": 340.1
+    },
+    {
+     "w": "They",
+     "start": 340.58,
+     "end": 340.72
+    },
+    {
+     "w": "found",
+     "start": 340.72,
+     "end": 340.98
+    },
+    {
+     "w": "nothing.",
+     "start": 340.98,
+     "end": 341.38
+    },
+    {
+     "w": "No",
+     "start": 342.02,
+     "end": 342.24
+    },
+    {
+     "w": "body.",
+     "start": 342.24,
+     "end": 342.56
+    },
+    {
+     "w": "No",
+     "start": 343.16,
+     "end": 343.4
+    },
+    {
+     "w": "parachute.",
+     "start": 343.4,
+     "end": 343.9
+    },
+    {
+     "w": "No",
+     "start": 344.6,
+     "end": 344.86
+    },
+    {
+     "w": "money.",
+     "start": 344.86,
+     "end": 345.12
+    }
+   ]
+  },
+  {
+   "text": "And here's the strangest part.",
+   "start": 345.8,
+   "dur": 1.38,
+   "words": [
+    {
+     "w": "And",
+     "start": 345.8,
+     "end": 345.9
+    },
+    {
+     "w": "here's",
+     "start": 345.9,
+     "end": 346.22
+    },
+    {
+     "w": "the",
+     "start": 346.22,
+     "end": 346.36
+    },
+    {
+     "w": "strangest",
+     "start": 346.36,
+     "end": 346.84
+    },
+    {
+     "w": "part.",
+     "start": 346.84,
+     "end": 347.18
+    }
+   ]
+  },
+  {
+   "text": "The world never knew him as Dan Cooper.",
+   "start": 347.54,
+   "dur": 1.94,
+   "words": [
+    {
+     "w": "The",
+     "start": 347.54,
+     "end": 347.7
+    },
+    {
+     "w": "world",
+     "start": 347.7,
+     "end": 347.96
+    },
+    {
+     "w": "never",
+     "start": 347.96,
+     "end": 348.26
+    },
+    {
+     "w": "knew",
+     "start": 348.26,
+     "end": 348.5
+    },
+    {
+     "w": "him",
+     "start": 348.5,
+     "end": 348.7
+    },
+    {
+     "w": "as",
+     "start": 348.7,
+     "end": 348.9
+    },
+    {
+     "w": "Dan",
+     "start": 348.9,
+     "end": 349.12
+    },
+    {
+     "w": "Cooper.",
+     "start": 349.12,
+     "end": 349.48
+    }
+   ]
+  },
+  {
+   "text": "Because of a reporter's mistake that first night, the newspapers called him something else: D.B. Cooper. The name stuck.",
+   "start": 349.86,
+   "dur": 7.0,
+   "words": [
+    {
+     "w": "Because",
+     "start": 349.86,
+     "end": 350.06
+    },
+    {
+     "w": "of",
+     "start": 350.06,
+     "end": 350.24
+    },
+    {
+     "w": "a",
+     "start": 350.24,
+     "end": 350.36
+    },
+    {
+     "w": "reporter's",
+     "start": 350.36,
+     "end": 350.88
+    },
+    {
+     "w": "mistake",
+     "start": 350.88,
+     "end": 351.24
+    },
+    {
+     "w": "that",
+     "start": 351.24,
+     "end": 351.48
+    },
+    {
+     "w": "first",
+     "start": 351.48,
+     "end": 351.76
+    },
+    {
+     "w": "night,",
+     "start": 351.76,
+     "end": 352.1
+    },
+    {
+     "w": "the",
+     "start": 352.46,
+     "end": 352.56
+    },
+    {
+     "w": "newspapers",
+     "start": 352.56,
+     "end": 352.98
+    },
+    {
+     "w": "called",
+     "start": 352.98,
+     "end": 353.42
+    },
+    {
+     "w": "him",
+     "start": 353.42,
+     "end": 353.66
+    },
+    {
+     "w": "something",
+     "start": 353.66,
+     "end": 353.94
+    },
+    {
+     "w": "else:",
+     "start": 353.94,
+     "end": 354.3
+    },
+    {
+     "w": "D.B.",
+     "start": 354.3,
+     "end": 355.24
+    },
+    {
+     "w": "Cooper.",
+     "start": 355.24,
+     "end": 355.44
+    },
+    {
+     "w": "The",
+     "start": 356.14,
+     "end": 356.24
+    },
+    {
+     "w": "name",
+     "start": 356.24,
+     "end": 356.46
+    },
+    {
+     "w": "stuck.",
+     "start": 356.46,
+     "end": 356.86
+    }
+   ]
+  },
+  {
+   "text": "To this day, we use a name the hijacker never gave.",
+   "start": 357.3,
+   "dur": 2.72,
+   "words": [
+    {
+     "w": "To",
+     "start": 357.3,
+     "end": 357.42
+    },
+    {
+     "w": "this",
+     "start": 357.42,
+     "end": 357.62
+    },
+    {
+     "w": "day,",
+     "start": 357.62,
+     "end": 357.92
+    },
+    {
+     "w": "we",
+     "start": 358.02,
+     "end": 358.24
+    },
+    {
+     "w": "use",
+     "start": 358.24,
+     "end": 358.46
+    },
+    {
+     "w": "a",
+     "start": 358.46,
+     "end": 358.62
+    },
+    {
+     "w": "name",
+     "start": 358.62,
+     "end": 358.78
+    },
+    {
+     "w": "the",
+     "start": 358.78,
+     "end": 358.96
+    },
+    {
+     "w": "hijacker",
+     "start": 358.96,
+     "end": 359.44
+    },
+    {
+     "w": "never",
+     "start": 359.44,
+     "end": 359.7
+    },
+    {
+     "w": "gave.",
+     "start": 359.7,
+     "end": 360.02
+    }
+   ]
+  },
+  {
+   "text": "The FBI called the case NORJAK, short for Northwest Hijacking.",
+   "start": 360.5,
+   "dur": 3.88,
+   "words": [
+    {
+     "w": "The",
+     "start": 360.5,
+     "end": 360.66
+    },
+    {
+     "w": "FBI",
+     "start": 360.66,
+     "end": 361.04
+    },
+    {
+     "w": "called",
+     "start": 361.04,
+     "end": 361.42
+    },
+    {
+     "w": "the",
+     "start": 361.42,
+     "end": 361.58
+    },
+    {
+     "w": "case",
+     "start": 361.58,
+     "end": 361.9
+    },
+    {
+     "w": "NORJAK,",
+     "start": 361.9,
+     "end": 362.92
+    },
+    {
+     "w": "short",
+     "start": 362.92,
+     "end": 363.14
+    },
+    {
+     "w": "for",
+     "start": 363.14,
+     "end": 363.38
+    },
+    {
+     "w": "Northwest",
+     "start": 363.38,
+     "end": 363.76
+    },
+    {
+     "w": "Hijacking.",
+     "start": 363.76,
+     "end": 364.38
+    }
+   ]
+  },
+  {
+   "text": "Over the years, it would look at hundreds of suspects.",
+   "start": 364.86,
+   "dur": 2.34,
+   "words": [
+    {
+     "w": "Over",
+     "start": 364.86,
+     "end": 365.1
+    },
+    {
+     "w": "the",
+     "start": 365.1,
+     "end": 365.26
+    },
+    {
+     "w": "years,",
+     "start": 365.26,
+     "end": 365.54
+    },
+    {
+     "w": "it",
+     "start": 365.54,
+     "end": 365.74
+    },
+    {
+     "w": "would",
+     "start": 365.74,
+     "end": 365.86
+    },
+    {
+     "w": "look",
+     "start": 365.86,
+     "end": 366.04
+    },
+    {
+     "w": "at",
+     "start": 366.04,
+     "end": 366.2
+    },
+    {
+     "w": "hundreds",
+     "start": 366.2,
+     "end": 366.48
+    },
+    {
+     "w": "of",
+     "start": 366.48,
+     "end": 366.76
+    },
+    {
+     "w": "suspects.",
+     "start": 366.76,
+     "end": 367.2
+    }
+   ]
+  },
+  {
+   "text": "But for almost nine years, there wasn't a single new piece of evidence.",
+   "start": 367.76,
+   "dur": 4.52,
+   "words": [
+    {
+     "w": "But",
+     "start": 367.76,
+     "end": 368.08
+    },
+    {
+     "w": "for",
+     "start": 368.08,
+     "end": 368.3
+    },
+    {
+     "w": "almost",
+     "start": 368.3,
+     "end": 368.62
+    },
+    {
+     "w": "nine",
+     "start": 368.62,
+     "end": 369.0
+    },
+    {
+     "w": "years,",
+     "start": 369.0,
+     "end": 369.48
+    },
+    {
+     "w": "there",
+     "start": 370.12,
+     "end": 370.32
+    },
+    {
+     "w": "wasn't",
+     "start": 370.32,
+     "end": 370.6
+    },
+    {
+     "w": "a",
+     "start": 370.6,
+     "end": 370.8
+    },
+    {
+     "w": "single",
+     "start": 370.8,
+     "end": 371.08
+    },
+    {
+     "w": "new",
+     "start": 371.08,
+     "end": 371.44
+    },
+    {
+     "w": "piece",
+     "start": 371.44,
+     "end": 371.68
+    },
+    {
+     "w": "of",
+     "start": 371.68,
+     "end": 371.86
+    },
+    {
+     "w": "evidence.",
+     "start": 371.86,
+     "end": 372.28
+    }
+   ]
+  },
+  {
+   "text": "Until a little boy went to the beach.",
+   "start": 372.28,
+   "dur": 2.58,
+   "words": [
+    {
+     "w": "Until",
+     "start": 372.28,
+     "end": 373.26
+    },
+    {
+     "w": "a",
+     "start": 373.26,
+     "end": 373.44
+    },
+    {
+     "w": "little",
+     "start": 373.44,
+     "end": 373.64
+    },
+    {
+     "w": "boy",
+     "start": 373.64,
+     "end": 374.0
+    },
+    {
+     "w": "went",
+     "start": 374.0,
+     "end": 374.26
+    },
+    {
+     "w": "to",
+     "start": 374.26,
+     "end": 374.42
+    },
+    {
+     "w": "the",
+     "start": 374.42,
+     "end": 374.52
+    },
+    {
+     "w": "beach.",
+     "start": 374.52,
+     "end": 374.86
+    }
+   ]
+  },
+  {
+   "text": "February nineteen eighty.",
+   "start": 378.8,
+   "dur": 1.72,
+   "words": [
+    {
+     "w": "February",
+     "start": 378.8,
+     "end": 378.8
+    },
+    {
+     "w": "nineteen",
+     "start": 378.8,
+     "end": 379.66
+    },
+    {
+     "w": "eighty.",
+     "start": 379.66,
+     "end": 380.52
+    }
+   ]
+  },
+  {
+   "text": "An eight-year-old boy named Brian Ingram was on a family picnic along the Columbia River, at a spot called Tena Bar, near Vancouver, Washington.",
+   "start": 380.52,
+   "dur": 8.82,
+   "words": [
+    {
+     "w": "An",
+     "start": 380.52,
+     "end": 380.62
+    },
+    {
+     "w": "eight-year-old",
+     "start": 380.62,
+     "end": 381.3
+    },
+    {
+     "w": "boy",
+     "start": 381.3,
+     "end": 381.62
+    },
+    {
+     "w": "named",
+     "start": 381.62,
+     "end": 381.96
+    },
+    {
+     "w": "Brian",
+     "start": 381.96,
+     "end": 382.4
+    },
+    {
+     "w": "Ingram",
+     "start": 382.4,
+     "end": 382.8
+    },
+    {
+     "w": "was",
+     "start": 382.8,
+     "end": 383.06
+    },
+    {
+     "w": "on",
+     "start": 383.06,
+     "end": 383.22
+    },
+    {
+     "w": "a",
+     "start": 383.22,
+     "end": 383.38
+    },
+    {
+     "w": "family",
+     "start": 383.38,
+     "end": 383.7
+    },
+    {
+     "w": "picnic",
+     "start": 383.7,
+     "end": 384.12
+    },
+    {
+     "w": "along",
+     "start": 384.12,
+     "end": 384.42
+    },
+    {
+     "w": "the",
+     "start": 384.42,
+     "end": 384.62
+    },
+    {
+     "w": "Columbia",
+     "start": 384.62,
+     "end": 385.0
+    },
+    {
+     "w": "River,",
+     "start": 385.0,
+     "end": 385.38
+    },
+    {
+     "w": "at",
+     "start": 385.38,
+     "end": 386.1
+    },
+    {
+     "w": "a",
+     "start": 386.1,
+     "end": 386.22
+    },
+    {
+     "w": "spot",
+     "start": 386.22,
+     "end": 386.48
+    },
+    {
+     "w": "called",
+     "start": 386.48,
+     "end": 386.9
+    },
+    {
+     "w": "Tena",
+     "start": 386.9,
+     "end": 387.26
+    },
+    {
+     "w": "Bar,",
+     "start": 387.26,
+     "end": 387.62
+    },
+    {
+     "w": "near",
+     "start": 387.62,
+     "end": 388.16
+    },
+    {
+     "w": "Vancouver,",
+     "start": 388.16,
+     "end": 388.72
+    },
+    {
+     "w": "Washington.",
+     "start": 388.88,
+     "end": 389.34
+    }
+   ]
+  },
+  {
+   "text": "He was raking the sand to make a campfire... when he found three bundles of old, rotting twenty-dollar bills.",
+   "start": 389.96,
+   "dur": 6.42,
+   "words": [
+    {
+     "w": "He",
+     "start": 389.96,
+     "end": 390.12
+    },
+    {
+     "w": "was",
+     "start": 390.12,
+     "end": 390.24
+    },
+    {
+     "w": "raking",
+     "start": 390.24,
+     "end": 390.6
+    },
+    {
+     "w": "the",
+     "start": 390.6,
+     "end": 390.78
+    },
+    {
+     "w": "sand",
+     "start": 390.78,
+     "end": 391.06
+    },
+    {
+     "w": "to",
+     "start": 391.06,
+     "end": 391.3
+    },
+    {
+     "w": "make",
+     "start": 391.3,
+     "end": 391.42
+    },
+    {
+     "w": "a",
+     "start": 391.42,
+     "end": 391.56
+    },
+    {
+     "w": "campfire...",
+     "start": 391.56,
+     "end": 392.14
+    },
+    {
+     "w": "when",
+     "start": 392.14,
+     "end": 392.84
+    },
+    {
+     "w": "he",
+     "start": 392.84,
+     "end": 392.96
+    },
+    {
+     "w": "found",
+     "start": 392.96,
+     "end": 393.2
+    },
+    {
+     "w": "three",
+     "start": 393.2,
+     "end": 393.62
+    },
+    {
+     "w": "bundles",
+     "start": 393.62,
+     "end": 394.08
+    },
+    {
+     "w": "of",
+     "start": 394.08,
+     "end": 394.36
+    },
+    {
+     "w": "old,",
+     "start": 394.36,
+     "end": 394.76
+    },
+    {
+     "w": "rotting",
+     "start": 395.08,
+     "end": 395.2
+    },
+    {
+     "w": "twenty-dollar",
+     "start": 395.2,
+     "end": 395.72
+    },
+    {
+     "w": "bills.",
+     "start": 395.72,
+     "end": 396.38
+    }
+   ]
+  },
+  {
+   "text": "Still held together with rubber bands.",
+   "start": 396.38,
+   "dur": 2.72,
+   "words": [
+    {
+     "w": "Still",
+     "start": 396.38,
+     "end": 397.34
+    },
+    {
+     "w": "held",
+     "start": 397.34,
+     "end": 397.64
+    },
+    {
+     "w": "together",
+     "start": 397.64,
+     "end": 398.06
+    },
+    {
+     "w": "with",
+     "start": 398.06,
+     "end": 398.34
+    },
+    {
+     "w": "rubber",
+     "start": 398.34,
+     "end": 398.6
+    },
+    {
+     "w": "bands.",
+     "start": 398.6,
+     "end": 399.1
+    }
+   ]
+  },
+  {
+   "text": "About five thousand eight hundred dollars.",
+   "start": 399.72,
+   "dur": 2.74,
+   "words": [
+    {
+     "w": "About",
+     "start": 399.72,
+     "end": 399.98
+    },
+    {
+     "w": "five",
+     "start": 399.98,
+     "end": 400.476
+    },
+    {
+     "w": "thousand",
+     "start": 400.476,
+     "end": 400.972
+    },
+    {
+     "w": "eight",
+     "start": 400.972,
+     "end": 401.468
+    },
+    {
+     "w": "hundred",
+     "start": 401.468,
+     "end": 401.964
+    },
+    {
+     "w": "dollars.",
+     "start": 401.964,
+     "end": 402.46
+    }
+   ]
+  },
+  {
+   "text": "The FBI checked the serial numbers against the microfilm from nineteen seventy-one. They matched.",
+   "start": 402.46,
+   "dur": 5.54,
+   "words": [
+    {
+     "w": "The",
+     "start": 402.46,
+     "end": 402.74
+    },
+    {
+     "w": "FBI",
+     "start": 402.74,
+     "end": 403.18
+    },
+    {
+     "w": "checked",
+     "start": 403.18,
+     "end": 403.6
+    },
+    {
+     "w": "the",
+     "start": 403.6,
+     "end": 403.8
+    },
+    {
+     "w": "serial",
+     "start": 403.8,
+     "end": 404.14
+    },
+    {
+     "w": "numbers",
+     "start": 404.14,
+     "end": 404.5
+    },
+    {
+     "w": "against",
+     "start": 404.5,
+     "end": 404.78
+    },
+    {
+     "w": "the",
+     "start": 404.78,
+     "end": 405.02
+    },
+    {
+     "w": "microfilm",
+     "start": 405.02,
+     "end": 405.58
+    },
+    {
+     "w": "from",
+     "start": 405.58,
+     "end": 405.8
+    },
+    {
+     "w": "nineteen",
+     "start": 405.8,
+     "end": 406.6
+    },
+    {
+     "w": "seventy-one.",
+     "start": 406.6,
+     "end": 407.4
+    },
+    {
+     "w": "They",
+     "start": 407.4,
+     "end": 407.62
+    },
+    {
+     "w": "matched.",
+     "start": 407.62,
+     "end": 408.0
+    }
+   ]
+  },
+  {
+   "text": "It was Cooper's money.",
+   "start": 408.44,
+   "dur": 1.0,
+   "words": [
+    {
+     "w": "It",
+     "start": 408.44,
+     "end": 408.56
+    },
+    {
+     "w": "was",
+     "start": 408.56,
+     "end": 408.76
+    },
+    {
+     "w": "Cooper's",
+     "start": 408.76,
+     "end": 409.22
+    },
+    {
+     "w": "money.",
+     "start": 409.22,
+     "end": 409.44
+    }
+   ]
+  },
+  {
+   "text": "But instead of solving the case... the discovery made it even stranger.",
+   "start": 410.04,
+   "dur": 3.96,
+   "words": [
+    {
+     "w": "But",
+     "start": 410.04,
+     "end": 410.14
+    },
+    {
+     "w": "instead",
+     "start": 410.14,
+     "end": 410.5
+    },
+    {
+     "w": "of",
+     "start": 410.5,
+     "end": 410.7
+    },
+    {
+     "w": "solving",
+     "start": 410.7,
+     "end": 411.04
+    },
+    {
+     "w": "the",
+     "start": 411.04,
+     "end": 411.28
+    },
+    {
+     "w": "case...",
+     "start": 411.28,
+     "end": 411.6
+    },
+    {
+     "w": "the",
+     "start": 412.3,
+     "end": 412.42
+    },
+    {
+     "w": "discovery",
+     "start": 412.42,
+     "end": 412.82
+    },
+    {
+     "w": "made",
+     "start": 412.82,
+     "end": 413.14
+    },
+    {
+     "w": "it",
+     "start": 413.14,
+     "end": 413.3
+    },
+    {
+     "w": "even",
+     "start": 413.3,
+     "end": 413.5
+    },
+    {
+     "w": "stranger.",
+     "start": 413.5,
+     "end": 414.0
+    }
+   ]
+  },
+  {
+   "text": "How did the money end up there, miles from where the FBI thought Cooper had landed?",
+   "start": 414.48,
+   "dur": 4.22,
+   "words": [
+    {
+     "w": "How",
+     "start": 414.48,
+     "end": 414.64
+    },
+    {
+     "w": "did",
+     "start": 414.64,
+     "end": 414.78
+    },
+    {
+     "w": "the",
+     "start": 414.78,
+     "end": 414.92
+    },
+    {
+     "w": "money",
+     "start": 414.92,
+     "end": 415.12
+    },
+    {
+     "w": "end",
+     "start": 415.12,
+     "end": 415.32
+    },
+    {
+     "w": "up",
+     "start": 415.32,
+     "end": 415.54
+    },
+    {
+     "w": "there,",
+     "start": 415.54,
+     "end": 415.86
+    },
+    {
+     "w": "miles",
+     "start": 415.86,
+     "end": 416.36
+    },
+    {
+     "w": "from",
+     "start": 416.36,
+     "end": 416.72
+    },
+    {
+     "w": "where",
+     "start": 416.72,
+     "end": 416.86
+    },
+    {
+     "w": "the",
+     "start": 416.86,
+     "end": 416.96
+    },
+    {
+     "w": "FBI",
+     "start": 416.96,
+     "end": 417.4
+    },
+    {
+     "w": "thought",
+     "start": 417.4,
+     "end": 417.78
+    },
+    {
+     "w": "Cooper",
+     "start": 417.78,
+     "end": 418.08
+    },
+    {
+     "w": "had",
+     "start": 418.08,
+     "end": 418.3
+    },
+    {
+     "w": "landed?",
+     "start": 418.3,
+     "end": 418.7
+    }
+   ]
+  },
+  {
+   "text": "Did it wash down a river?",
+   "start": 419.28,
+   "dur": 1.14,
+   "words": [
+    {
+     "w": "Did",
+     "start": 419.28,
+     "end": 419.42
+    },
+    {
+     "w": "it",
+     "start": 419.42,
+     "end": 419.58
+    },
+    {
+     "w": "wash",
+     "start": 419.58,
+     "end": 419.8
+    },
+    {
+     "w": "down",
+     "start": 419.8,
+     "end": 420.08
+    },
+    {
+     "w": "a",
+     "start": 420.08,
+     "end": 420.24
+    },
+    {
+     "w": "river?",
+     "start": 420.24,
+     "end": 420.42
+    }
+   ]
+  },
+  {
+   "text": "Was it buried?",
+   "start": 421.12,
+   "dur": 0.56,
+   "words": [
+    {
+     "w": "Was",
+     "start": 421.12,
+     "end": 421.22
+    },
+    {
+     "w": "it",
+     "start": 421.22,
+     "end": 421.38
+    },
+    {
+     "w": "buried?",
+     "start": 421.38,
+     "end": 421.68
+    }
+   ]
+  },
+  {
+   "text": "And if Cooper died in the jump, where was the rest of it?",
+   "start": 422.36,
+   "dur": 3.3,
+   "words": [
+    {
+     "w": "And",
+     "start": 422.36,
+     "end": 422.48
+    },
+    {
+     "w": "if",
+     "start": 422.48,
+     "end": 422.64
+    },
+    {
+     "w": "Cooper",
+     "start": 422.64,
+     "end": 422.9
+    },
+    {
+     "w": "died",
+     "start": 422.9,
+     "end": 423.28
+    },
+    {
+     "w": "in",
+     "start": 423.28,
+     "end": 423.5
+    },
+    {
+     "w": "the",
+     "start": 423.5,
+     "end": 423.64
+    },
+    {
+     "w": "jump,",
+     "start": 423.64,
+     "end": 423.9
+    },
+    {
+     "w": "where",
+     "start": 424.54,
+     "end": 424.74
+    },
+    {
+     "w": "was",
+     "start": 424.74,
+     "end": 424.9
+    },
+    {
+     "w": "the",
+     "start": 424.9,
+     "end": 425.06
+    },
+    {
+     "w": "rest",
+     "start": 425.06,
+     "end": 425.24
+    },
+    {
+     "w": "of",
+     "start": 425.24,
+     "end": 425.42
+    },
+    {
+     "w": "it?",
+     "start": 425.42,
+     "end": 425.66
+    }
+   ]
+  },
+  {
+   "text": "Almost two hundred thousand dollars was still missing.",
+   "start": 426.2,
+   "dur": 2.76,
+   "words": [
+    {
+     "w": "Almost",
+     "start": 426.2,
+     "end": 426.46
+    },
+    {
+     "w": "two",
+     "start": 426.46,
+     "end": 426.78
+    },
+    {
+     "w": "hundred",
+     "start": 426.78,
+     "end": 427.1
+    },
+    {
+     "w": "thousand",
+     "start": 427.1,
+     "end": 427.42
+    },
+    {
+     "w": "dollars",
+     "start": 427.42,
+     "end": 427.74
+    },
+    {
+     "w": "was",
+     "start": 427.74,
+     "end": 428.28
+    },
+    {
+     "w": "still",
+     "start": 428.28,
+     "end": 428.58
+    },
+    {
+     "w": "missing.",
+     "start": 428.58,
+     "end": 428.96
+    }
+   ]
+  },
+  {
+   "text": "It has never been found.",
+   "start": 429.58,
+   "dur": 1.16,
+   "words": [
+    {
+     "w": "It",
+     "start": 429.58,
+     "end": 429.68
+    },
+    {
+     "w": "has",
+     "start": 429.68,
+     "end": 429.78
+    },
+    {
+     "w": "never",
+     "start": 429.78,
+     "end": 430.04
+    },
+    {
+     "w": "been",
+     "start": 430.04,
+     "end": 430.26
+    },
+    {
+     "w": "found.",
+     "start": 430.26,
+     "end": 430.74
+    }
+   ]
+  },
+  {
+   "text": "Over the decades, dozens of men were named as D.B. Cooper. Some confessed.",
+   "start": 434.14,
+   "dur": 5.02,
+   "words": [
+    {
+     "w": "Over",
+     "start": 434.14,
+     "end": 434.38
+    },
+    {
+     "w": "the",
+     "start": 434.38,
+     "end": 434.54
+    },
+    {
+     "w": "decades,",
+     "start": 434.54,
+     "end": 435.06
+    },
+    {
+     "w": "dozens",
+     "start": 435.56,
+     "end": 435.74
+    },
+    {
+     "w": "of",
+     "start": 435.74,
+     "end": 436.06
+    },
+    {
+     "w": "men",
+     "start": 436.06,
+     "end": 436.28
+    },
+    {
+     "w": "were",
+     "start": 436.28,
+     "end": 436.54
+    },
+    {
+     "w": "named",
+     "start": 436.54,
+     "end": 436.86
+    },
+    {
+     "w": "as",
+     "start": 436.86,
+     "end": 437.12
+    },
+    {
+     "w": "D.B.",
+     "start": 437.12,
+     "end": 437.56
+    },
+    {
+     "w": "Cooper.",
+     "start": 437.56,
+     "end": 437.78
+    },
+    {
+     "w": "Some",
+     "start": 438.44,
+     "end": 438.68
+    },
+    {
+     "w": "confessed.",
+     "start": 438.68,
+     "end": 439.16
+    }
+   ]
+  },
+  {
+   "text": "Some were accused by their own families.",
+   "start": 440.12,
+   "dur": 1.88,
+   "words": [
+    {
+     "w": "Some",
+     "start": 440.12,
+     "end": 440.32
+    },
+    {
+     "w": "were",
+     "start": 440.32,
+     "end": 440.5
+    },
+    {
+     "w": "accused",
+     "start": 440.5,
+     "end": 440.96
+    },
+    {
+     "w": "by",
+     "start": 440.96,
+     "end": 441.24
+    },
+    {
+     "w": "their",
+     "start": 441.24,
+     "end": 441.38
+    },
+    {
+     "w": "own",
+     "start": 441.38,
+     "end": 441.56
+    },
+    {
+     "w": "families.",
+     "start": 441.56,
+     "end": 442.0
+    }
+   ]
+  },
+  {
+   "text": "One of the most serious suspects was Richard McCoy.",
+   "start": 442.8,
+   "dur": 2.64,
+   "words": [
+    {
+     "w": "One",
+     "start": 442.8,
+     "end": 442.92
+    },
+    {
+     "w": "of",
+     "start": 442.92,
+     "end": 443.02
+    },
+    {
+     "w": "the",
+     "start": 443.02,
+     "end": 443.12
+    },
+    {
+     "w": "most",
+     "start": 443.12,
+     "end": 443.38
+    },
+    {
+     "w": "serious",
+     "start": 443.38,
+     "end": 443.9
+    },
+    {
+     "w": "suspects",
+     "start": 443.9,
+     "end": 444.38
+    },
+    {
+     "w": "was",
+     "start": 444.38,
+     "end": 444.74
+    },
+    {
+     "w": "Richard",
+     "start": 444.74,
+     "end": 445.06
+    },
+    {
+     "w": "McCoy.",
+     "start": 445.06,
+     "end": 445.44
+    }
+   ]
+  },
+  {
+   "text": "Just five months after Cooper's hijacking, in April nineteen seventy-two, McCoy hijacked a United Airlines jet, demanded half a million dollars and parachutes... and jumped from the rear stairs of a seven twenty-seven.",
+   "start": 445.86,
+   "dur": 15.02,
+   "words": [
+    {
+     "w": "Just",
+     "start": 445.86,
+     "end": 446.4
+    },
+    {
+     "w": "five",
+     "start": 446.4,
+     "end": 446.78
+    },
+    {
+     "w": "months",
+     "start": 446.78,
+     "end": 447.16
+    },
+    {
+     "w": "after",
+     "start": 447.16,
+     "end": 447.52
+    },
+    {
+     "w": "Cooper's",
+     "start": 447.52,
+     "end": 447.98
+    },
+    {
+     "w": "hijacking,",
+     "start": 447.98,
+     "end": 448.5
+    },
+    {
+     "w": "in",
+     "start": 449.18,
+     "end": 449.28
+    },
+    {
+     "w": "April",
+     "start": 449.28,
+     "end": 449.64
+    },
+    {
+     "w": "nineteen",
+     "start": 449.64,
+     "end": 450.68
+    },
+    {
+     "w": "seventy-two,",
+     "start": 450.68,
+     "end": 451.72
+    },
+    {
+     "w": "McCoy",
+     "start": 451.72,
+     "end": 451.8
+    },
+    {
+     "w": "hijacked",
+     "start": 451.8,
+     "end": 452.34
+    },
+    {
+     "w": "a",
+     "start": 452.34,
+     "end": 452.54
+    },
+    {
+     "w": "United",
+     "start": 452.54,
+     "end": 452.9
+    },
+    {
+     "w": "Airlines",
+     "start": 452.9,
+     "end": 453.38
+    },
+    {
+     "w": "jet,",
+     "start": 453.38,
+     "end": 453.78
+    },
+    {
+     "w": "demanded",
+     "start": 454.22,
+     "end": 454.62
+    },
+    {
+     "w": "half",
+     "start": 454.62,
+     "end": 454.98
+    },
+    {
+     "w": "a",
+     "start": 454.98,
+     "end": 455.14
+    },
+    {
+     "w": "million",
+     "start": 455.14,
+     "end": 455.4
+    },
+    {
+     "w": "dollars",
+     "start": 455.4,
+     "end": 455.76
+    },
+    {
+     "w": "and",
+     "start": 455.76,
+     "end": 456.18
+    },
+    {
+     "w": "parachutes...",
+     "start": 456.18,
+     "end": 456.84
+    },
+    {
+     "w": "and",
+     "start": 457.38,
+     "end": 457.66
+    },
+    {
+     "w": "jumped",
+     "start": 457.66,
+     "end": 457.88
+    },
+    {
+     "w": "from",
+     "start": 457.88,
+     "end": 458.14
+    },
+    {
+     "w": "the",
+     "start": 458.14,
+     "end": 458.3
+    },
+    {
+     "w": "rear",
+     "start": 458.3,
+     "end": 458.48
+    },
+    {
+     "w": "stairs",
+     "start": 458.48,
+     "end": 458.92
+    },
+    {
+     "w": "of",
+     "start": 458.92,
+     "end": 459.16
+    },
+    {
+     "w": "a",
+     "start": 459.16,
+     "end": 459.3
+    },
+    {
+     "w": "seven",
+     "start": 459.3,
+     "end": 460.09
+    },
+    {
+     "w": "twenty-seven.",
+     "start": 460.09,
+     "end": 460.88
+    }
+   ]
+  },
+  {
+   "text": "He was caught days later.",
+   "start": 460.88,
+   "dur": 1.3,
+   "words": [
+    {
+     "w": "He",
+     "start": 460.88,
+     "end": 461.04
+    },
+    {
+     "w": "was",
+     "start": 461.04,
+     "end": 461.2
+    },
+    {
+     "w": "caught",
+     "start": 461.2,
+     "end": 461.48
+    },
+    {
+     "w": "days",
+     "start": 461.48,
+     "end": 461.76
+    },
+    {
+     "w": "later.",
+     "start": 461.76,
+     "end": 462.18
+    }
+   ]
+  },
+  {
+   "text": "Two years after that, he escaped from prison and was killed in a shootout with FBI agents.",
+   "start": 462.8,
+   "dur": 4.9,
+   "words": [
+    {
+     "w": "Two",
+     "start": 462.8,
+     "end": 463.0
+    },
+    {
+     "w": "years",
+     "start": 463.0,
+     "end": 463.26
+    },
+    {
+     "w": "after",
+     "start": 463.26,
+     "end": 463.58
+    },
+    {
+     "w": "that,",
+     "start": 463.58,
+     "end": 463.9
+    },
+    {
+     "w": "he",
+     "start": 464.1,
+     "end": 464.32
+    },
+    {
+     "w": "escaped",
+     "start": 464.32,
+     "end": 464.66
+    },
+    {
+     "w": "from",
+     "start": 464.66,
+     "end": 464.94
+    },
+    {
+     "w": "prison",
+     "start": 464.94,
+     "end": 465.22
+    },
+    {
+     "w": "and",
+     "start": 465.22,
+     "end": 465.42
+    },
+    {
+     "w": "was",
+     "start": 465.42,
+     "end": 465.58
+    },
+    {
+     "w": "killed",
+     "start": 465.58,
+     "end": 465.8
+    },
+    {
+     "w": "in",
+     "start": 465.8,
+     "end": 466.0
+    },
+    {
+     "w": "a",
+     "start": 466.0,
+     "end": 466.1
+    },
+    {
+     "w": "shootout",
+     "start": 466.1,
+     "end": 466.44
+    },
+    {
+     "w": "with",
+     "start": 466.44,
+     "end": 466.76
+    },
+    {
+     "w": "FBI",
+     "start": 466.76,
+     "end": 467.26
+    },
+    {
+     "w": "agents.",
+     "start": 467.26,
+     "end": 467.7
+    }
+   ]
+  },
+  {
+   "text": "Was McCoy also Cooper?",
+   "start": 468.42,
+   "dur": 1.32,
+   "words": [
+    {
+     "w": "Was",
+     "start": 468.42,
+     "end": 468.54
+    },
+    {
+     "w": "McCoy",
+     "start": 468.54,
+     "end": 468.94
+    },
+    {
+     "w": "also",
+     "start": 468.94,
+     "end": 469.42
+    },
+    {
+     "w": "Cooper?",
+     "start": 469.42,
+     "end": 469.74
+    }
+   ]
+  },
+  {
+   "text": "The FBI never proved it.",
+   "start": 470.4,
+   "dur": 1.5,
+   "words": [
+    {
+     "w": "The",
+     "start": 470.4,
+     "end": 470.54
+    },
+    {
+     "w": "FBI",
+     "start": 470.54,
+     "end": 470.96
+    },
+    {
+     "w": "never",
+     "start": 470.96,
+     "end": 471.28
+    },
+    {
+     "w": "proved",
+     "start": 471.28,
+     "end": 471.62
+    },
+    {
+     "w": "it.",
+     "start": 471.62,
+     "end": 471.9
+    }
+   ]
+  },
+  {
+   "text": "And he wasn't the only one.",
+   "start": 472.34,
+   "dur": 1.32,
+   "words": [
+    {
+     "w": "And",
+     "start": 472.34,
+     "end": 472.56
+    },
+    {
+     "w": "he",
+     "start": 472.56,
+     "end": 472.68
+    },
+    {
+     "w": "wasn't",
+     "start": 472.68,
+     "end": 473.0
+    },
+    {
+     "w": "the",
+     "start": 473.0,
+     "end": 473.12
+    },
+    {
+     "w": "only",
+     "start": 473.12,
+     "end": 473.32
+    },
+    {
+     "w": "one.",
+     "start": 473.32,
+     "end": 473.66
+    }
+   ]
+  },
+  {
+   "text": "In nineteen seventy-two alone, several copycats tried the same trick.",
+   "start": 473.66,
+   "dur": 4.64,
+   "words": [
+    {
+     "w": "In",
+     "start": 473.66,
+     "end": 474.34
+    },
+    {
+     "w": "nineteen",
+     "start": 474.34,
+     "end": 474.79
+    },
+    {
+     "w": "seventy-two",
+     "start": 474.79,
+     "end": 475.24
+    },
+    {
+     "w": "alone,",
+     "start": 475.24,
+     "end": 475.84
+    },
+    {
+     "w": "several",
+     "start": 476.34,
+     "end": 476.6
+    },
+    {
+     "w": "copycats",
+     "start": 476.6,
+     "end": 477.2
+    },
+    {
+     "w": "tried",
+     "start": 477.2,
+     "end": 477.52
+    },
+    {
+     "w": "the",
+     "start": 477.52,
+     "end": 477.72
+    },
+    {
+     "w": "same",
+     "start": 477.72,
+     "end": 477.96
+    },
+    {
+     "w": "trick.",
+     "start": 477.96,
+     "end": 478.3
+    }
+   ]
+  },
+  {
+   "text": "It got so bad that the government ordered every Boeing seven twenty-seven to be fitted with a small metal device that stopped the rear stairs from opening in flight.",
+   "start": 478.68,
+   "dur": 8.82,
+   "words": [
+    {
+     "w": "It",
+     "start": 478.68,
+     "end": 478.82
+    },
+    {
+     "w": "got",
+     "start": 478.82,
+     "end": 479.02
+    },
+    {
+     "w": "so",
+     "start": 479.02,
+     "end": 479.34
+    },
+    {
+     "w": "bad",
+     "start": 479.34,
+     "end": 479.74
+    },
+    {
+     "w": "that",
+     "start": 479.74,
+     "end": 480.1
+    },
+    {
+     "w": "the",
+     "start": 480.1,
+     "end": 480.26
+    },
+    {
+     "w": "government",
+     "start": 480.26,
+     "end": 480.54
+    },
+    {
+     "w": "ordered",
+     "start": 480.54,
+     "end": 481.0
+    },
+    {
+     "w": "every",
+     "start": 481.0,
+     "end": 481.36
+    },
+    {
+     "w": "Boeing",
+     "start": 481.36,
+     "end": 481.7
+    },
+    {
+     "w": "seven",
+     "start": 481.7,
+     "end": 482.14
+    },
+    {
+     "w": "twenty-seven",
+     "start": 482.14,
+     "end": 482.58
+    },
+    {
+     "w": "to",
+     "start": 482.58,
+     "end": 483.02
+    },
+    {
+     "w": "be",
+     "start": 483.02,
+     "end": 483.12
+    },
+    {
+     "w": "fitted",
+     "start": 483.12,
+     "end": 483.4
+    },
+    {
+     "w": "with",
+     "start": 483.4,
+     "end": 483.64
+    },
+    {
+     "w": "a",
+     "start": 483.64,
+     "end": 483.78
+    },
+    {
+     "w": "small",
+     "start": 483.78,
+     "end": 484.1
+    },
+    {
+     "w": "metal",
+     "start": 484.1,
+     "end": 484.42
+    },
+    {
+     "w": "device",
+     "start": 484.42,
+     "end": 484.88
+    },
+    {
+     "w": "that",
+     "start": 484.88,
+     "end": 485.1
+    },
+    {
+     "w": "stopped",
+     "start": 485.1,
+     "end": 485.46
+    },
+    {
+     "w": "the",
+     "start": 485.46,
+     "end": 485.7
+    },
+    {
+     "w": "rear",
+     "start": 485.7,
+     "end": 485.88
+    },
+    {
+     "w": "stairs",
+     "start": 485.88,
+     "end": 486.32
+    },
+    {
+     "w": "from",
+     "start": 486.32,
+     "end": 486.6
+    },
+    {
+     "w": "opening",
+     "start": 486.6,
+     "end": 487.02
+    },
+    {
+     "w": "in",
+     "start": 487.02,
+     "end": 487.24
+    },
+    {
+     "w": "flight.",
+     "start": 487.24,
+     "end": 487.5
+    }
+   ]
+  },
+  {
+   "text": "It's still called the Cooper vane.",
+   "start": 487.9,
+   "dur": 2.44,
+   "words": [
+    {
+     "w": "It's",
+     "start": 487.9,
+     "end": 488.18
+    },
+    {
+     "w": "still",
+     "start": 488.18,
+     "end": 488.4
+    },
+    {
+     "w": "called",
+     "start": 488.4,
+     "end": 488.78
+    },
+    {
+     "w": "the",
+     "start": 488.78,
+     "end": 488.96
+    },
+    {
+     "w": "Cooper",
+     "start": 488.96,
+     "end": 489.26
+    },
+    {
+     "w": "vane.",
+     "start": 489.26,
+     "end": 490.34
+    }
+   ]
+  },
+  {
+   "text": "Years later, independent researchers examined the tie Cooper left on the plane.",
+   "start": 490.34,
+   "dur": 4.74,
+   "words": [
+    {
+     "w": "Years",
+     "start": 490.34,
+     "end": 490.56
+    },
+    {
+     "w": "later,",
+     "start": 490.56,
+     "end": 491.0
+    },
+    {
+     "w": "independent",
+     "start": 491.38,
+     "end": 491.86
+    },
+    {
+     "w": "researchers",
+     "start": 491.86,
+     "end": 492.56
+    },
+    {
+     "w": "examined",
+     "start": 492.56,
+     "end": 493.04
+    },
+    {
+     "w": "the",
+     "start": 493.04,
+     "end": 493.38
+    },
+    {
+     "w": "tie",
+     "start": 493.38,
+     "end": 493.72
+    },
+    {
+     "w": "Cooper",
+     "start": 493.72,
+     "end": 494.06
+    },
+    {
+     "w": "left",
+     "start": 494.06,
+     "end": 494.44
+    },
+    {
+     "w": "on",
+     "start": 494.44,
+     "end": 494.64
+    },
+    {
+     "w": "the",
+     "start": 494.64,
+     "end": 494.76
+    },
+    {
+     "w": "plane.",
+     "start": 494.76,
+     "end": 495.08
+    }
+   ]
+  },
+  {
+   "text": "They found traces of rare metals, including titanium.",
+   "start": 495.6,
+   "dur": 3.38,
+   "words": [
+    {
+     "w": "They",
+     "start": 495.6,
+     "end": 495.84
+    },
+    {
+     "w": "found",
+     "start": 495.84,
+     "end": 496.1
+    },
+    {
+     "w": "traces",
+     "start": 496.1,
+     "end": 496.56
+    },
+    {
+     "w": "of",
+     "start": 496.56,
+     "end": 496.8
+    },
+    {
+     "w": "rare",
+     "start": 496.8,
+     "end": 497.02
+    },
+    {
+     "w": "metals,",
+     "start": 497.02,
+     "end": 497.52
+    },
+    {
+     "w": "including",
+     "start": 497.86,
+     "end": 498.32
+    },
+    {
+     "w": "titanium.",
+     "start": 498.32,
+     "end": 498.98
+    }
+   ]
+  },
+  {
+   "text": "Particles that may point to a man who worked in aviation or industry.",
+   "start": 499.54,
+   "dur": 4.08,
+   "words": [
+    {
+     "w": "Particles",
+     "start": 499.54,
+     "end": 499.94
+    },
+    {
+     "w": "that",
+     "start": 499.94,
+     "end": 500.38
+    },
+    {
+     "w": "may",
+     "start": 500.38,
+     "end": 500.64
+    },
+    {
+     "w": "point",
+     "start": 500.64,
+     "end": 500.94
+    },
+    {
+     "w": "to",
+     "start": 500.94,
+     "end": 501.14
+    },
+    {
+     "w": "a",
+     "start": 501.14,
+     "end": 501.28
+    },
+    {
+     "w": "man",
+     "start": 501.28,
+     "end": 501.52
+    },
+    {
+     "w": "who",
+     "start": 501.52,
+     "end": 501.78
+    },
+    {
+     "w": "worked",
+     "start": 501.78,
+     "end": 502.0
+    },
+    {
+     "w": "in",
+     "start": 502.0,
+     "end": 502.2
+    },
+    {
+     "w": "aviation",
+     "start": 502.2,
+     "end": 502.7
+    },
+    {
+     "w": "or",
+     "start": 502.7,
+     "end": 503.06
+    },
+    {
+     "w": "industry.",
+     "start": 503.06,
+     "end": 503.62
+    }
+   ]
+  },
+  {
+   "text": "But even with modern science, no name.",
+   "start": 504.26,
+   "dur": 2.54,
+   "words": [
+    {
+     "w": "But",
+     "start": 504.26,
+     "end": 504.34
+    },
+    {
+     "w": "even",
+     "start": 504.34,
+     "end": 504.64
+    },
+    {
+     "w": "with",
+     "start": 504.64,
+     "end": 504.88
+    },
+    {
+     "w": "modern",
+     "start": 504.88,
+     "end": 505.26
+    },
+    {
+     "w": "science,",
+     "start": 505.26,
+     "end": 505.86
+    },
+    {
+     "w": "no",
+     "start": 506.32,
+     "end": 506.46
+    },
+    {
+     "w": "name.",
+     "start": 506.46,
+     "end": 506.8
+    }
+   ]
+  },
+  {
+   "text": "In July two thousand sixteen, after forty-five years, the FBI announced it was ending its active investigation.",
+   "start": 507.42,
+   "dur": 7.48,
+   "words": [
+    {
+     "w": "In",
+     "start": 507.42,
+     "end": 507.56
+    },
+    {
+     "w": "July",
+     "start": 507.56,
+     "end": 507.92
+    },
+    {
+     "w": "two",
+     "start": 507.92,
+     "end": 508.58
+    },
+    {
+     "w": "thousand",
+     "start": 508.58,
+     "end": 509.24
+    },
+    {
+     "w": "sixteen,",
+     "start": 509.24,
+     "end": 509.9
+    },
+    {
+     "w": "after",
+     "start": 509.9,
+     "end": 510.1
+    },
+    {
+     "w": "forty-five",
+     "start": 510.1,
+     "end": 510.72
+    },
+    {
+     "w": "years,",
+     "start": 510.72,
+     "end": 511.28
+    },
+    {
+     "w": "the",
+     "start": 511.72,
+     "end": 511.8
+    },
+    {
+     "w": "FBI",
+     "start": 511.8,
+     "end": 512.3
+    },
+    {
+     "w": "announced",
+     "start": 512.3,
+     "end": 512.84
+    },
+    {
+     "w": "it",
+     "start": 512.84,
+     "end": 513.06
+    },
+    {
+     "w": "was",
+     "start": 513.06,
+     "end": 513.2
+    },
+    {
+     "w": "ending",
+     "start": 513.2,
+     "end": 513.6
+    },
+    {
+     "w": "its",
+     "start": 513.6,
+     "end": 513.84
+    },
+    {
+     "w": "active",
+     "start": 513.84,
+     "end": 514.16
+    },
+    {
+     "w": "investigation.",
+     "start": 514.16,
+     "end": 514.9
+    }
+   ]
+  },
+  {
+   "text": "So who was D.B. Cooper?",
+   "start": 518.32,
+   "dur": 1.84,
+   "words": [
+    {
+     "w": "So",
+     "start": 518.32,
+     "end": 518.82
+    },
+    {
+     "w": "who",
+     "start": 518.82,
+     "end": 519.02
+    },
+    {
+     "w": "was",
+     "start": 519.02,
+     "end": 519.38
+    },
+    {
+     "w": "D.B.",
+     "start": 519.38,
+     "end": 519.94
+    },
+    {
+     "w": "Cooper?",
+     "start": 519.94,
+     "end": 520.16
+    }
+   ]
+  },
+  {
+   "text": "Maybe an experienced skydiver who knew exactly what he was doing... and walked out of those woods a rich man.",
+   "start": 520.84,
+   "dur": 6.34,
+   "words": [
+    {
+     "w": "Maybe",
+     "start": 520.84,
+     "end": 521.02
+    },
+    {
+     "w": "an",
+     "start": 521.02,
+     "end": 521.22
+    },
+    {
+     "w": "experienced",
+     "start": 521.22,
+     "end": 521.88
+    },
+    {
+     "w": "skydiver",
+     "start": 521.88,
+     "end": 522.56
+    },
+    {
+     "w": "who",
+     "start": 522.56,
+     "end": 522.82
+    },
+    {
+     "w": "knew",
+     "start": 522.82,
+     "end": 522.98
+    },
+    {
+     "w": "exactly",
+     "start": 522.98,
+     "end": 523.36
+    },
+    {
+     "w": "what",
+     "start": 523.36,
+     "end": 523.7
+    },
+    {
+     "w": "he",
+     "start": 523.7,
+     "end": 523.82
+    },
+    {
+     "w": "was",
+     "start": 523.82,
+     "end": 523.94
+    },
+    {
+     "w": "doing...",
+     "start": 523.94,
+     "end": 524.24
+    },
+    {
+     "w": "and",
+     "start": 524.24,
+     "end": 525.0
+    },
+    {
+     "w": "walked",
+     "start": 525.0,
+     "end": 525.24
+    },
+    {
+     "w": "out",
+     "start": 525.24,
+     "end": 525.5
+    },
+    {
+     "w": "of",
+     "start": 525.5,
+     "end": 525.64
+    },
+    {
+     "w": "those",
+     "start": 525.64,
+     "end": 525.8
+    },
+    {
+     "w": "woods",
+     "start": 525.8,
+     "end": 526.18
+    },
+    {
+     "w": "a",
+     "start": 526.5,
+     "end": 526.58
+    },
+    {
+     "w": "rich",
+     "start": 526.58,
+     "end": 526.74
+    },
+    {
+     "w": "man.",
+     "start": 526.74,
+     "end": 527.18
+    }
+   ]
+  },
+  {
+   "text": "Or maybe a desperate amateur who jumped into a freezing storm, in a business suit and loafers... and never touched the ground alive.",
+   "start": 527.7,
+   "dur": 7.78,
+   "words": [
+    {
+     "w": "Or",
+     "start": 527.7,
+     "end": 527.88
+    },
+    {
+     "w": "maybe",
+     "start": 527.88,
+     "end": 528.1
+    },
+    {
+     "w": "a",
+     "start": 528.1,
+     "end": 528.34
+    },
+    {
+     "w": "desperate",
+     "start": 528.34,
+     "end": 528.76
+    },
+    {
+     "w": "amateur",
+     "start": 528.76,
+     "end": 529.18
+    },
+    {
+     "w": "who",
+     "start": 529.18,
+     "end": 529.44
+    },
+    {
+     "w": "jumped",
+     "start": 529.44,
+     "end": 529.68
+    },
+    {
+     "w": "into",
+     "start": 529.68,
+     "end": 529.94
+    },
+    {
+     "w": "a",
+     "start": 529.94,
+     "end": 530.1
+    },
+    {
+     "w": "freezing",
+     "start": 530.1,
+     "end": 530.44
+    },
+    {
+     "w": "storm,",
+     "start": 530.44,
+     "end": 530.94
+    },
+    {
+     "w": "in",
+     "start": 530.94,
+     "end": 531.48
+    },
+    {
+     "w": "a",
+     "start": 531.48,
+     "end": 531.6
+    },
+    {
+     "w": "business",
+     "start": 531.6,
+     "end": 531.9
+    },
+    {
+     "w": "suit",
+     "start": 531.9,
+     "end": 532.32
+    },
+    {
+     "w": "and",
+     "start": 532.32,
+     "end": 532.78
+    },
+    {
+     "w": "loafers...",
+     "start": 532.78,
+     "end": 533.34
+    },
+    {
+     "w": "and",
+     "start": 533.34,
+     "end": 534.06
+    },
+    {
+     "w": "never",
+     "start": 534.06,
+     "end": 534.28
+    },
+    {
+     "w": "touched",
+     "start": 534.28,
+     "end": 534.56
+    },
+    {
+     "w": "the",
+     "start": 534.56,
+     "end": 534.8
+    },
+    {
+     "w": "ground",
+     "start": 534.8,
+     "end": 535.06
+    },
+    {
+     "w": "alive.",
+     "start": 535.06,
+     "end": 535.48
+    }
+   ]
+  },
+  {
+   "text": "The FBI believes he probably didn't survive.",
+   "start": 536.18,
+   "dur": 2.56,
+   "words": [
+    {
+     "w": "The",
+     "start": 536.18,
+     "end": 536.34
+    },
+    {
+     "w": "FBI",
+     "start": 536.34,
+     "end": 536.7
+    },
+    {
+     "w": "believes",
+     "start": 536.7,
+     "end": 537.16
+    },
+    {
+     "w": "he",
+     "start": 537.16,
+     "end": 537.46
+    },
+    {
+     "w": "probably",
+     "start": 537.46,
+     "end": 537.78
+    },
+    {
+     "w": "didn't",
+     "start": 537.78,
+     "end": 538.3
+    },
+    {
+     "w": "survive.",
+     "start": 538.3,
+     "end": 538.74
+    }
+   ]
+  },
+  {
+   "text": "But if that's true, his body, his parachute, and almost all of the money are still out there somewhere.",
+   "start": 539.44,
+   "dur": 5.9,
+   "words": [
+    {
+     "w": "But",
+     "start": 539.44,
+     "end": 539.56
+    },
+    {
+     "w": "if",
+     "start": 539.56,
+     "end": 539.66
+    },
+    {
+     "w": "that's",
+     "start": 539.66,
+     "end": 539.98
+    },
+    {
+     "w": "true,",
+     "start": 539.98,
+     "end": 540.26
+    },
+    {
+     "w": "his",
+     "start": 540.62,
+     "end": 540.78
+    },
+    {
+     "w": "body,",
+     "start": 540.78,
+     "end": 541.18
+    },
+    {
+     "w": "his",
+     "start": 541.56,
+     "end": 541.7
+    },
+    {
+     "w": "parachute,",
+     "start": 541.7,
+     "end": 542.24
+    },
+    {
+     "w": "and",
+     "start": 542.56,
+     "end": 542.76
+    },
+    {
+     "w": "almost",
+     "start": 542.76,
+     "end": 543.0
+    },
+    {
+     "w": "all",
+     "start": 543.0,
+     "end": 543.36
+    },
+    {
+     "w": "of",
+     "start": 543.36,
+     "end": 543.48
+    },
+    {
+     "w": "the",
+     "start": 543.48,
+     "end": 543.62
+    },
+    {
+     "w": "money",
+     "start": 543.62,
+     "end": 543.9
+    },
+    {
+     "w": "are",
+     "start": 543.9,
+     "end": 544.26
+    },
+    {
+     "w": "still",
+     "start": 544.26,
+     "end": 544.52
+    },
+    {
+     "w": "out",
+     "start": 544.52,
+     "end": 544.72
+    },
+    {
+     "w": "there",
+     "start": 544.72,
+     "end": 544.92
+    },
+    {
+     "w": "somewhere.",
+     "start": 544.92,
+     "end": 545.34
+    }
+   ]
+  },
+  {
+   "text": "It remains the only unsolved airline hijacking in American history.",
+   "start": 545.58,
+   "dur": 4.26,
+   "words": [
+    {
+     "w": "It",
+     "start": 545.58,
+     "end": 545.76
+    },
+    {
+     "w": "remains",
+     "start": 545.76,
+     "end": 546.1
+    },
+    {
+     "w": "the",
+     "start": 546.1,
+     "end": 546.38
+    },
+    {
+     "w": "only",
+     "start": 546.38,
+     "end": 546.76
+    },
+    {
+     "w": "unsolved",
+     "start": 546.76,
+     "end": 547.46
+    },
+    {
+     "w": "airline",
+     "start": 547.46,
+     "end": 547.96
+    },
+    {
+     "w": "hijacking",
+     "start": 547.96,
+     "end": 548.62
+    },
+    {
+     "w": "in",
+     "start": 548.62,
+     "end": 548.92
+    },
+    {
+     "w": "American",
+     "start": 548.92,
+     "end": 549.3
+    },
+    {
+     "w": "history.",
+     "start": 549.3,
+     "end": 549.84
+    }
+   ]
+  },
+  {
+   "text": "Two hundred thousand dollars, worth about one point six million today.",
+   "start": 549.84,
+   "dur": 4.5,
+   "words": [
+    {
+     "w": "Two",
+     "start": 549.84,
+     "end": 550.36
+    },
+    {
+     "w": "hundred",
+     "start": 550.36,
+     "end": 550.88
+    },
+    {
+     "w": "thousand",
+     "start": 550.88,
+     "end": 551.4
+    },
+    {
+     "w": "dollars,",
+     "start": 551.4,
+     "end": 551.92
+    },
+    {
+     "w": "worth",
+     "start": 551.92,
+     "end": 552.38
+    },
+    {
+     "w": "about",
+     "start": 552.38,
+     "end": 552.66
+    },
+    {
+     "w": "one",
+     "start": 552.66,
+     "end": 552.953
+    },
+    {
+     "w": "point",
+     "start": 552.953,
+     "end": 553.247
+    },
+    {
+     "w": "six",
+     "start": 553.247,
+     "end": 553.54
+    },
+    {
+     "w": "million",
+     "start": 553.54,
+     "end": 553.86
+    },
+    {
+     "w": "today.",
+     "start": 553.86,
+     "end": 554.34
+    }
+   ]
+  },
+  {
+   "text": "A plane full of witnesses.",
+   "start": 554.66,
+   "dur": 1.24,
+   "words": [
+    {
+     "w": "A",
+     "start": 554.66,
+     "end": 554.84
+    },
+    {
+     "w": "plane",
+     "start": 554.84,
+     "end": 555.14
+    },
+    {
+     "w": "full",
+     "start": 555.14,
+     "end": 555.4
+    },
+    {
+     "w": "of",
+     "start": 555.4,
+     "end": 555.58
+    },
+    {
+     "w": "witnesses.",
+     "start": 555.58,
+     "end": 555.9
+    }
+   ]
+  },
+  {
+   "text": "And a man who simply vanished into the night.",
+   "start": 556.4,
+   "dur": 2.3,
+   "words": [
+    {
+     "w": "And",
+     "start": 556.4,
+     "end": 556.56
+    },
+    {
+     "w": "a",
+     "start": 556.56,
+     "end": 556.68
+    },
+    {
+     "w": "man",
+     "start": 556.68,
+     "end": 556.92
+    },
+    {
+     "w": "who",
+     "start": 556.92,
+     "end": 557.14
+    },
+    {
+     "w": "simply",
+     "start": 557.14,
+     "end": 557.56
+    },
+    {
+     "w": "vanished",
+     "start": 557.56,
+     "end": 558.0
+    },
+    {
+     "w": "into",
+     "start": 558.0,
+     "end": 558.3
+    },
+    {
+     "w": "the",
+     "start": 558.3,
+     "end": 558.46
+    },
+    {
+     "w": "night.",
+     "start": 558.46,
+     "end": 558.7
+    }
+   ]
+  },
+  {
+   "text": "What do you think?",
+   "start": 559.28,
+   "dur": 0.72,
+   "words": [
+    {
+     "w": "What",
+     "start": 559.28,
+     "end": 559.48
+    },
+    {
+     "w": "do",
+     "start": 559.48,
+     "end": 559.62
+    },
+    {
+     "w": "you",
+     "start": 559.62,
+     "end": 559.74
+    },
+    {
+     "w": "think?",
+     "start": 559.74,
+     "end": 560.0
+    }
+   ]
+  },
+  {
+   "text": "Did he survive the jump?",
+   "start": 560.4,
+   "dur": 1.1,
+   "words": [
+    {
+     "w": "Did",
+     "start": 560.4,
+     "end": 560.5
+    },
+    {
+     "w": "he",
+     "start": 560.5,
+     "end": 560.68
+    },
+    {
+     "w": "survive",
+     "start": 560.68,
+     "end": 561.04
+    },
+    {
+     "w": "the",
+     "start": 561.04,
+     "end": 561.26
+    },
+    {
+     "w": "jump?",
+     "start": 561.26,
+     "end": 561.5
+    }
+   ]
+  },
+  {
+   "text": "Let me know in the comments.",
+   "start": 562.16,
+   "dur": 1.08,
+   "words": [
+    {
+     "w": "Let",
+     "start": 562.16,
+     "end": 562.3
+    },
+    {
+     "w": "me",
+     "start": 562.3,
+     "end": 562.46
+    },
+    {
+     "w": "know",
+     "start": 562.46,
+     "end": 562.66
+    },
+    {
+     "w": "in",
+     "start": 562.66,
+     "end": 562.82
+    },
+    {
+     "w": "the",
+     "start": 562.82,
+     "end": 562.96
+    },
+    {
+     "w": "comments.",
+     "start": 562.96,
+     "end": 563.24
+    }
+   ]
+  },
+  {
+   "text": "And if you like cases like this, this channel investigates a new mystery every week.",
+   "start": 563.78,
+   "dur": 4.38,
+   "words": [
+    {
+     "w": "And",
+     "start": 563.78,
+     "end": 563.88
+    },
+    {
+     "w": "if",
+     "start": 563.88,
+     "end": 563.98
+    },
+    {
+     "w": "you",
+     "start": 563.98,
+     "end": 564.1
+    },
+    {
+     "w": "like",
+     "start": 564.1,
+     "end": 564.3
+    },
+    {
+     "w": "cases",
+     "start": 564.3,
+     "end": 564.6
+    },
+    {
+     "w": "like",
+     "start": 564.6,
+     "end": 564.9
+    },
+    {
+     "w": "this,",
+     "start": 564.9,
+     "end": 565.22
+    },
+    {
+     "w": "this",
+     "start": 565.56,
+     "end": 565.78
+    },
+    {
+     "w": "channel",
+     "start": 565.78,
+     "end": 566.1
+    },
+    {
+     "w": "investigates",
+     "start": 566.1,
+     "end": 566.76
+    },
+    {
+     "w": "a",
+     "start": 566.76,
+     "end": 567.0
+    },
+    {
+     "w": "new",
+     "start": 567.0,
+     "end": 567.16
+    },
+    {
+     "w": "mystery",
+     "start": 567.16,
+     "end": 567.54
+    },
+    {
+     "w": "every",
+     "start": 567.54,
+     "end": 567.82
+    },
+    {
+     "w": "week.",
+     "start": 567.82,
+     "end": 568.16
+    }
+   ]
+  },
+  {
+   "text": "Next up: two men dressed as police officers walk into a museum... and walk out with five hundred million dollars in art that has never been seen again.",
+   "start": 568.62,
+   "dur": 9.82,
+   "words": [
+    {
+     "w": "Next",
+     "start": 568.62,
+     "end": 568.84
+    },
+    {
+     "w": "up:",
+     "start": 568.84,
+     "end": 569.14
+    },
+    {
+     "w": "two",
+     "start": 569.5,
+     "end": 569.6
+    },
+    {
+     "w": "men",
+     "start": 569.6,
+     "end": 569.86
+    },
+    {
+     "w": "dressed",
+     "start": 569.86,
+     "end": 570.1
+    },
+    {
+     "w": "as",
+     "start": 570.1,
+     "end": 570.36
+    },
+    {
+     "w": "police",
+     "start": 570.36,
+     "end": 570.66
+    },
+    {
+     "w": "officers",
+     "start": 570.66,
+     "end": 571.2
+    },
+    {
+     "w": "walk",
+     "start": 571.2,
+     "end": 571.56
+    },
+    {
+     "w": "into",
+     "start": 571.56,
+     "end": 571.84
+    },
+    {
+     "w": "a",
+     "start": 571.84,
+     "end": 572.02
+    },
+    {
+     "w": "museum...",
+     "start": 572.02,
+     "end": 572.38
+    },
+    {
+     "w": "and",
+     "start": 572.38,
+     "end": 573.22
+    },
+    {
+     "w": "walk",
+     "start": 573.22,
+     "end": 573.5
+    },
+    {
+     "w": "out",
+     "start": 573.5,
+     "end": 573.82
+    },
+    {
+     "w": "with",
+     "start": 573.82,
+     "end": 574.04
+    },
+    {
+     "w": "five",
+     "start": 574.04,
+     "end": 574.4
+    },
+    {
+     "w": "hundred",
+     "start": 574.4,
+     "end": 574.76
+    },
+    {
+     "w": "million",
+     "start": 574.76,
+     "end": 575.14
+    },
+    {
+     "w": "dollars",
+     "start": 575.14,
+     "end": 575.14
+    },
+    {
+     "w": "in",
+     "start": 575.14,
+     "end": 575.92
+    },
+    {
+     "w": "art",
+     "start": 575.92,
+     "end": 576.28
+    },
+    {
+     "w": "that",
+     "start": 576.28,
+     "end": 577.06
+    },
+    {
+     "w": "has",
+     "start": 577.06,
+     "end": 577.2
+    },
+    {
+     "w": "never",
+     "start": 577.2,
+     "end": 577.48
+    },
+    {
+     "w": "been",
+     "start": 577.48,
+     "end": 577.72
+    },
+    {
+     "w": "seen",
+     "start": 577.72,
+     "end": 578.02
+    },
+    {
+     "w": "again.",
+     "start": 578.02,
+     "end": 578.44
+    }
+   ]
+  }
+ ]
+}

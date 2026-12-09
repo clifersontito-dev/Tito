@@ -1,0 +1,23 @@
+storm | JPEG image d | {{PD-Art-two-auto  | Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg
+storm-rosto | JPEG image d | {{cc-zero  | Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee_(cropped,_a_man_possible_Rembrandt).jpg
+concert | HTML documen | {{PD-self  | Isabella_Stewart_Gardner_Museum_Vermeer_'The_Concert'.jpg
+lady | JPEG image d | {{PD-Art-two-auto  | A_lady_and_gentleman_in_black,_by_Rembrandt.jpg
+flinck | JPEG image d |  | Flinck,_Govaert,_Landscape_with_an_Obelisk.jpg
+manet | JPEG image d | {{PD-art-two-auto  | Édouard_Manet_Chez_Tortoni.jpg
+etching | HTML documen | {{PD-Art-two-auto {{PD-USGov-FBI  | Rembrandt_-_Self_portrait_etching_-_ISGM.jpg
+degas1 | JPEG image d | {{PD-Art-two-auto  | Degas_-_Cortege_aux_Environs_de_Florence.jpg
+degas2 | HTML documen |  | Degas_-_Program_for_an_artistic_soiree_1.jpg
+degas3 | HTML documen | {{PD-Art-two-auto  | Degas_Three_Mounted_Jockeys.jpg
+degas4 | JPEG image d | {{PD-Art-two-auto  | La_Sortie_de_Pesage_by_E_Degas.jpg
+fbi-degas | JPEG image d | {{PD-USGov-FBI {{PD-Art  | Isabella_Stewart_Gardner_Museum_theft,_FBI_'Seeking_Information'_poster_2013,_5_Degas_sketches.jpg
+fbi-poster | JPEG image d | {{PD-USGov-FBI {{PD-Art  | Isabella_Stewart_Gardner_Museum_theft,_FBI_'Seeking_Information'_poster_2013,_Manet,_Rembrandt,_and_Flinck.jpg
+molduras | JPEG image d | {{PD-USGov-FBI  | Empty_Frames_at_Isabella_Stewart_Gardner_Museum.jpg
+molduras2 | JPEG image d |  | The_stolen_Rembrandt_frames.jpg
+suspeitos | JPEG image d | {{PD-USGov-FBI  | Sketches_of_Suspects_Isabella_Stewart_Gardner_Museum_Theft.jpg
+interior | JPEG image d | {{self|cc-by-sa-4.0  | Fenway_Court_Interior_22.jpg
+isabella | JPEG image d | {{PD-Art  | John_Singer_Sargent_-_Isabella_Stewart_Gardner,_1888.jpg
+isabella2 | JPEG image d | {{PD-old-auto-expired  | Mrs._John_Lowell_Gardner_(Isabella_Stewart_Gardner).jpg
+patio | JPEG image d | {{self|cc-by-sa-4.0  | Isabella-Stewart-Gardner-Museum-Courtyard-08.jpg
+fachada | JPEG image d | {{self|cc-by-sa-4.0  | Isabella_Stewart_Gardner_Museum_Boston_November_2016_001.jpg
+FIM
+concert.jpg | WGA https://www.wga.hu/art/v/vermeer/03b/23conce.jpg | reprodução fiel de obra 2D em domínio público (Vermeer, c.1664) — PD nos EUA (Bridgeman v. Corel)

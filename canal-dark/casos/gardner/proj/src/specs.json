@@ -1,0 +1,790 @@
+[
+{
+"t": "photo",
+"src": "molduras.jpg",
+"label": "BOSTON",
+"zoom": [
+1.05,
+1.2
+]
+},
+{
+"t": "photo",
+"src": "molduras2.jpg",
+"zoom": [
+1.0,
+1.15
+]
+},
+{
+"t": "text",
+"big": "30+ YEARS",
+"sub": "STILL EMPTY"
+},
+{
+"t": "photo",
+"src": "fbi-poster.jpg",
+"label": "MARCH 18, 1990",
+"fit": "contain"
+},
+{
+"t": "photo",
+"src": "fbi-degas.jpg",
+"fit": "contain"
+},
+{
+"t": "text",
+"big": "THE LARGEST ART THEFT",
+"sub": "IN HISTORY",
+"color": "#ffd23f"
+},
+{
+"t": "text",
+"big": "NONE RECOVERED",
+"color": "#e0322f"
+},
+{
+"t": "photo",
+"src": "molduras2.jpg",
+"label": "ISABELLA STEWART GARDNER MUSEUM"
+},
+{
+"t": "text",
+"big": "81 MINUTES"
+},
+{
+"t": "photo",
+"src": "dutch-antiga.jpg"
+},
+{
+"t": "photo",
+"src": "isabella.jpg",
+"label": "ISABELLA STEWART GARDNER",
+"fit": "contain",
+"zoom": [
+0.95,
+1.1
+]
+},
+{
+"t": "photo",
+"src": "isabella2.jpg",
+"label": "1840–1924",
+"fit": "contain"
+},
+{
+"t": "photo",
+"src": "dutch-antiga.jpg"
+},
+{
+"t": "photo",
+"src": "storm.jpg",
+"fit": "contain",
+"zoom": [
+0.95,
+1.1
+]
+},
+{
+"t": "photo",
+"src": "dutch-antiga.jpg",
+"zoom": [
+1.2,
+1.05
+]
+},
+{
+"t": "text",
+"big": "HER CIRCLE",
+"sub": "THE GREAT ARTISTS OF HER TIME"
+},
+{
+"t": "photo",
+"src": "isabella.jpg",
+"label": "JOHN SINGER SARGENT · 1888",
+"fit": "contain",
+"zoom": [
+1.1,
+1.3
+]
+},
+{
+"t": "text",
+"big": "THEN..."
+},
+{
+"t": "photo",
+"src": "dutch-antiga.jpg",
+"label": "A VENETIAN PALACE IN BOSTON",
+"zoom": [
+1.0,
+1.2
+]
+},
+{
+"t": "photo",
+"src": "molduras2.jpg",
+"label": "OPENED 1903"
+},
+{
+"t": "paper",
+"big": "\"The arrangement of the\nart should not\nbe changed.\"",
+"sub": "HER INSTRUCTIONS (PARAPHRASE)"
+},
+{
+"t": "photo",
+"src": "dutch-antiga.jpg",
+"zoom": [
+1.15,
+1.0
+]
+},
+{
+"t": "photo",
+"src": "dutch-antiga.jpg",
+"dim": 0.2
+},
+{
+"t": "text",
+"big": "VULNERABLE",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "MARCH 18, 1990",
+"sub": "1:00 AM · BOSTON"
+},
+{
+"t": "photo",
+"src": "molduras2.jpg",
+"dim": 0.55
+},
+{
+"t": "text",
+"big": "ST. PATRICK'S DAY",
+"sub": "THE NIGHT BEFORE"
+},
+{
+"t": "text",
+"big": "2 GUARDS",
+"sub": "ON DUTY"
+},
+{
+"t": "text",
+"big": "RICK ABATH",
+"sub": "NIGHT GUARD"
+},
+{
+"t": "text",
+"big": "AGE 23"
+},
+{
+"t": "text",
+"big": "1:24 AM",
+"sub": "THE BUZZER RINGS",
+"color": "#ffd23f"
+},
+{
+"t": "map",
+"mode": "entrance",
+"label": "SECURITY MONITOR"
+},
+{
+"t": "photo",
+"src": "suspeitos.jpg",
+"label": "FBI SKETCHES OF THE SUSPECTS",
+"fit": "contain"
+},
+{
+"t": "text",
+"big": "\"A DISTURBANCE\""
+},
+{
+"t": "text",
+"big": "LET US IN"
+},
+{
+"t": "map",
+"mode": "entrance",
+"label": "THE SIDE DOOR"
+},
+{
+"t": "text",
+"big": "ONE DECISION"
+},
+{
+"t": "photo",
+"src": "molduras.jpg",
+"dim": 0.3
+},
+{
+"t": "map",
+"mode": "office",
+"label": "THE SECURITY DESK"
+},
+{
+"t": "photo",
+"src": "suspeitos.jpg",
+"fit": "contain",
+"zoom": [
+1.1,
+1.3
+]
+},
+{
+"t": "text",
+"big": "\"A WARRANT\""
+},
+{
+"t": "map",
+"mode": "office",
+"label": "STEP OUT FROM THE DESK"
+},
+{
+"t": "text",
+"big": "THE ONLY PANIC BUTTON",
+"color": "#e0322f"
+},
+{
+"t": "text",
+"big": "HANDCUFFED"
+},
+{
+"t": "text",
+"big": "THE SECOND GUARD"
+},
+{
+"t": "text",
+"big": "RANDY HESTAND",
+"sub": "AGE 25 · HANDCUFFED"
+},
+{
+"t": "text",
+"big": "THEN..."
+},
+{
+"t": "text",
+"big": "\"THIS ISN'T AN ARREST.\""
+},
+{
+"t": "text",
+"big": "\"THIS IS A ROBBERY.\"",
+"color": "#e0322f"
+},
+{
+"t": "map",
+"mode": "basement",
+"label": "THE BASEMENT"
+},
+{
+"t": "text",
+"big": "DUCT TAPE"
+},
+{
+"t": "map",
+"mode": "basement",
+"label": "HANDCUFFED TO A PIPE"
+},
+{
+"t": "photo",
+"src": "dutch-antiga.jpg",
+"dim": 0.4
+},
+{
+"t": "text",
+"big": "THE WHOLE MUSEUM"
+},
+{
+"t": "text",
+"big": "ALL NIGHT"
+},
+{
+"t": "photo",
+"src": "dutch-antiga.jpg",
+"label": "THE DUTCH ROOM · EARLY 1900s",
+"zoom": [
+1.0,
+1.2
+]
+},
+{
+"t": "text",
+"big": "2 REMBRANDTS"
+},
+{
+"t": "photo",
+"src": "storm.jpg",
+"label": "THE STORM ON THE SEA OF GALILEE · 1633",
+"fit": "contain"
+},
+{
+"t": "photo",
+"src": "storm-rosto.jpg",
+"label": "REMBRANDT HIMSELF?",
+"fit": "contain",
+"zoom": [
+1.0,
+1.25
+]
+},
+{
+"t": "photo",
+"src": "lady.jpg",
+"label": "A LADY AND GENTLEMAN IN BLACK",
+"fit": "contain"
+},
+{
+"t": "photo",
+"src": "storm.jpg",
+"zoom": [
+1.3,
+1.5
+],
+"stamp": "CUT OUT"
+},
+{
+"t": "photo",
+"src": "concert.jpg",
+"label": "VERMEER · THE CONCERT",
+"fit": "contain"
+},
+{
+"t": "text",
+"big": "FEWER THAN 40",
+"sub": "VERMEERS IN THE WORLD",
+"color": "#4fd8f0"
+},
+{
+"t": "photo",
+"src": "concert.jpg",
+"zoom": [
+1.2,
+1.4
+]
+},
+{
+"t": "photo",
+"src": "concert.jpg",
+"fit": "contain",
+"zoom": [
+1.0,
+1.08
+]
+},
+{
+"t": "text",
+"big": "THE MOST VALUABLE",
+"sub": "STOLEN PAINTING ON EARTH",
+"color": "#ffd23f"
+},
+{
+"t": "photo",
+"src": "flinck.jpg",
+"label": "GOVERT FLINCK · LANDSCAPE WITH AN OBELISK",
+"fit": "contain"
+},
+{
+"t": "text",
+"big": "REMBRANDT",
+"sub": "A STAMP-SIZED SELF-PORTRAIT ETCHING"
+},
+{
+"t": "text",
+"big": "ANCIENT CHINESE GU",
+"sub": "BRONZE BEAKER"
+},
+{
+"t": "photo",
+"src": "degas1.jpg",
+"label": "EDGAR DEGAS",
+"fit": "contain"
+},
+{
+"t": "text",
+"big": "A NAPOLEONIC EAGLE",
+"sub": "FROM THE TOP OF A FLAG"
+},
+{
+"t": "photo",
+"src": "degas4.jpg",
+"fit": "contain"
+},
+{
+"t": "text",
+"big": "WHY?"
+},
+{
+"t": "map",
+"mode": "short",
+"label": "MOTION SENSORS"
+},
+{
+"t": "text",
+"big": "ONE DETAIL"
+},
+{
+"t": "photo",
+"src": "manet.jpg",
+"label": "MANET · CHEZ TORTONI",
+"fit": "contain"
+},
+{
+"t": "map",
+"mode": "blue",
+"label": "THE BLUE ROOM"
+},
+{
+"t": "text",
+"big": "WHO TOOK THE MANET?",
+"color": "#ffd23f"
+},
+{
+"t": "text",
+"big": "AND HOW?"
+},
+{
+"t": "map",
+"mode": "office",
+"label": "SECURITY OFFICE"
+},
+{
+"t": "text",
+"big": "VIDEOTAPES",
+"sub": "TAKEN"
+},
+{
+"t": "text",
+"big": "PRINTOUTS",
+"sub": "TAKEN"
+},
+{
+"t": "text",
+"big": "HARD DRIVE",
+"sub": "LEFT BEHIND",
+"color": "#4fd8f0"
+},
+{
+"t": "map",
+"mode": "entrance",
+"label": "2:45 AM"
+},
+{
+"t": "text",
+"big": "81 MINUTES",
+"color": "#ffd23f"
+},
+{
+"t": "map",
+"mode": "basement",
+"label": "UNTIL MORNING"
+},
+{
+"t": "photo",
+"src": "molduras.jpg",
+"label": "MARCH 18, 1990"
+},
+{
+"t": "text",
+"big": "NO INSURANCE",
+"color": "#e0322f"
+},
+{
+"t": "photo",
+"src": "fbi-poster.jpg",
+"fit": "contain",
+"dim": 0.2
+},
+{
+"t": "count",
+"to": 200,
+"prefix": "$",
+"suffix": " MILLION",
+"label": "VALUE IN 1990"
+},
+{
+"t": "count",
+"to": 500,
+"prefix": "$",
+"suffix": " MILLION",
+"label": "FBI ESTIMATE",
+"color": "#ffd23f"
+},
+{
+"t": "text",
+"big": "THE REWARD"
+},
+{
+"t": "list",
+"items": [
+"$1 MILLION",
+"$5 MILLION"
+]
+},
+{
+"t": "count",
+"to": 10,
+"prefix": "$",
+"suffix": " MILLION",
+"label": "2017 · LARGEST PRIVATE REWARD",
+"color": "#ffd23f"
+},
+{
+"t": "text",
+"big": "$100,000",
+"sub": "JUST FOR THE EAGLE"
+},
+{
+"t": "text",
+"big": "2013",
+"sub": "FBI ANNOUNCEMENT"
+},
+{
+"t": "paper",
+"big": "\"...a high degree\nof confidence...\"",
+"sub": "FBI · 2013"
+},
+{
+"t": "text",
+"big": "ORGANIZED CRIME",
+"sub": "NEW ENGLAND · MID-ATLANTIC"
+},
+{
+"t": "text",
+"big": "CONNECTICUT → PHILADELPHIA",
+"sub": "~2002"
+},
+{
+"t": "text",
+"big": "THE TRAIL WENT COLD"
+},
+{
+"t": "text",
+"big": "FBI TOP TEN ART CRIMES",
+"sub": "2005",
+"color": "#ffd23f"
+},
+{
+"t": "photo",
+"src": "suspeitos.jpg",
+"label": "WHO WERE THEY?",
+"fit": "contain"
+},
+{
+"t": "text",
+"big": "NEVER NAMED",
+"sub": "OFFICIALLY"
+},
+{
+"t": "text",
+"big": "BOTH DEAD",
+"sub": "ACCORDING TO THE FBI"
+},
+{
+"t": "text",
+"big": "SEVERAL NAMES"
+},
+{
+"t": "text",
+"big": "BOSTON",
+"sub": "ORGANIZED CRIME"
+},
+{
+"t": "text",
+"big": "ROBERT GENTILE",
+"sub": "CONNECTICUT"
+},
+{
+"t": "text",
+"big": "2012",
+"sub": "FBI SEARCH"
+},
+{
+"t": "paper",
+"big": "THE CONCERT ....... $\nTHE STORM ......... $\nCHEZ TORTONI ...... $",
+"sub": "ILLUSTRATION OF THE LIST"
+},
+{
+"t": "text",
+"big": "\"I KNOW NOTHING\""
+},
+{
+"t": "text",
+"big": "NEVER CHARGED"
+},
+{
+"t": "text",
+"big": "RICK ABATH"
+},
+{
+"t": "map",
+"mode": "entrance",
+"label": "THE MAN WHO OPENED THE DOOR"
+},
+{
+"t": "text",
+"big": "INVESTIGATED",
+"sub": "FOR YEARS"
+},
+{
+"t": "text",
+"big": "WHY LET THEM IN?"
+},
+{
+"t": "map",
+"mode": "office",
+"label": "THE PANIC BUTTON"
+},
+{
+"t": "text",
+"big": "INNOCENT",
+"sub": "HE ALWAYS SAID"
+},
+{
+"t": "text",
+"big": "NEVER CHARGED"
+},
+{
+"t": "text",
+"big": "THE BIGGEST QUESTION"
+},
+{
+"t": "text",
+"big": "WHY STEAL WHAT",
+"sub": "YOU CAN'T SELL?",
+"color": "#ffd23f"
+},
+{
+"t": "photo",
+"src": "concert.jpg",
+"fit": "contain",
+"zoom": [
+1.05,
+1.15
+]
+},
+{
+"t": "text",
+"big": "NO BUYER",
+"sub": "MUSEUM · AUCTION · COLLECTOR"
+},
+{
+"t": "text",
+"big": "A THEORY"
+},
+{
+"t": "text",
+"big": "A BARGAINING CHIP",
+"color": "#ffd23f"
+},
+{
+"t": "text",
+"big": "A LIGHTER SENTENCE"
+},
+{
+"t": "text",
+"big": "COLLATERAL"
+},
+{
+"t": "photo",
+"src": "storm.jpg",
+"fit": "contain",
+"dim": 0.35
+},
+{
+"t": "text",
+"big": "EVERY LEAD..."
+},
+{
+"t": "text",
+"big": "...STOPPED SHORT",
+"color": "#e0322f"
+},
+{
+"t": "photo",
+"src": "molduras.jpg",
+"label": "TODAY",
+"zoom": [
+1.0,
+1.2
+]
+},
+{
+"t": "photo",
+"src": "molduras2.jpg",
+"label": "THE DUTCH ROOM"
+},
+{
+"t": "text",
+"big": "PLACEHOLDERS"
+},
+{
+"t": "text",
+"big": "HOPE"
+},
+{
+"t": "photo",
+"src": "concert.jpg",
+"fit": "contain",
+"dim": 0.3
+},
+{
+"t": "text",
+"big": "SOMEONE KNOWS?"
+},
+{
+"t": "text",
+"big": "OR NO ONE"
+},
+{
+"t": "text",
+"big": "CASE OPEN",
+"sub": "FBI",
+"color": "#4fd8f0"
+},
+{
+"t": "text",
+"big": "ONE PHONE CALL"
+},
+{
+"t": "text",
+"big": "ONE PERSON"
+},
+{
+"t": "text",
+"big": "NOT JUST THE THIEVES"
+},
+{
+"t": "text",
+"big": "THE ART",
+"color": "#ffd23f"
+},
+{
+"t": "count",
+"to": 10,
+"prefix": "$",
+"suffix": " MILLION",
+"label": "STILL WAITING",
+"color": "#ffd23f"
+},
+{
+"t": "text",
+"big": "WHAT DO YOU THINK?"
+},
+{
+"t": "text",
+"big": "ARE THEY STILL OUT THERE?",
+"color": "#ffd23f"
+},
+{
+"t": "text",
+"big": "COMMENT BELOW ↓"
+},
+{
+"t": "photo",
+"src": "molduras.jpg",
+"dim": 0.4
+},
+{
+"t": "end"
+}
+]
