@@ -66,3 +66,14 @@ Baixar: https://assets.mixkit.co/videos/ID/ID-1080.mp4 (alguns só têm 720; se 
 ## Filmes de domínio público (Internet Archive, Prelinger)
 - "How to Be Well Groomed" (1949, domínio público): preto e branco, 320x240, educativo. Poucas cenas úteis (homem se vestindo, gravata, paletó); baixa resolução, só serve como efeito vintage curto.
 - Não usar trechos de filmes comerciais (copyright; anúncio pago "publi" pode ser derrubado/gerar processo).
+
+## Conteúdo que faltava — achado (Mixkit, uso comercial liberado; prévias conferidas)
+- Luta (boxe): 40967 (dois boxeadores no ringue), 40970 (boxeador em close), 40276 (saco de pancada, vertical), 45881 (silhuetas treinando no pôr do sol), 45874 (silhueta no ringue escuro), 23646 (saco rápido, muito escuro).
+- Luta (karatê, fundo preto): 49634, 49705, 49629.
+- Terno/camisa social: 40587 (homem de terno ajeitando o punho), 5186 (close em abotoadura/punho branco), 40593 e 40584 (terno preto com gravata vinho, ao ar livre — vêm de cena de casamento; sem noiva em quadro, recortar ou evitar), 34611 (pulseira dourada, close).
+- Não achado em vídeo livre: terno com colete (3 peças) moderno, camisa slim em destaque, sapato social em uso, regata.
+
+## Fotos livres (domínio público, Commons) para sapato e terno 3 peças
+- Sapatos: Oxford/brogue/derby do acervo do Met Museum (ex.: "Evening oxfords MET 52.108.8a-b", "Oxfords MET 71.34.14a-b", "A Derby of box calf leather with brogues", "Wingoxford"). Fotos de produto limpas, boas pra cena de sapato social.
+- Terno com colete: só retratos históricos (Library of Congress, 1910–1950; ex.: "Portrait of Irving Kolodin", "Geo. G. Kenner Jr.") — visual vintage, não é produto.
+- Regata: só encontrada com marca visível (descartada).
