@@ -61,3 +61,7 @@ Pareamento: T1+D1 e T1+D2 (promessa de estilo sem garimpo reforça o hook); T2+D
 - CTA do vídeo está "Clique em Saiba mais" (pedido do Tito). A regra da skill é "Toque": se preferir, trocar o texto em `src/Anuncio.tsx`.
 - Categoria não sensível. Sem atributos pessoais do público.
 - Estrutura de campanha sugerida: 1 campanha CBO, poucos conjuntos, público amplo (homens 25–44), Advantage+, objetivo de mensagens/WhatsApp, vários criativos diferentes (este é o Kit 1).
+
+## Versão com narração (19 s)
+Arquivo: `entrega/anuncio-cacaaopreco-19s-com-voz.mp4`. Voz do Tito (rupert), loudnorm -16 LUFS, trilha original abaixo da voz.
+Cortes sincronizados com as palavras (medidas com Whisper): gancho 0–2,3 s; "Quem tem estilo" até 4,7 s; 5 produtos de 4,8 a 8 s; "Achadinhos novos" 8 s; "Sem perder tempo" 10,6 s; CTA 12,4 s; "Saiba mais" 14,2 s; CTA fica na tela até 19 s.

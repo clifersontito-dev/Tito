@@ -4,27 +4,28 @@ import { headFont, LIME } from "./fonts";
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const FONT = { fontFamily: headFont, fontWeight: 800, fontStyle: "italic" } as const;
 
-type Line = { t: string; lime?: boolean };
+type Line = { t: string; lime?: boolean; at?: number };
 type Scene = { first?: boolean; clip: string; start?: number; pos?: string; frames: number; lines: Line[]; kicker?: string; size?: number };
 
 // Anúncio ~20 s. Sem preço e sem marca: só categorias de produto.
 const SCENES: Scene[] = [
-  // 1. GANCHO (0–2,8 s): comando direto
-  { first: true, clip: "33029", pos: "50% 40%", frames: 84, size: 124, lines: [{ t: "PARE DE PAGAR CARO" }, { t: "PRA SE VESTIR BEM.", lime: true }] },
-  // 2. CURIOSIDADE
-  { clip: "28888", start: 20, pos: "62% 50%", frames: 66, size: 124, lines: [{ t: "QUEM TEM ESTILO" }, { t: "SABE ONDE ACHAR.", lime: true }] },
-  // 3. MONTAGEM DE PRODUTOS (5 × 1,2 s)
-  { clip: "44070", start: 0, pos: "88% 50%", frames: 36, kicker: "01 / 05", size: 150, lines: [{ t: "RELÓGIOS", lime: true }] },
-  { clip: "40603", start: 20, pos: "50% 30%", frames: 36, kicker: "02 / 05", size: 150, lines: [{ t: "TERNOS SLIM", lime: true }] },
-  { clip: "40587", start: 40, pos: "50% 35%", frames: 36, kicker: "03 / 05", size: 150, lines: [{ t: "CAMISAS", lime: true }] },
-  { clip: "3525", start: 20, pos: "50% 60%", frames: 36, kicker: "04 / 05", size: 150, lines: [{ t: "TÊNIS E SAPATOS", lime: true }] },
-  { clip: "20766", start: 25, pos: "75% 50%", frames: 36, kicker: "05 / 05", size: 150, lines: [{ t: "PERFUMES", lime: true }] },
-  // 4. REVELA O GRUPO
-  { clip: "4805", start: 30, pos: "55% 45%", frames: 90, size: 112, lines: [{ t: "ACHADINHOS NOVOS" }, { t: "TODO DIA NO GRUPO.", lime: true }] },
-  // 5. DOR: GARIMPAR
-  { clip: "35540", start: 40, pos: "50% 55%", frames: 60, size: 118, lines: [{ t: "SEM PERDER TEMPO" }, { t: "GARIMPANDO.", lime: true }] },
+  // Tempos amarrados à narração (palavras medidas com Whisper). Voz entra 0,1 s depois do início.
+  // 1. GANCHO: "Pare de pagar caro pra se vestir bem."
+  { first: true, clip: "33029", pos: "50% 40%", frames: 70, size: 124, lines: [{ t: "PARE DE PAGAR CARO" }, { t: "PRA SE VESTIR BEM.", lime: true, at: 33 }] },
+  // 2. "Quem tem estilo sabe onde achar."
+  { clip: "28888", start: 20, pos: "62% 50%", frames: 73, size: 124, lines: [{ t: "QUEM TEM ESTILO" }, { t: "SABE ONDE ACHAR.", lime: true, at: 26 }] },
+  // 3. "Relógio, terno, camisa, tênis, perfume."
+  { clip: "44070", start: 0, pos: "88% 50%", frames: 20, kicker: "01 / 05", size: 150, lines: [{ t: "RELÓGIOS", lime: true }] },
+  { clip: "40603", start: 20, pos: "50% 30%", frames: 16, kicker: "02 / 05", size: 150, lines: [{ t: "TERNOS SLIM", lime: true }] },
+  { clip: "40587", start: 40, pos: "50% 35%", frames: 18, kicker: "03 / 05", size: 150, lines: [{ t: "CAMISAS", lime: true }] },
+  { clip: "3525", start: 20, pos: "50% 60%", frames: 15, kicker: "04 / 05", size: 150, lines: [{ t: "TÊNIS E SAPATOS", lime: true }] },
+  { clip: "20766", start: 25, pos: "75% 50%", frames: 29, kicker: "05 / 05", size: 150, lines: [{ t: "PERFUMES", lime: true }] },
+  // 4. "Achadinhos novos todo dia, no grupo."
+  { clip: "4805", start: 30, pos: "55% 45%", frames: 76, size: 112, lines: [{ t: "ACHADINHOS NOVOS" }, { t: "TODO DIA NO GRUPO.", lime: true, at: 30 }] },
+  // 5. "Sem perder tempo garimpando."
+  { clip: "35540", start: 40, pos: "50% 55%", frames: 54, size: 118, lines: [{ t: "SEM PERDER TEMPO" }, { t: "GARIMPANDO.", lime: true, at: 29 }] },
 ];
-const CTA_FRAMES = 120;
+const CTA_FRAMES = 199; // "Entre no grupo do WhatsApp" entra em 0; "Clique em Saiba mais" em 54 (14,2 s)
 export const TOTAL_FRAMES = SCENES.reduce((a, s) => a + s.frames, 0) + CTA_FRAMES;
 
 const TextLine: React.FC<{ t: string; lime?: boolean; delay: number; size: number }> = ({ t, lime, delay, size }) => {
@@ -42,6 +43,8 @@ const TextLine: React.FC<{ t: string; lime?: boolean; delay: number; size: numbe
     </div>
   );
 };
+
+const l_at = (l: Line, i: number, first?: boolean) => l.at ?? (first ? i * 5 : 2 + i * 6);
 
 const SceneView: React.FC<{ s: Scene }> = ({ s }) => {
   const f = useCurrentFrame();
@@ -66,7 +69,7 @@ const SceneView: React.FC<{ s: Scene }> = ({ s }) => {
         ) : null}
         <div style={{ width: 130, height: 12, background: LIME, marginBottom: 22, borderRadius: 4 }} />
         {s.lines.map((l, i) => (
-          <TextLine key={i} {...l} delay={s.first ? i * 5 : 2 + i * 6} size={s.size ?? 120} />
+          <TextLine key={i} t={l.t} lime={l.lime} delay={l_at(l, i, s.first)} size={s.size ?? 120} />
         ))}
       </div>
     </AbsoluteFill>
@@ -82,19 +85,19 @@ const Cta: React.FC = () => {
     <AbsoluteFill style={{ background: "radial-gradient(circle at 50% 36%, #232323 0%, #050505 72%)", alignItems: "center" }}>
       <AbsoluteFill style={{ background: "#fff", opacity: interpolate(f, [0, 6], [0.6, 0], clamp) }} />
       <Img src={staticFile("logo.png")} style={{ width: 720, marginTop: 230, scale: `${pop}`, opacity: interpolate(f, [0, 6], [0, 1], clamp), borderRadius: 48, boxShadow: "0 0 90px rgba(198,240,0,0.35)" }} />
-      <div style={{ marginTop: 56, textAlign: "center", opacity: interpolate(f, [12, 22], [0, 1], clamp), translate: `0 ${interpolate(f, [12, 22], [24, 0], clamp)}px` }}>
+      <div style={{ marginTop: 56, textAlign: "center", opacity: interpolate(f, [3, 11], [0, 1], clamp), translate: `0 ${interpolate(f, [3, 11], [24, 0], clamp)}px` }}>
         <div style={{ ...FONT, fontSize: 92, color: "#fff", whiteSpace: "nowrap", lineHeight: 1.02 }}>ENTRE NO GRUPO</div>
         <div style={{ ...FONT, fontSize: 92, color: LIME, whiteSpace: "nowrap", lineHeight: 1.02 }}>DO WHATSAPP</div>
       </div>
       <div
         style={{
           marginTop: 54, padding: "28px 80px", background: LIME, color: "#000", borderRadius: 26, whiteSpace: "nowrap",
-          ...FONT, fontSize: 92, scale: `${pulse}`, opacity: interpolate(f, [26, 34], [0, 1], clamp), boxShadow: "0 0 70px rgba(198,240,0,0.5)",
+          ...FONT, fontSize: 92, scale: `${f < 54 ? 1 : pulse}`, opacity: interpolate(f, [52, 58], [0, 1], clamp), boxShadow: "0 0 70px rgba(198,240,0,0.5)",
         }}
       >
         CLIQUE EM SAIBA MAIS
       </div>
-      <div style={{ marginTop: 26, ...FONT, fontSize: 96, color: LIME, translate: `0 ${bounce}px`, opacity: interpolate(f, [34, 42], [0, 1], clamp) }}>▼</div>
+      <div style={{ marginTop: 26, ...FONT, fontSize: 96, color: LIME, translate: `0 ${bounce}px`, opacity: interpolate(f, [56, 62], [0, 1], clamp) }}>▼</div>
     </AbsoluteFill>
   );
 };
@@ -103,7 +106,10 @@ export const Anuncio: React.FC = () => {
   let at = 0;
   return (
     <AbsoluteFill style={{ background: "#000" }}>
-      <Audio src={staticFile("musica.wav")} volume={(fr) => interpolate(fr, [0, 10, TOTAL_FRAMES - 20, TOTAL_FRAMES], [0, 0.9, 0.9, 0], clamp)} />
+      <Audio src={staticFile("musica.wav")} volume={(fr) => interpolate(fr, [0, 10, 380, 450, TOTAL_FRAMES - 25, TOTAL_FRAMES], [0, 0.30, 0.30, 0.55, 0.55, 0], clamp)} />
+      <Sequence from={3}>
+        <Audio src={staticFile("voz.wav")} volume={1} />
+      </Sequence>
       {SCENES.map((s, i) => {
         const from = at;
         at += s.frames;
