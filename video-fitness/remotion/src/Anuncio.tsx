@@ -5,7 +5,7 @@ const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const FONT = { fontFamily: headFont, fontWeight: 800, fontStyle: "italic" } as const;
 
 type Line = { t: string; lime?: boolean; at?: number };
-type Scene = { first?: boolean; clip: string; start?: number; pos?: string; frames: number; lines: Line[]; kicker?: string; size?: number };
+type Scene = { phone?: boolean; first?: boolean; clip: string; start?: number; pos?: string; frames: number; lines: Line[]; kicker?: string; size?: number };
 
 // Anúncio ~20 s. Sem preço e sem marca: só categorias de produto.
 const SCENES: Scene[] = [
@@ -20,12 +20,12 @@ const SCENES: Scene[] = [
   { clip: "40587", start: 40, pos: "50% 35%", frames: 18, kicker: "03 / 05", size: 150, lines: [{ t: "CAMISAS", lime: true }] },
   { clip: "3525", start: 20, pos: "50% 60%", frames: 15, kicker: "04 / 05", size: 150, lines: [{ t: "TÊNIS E SAPATOS", lime: true }] },
   { clip: "20766", start: 25, pos: "75% 50%", frames: 29, kicker: "05 / 05", size: 150, lines: [{ t: "PERFUMES", lime: true }] },
-  // 4. "Achadinhos novos todo dia, no grupo."
-  { clip: "4805", start: 30, pos: "55% 45%", frames: 76, size: 112, lines: [{ t: "ACHADINHOS NOVOS" }, { t: "TODO DIA NO GRUPO.", lime: true, at: 30 }] },
-  // 5. "Sem perder tempo garimpando."
-  { clip: "35540", start: 40, pos: "50% 55%", frames: 54, size: 118, lines: [{ t: "SEM PERDER TEMPO" }, { t: "GARIMPANDO.", lime: true, at: 29 }] },
+  // 4. "Achadinhos novos..." — homem pega o celular, depois o feed real do grupo (vídeo do Tito, acelerado)
+  { clip: "4805", start: 30, pos: "55% 45%", frames: 29, size: 112, lines: [{ t: "ACHADINHOS NOVOS", at: 0 }] },
+  // 5. feed do grupo; pausa da voz estendida em 2 s ("grupo." ... "Sem perder tempo garimpando.")
+  { phone: true, clip: "feed", frames: 161, size: 112, lines: [{ t: "ACHADINHOS NOVOS", at: 0 }, { t: "TODO DIA NO GRUPO.", lime: true, at: 2 }] },
 ];
-const CTA_FRAMES = 199; // "Entre no grupo do WhatsApp" entra em 0; "Clique em Saiba mais" em 54 (14,2 s)
+const CTA_FRAMES = 175; // "Entre no grupo do WhatsApp" entra em 0; "Clique em Saiba mais" em 54 (14,2 s)
 export const TOTAL_FRAMES = SCENES.reduce((a, s) => a + s.frames, 0) + CTA_FRAMES;
 
 const TextLine: React.FC<{ t: string; lime?: boolean; delay: number; size: number }> = ({ t, lime, delay, size }) => {
@@ -51,6 +51,7 @@ const SceneView: React.FC<{ s: Scene }> = ({ s }) => {
   const zoom = interpolate(f, [0, s.frames], [1.04, 1.16], clamp);
   const flash = s.first ? 0 : interpolate(f, [0, 5], [0.55, 0], clamp);
   const out = interpolate(f, [s.frames - 3, s.frames], [1, 0.0], clamp);
+  if (s.phone) return <PhoneScene s={s} />;
   return (
     <AbsoluteFill style={{ background: "#000", opacity: Math.max(out, 0.0001) }}>
       <AbsoluteFill style={{ scale: `${zoom}` }}>
@@ -71,6 +72,51 @@ const SceneView: React.FC<{ s: Scene }> = ({ s }) => {
         {s.lines.map((l, i) => (
           <TextLine key={i} t={l.t} lime={l.lime} delay={l_at(l, i, s.first)} size={s.size ?? 120} />
         ))}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+// Cena do celular: feed real do grupo dentro de um aparelho, com o mesmo fundo desfocado
+const PhoneScene: React.FC<{ s: Scene }> = ({ s }) => {
+  const f = useCurrentFrame();
+  const swap = 112; // "Sem perder tempo garimpando." (voz volta em 12,7 s)
+  const pop = interpolate(f, [0, 8], [0.94, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
+  const float = Math.sin(f / 18) * 6;
+  const l1 = interpolate(f, [swap - 6, swap], [1, 0], clamp);
+  const l2 = interpolate(f, [swap, swap + 8], [0, 1], clamp);
+  const out = interpolate(f, [s.frames - 3, s.frames], [1, 0], clamp);
+  return (
+    <AbsoluteFill style={{ background: "#050505", opacity: Math.max(out, 0.0001) }}>
+      <AbsoluteFill style={{ filter: "blur(46px) brightness(0.45) saturate(1.2)", scale: "1.5" }}>
+        <OffthreadVideo src={staticFile("clips/feed.mp4")} muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+      </AbsoluteFill>
+      <AbsoluteFill style={{ background: "radial-gradient(circle at 50% 38%, rgba(198,240,0,0.16) 0%, rgba(0,0,0,0) 55%)" }} />
+      <div
+        style={{
+          boxSizing: "border-box", position: "absolute", left: 236, top: 190 + float, width: 580 + 28, height: 1027 + 28, borderRadius: 78, background: "#0b0b0b",
+          border: `4px solid ${LIME}`, boxShadow: "0 0 80px rgba(198,240,0,0.35), 0 30px 80px rgba(0,0,0,0.8)", scale: `${pop}`, overflow: "hidden", padding: 10,
+        }}
+      >
+        <div style={{ width: 580, height: 1027, borderRadius: 66, overflow: "hidden", background: "#000" }}>
+          <OffthreadVideo src={staticFile("clips/feed.mp4")} muted style={{ width: 580, height: 1027, objectFit: "cover" }} />
+        </div>
+      </div>
+      <AbsoluteFill style={{ background: "linear-gradient(to top, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.5) 14%, rgba(0,0,0,0) 26%)" }} />
+      <div style={{ position: "absolute", left: 70, right: 70, bottom: 360, display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
+        <div style={{ position: "relative", height: 112 * 2 + 40, width: "100%" }}>
+          <div style={{ position: "absolute", left: 0, top: 0, opacity: l1 }}>
+            <div style={{ width: 130, height: 12, background: LIME, marginBottom: 14, borderRadius: 4 }} />
+            {s.lines.map((l, i) => (
+              <TextLine key={i} t={l.t} lime={l.lime} delay={l_at(l, i, true)} size={s.size ?? 112} />
+            ))}
+          </div>
+          <div style={{ position: "absolute", left: 0, top: 0, opacity: l2 }}>
+            <div style={{ width: 130, height: 12, background: LIME, marginBottom: 14, borderRadius: 4 }} />
+            <div style={{ ...FONT, fontSize: 112, lineHeight: 1.0, color: "#fff", whiteSpace: "nowrap", textShadow: "0 6px 26px rgba(0,0,0,0.9)" }}>SEM PERDER TEMPO</div>
+            <div style={{ ...FONT, fontSize: 112, lineHeight: 1.0, color: LIME, whiteSpace: "nowrap", textShadow: "0 6px 26px rgba(0,0,0,0.9)" }}>GARIMPANDO.</div>
+          </div>
+        </div>
       </div>
     </AbsoluteFill>
   );
@@ -106,9 +152,9 @@ export const Anuncio: React.FC = () => {
   let at = 0;
   return (
     <AbsoluteFill style={{ background: "#000" }}>
-      <Audio src={staticFile("musica.wav")} volume={(fr) => interpolate(fr, [0, 10, 380, 450, TOTAL_FRAMES - 25, TOTAL_FRAMES], [0, 0.30, 0.30, 0.55, 0.55, 0], clamp)} />
+      <Audio src={staticFile("musica.wav")} volume={(fr) => interpolate(fr, [0, 10, 440, 520, TOTAL_FRAMES - 25, TOTAL_FRAMES], [0, 0.30, 0.30, 0.55, 0.55, 0], clamp)} />
       <Sequence from={3}>
-        <Audio src={staticFile("voz.wav")} volume={1} />
+        <Audio src={staticFile("voz-ext.wav")} volume={1} />
       </Sequence>
       {SCENES.map((s, i) => {
         const from = at;

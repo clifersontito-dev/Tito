@@ -65,3 +65,8 @@ Pareamento: T1+D1 e T1+D2 (promessa de estilo sem garimpo reforça o hook); T2+D
 ## Versão com narração (19 s)
 Arquivo: `entrega/anuncio-cacaaopreco-19s-com-voz.mp4`. Voz do Tito (rupert), loudnorm -16 LUFS, trilha original abaixo da voz.
 Cortes sincronizados com as palavras (medidas com Whisper): gancho 0–2,3 s; "Quem tem estilo" até 4,7 s; 5 produtos de 4,8 a 8 s; "Achadinhos novos" 8 s; "Sem perder tempo" 10,6 s; CTA 12,4 s; "Saiba mais" 14,2 s; CTA fica na tela até 19 s.
+
+## Versão com o feed real do grupo (20 s)
+Arquivo: `entrega/anuncio-cacaaopreco-20s-com-feed.mp4`. A cena do celular usa a gravação do feed do Tito (rolagem acelerada: devagar quando aparece a foto do produto, rápida no texto), dentro de um aparelho, entre "Achadinhos novos todo dia" e "Sem perder tempo garimpando". A pausa da voz nesse trecho foi esticada em 2 s para o feed respirar.
+Produtos que aparecem: bota, calça jeans, regatas, sapato social e carteira, tênis, body splash, moletom, cuecas, shorts, óculos, kit de 2 regatas.
+Atenção: o feed original mostra preços (De/Por), links e "shopee.com.br" em texto pequeno. Na velocidade do vídeo não dá pra ler, mas aparecem borrados de movimento em alguns quadros.
