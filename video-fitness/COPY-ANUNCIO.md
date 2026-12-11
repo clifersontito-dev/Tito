@@ -57,7 +57,7 @@ Pareamento: T1+D1 e T1+D2 (promessa de estilo sem garimpo reforça o hook); T2+D
 ## Pontos de atenção (conferir antes de subir)
 - "Todo dia" assume que o grupo recebe postagens diárias. Se não for verdade, troque por "toda semana" ou tire.
 - Sem preço, nota, quantidade vendida ou "comprei". Sem marca.
-- "PUBLI" fica no vídeo (regra do Caça ao Preço). O Meta também rotula como "Patrocinado".
+- Selo "PUBLI" removido do vídeo a pedido do Tito. O Meta rotula o anúncio como "Patrocinado".
 - CTA do vídeo está "Clique em Saiba mais" (pedido do Tito). A regra da skill é "Toque": se preferir, trocar o texto em `src/Anuncio.tsx`.
 - Categoria não sensível. Sem atributos pessoais do público.
 - Estrutura de campanha sugerida: 1 campanha CBO, poucos conjuntos, público amplo (homens 25–44), Advantage+, objetivo de mensagens/WhatsApp, vários criativos diferentes (este é o Kit 1).

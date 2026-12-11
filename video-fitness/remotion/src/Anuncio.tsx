@@ -116,14 +116,6 @@ export const Anuncio: React.FC = () => {
       <Sequence from={at} durationInFrames={CTA_FRAMES}>
         <Cta />
       </Sequence>
-      <div
-        style={{
-          position: "absolute", top: 230, left: 60, padding: "6px 22px", border: "3px solid #fff", borderRadius: 10,
-          ...FONT, fontSize: 40, color: "#fff", letterSpacing: 3, background: "rgba(0,0,0,0.4)",
-        }}
-      >
-        PUBLI
-      </div>
     </AbsoluteFill>
   );
 };
