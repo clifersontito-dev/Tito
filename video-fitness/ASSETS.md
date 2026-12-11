@@ -6,7 +6,6 @@ Fotos do governo dos EUA (Exército, Marinha, Aeronáutica, Fuzileiros). Resolu�
 - Academia / peso: kettlebell, supino, treino pesado ("Matt Phelps break World Record", "207th MIB PT", "2CR Dragoon Week PT Competition", "Bodybuilding (16269706538)").
 - Corrida: "378th AEW runs the AF Marathon" (8658238 / 8658240 / 8658241).
 - Treino funcional: ~48 fotos de flexão, barra, provas físicas, "Best Warrior Competition".
-- Luta: busca barrada por limite de requisições (429) — refazer mais tarde.
 
 ## Cuidados
 - O script `commons.py` da skill rotula tudo como "DOMINIO PUBLICO", inclusive arquivos CC BY 2.0 e CC BY-SA 4.0. Não confiar nele; aqui o filtro foi pela API (LicenseShortName = Public domain / CC0).
@@ -16,7 +15,7 @@ Fotos do governo dos EUA (Exército, Marinha, Aeronáutica, Fuzileiros). Resolu�
 
 ## Direção do vídeo (proposta)
 - Vertical 1080x1920, 15–25 s, legenda palavra por palavra, cortes a cada 2–3 s.
-- Cenas: peso -> luta -> corrida -> texto em movimento -> CTA "link na bio / entra no grupo".
+- Cenas: peso -> corrida -> texto em movimento -> CTA "link na bio / entra no grupo".
 - Ganchos candidatos (tipos 2, 5, 6 do método):
   1. "Treina sozinho e não evolui? Faltou isso." (pergunta + conflito)
   2. "Se você não tem personal, faz isso." (condicional de utilidade)
@@ -40,7 +39,7 @@ Licença Mixkit: uso comercial liberado, sem crédito obrigatório (não pode re
 | 52099 / 52089 / 52317 | academia escura, homem treinando | fitness |
 | 40766 | homem correndo na ponte (de costas) | corrida |
 
-Lacunas: nenhum clipe mostra terno com colete (3 peças) nem camisa slim em destaque; sem vídeo de luta; Pexels/Pixabay seguem bloqueados na rede.
+Lacunas: nenhum clipe mostra terno com colete (3 peças) nem camisa slim em destaque; Pexels/Pixabay seguem bloqueados na rede.
 
 ## Pesquisa: o que homens compram no lifestyle (relógio, terno, sapato, acessórios)
 Não existe ranking oficial público; os sinais abaixo vêm de selos "MAIS VENDIDO" e listagens de marketplace (evidência fraca). Para o ranking real, abrir "mais vendidos" na categoria Moda Masculina da Shopee/Mercado Livre no dia.
@@ -68,10 +67,8 @@ Baixar: https://assets.mixkit.co/videos/ID/ID-1080.mp4 (alguns só têm 720; se 
 - Não usar trechos de filmes comerciais (copyright; anúncio pago "publi" pode ser derrubado/gerar processo).
 
 ## Conteúdo que faltava — achado (Mixkit, uso comercial liberado; prévias conferidas)
-- Luta (boxe): 40967 (dois boxeadores no ringue), 40970 (boxeador em close), 40276 (saco de pancada, vertical), 45881 (silhuetas treinando no pôr do sol), 45874 (silhueta no ringue escuro), 23646 (saco rápido, muito escuro).
-- Luta (karatê, fundo preto): 49634, 49705, 49629.
 - Terno/camisa social: 40587 (homem de terno ajeitando o punho), 5186 (close em abotoadura/punho branco), 40593 e 40584 (terno preto com gravata vinho, ao ar livre — vêm de cena de casamento; sem noiva em quadro, recortar ou evitar), 34611 (pulseira dourada, close).
-- Não achado em vídeo livre: terno com colete (3 peças) moderno, camisa slim em destaque, sapato social em uso, regata.
+- Fora do escopo: luta (removida a pedido do Tito). Não achado em vídeo livre: terno com colete (3 peças) moderno, camisa slim em destaque, sapato social em uso, regata.
 
 ## Fotos livres (domínio público, Commons) para sapato e terno 3 peças
 - Sapatos: Oxford/brogue/derby do acervo do Met Museum (ex.: "Evening oxfords MET 52.108.8a-b", "Oxfords MET 71.34.14a-b", "A Derby of box calf leather with brogues", "Wingoxford"). Fotos de produto limpas, boas pra cena de sapato social.
